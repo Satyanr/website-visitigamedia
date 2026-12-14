@@ -137,6 +137,17 @@ function migration_media(string $path): bool
     return preg_match('~^/(?:(?:installation-icons|news|portfolio|products|videos)/[^?]+|(?:hero-(?:640|960|1600)|installation-area-map|social-preview|video-cover|visitiga-media-logo))\.(?:png|jpe?g|gif|webp|avif|svg|ico|mp4|webm|pdf)$~iD', $path) === 1;
 }
 
+function migration_managed_media(string $path): bool
+{
+    if (!str_starts_with($path, '/media/')) return false;
+    try {
+        media_id(substr($path, strlen('/media/')));
+        return true;
+    } catch (ApiProblem) {
+        return false;
+    }
+}
+
 /** Compile a private, inventory-derived mapping. Used by the CLI validator too. */
 function migration_routes(array $rows, array $build, string $publicRoot): array
 {
@@ -154,7 +165,7 @@ function migration_routes(array $rows, array $build, string $publicRoot): array
         $source = request_path($raw);
         $prefix = explode('/', (string) $source)[1] ?? '';
         if ($source === null || strlen($raw) > 2048 || in_array($prefix, $build['legacy_apps'] ?? [], true)
-            || preg_match('~^/(?:id|en|admin|api|assets|cgi-bin|backup[^/]*|wp-admin|wp-includes|qwords-private|src|server|scripts|supabase|node_modules|functions|vendor)(?:/|$)~i', $source)
+            || preg_match('~^/(?:id|en|admin|api|media|assets|cgi-bin|backup[^/]*|wp-admin|wp-includes|qwords-private|src|server|scripts|supabase|node_modules|functions|vendor)(?:/|$)~i', $source)
             || ($source !== '/index.php' && preg_match('~\.(?:php[0-9]*|phps|phtml|phar|cgi|pl|asp|aspx|shtml|sql|zip|gz|log|map|ini|bak|old|orig|ya?ml|tar|7z)(?:[./]|$)|\x7e$~iD', $source))
             || in_array($source, ['/robots.txt', '/sitemap.xml'], true) || migration_media($source)
             || (($source === '/' || $source === '/index.php') && $query === '')) throw new RuntimeException($error);
@@ -168,6 +179,7 @@ function migration_routes(array $rows, array $build, string $publicRoot): array
         if ($status === 301) {
             if (!is_string($target) || request_path($target) === null ||
                 !(isset($canonical[$target]) || preg_match('~^/(?:id|en)/(?:news|portfolio)/[a-z0-9]+(?:-[a-z0-9]+)*/$~D', $target)
+                    || migration_managed_media($target)
                     || (migration_media(rawurldecode($target)) && is_file($publicRoot . rawurldecode($target))))) throw new RuntimeException($error);
             $target = implode('/', array_map('rawurlencode', explode('/', rawurldecode($target))));
         } elseif (!in_array($status, [404, 410], true) || $target !== null || $keep) throw new RuntimeException($error);
@@ -180,7 +192,7 @@ function migration_routes(array $rows, array $build, string $publicRoot): array
     return $routes;
 }
 
-function migration_response(array $row, array $query, callable $resolveDetail): array
+function migration_response(array $row, array $query, callable $resolveDetail, callable $resolveMedia): array
 {
     if ($row['status'] !== 301) return result($row['status'], 'Content not found', 'text/plain; charset=utf-8', ['X-Robots-Tag' => 'noindex']);
     $target = $row['target'];
@@ -188,6 +200,10 @@ function migration_response(array $row, array $query, callable $resolveDetail): 
         $detail = $resolveDetail($match[1], $match[2], $match[3]);
         if ($detail['status'] === 301) $target = $detail['headers']['Location'];
         elseif ($detail['status'] !== 200) return $detail;
+    }
+    if (migration_managed_media($target)) {
+        $media = $resolveMedia($target);
+        if ($media['status'] !== 200) return $media;
     }
     $kept = [];
     foreach ($row['preserve_query'] as $key) {
@@ -436,6 +452,7 @@ function handle(array $request, array $config, array $build, string $shell, stri
         if (str_starts_with($path, '/api/') || str_starts_with($path, '/media/')) return api_endpoint($request, $config, rtrim($path, '/'), $rawQuery, $http);
         if (!in_array($request['method'], ['GET', 'HEAD'], true)) return result(405, 'Method not allowed', 'text/plain', ['Allow' => 'GET, HEAD']);
         $resolveDetail = static fn ($locale, $kind, $slug) => detail($config, $shell, $locale, $kind, $slug);
+        $resolveMedia = static fn ($target) => api_endpoint(['method'=>'HEAD'], $config, $target, '', $http);
         $mappings = $config['migration_routes'] ?? [];
         foreach ($config['legacy_redirects'] ?? [] as $from => $to) {
             $mappings[] = ['source' => $from, 'target' => $to, 'status' => 301, 'evidence' => 'existing private mapping'];
@@ -446,9 +463,9 @@ function handle(array $request, array $config, array $build, string $shell, stri
             foreach (['p', 'page_id', 'attachment_id'] as $key) {
                 if (count($query[$key] ?? []) !== 1 || !isset($routes[$key . '=' . $query[$key][0]])) continue;
                 if (count(array_intersect(['p', 'page_id', 'attachment_id'], array_keys($query))) !== 1) break;
-                return migration_response($routes[$key . '=' . $query[$key][0]], $query, $resolveDetail);
+                return migration_response($routes[$key . '=' . $query[$key][0]], $query, $resolveDetail, $resolveMedia);
             }
-            if (isset($routes[''])) return migration_response($routes[''], $query, $resolveDetail);
+            if (isset($routes[''])) return migration_response($routes[''], $query, $resolveDetail, $resolveMedia);
         }
         if ($path === '/robots.txt') return result(200, ($config['staging'] ? "User-agent: *\nDisallow: /\n" : "User-agent: *\nAllow: /\nDisallow: /admin\n\nSitemap: " . $config['site_url'] . "/sitemap.xml\n"), 'text/plain; charset=utf-8');
         if ($path === '/sitemap.xml') return sitemap($config, $build);

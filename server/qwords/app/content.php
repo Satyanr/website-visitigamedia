@@ -83,8 +83,13 @@ function validated_record(array $input, array $fields): array
         if ($name === 'hero_slides' && (!is_array($value) || !array_is_list($value) || count($value) < 1 || count($value) > 12)) throw new ApiProblem(422, 'Jumlah slide tidak valid.');
         if ($name === 'cards' && (!is_array($value) || !array_is_list($value) || count($value) !== 6)) throw new ApiProblem(422, 'Enam kartu layanan diperlukan.');
         if ($name === 'featured_portfolio_ids' && (!is_array($value) || count($value) > 3)) throw new ApiProblem(422, 'Maksimal tiga portfolio unggulan.');
-        if ($name === 'content' && is_string($value)) $value = sanitize_article($value);
-        if (in_array($name, ['content_id','content_en'], true) && is_array($value) && is_string($value['content'] ?? null)) $value['content'] = sanitize_article($value['content']);
+        foreach (['content', 'overview'] as $richField) {
+            if ($name === $richField && is_string($value)) $value = sanitize_article($value);
+            if (isset($fields[$richField]) && in_array($name, ['content_id','content_en'], true)
+                && is_array($value) && is_string($value[$richField] ?? null)) {
+                $value[$richField] = sanitize_article($value[$richField]);
+            }
+        }
         $validated[$name] = field_value($name, $fields[$name], $value);
     }
     return $validated;

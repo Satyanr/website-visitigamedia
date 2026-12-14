@@ -7,6 +7,7 @@ import 'summernote/dist/summernote-lite.css';
 type Props = {
   name: string;
   initial?: string;
+  folder?: 'news' | 'portfolios';
   onUploadState: (pending: boolean) => boolean | void;
   onUploaded: (path: string) => void;
 };
@@ -28,7 +29,7 @@ function verifyImage(url: string): Promise<void> {
   });
 }
 
-export function RichTextEditor({ name, initial = '', onUploadState, onUploaded }: Props) {
+export function RichTextEditor({ name, initial = '', folder = 'news', onUploadState, onUploaded }: Props) {
   const id = useId();
   const editorRef = useRef<HTMLTextAreaElement>(null);
   const videoRange = useRef<Range | null>(null);
@@ -102,7 +103,7 @@ export function RichTextEditor({ name, initial = '', onUploadState, onUploaded }
               try {
                 const compressed = await compressForUpload(file, 'news', ARTICLE_IMAGE_BYTES);
                 if (disposed) break;
-                const path = `news/${crypto.randomUUID()}.${imageExtension(compressed)}`;
+                const path = `${folder}/${crypto.randomUUID()}.${imageExtension(compressed)}`;
                 const { error } = await api.media.upload(path, compressed);
                 if (error) throw error;
                 if (disposed) { void api.media.remove([path]); break; }
@@ -254,7 +255,7 @@ export function RichTextEditor({ name, initial = '', onUploadState, onUploaded }
       disposed = true;
       destroy?.();
     };
-  }, [initial]);
+  }, [initial, folder]);
 
   return <div className="sm:col-span-2">
     <label htmlFor={id} className="text-sm font-medium">Isi artikel</label>

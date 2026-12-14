@@ -4,6 +4,7 @@
  * the render endpoint is not available on the configured storage setup.
  */
 export function optimizedImageUrl(source: string): string {
+  if (!source) return '/social-preview.png';
   if (/^\/(portfolio|news|products)\/.+\.(png|jpe?g)$/i.test(source)) {
     return source.replace(/\.(png|jpe?g)$/i, '.webp');
   }
@@ -34,5 +35,5 @@ export function responsiveImageSources(source: string) {
     return { src: source, srcSet: undefined };
   }
 
-  return { src: source, srcSet: undefined };
+  return { src: optimizedImageUrl(source), srcSet: undefined };
 }

@@ -1,5 +1,7 @@
 # Keputusan migrasi URL WordPress
 
+Catatan historis sebelum penggantian konten dummy. Gunakan [laporan ETL WordPress](WORDPRESS_CONTENT_ETL.md), inventaris terbaru dan mapping terbaru untuk rilis hasil migrasi.
+
 Operator dapat mengambil keputusan per kelompok di bawah. Filter kolom `decision_batch` pada [inventaris URL](wordpress-url-inventory.csv) untuk melihat anggota dan bukti. `duplicate_of` menghubungkan permalink query ke halaman atau media dari ID WordPress yang sama. Status HTTP query yang masih terbuka perlu dikonfirmasi sebelum dipromosikan.
 
 | Kelompok keputusan | URL | Keputusan yang diperlukan |

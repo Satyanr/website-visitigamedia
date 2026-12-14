@@ -49,7 +49,7 @@ test('real Apache .htaccess and PHP integration', { skip: available || required 
       await writeFile(join(root, 'backup/data.txt'), 'fixture backup');
     }
     for (const { target } of mapping) {
-      if (!target || !/\.(?:webp|jpe?g|png|pdf)$/i.test(target)) continue;
+      if (!target || target.startsWith('/media/') || !/\.(?:webp|jpe?g|png|pdf)$/i.test(target)) continue;
       const relative = decodeURIComponent(target.slice(1));
       assert.equal(relative.split('/').includes('..'), false);
       const file = join(publicRoot, relative);
@@ -210,6 +210,8 @@ DocumentRoot "${path(publicRoot)}"
     });
     await t.test('WordPress redirect inventory returns a single 301 to a canonical page', async () => {
       for (const { source, target } of mapping) {
+        // Managed assets are verified against MariaDB and private storage in the ETL acceptance suite.
+        if (target?.startsWith('/media/')) continue;
         const tagged = source + (source.includes('?') ? '&' : '?') + 'utm_source=fixture&unlisted=omit';
         for (const method of ['GET', 'HEAD']) {
           const response = await get(tagged, { method });

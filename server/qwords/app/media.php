@@ -12,7 +12,7 @@ const MEDIA_TYPES = ['jpg'=>'image/jpeg','jpeg'=>'image/jpeg','png'=>'image/png'
 function media_id(mixed $value, bool $private = false): string
 {
     $folder = $private ? 'documents' : 'homepage|news|portfolios|products|catalogues|services|imported';
-    if (!is_string($value) || !preg_match("~^(?:$folder)/[0-9a-f]{8}(?:-[0-9a-f]{4}){3}-[0-9a-f]{12}\\.([a-z]{3,4})$~D", $value, $parts)
+    if (!is_string($value) || !preg_match("~^(?:$folder)/[0-9a-f]{8}(?:-[0-9a-f]{4}){3}-[0-9a-f]{12}\\.([a-z0-9]{3,4})$~D", $value, $parts)
         || !isset(MEDIA_TYPES[$parts[1]])) throw new ApiProblem(404, 'Media tidak ditemukan.');
     return $value;
 }

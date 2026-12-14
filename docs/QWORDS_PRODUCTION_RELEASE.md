@@ -1,8 +1,10 @@
 # Rilis produksi Visitiga Media
 
+Untuk snapshot berisi konten WordPress asli, gunakan [runbook ETL WordPress](WORDPRESS_CONTENT_ETL.md). Paket staging terbaru memerlukan patch SQL dan paket media privat yang terpisah. Produksi menunggu persetujuan hasil review di staging.
+
 ## Sumber konten dan media
 
-1. Gunakan `artifacts/qwords-staging-snapshot-candidate.json`. Operator menyatakan database dan media produksi aman. Banding lokal dump staging dan produksi menunjukkan payload SQL yang sama setelah header metadata ekspor dikecualikan. Cocokkan hash kandidat dengan laporan kesiapan. Jika ada revisi CMS setelah snapshot, koordinasikan ekspor ulang.
+1. Setelah migrasi disetujui di staging, gunakan `artifacts/qwords-wordpress-content-export.json` sebagai snapshot konten asli atau ekspor ulang dari CMS yang sudah dimigrasikan bila operator mengubah isinya. Konfirmasi operator sebelumnya dan perbandingan dump staging versus produksi berlaku untuk baseline sebelum ETL. Cocokkan hash kandidat serta status patch dan media terhadap laporan ETL.
 2. Untuk ekspor ulang, jalankan contoh berikut dan masukkan export key secara lokal pada prompt tersembunyi. Untuk salinan produksi terotorisasi, jalankan `php server/qwords/tools/content-export.php PATH_CONFIG_PRIVAT` dan simpan subset JSON publik dengan nama baru. Config PHP untuk salinan lokal diletakkan di luar webroot dan Git.
 
 ```powershell
@@ -36,7 +38,7 @@ $env:VITE_SITE_URL = 'https://visitigamedia.com'
 $env:QWORDS_STAGING = 'false'
 $env:QWORDS_ALLOW_OFFLINE = 'false'
 $env:QWORDS_LEGACY_APPS = 'smart-classroom,uai'
-$env:QWORDS_CONTENT_EXPORT = 'artifacts/qwords-staging-snapshot-candidate.json'
+$env:QWORDS_CONTENT_EXPORT = 'artifacts/qwords-wordpress-content-export.json'
 # Set dispatcher and verification variables according to the accepted Qwords evidence.
 npm.cmd run build:qwords
 $env:BUILD_OUTPUT_DIR = 'dist-qwords'

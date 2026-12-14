@@ -1,5 +1,7 @@
 # Production readiness Visitiga Media
 
+**Pembaruan migrasi konten.** Kandidat konten WordPress asli menggantikan snapshot dummy untuk review staging. Status, artefak, dan gate produksi terbaru ada di [laporan ETL WordPress](WORDPRESS_CONTENT_ETL.md). Hasil pemeriksaan infrastruktur di bawah tetap menjadi riwayat preflight.
+
 **Keputusan per 14 Desember 2026. Tunda cutover.** Build lokal mode produksi dan performance budget lulus dengan kandidat allowlist `smart-classroom,uai`. ZIP produksi dan SHA-256 rilis ditahan sampai gate hosting dan keputusan migrasi ditutup. Paket staging yang sudah diverifikasi masih tersedia.
 
 ## Dependensi dan cakupan runtime
