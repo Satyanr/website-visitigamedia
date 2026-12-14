@@ -2,8 +2,8 @@
 
 ## Sumber konten dan media
 
-1. Gunakan endpoint HTTPS `/api/content-export` dengan header privat `X-Qwords-Export` dari staging yang terotorisasi. Minta operator memastikan database produksi mencerminkan revisi staging yang sama, atau gunakan salinan database produksi yang tepercaya. Catat origin, waktu ekspor, revisi terakhir dari CMS, hash SHA-256, dan selisih staging versus produksi.
-2. Jalankan contoh berikut di folder repositori. Masukkan export key secara lokal pada prompt tersembunyi. Untuk ekspor dari salinan database produksi lokal, jalankan `php server/qwords/tools/content-export.php PATH_CONFIG_PRIVAT` dan simpan hasil JSON di path yang sama. Config PHP untuk salinan lokal diletakkan di luar webroot dan Git.
+1. Gunakan `artifacts/qwords-staging-snapshot-candidate.json`. Operator menyatakan database dan media produksi aman. Banding lokal dump staging dan produksi menunjukkan payload SQL yang sama setelah header metadata ekspor dikecualikan. Cocokkan hash kandidat dengan laporan kesiapan. Jika ada revisi CMS setelah snapshot, koordinasikan ekspor ulang.
+2. Untuk ekspor ulang, jalankan contoh berikut dan masukkan export key secara lokal pada prompt tersembunyi. Untuk salinan produksi terotorisasi, jalankan `php server/qwords/tools/content-export.php PATH_CONFIG_PRIVAT` dan simpan subset JSON publik dengan nama baru. Config PHP untuk salinan lokal diletakkan di luar webroot dan Git.
 
 ```powershell
 New-Item -ItemType Directory -Force artifacts | Out-Null
@@ -29,15 +29,15 @@ try {
 
 ## Build dan verifikasi lokal
 
+Gunakan `.env.example` sebagai konfigurasi kandidat. Prerender dan budget boleh dijalankan secara lokal sebelum bukti hosting tersedia. Buat ZIP final setelah gate dalam checklist ditutup. Jalankan audit dan regresi yang terdampak bila kode, dependency, snapshot, atau aturan hosting berubah. Hasil hardening terakhir tercatat di laporan kesiapan.
+
 ```powershell
-npm.cmd ci
-npm.cmd audit --omit=dev
-npm.cmd audit
-npm.cmd run lint
-npm.cmd run typecheck
-npm.cmd test
-npx.cmd playwright install chromium
-& ([scriptblock]::Create((Get-Content -Raw scripts/test-qwords-mariadb.ps1)))
+$env:VITE_SITE_URL = 'https://visitigamedia.com'
+$env:QWORDS_STAGING = 'false'
+$env:QWORDS_ALLOW_OFFLINE = 'false'
+$env:QWORDS_LEGACY_APPS = 'smart-classroom,uai'
+$env:QWORDS_CONTENT_EXPORT = 'artifacts/qwords-staging-snapshot-candidate.json'
+# Set dispatcher and verification variables according to the accepted Qwords evidence.
 npm.cmd run build:qwords
 $env:BUILD_OUTPUT_DIR = 'dist-qwords'
 npm.cmd run budget
@@ -47,7 +47,7 @@ npm.cmd run verify:qwords -- artifacts/qwords-production.zip
 Get-FileHash -Algorithm SHA256 artifacts/qwords-production.zip
 ```
 
-Hentikan urutan jika salah satu perintah gagal. Gunakan hanya snapshot yang telah direkonsiliasi. Jalankan browser suite fixture Qwords secara terpisah sebelum build produksi, dengan origin `https://qwords-stage.example.test`, staging aktif, dan output sementara. Uji artefak produksi yang sama pada replika terotorisasi dengan akses privat, DNS lokal atau host override, dan database terisolasi. Pastikan halaman publik tidak memuat noindex staging pada HTTP maupun HTML. Cocokkan SHA-256 independen dengan `artifacts/qwords-production.zip.report.json` setelah build, setelah transfer dan sebelum ekstraksi.
+Hentikan urutan jika salah satu perintah gagal. Uji aturan dan artefak produksi pada replika terotorisasi dengan akses privat, DNS lokal atau host override, dan database terisolasi. Pastikan halaman publik tidak memuat noindex staging pada HTTP maupun HTML. Cocokkan SHA-256 independen dengan `artifacts/qwords-production.zip.report.json` setelah build, setelah transfer dan sebelum ekstraksi.
 
 Untuk regresi SPA dan Lighthouse lokal, jalankan perintah berikut di sesi terpisah. Fixture menyediakan artikel, portfolio dan respons API hidrasi sintetis di loopback.
 
@@ -64,18 +64,35 @@ npm.cmd run test:lighthouse
 
 ## Checklist sebelum cutover
 
-- [ ] Snapshot, media, daftar aplikasi, mapping URL, dan semua hasil regresi disetujui. Semua target dinamis dan media legacy yang dipertahankan lulus GET dan HEAD.
+- [ ] Referensi snapshot, hash, dan pemeriksaan operator tentang database/media dicatat. Keputusan per kelompok URL, mapping final dan hasil uji GET/HEAD disetujui.
 - [ ] Qwords mengonfirmasi handler `application/x-httpd-php84` bekerja hanya untuk `/_qwords.php` setelah rewrite internal. Pada replika, gunakan probe privat sementara dan hilangkan setelah verifikasi. Pastikan PHP yang digunakan aplikasi legacy tetap sesuai, fungsi child rewrite dan Authorization bekerja, dan PHP tidak tersaji sebagai source. Aktifkan `QWORDS_DISPATCHER_PHP84=true` setelah bukti ini tersedia. Jika handler domain sudah memberikan PHP 8.4 kepada dispatcher secara terisolasi dan terbukti, dokumentasikan konfigurasi itu.
-- [ ] Cocokkan database dan user khusus produksi, schema version 1 dan 2, admin, media, izin direktori, kapasitas dan kuota.
-- [ ] Verifikasi backup lokal WordPress, dump SQL, dotfiles, symlink yang sah, aset, dan jalur rollback. Ukur inode aktual dari DirectAdmin.
-- [ ] Simpan HTML Search Console yang asli dan aturan ACME yang sah. Tentukan file atau folder legacy yang harus dipertahankan, termasuk aturan child. Jadwalkan jeda edit CMS dan jendela pemulihan.
+- [ ] Selesaikan [uji Smart Classroom dan UAI](QWORDS_LEGACY_AUDIT.md), termasuk dependensi silang, baseline subdomain dan rules child. Pastikan salinan replika tidak mengakses data produksi untuk tindakan tulis.
+- [ ] Verifikasi backup lokal WordPress, dotfiles, symlink yang sah, aset, hak akses direktori, dan jalur rollback. Ukur inode aktual dari DirectAdmin.
+- [ ] Simpan HTML Search Console yang asli jika dipakai dan aturan ACME yang sah. Tetapkan filename persis serta jadwalkan jeda edit CMS dan jendela pemulihan.
+
+## Inventaris pemindahan dan penyimpanan
+
+| Tindakan | File atau folder |
+|---|---|
+| Pindahkan WordPress ke `rollback-wordpress/<rilis>/` di luar document root | `wp-admin/`, `wp-includes/`, `wp-content/` termasuk uploads, themes dan plugins, serta file root WordPress seperti `index.php`, `wp-config.php`, `wp-config-sample.php`, `wp-login.php`, `wp-load.php`, `wp-blog-header.php`, `wp-cron.php`, `wp-settings.php`, `wp-activate.php`, `wp-comments-post.php`, `wp-links-opml.php`, `wp-mail.php`, `wp-signup.php`, `wp-trackback.php`, `xmlrpc.php`, `readme.html` dan `license.txt` bila ada. Simpan `.htaccess` WordPress sebagai salinan rollback dan catat bila `robots.txt`, sitemap atau `index.html` lama berasal dari WordPress. |
+| Arsipkan legacy inactive | `beta/`, `brochure/`, `info/`, dan `lms/` setelah pemeriksaan referensi silang. Gunakan `rollback-wordpress/<rilis>/legacy-inactive/` atau direktori privat setara. |
+| Karantina backup lama | `backup/`, `backup_17112022/` dan arsip/dump lain yang masih ada di document root. `cgi-bin/` tetap di luar allowlist. Identifikasi server alias atau kepemilikannya sebelum mengubah lokasi. |
+| Pertahankan | `smart-classroom/` dan `uai/` lengkap dengan aset, dotfiles dan aturan child, seluruh document root/subdomain dan alias yang sudah dikonfigurasi, `.well-known/acme-challenge/`, dan HTML Search Console yang asli jika digunakan. Pertahankan `qwords-private/config.php` dan storage existing pada sibling privat, serta seluruh database, DNS, SSL dan email. |
+
+Gunakan lokasi sumber dan tujuan persis dari File Manager. Tinjau per file untuk `.user.ini`, aturan PHP server-managed, symlink, dan aset bersama yang masih dipakai. Catat owner, izin, dan lokasi asli sebelum memindahkan apa pun.
+
+## Pengarsipan legacy inactive
+
+1. Catat ukuran, inode, entry point, dan nested `.htaccess` empat folder. Verifikasi tidak ada aset atau file yang masih dibutuhkan Smart Classroom, UAI, atau vhost lain sebelum masing-masing dipindahkan.
+2. Buat direktori arsip privat bertanggal pada filesystem yang sama. Di jendela cutover, gunakan **Move** di File Manager, simpan struktur folder dan dotfiles, serta catat pasangan jalur untuk rollback. Konfirmasi arsip dapat dibaca dari File Manager dan tak memiliki alias publik.
+3. Verifikasi URL root legacy inactive memberi hasil sesuai keputusan migrasi. Pertahankan database aplikasi, akun dan pengaturan vhost. Simpan folder hasil Move sampai periode rollback berakhir.
 
 ## Deployment manual di DirectAdmin
 
 1. Unggah ZIP final ke `deployment-production/` di luar document root. Verifikasi ulang hash. Ekstrak ke direktori privat itu melalui File Manager. Periksa manifest dan isi `public_html/` serta `qwords-private/`. Tempatkan konfigurasi privat di sibling `qwords-private/`. Simpan data di sibling `visitiga-data/` dengan subdirektori `media/`, `documents/`, dan `sessions/` serta izin minimum yang diperbolehkan hosting.
-2. Salin atau pindahkan bagian WordPress yang diganti ke `rollback-wordpress/` secara terencana, termasuk `.htaccess` lama dan dotfiles yang relevan. Pertahankan folder legacy yang diotorisasi dan file verifikasi/ACME. Jangan menggandakan pohon produksi sampai kuota inode diperiksa. Jalur fallback di File Manager dan waktu freeze harus disepakati sebelum pemindahan.
-3. Pindahkan file publik dan PHP private dari staging ekstraksi ke lokasi final. Verifikasi `_qwords.php` dan sibling private lengkap. Promosikan `.htaccess` terakhir dalam jendela cutover. Pertahankan Authorization forwarding. Pada phpMyAdmin gunakan pemeriksaan read-only untuk schema/database produksi existing. Rilis ini memakai database yang sudah disiapkan.
-4. Jalankan UAT. Jika kegagalan kritis muncul selama jendela pemulihan, jalankan rollback. Catat perubahan yang terjadi setelah cutover agar data baru dapat direkonsiliasi.
+2. Simpan salinan `.htaccess` lama, konfigurasi privat, aturan provider dan isi manifest lama. Siapkan daftar lokasi sumber-ke-tujuan dan pastikan ruang tersedia untuk rollback. Salin mapping JSON ke sibling privat dan validasi formatnya.
+3. Pada jendela cutover, pindahkan WordPress dan folder inactive sesuai inventaris. Tempatkan public assets dan bundle PHP privat yang baru, pertahankan `config.php`, media, sesi, serta rules child. Pastikan `_qwords.php` dapat memuat sibling privat. Promosikan `.htaccess` terakhir dengan konfigurasi handler yang telah disetujui dan Authorization forwarding. Pemeriksaan phpMyAdmin bersifat read-only.
+4. Jalankan UAT dan catat perubahan selama cutover. Jika ada kegagalan kritis, gunakan rollback di bawah.
 
 ## Checklist UAT
 
@@ -90,7 +107,7 @@ npm.cmd run test:lighthouse
 
 - [ ] Pemicu rollback mencakup 5xx meluas, PHP source, kegagalan login/akses privat, legacy yang rusak atau SEO/redirect kritis.
 - [ ] Hentikan promosi dan edit CMS. Catat waktu, kasus gagal, dan perubahan data selama cutover. Simpan pasangan public/private rilis Qwords di direktori privat bila kuota mencukupi.
-- [ ] Kembalikan file WordPress dan `.htaccess` asli pada document root bersama file verifikasi dan aturan legacy sebelumnya. Pulihkan database WordPress hanya bila pemeriksaan menunjukkan perlu dan backup terbukti cocok. Lindungi data CMS baru untuk rekonsiliasi terpisah.
+- [ ] Di File Manager aktifkan **Show Hidden Files**. Pindahkan file rilis baru sesuai manifest ke lokasi privat rollback; jaga folder legacy aktif dan file verifikasi. Pindahkan kembali file WordPress dan folder legacy inactive ke path asli dari catatan Move jika diperlukan untuk memulihkan keadaan sebelum cutover. Tempatkan `.htaccess` lama kembali setelah file aplikasi siap. Pertahankan semua database dan data CMS baru. Perubahan data yang perlu direkonsiliasi ditangani di luar rollback file.
 - [ ] Purge cache yang relevan, uji halaman WP, permalink, login, legacy dan HTTPS. Pertahankan backup sampai jendela pemulihan berakhir. [Runbook rollback](QWORDS_ROLLBACK.md)
 
 ## Kapasitas

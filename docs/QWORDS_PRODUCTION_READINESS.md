@@ -1,6 +1,6 @@
 # Production readiness Visitiga Media
 
-**Keputusan per 14 Desember 2026. Tunda cutover.** Hardening dan regresi lokal lulus. Snapshot kandidat staging tersedia. Rilis masih memerlukan rekonsiliasi snapshot dengan database produksi dan bukti dari hosting. Gate build produksi telah diuji menolak kondisi tanpa sumber snapshot. `artifacts/qwords-production.zip` dan SHA-256 produksi belum tersedia.
+**Keputusan per 14 Desember 2026. Tunda cutover.** Build lokal mode produksi dan performance budget lulus dengan kandidat allowlist `smart-classroom,uai`. ZIP produksi dan SHA-256 rilis ditahan sampai gate hosting dan keputusan migrasi ditutup. Paket staging yang sudah diverifikasi masih tersedia.
 
 ## Dependensi dan cakupan runtime
 
@@ -29,7 +29,7 @@
 
 Audit dilakukan terhadap registry npm dengan lockfile baseline dan hasil `npm ci`. `npm explain` dan `npm ls --all` disimpan di `artifacts/`. Tooling dev berjalan lokal saat build atau pengujian. Paket Qwords berisi bundel browser, aset, dispatcher dan kode PHP privat. Audit npm meliputi paket npm yang terdaftar, dengan konfigurasi hosting diperiksa sebagai bagian dari preflight.
 
-## Bukti regresi
+## Bukti regresi dari hardening terakhir
 
 | Pemeriksaan | Hasil |
 |---|---|
@@ -44,22 +44,34 @@ Audit dilakukan terhadap registry npm dengan lockfile baseline dan hasil `npm ci
 
 Paket staging hasil snapshot kandidat tersimpan di `artifacts/qwords-staging.zip`. SHA-256 `f6f2f97484b4d94eafb81ebc95277a5b33015e9f0f2a279f76ac21d551146997`. Statistik dan file terbesar tersedia di `artifacts/qwords-staging.zip.report.json`.
 
-## Snapshot staging
+## Validasi lanjutan kandidat produksi
 
-Dump staging yang diunduh 14 Desember 2026 dimuat ke instance MariaDB lokal terisolasi. Tool `server/qwords/tools/content-export.php` menghasilkan `artifacts/qwords-staging-snapshot-candidate.json` dengan SHA-256 `cc55a3cdaf5698ba201c4bf8b78d5c99db355bf91294c9617d6bd0bd5ada264b`. ID dan timestamp homepage, lima artikel dan 49 portfolio cocok dengan API publik staging saat diperiksa. Konfigurasi enam slide juga cocok, dengan gambar terverifikasi pada Advertising dan latar desain pada lima slide lainnya. Semua 65 referensi aset lokal yang teridentifikasi ada di repository. Snapshot tidak berisi rujukan origin staging. Kesetaraan salinan ini dengan CMS dan storage produksi masih memerlukan konfirmasi operator.
+| Area | Hasil |
+|---|---|
+| Snapshot produksi | **Konfirmasi operator** bahwa pemeriksaan database dan media produksi aman. Secara terpisah, payload dua dump staging dan produksi lokal identik pada 956 baris setelah komentar header metadata ekspor dikeluarkan. Perbandingan ini berlaku pada dump yang tersedia. Akses database dan storage produksi yang aktif tetap berdasarkan konfirmasi operator. |
+| Prerender dan SEO | 34 halaman publik menggunakan canonical produksi dan hreflang ID/EN. Sitemap berisi 142 entri, robots mengizinkan area publik, admin tetap noindex, dan snapshot serta HTML publik bebas referensi origin staging. |
+| Budget | Lulus. JS awal 121,8 KiB dari 125 KiB, CSS 19,6 KiB dari 22 KiB, hero 43,4 KiB dari 60 KiB, dan transfer awal 215,1 KiB dari 220 KiB. |
+| Apache dan redirect | 11 tes terarah lulus tanpa skip. Ini mencakup rute dan handler existing dalam fixture Smart Classroom/UAI, scope CSP, nested rewrite, aset, dan proteksi backup. Sebanyak 124 mapping lolos validator dan GET/HEAD lokal dengan tepat satu 301 diikuti 200. |
+| Handler PHP | `QWORDS_DISPATCHER_PHP84=false` pada kandidat. Konfigurasi Apache lokal tidak membuktikan kompatibilitas CloudLinux mod_lsapi. |
+| Legacy | Operator menetapkan hanya Smart Classroom dan UAI yang dipertahankan. Audit pemuatan awal tidak menemukan referensi ke aplikasi inactive atau direktori WordPress. Pemeriksaan sisi server dan jalur interaktif oleh operator masih diperlukan. |
+
+Log aktual terdapat di `artifacts/build-production-preflight.log`, `artifacts/seo-production-preflight.log`, `artifacts/budget-production-preflight.log` dan `artifacts/production-apache-preflight.log`. Dependency dan runtime aplikasi tidak berubah dalam putaran ini. Hasil hardening sebelumnya dipakai kembali.
+
+## Snapshot untuk build
+
+Dump staging yang diunduh 14 Desember 2026 sebelumnya dimuat ke instance MariaDB lokal terisolasi. Tool `server/qwords/tools/content-export.php` menghasilkan `artifacts/qwords-staging-snapshot-candidate.json` dengan SHA-256 `cc55a3cdaf5698ba201c4bf8b78d5c99db355bf91294c9617d6bd0bd5ada264b`. ID dan timestamp homepage, lima artikel dan 49 portfolio cocok dengan API publik staging saat diperiksa. Konfigurasi enam slide juga cocok, dengan gambar terverifikasi pada Advertising dan latar desain pada lima slide lainnya. Semua 65 referensi aset lokal yang teridentifikasi ada di repository.
 
 ## Inventaris WordPress dan kapasitas
 
-Inventaris memuat 622 URL unik dari sembilan sub-sitemap dan dump WordPress lokal, termasuk 64 artikel, 50 item portfolio, 12 kategori artikel, 168 URL media dan 287 permalink query. Sebanyak 85 URL memiliki mapping 301, root mengikuti pemilihan bahasa yang sudah ada, dan 536 menunggu peninjauan. Mapping mencakup 13 halaman, indeks dan query lama, ditambah 36 proyek dan 36 query permalink proyek. Untuk setiap proyek, slug dan judul yang dinormalisasi cocok pada ekspor WordPress dan CMS, WordPress dan staging mengembalikan 200 pada halaman detail, canonical staging cocok, dan query lama menuju permalink WordPress yang tepat. Cocokkan sisa artikel, kategori, lampiran, dan arsip dengan snapshot serta media produksi sebelum menentukan 301, 404 atau 410. [Sitemap sumber](https://visitigamedia.com/sitemap_index.xml)
+Inventaris memuat 630 URL unik termasuk delapan URL aplikasi legacy inactive. Semua 85 mapping sebelumnya dipertahankan dan 39 aturan 301 ditambahkan. Sebanyak 498 URL WordPress masih perlu keputusan per kelompok. Tujuh URL aplikasi inactive mengikuti pengarsipan privat dan satu alias memiliki pengganti About yang sudah terbukti. Root masih mengikuti pemilihan bahasa. Tinjau paket keputusan di [ringkasan URL](WORDPRESS_RELEASE_DECISIONS.md). [Sitemap sumber](https://visitigamedia.com/sitemap_index.xml)
 
 Paket staging memakai 50.425.551 byte terkompresi, 53.179.499 byte setelah ekstraksi dan 500 inode deploy. Untuk ZIP, manifest, direktori ekstraksi dan dua salinan setara rilis, cadangkan kira-kira 157 MB dan 1.005 inode sebelum overhead dan rollback WordPress. Dengan headroom yang dilaporkan sebesar 9.447 inode, skenario tersebut menyisakan kira-kira 8.442 inode sebelum biaya backup, media dan sesi. Ukur WordPress dan folder existing secara langsung sebelum menyetujui penggandaan. Angka produksi final menunggu laporan rilis.
 
-## Pemeriksaan yang membutuhkan operator
+## Gate yang masih terbuka
 
-1. Konfirmasi kandidat snapshot staging terhadap database produksi dan file media terbaru, atau sediakan subset publik dari salinan produksi menggunakan prosedur runbook.
-2. Verifikasi masing-masing aplikasi legacy pada replika Qwords, termasuk `beta` dengan body kosong pada GET, `brochure` 403, dan deep link course LMS yang 404. Konfirmasi filename Search Console yang asli dan server ACME.
-3. Buktikan isolasi dispatcher PHP 8.4 dengan CloudLinux mod_lsapi serta child `.htaccess` yang sebenarnya. Uji Apache lokal menggunakan handler marker untuk memverifikasi scope konfigurasi. Hasil tersebut belum mencakup mod_lsapi.
-4. Cocokkan URL WordPress yang tersisa dan periksa target dinamis serta media. Validasi kembali mapping pada artefak final. Catat keputusan 404/410 yang memiliki bukti.
-5. Buat, verifikasi dan catat hash ZIP produksi setelah semua gate lulus. UAT produksi harus membuktikan status indexability, endpoint privat, legacy dan kapasitas pada host yang representatif.
+1. **Handler Qwords.** Verifikasi dispatcher saja memakai PHP 8.4 setelah rewrite internal pada CloudLinux mod_lsapi. Catat versi PHP legacy sebelum dan sesudah serta mekanisme isolasi yang diterima.
+2. **Aplikasi dan vhost legacy.** Uji dua aplikasi dengan rules child dan kontrol yang sebenarnya, termasuk API yang digunakan dalam interaksi dan pemutaran video. Periksa referensi tersembunyi sebelum mengarsipkan empat aplikasi inactive. Kedua subdomain menjawab NXDOMAIN dari mesin audit. Cocokkan baseline DNS, vhost atau akses internal dengan operator. Konfirmasi file Search Console dan ACME yang harus dipertahankan.
+3. **Kebijakan URL lama.** Setujui keputusan per kelompok untuk artikel, media, kategori dan arsip, serta dua portfolio tanpa identitas pengganti yang tuntas. Uji ulang sampling produksi pada replika. Status 410 belum ditambahkan.
+4. **Penutupan paket.** Ukur ulang kapasitas, buat ZIP produksi setelah gate di atas ditutup, lalu cocokkan SHA-256 dan jalankan UAT paket final. `artifacts/qwords-production-preflight/` hanya berisi berkas untuk validasi lokal.
 
 [Panduan DirectAdmin dan checklist](QWORDS_PRODUCTION_RELEASE.md) · [Audit aplikasi legacy](QWORDS_LEGACY_AUDIT.md) · [Inventaris URL](wordpress-url-inventory.csv) · [Mapping tervalidasi](wordpress-redirects.json)

@@ -15,6 +15,7 @@ test('real Apache .htaccess and PHP integration', { skip: available || required 
   await mkdir('.qwords-test', { recursive: true });
   const directory = await mkdtemp(resolve('.qwords-test/apache-'));
   const publicRoot = join(directory, 'public_html');
+  const mapping = JSON.parse(await readFile('docs/wordpress-redirects.json', 'utf8'));
   const path = (value) => value.replaceAll('\\', '/');
   const apacheRoot = windows ? path(resolve(binary, '../..')) : '/etc/apache2';
   const moduleRoot = windows ? 'modules' : '/usr/lib/apache2/modules';
@@ -38,6 +39,23 @@ test('real Apache .htaccess and PHP integration', { skip: available || required 
     await writeFile(join(publicRoot, 'google0123456789abcdef.html'), 'google-site-verification: google0123456789abcdef.html');
     await writeFile(join(publicRoot, 'googleffffffffffffffff.html'), 'unapproved verification file');
     await writeFile(join(publicRoot, 'beta/_qwords.php'), "<?php echo 'LEGACY NESTED PHP';");
+    for (const app of ['smart-classroom', 'uai']) {
+      const root = join(publicRoot, app);
+      await mkdir(join(root, 'assets'), { recursive: true });
+      await mkdir(join(root, 'backup'));
+      await writeFile(join(root, '.htaccess'), 'DirectoryIndex index.php\nRewriteEngine On\nRewriteRule ^deep/?$ index.php [L]\n');
+      await writeFile(join(root, 'index.php'), `<?php echo '${app} PHP';`);
+      await writeFile(join(root, 'assets/app.js'), 'console.log("legacy asset");');
+      await writeFile(join(root, 'backup/data.txt'), 'fixture backup');
+    }
+    for (const { target } of mapping) {
+      if (!target || !/\.(?:webp|jpe?g|png|pdf)$/i.test(target)) continue;
+      const relative = decodeURIComponent(target.slice(1));
+      assert.equal(relative.split('/').includes('..'), false);
+      const file = join(publicRoot, relative);
+      await mkdir(resolve(file, '..'), { recursive: true });
+      await cp(join('public', relative), file);
+    }
     await writeFile(join(publicRoot, 'id/about/index.html'), '<h1>Static about</h1>'.repeat(100));
     for (const route of ['about', 'services', 'news', 'contact', 'portfolio']) {
       await mkdir(join(publicRoot, 'en', route), { recursive: true });
@@ -59,17 +77,19 @@ $config = ['site_url'=>'https://stage.example.test','supabase_url'=>'https://db.
 $config['migration_routes'] = array_merge($config['migration_routes'], json_decode(file_get_contents('${path(resolve('docs/wordpress-redirects.json'))}'), true, 32, JSON_THROW_ON_ERROR));
 $build = ['site_url'=>$config['site_url'],'supabase_url'=>$config['supabase_url'],'staging'=>false,'static_routes'=>['/','/about','/services','/news','/contact','/portfolio']];
 $tables = json_decode(file_get_contents('${path(resolve('tests/qwords/browser-data.json'))}'),true);
-$migrationPortfolios = [];
+$migrationDetails = ['portfolios' => [], 'news' => []];
 foreach ($config['migration_routes'] as $route) {
-    if (preg_match('~^/en/portfolio/([^/]+)/$~D', $route['target'], $match)) {
-        $migrationPortfolios[$match[1]] = ['slug' => $match[1], 'title' => $match[1], 'description' => 'Portfolio fixture'];
+    if (preg_match('~^/(?:en|id)/(portfolio|news)/([^/]+)/$~D', $route['target'] ?? '', $match)) {
+        $table = $match[1] === 'portfolio' ? 'portfolios' : 'news';
+        $migrationDetails[$table][$match[2]] = ['slug' => $match[2], 'title' => $match[2],
+            'description' => 'Migration fixture', 'published_at' => '2026-01-01T00:00:00Z'];
     }
 }
 $http = static function($url,$headers) use($tables) { if(str_contains($url,'/auth/v1/user')) return ['status'=>200,'body'=>'{"id":"admin-1","app_metadata":{"role":"admin"}}']; parse_str(parse_url($url,PHP_URL_QUERY)??'', $query); $rows=$tables[basename(parse_url($url,PHP_URL_PATH))]??[]; if(isset($query['slug']) && $query['slug']!=='eq.test-news' && $query['slug']!=='eq.current-news') $rows=[]; if(isset($query['slug']) && $query['slug']==='eq.current-news' && $rows) $rows[0]['slug']='current-news'; return ['status'=>200,'body'=>json_encode($rows)]; };
-$config['_read'] = static function ($table,$select,$filters) use ($http, $migrationPortfolios) {
-    if ($table === 'portfolios' && isset($filters['slug'])) {
-        $project = $migrationPortfolios[substr($filters['slug'], 3)] ?? null;
-        if ($project) return [$project];
+$config['_read'] = static function ($table,$select,$filters) use ($http, $migrationDetails) {
+    if (isset($filters['slug'])) {
+        $detail = $migrationDetails[$table][substr($filters['slug'], 3)] ?? null;
+        if ($detail) return [$detail];
     }
     return json_decode($http('https://fixture.example.test/rest/v1/'.$table.'?'.http_build_query($filters),[])['body'],true);
 };
@@ -157,6 +177,27 @@ DocumentRoot "${path(publicRoot)}"
       assert.equal(response.headers.get('content-encoding'), 'gzip');
       assert.equal(new URL((await get('/id/about')).headers.get('location'), 'http://127.0.0.1:4187').pathname, '/id/about/');
     });
+    await t.test('production allowlist preserves the two legacy apps and protects private paths', async () => {
+      const rules = renderHtaccess(template, [], { staging: false, legacy_apps: ['smart-classroom', 'uai'] });
+      assert.doesNotMatch(rules, /application\/x-httpd-php84|X-Robots-Tag/);
+      await writeFile(join(publicRoot, '.htaccess'), rules);
+      for (const app of ['smart-classroom', 'uai']) {
+        for (const suffix of ['', 'deep', 'index.php']) {
+          const response = await get(`/${app}/${suffix}`);
+          assert.equal(response.status, 200);
+          assert.equal(await response.text(), `${app} PHP`);
+          assert.equal(response.headers.get('content-security-policy'), null);
+        }
+        const asset = await get(`/${app}/assets/app.js`);
+        assert.equal(asset.status, 200);
+        assert.equal(asset.headers.get('content-security-policy'), null);
+        assert.equal((await get(`/${app}/backup/data.txt`)).status, 403);
+      }
+      for (const path of ['/beta/index.php', '/lms/index.php', '/_qwords.php', '/qwords-private/config.php', '/backup.zip']) {
+        assert.equal((await get(path)).status, 403, path);
+      }
+      assert.ok((await get('/id/about/')).headers.get('content-security-policy'));
+    });
     await t.test('dynamic handlers override existing stale files', async () => {
       const response = await get('/id/news/current-news/');
       assert.equal(response.status, 200);
@@ -168,7 +209,6 @@ DocumentRoot "${path(publicRoot)}"
       assert.doesNotMatch(await xml.text(), /STALE/);
     });
     await t.test('WordPress redirect inventory returns a single 301 to a canonical page', async () => {
-      const mapping = JSON.parse(await readFile('docs/wordpress-redirects.json', 'utf8'));
       for (const { source, target } of mapping) {
         const tagged = source + (source.includes('?') ? '&' : '?') + 'utm_source=fixture&unlisted=omit';
         for (const method of ['GET', 'HEAD']) {

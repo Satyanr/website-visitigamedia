@@ -1,16 +1,27 @@
-# Audit aplikasi legacy Visitiga Media
+# Audit kompatibilitas legacy Visitiga Media
 
-Audit GET publik pada 14 Desember 2026. Respons dicatat sebelum perubahan. Header yang diperiksa tidak mengungkap versi PHP atau mengirim CSP untuk keenam entry point. Kondisi ini tidak memastikan perilaku PHP, aset, atau CSP setelah aturan root baru dipasang.
+Keputusan operator. Pertahankan `/smart-classroom/` dan `/uai/`. Arsipkan `/beta/`, `/brochure/`, `/info/`, dan `/lms/` ke direktori privat saat cutover. Kandidat build `QWORDS_LEGACY_APPS=smart-classroom,uai`. Inventaris dan konfigurasi subdomain yang sudah ada dipertahankan.
 
-| Kandidat | Bukti publik | Pemeriksaan operator sebelum masuk allowlist |
-|---|---|---|
-| `beta` | Entry `/beta/` 200 tanpa redirect dengan body kosong pada GET langsung. Salinan terindeks menampilkan situs Visi Tiga Media. `/beta/about/` menuju `/about/` dengan satu redirect. `/beta/about-us/` mengembalikan 404. | Tentukan entry point yang dipakai, alasan body kosong, serta apakah deep link seharusnya tetap di bawah `/beta/`. Periksa rewrite child dan aset. [Situs beta](https://visitigamedia.com/beta/) |
-| `brochure` | Entry mengembalikan 403 tanpa redirect. | Verifikasi nama entry file atau URL brosur yang dipublikasikan, ACL dan status HTTP yang memang diharapkan. [Entry brosur](https://visitigamedia.com/brochure/) |
-| `info` | Entry 200 tanpa redirect, judul PT. Visi Tiga Media. | Konfirmasi file entry, URL deep link bila ada, dan ketergantungan aset atau API. [Entry info](https://visitigamedia.com/info/) |
-| `lms` | Entry 200 tanpa redirect, judul Home. `/lms/student-login` 200 dengan judul Login. Tautan halaman depan `/lms/detail-course/MK0001` mengembalikan 404. | Identifikasi alasan 404, versi PHP dan ekstensi LMS, rewrite untuk course yang valid, dan host aset. Uji login dengan akun uji di replika terotorisasi. [Portal LMS](https://visitigamedia.com/lms/) |
-| `smart-classroom` | Entry 200 tanpa redirect, judul Smart Room Simulation. | Uji simulator serta URL aset dan tindakan yang dipakai operator. Pastikan CSP root tidak memblokir fitur simulasi. [Smart Room Simulation](https://visitigamedia.com/smart-classroom/) |
-| `uai` | Entry 200 tanpa redirect, judul Smart ClassRoom. | Uji navigasi, aset, dan fungsi aplikasi pada PHP existing. Konfirmasi scope CSP. [Smart ClassRoom](https://visitigamedia.com/uai/) |
+## Bukti yang tersedia
 
-`QWORDS_LEGACY_APPS` masih kosong. Sebelum cutover, setiap aplikasi yang harus tetap tersedia membutuhkan bukti di host Qwords yang representatif. Salin aturan root dan child ke replika yang disetujui, catat handler/PHP per aplikasi, lalu bandingkan status GET/HEAD, Location, tipe respons, autentikasi, aset, dan CSP pada entry dan minimal satu deep link yang sah. Cocokkan pengaturan DirectoryIndex, inheritance rewrite, Alias/symlink dan aturan override child. Persetujuan hanya diberikan untuk aplikasi yang lulus.
+| Pemeriksaan | Hasil |
+|---|---|
+| Smart Classroom | Entry GET 200 tanpa redirect dan tanpa header CSP. HEAD 51/51 aset same-origin berhasil. Chromium menerima JS, CSS, gambar dan font. Sebagian request video belum selesai saat navigasi mencapai batas waktu. [Smart Room Simulation](https://visitigamedia.com/smart-classroom/) |
+| UAI | Entry GET 200 tanpa redirect dan tanpa header CSP. Chromium menerima JS, CSS, gambar dan font serta dua respons media 206. Sebagian request video belum selesai saat navigasi mencapai batas waktu. [Smart ClassRoom](https://visitigamedia.com/uai/) |
+| Referensi silang | HTML awal dan 178 URL yang diamati Chromium tidak menunjukkan request ke empat aplikasi inactive atau direktori WordPress. Rekaman mencakup pemuatan awal tanpa POST. Ketergantungan PHP, XHR saat interaksi, autentikasi, file include, alias, symlink dan akses nonpublik masih memerlukan pemeriksaan. |
+| Subdomain | Resolusi DNS dari mesin audit menghasilkan NXDOMAIN untuk kedua nama. Tidak ada respons HTTPS yang bisa dibandingkan. Operator memeriksa vhost, document root atau symlink, akses DNS internal bila ada, dan baseline yang diharapkan tanpa perubahan konfigurasi. [Smartroom](https://smartroom.visitigamedia.com/) · [UAI](https://uai.visitigamedia.com/) |
+| Aturan root di Apache lokal | Fixture kedua folder lolos PHP existing, nested rewrite, aset JS dan pembatasan backup; CSP Qwords tetap berlaku pada halaman baru. Ini menguji struktur aturan dan fallback, sementara eksekusi CloudLinux mod_lsapi memerlukan bukti dari Qwords. |
 
-Backup dan `cgi-bin` tetap di luar allowlist. Inventarisasikan backup dan pindahkan ke lokasi privat hanya melalui cutover yang disetujui. ACME dibatasi ke nama token di `/.well-known/acme-challenge/`. Untuk verifikasi Google, operator mengidentifikasi nama dan isi file Search Console yang asli. Gunakan `QWORDS_GOOGLE_VERIFICATION` untuk satu nama file root yang tepat. Simpan file asli di root dan verifikasi dengan GET. Apache lokal membuktikan file verifikasi yang berbeda tetap 404 dan file PHP dispatcher tidak dapat diakses langsung.
+Bukti HTTP dan browser disimpan di `artifacts/legacy-compatibility-public.json`, `artifacts/legacy-compatibility-browser.json`, dan `artifacts/legacy-compatibility-recheck.log`.
+
+## Checklist operator di Qwords
+
+1. Di File Manager aktifkan **Show Hidden Files**. Catat document root kedua path serta kedua subdomain dari DirectAdmin. Inventarisasikan entry point, `.htaccess` child, `.user.ini`, aturan per-folder dan symlink/alias yang digunakan. Catat handler dan versi PHP baseline melalui panel atau probe privat sementara pada replika. Hindari publikasi `phpinfo()` atau konfigurasi yang memuat secret.
+2. Pada salinan kedua aplikasi, cari path absolut dan relatif ke `beta`, `brochure`, `info`, `lms`, `wp-content`, `wp-includes` dan file shared di root. Periksa `require/include` PHP, `url(...)` CSS, `src` dan `href`, `fetch`/XHR, font, symlink, upload, dan DB. Jika ada referensi yang masih dibutuhkan, catat path dan pemiliknya. Tunda pemindahan folder sumber sampai dependensi tersedia secara aman dan diuji pada replika.
+3. Bandingkan baseline dan replika dengan aturan root kandidat. Untuk setiap entry dan minimal satu deep link atau rute child yang sah, catat status, `Location`, MIME dan handler. Uji URL dengan dan tanpa trailing slash. Uji file PHP existing di jalur normal dan pastikan sumber PHP atau pesan error privat tidak tersaji.
+4. Di DevTools aktifkan **Preserve log** dan nonaktifkan cache selama uji. Jalankan navigasi scene, pan/zoom, kontrol audio dan video, fullscreen, dan kontrol yang digunakan pengguna. Periksa JS/CSS, gambar, tile panorama, font, video Range, serta status dan isi respons API yang memang dipakai. Uji tindakan yang mengubah data hanya di replika terotorisasi.
+5. Bandingkan header vhost sebelum dan setelah aturan root. CSP, Permissions-Policy, frame restriction, cache, dan Authorization untuk aplikasi legacy harus berperilaku sesuai baseline yang disetujui. Uji subdomain melalui akses yang semestinya. Simpan hasil DNS/vhost saat baseline tidak dapat diakses secara publik.
+6. Uji bahwa halaman Qwords tetap mendapat CSP, file verifikasi Google dan token ACME yang sah dapat diakses, serta akses langsung ke dispatcher, file konfigurasi, backup dan arsip terblokir. Pertahankan perlindungan dotfile.
+7. Lampirkan bukti Qwords bahwa hanya dispatcher hasil rewrite memakai PHP 8.4 dengan mod_lsapi, termasuk nilai PHP legacy sebelum/sesudah. Tetapkan `QWORDS_DISPATCHER_PHP84=true` hanya bila mekanisme tersebut telah terbukti. Jika Qwords menyediakan isolasi di level vhost untuk file dispatcher yang telah diverifikasi, catat pengaturannya dan biarkan opsi paket `false`.
+
+Pengarsipan kedua tahap dan rollback dijelaskan di [runbook produksi](QWORDS_PRODUCTION_RELEASE.md).
