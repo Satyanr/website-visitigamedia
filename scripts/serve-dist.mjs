@@ -14,8 +14,27 @@ async function existingFile(path) {
   try { return (await stat(path)).isFile() ? path : null; } catch { return null; }
 }
 
+let fixtureTables;
+if (process.env.QWORDS_PREVIEW_FIXTURE) {
+  const snapshot = await readFile(process.env.QWORDS_PREVIEW_FIXTURE, 'utf8');
+  fixtureTables = { news_comments: [], ...JSON.parse(snapshot).tables };
+}
+
 createServer(async (request, response) => {
-  const pathname = decodeURIComponent(new URL(request.url || '/', 'http://localhost').pathname);
+  const url = new URL(request.url || '/', 'http://localhost');
+  const pathname = decodeURIComponent(url.pathname);
+  if (fixtureTables && request.method === 'GET' && pathname.startsWith('/api/content/')) {
+    const table = pathname.split('/').at(-1);
+    if (Object.hasOwn(fixtureTables, table)) {
+      response.writeHead(200, { 'Content-Type': 'application/json' });
+      return response.end(JSON.stringify({ rows: fixtureTables[table] }));
+    }
+  }
+  if (fixtureTables && request.method === 'POST' && pathname === '/api/actions/record_website_event') {
+    request.resume();
+    response.writeHead(200, { 'Content-Type': 'application/json' });
+    return response.end('{"ok":true}');
+  }
   const safePath = normalize(pathname).replace(/^([/\\]*\.\.[/\\])+/, '').replace(/^[/\\]+/, '');
   const direct = await existingFile(join(root, safePath));
   const routeIndex = await existingFile(join(root, safePath, 'index.html'));

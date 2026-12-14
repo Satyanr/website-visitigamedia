@@ -2,10 +2,12 @@
 
 Target produksi `https://visitigamedia.com`. React/Vite dirakit di mesin build atau runner. Qwords menjalankan PHP + database MySQL/MariaDB dedicated. Backend dan semua data disimpan pada akun Qwords. Cloudflare dan Supabase lama merupakan referensi historis di commit `b48a833`; workflow deployment lama tidak aktif.
 
+Untuk mengganti WordPress pada document root produksi yang sudah memiliki database dan aplikasi legacy, gunakan [runbook produksi](docs/QWORDS_PRODUCTION_RELEASE.md) dan [status kesiapan](docs/QWORDS_PRODUCTION_READINESS.md).
+
 ## Checklist DirectAdmin
 
 1. Buat document root HTTPS staging terpisah. Backup WordPress, database WordPress, nested rules dan inventaris aplikasi sebelum cutover. Pantau saldo disk dan inode. Observasi lama menyisakan sekitar 8.722 inode, sehingga ukur ulang dan beri ruang untuk ekstraksi, backup dan rollback.
-2. Buat database dan user website khusus via MySQL Management. Import initial schema dan update melalui phpMyAdmin. Pilih PHP 8.4 untuk domain, cek ekstensi dan batas. PHP 7.4 harus dinaikkan sebelum paket digunakan. [Setup database dan ekstensi](docs/MYSQL_DATABASE_SETUP.md)
+2. Untuk instalasi baru, buat database dan user website khusus via MySQL Management, lalu import initial schema dan update melalui phpMyAdmin. Verifikasi PHP 8.4 dan ekstensi pada dispatcher. Pada document root bersama, ikuti gate isolasi PHP di runbook produksi. [Setup database dan ekstensi](docs/MYSQL_DATABASE_SETUP.md)
 3. Buat sibling `qwords-private` dan `visitiga-data` di luar semua document root. Buat konfigurasi privat dan folder sessions/media/documents. Provision admin dari SQL hash sekali pakai. [Admin](docs/ADMIN_SETUP.md) · [Storage](docs/LOCAL_MEDIA_STORAGE.md)
 4. Pindahkan konten/data dengan prosedur yang diotorisasi. Bangun artifact staging dan verifikasi hash. Ekstrak di lokasi privat sementara atau lokal, upload `public_html/` dan `qwords-private/` sebagai folder sibling. Aktifkan hidden files di File Manager. Simpan ZIP, manifest, config dan backup di luar web root. [Migrasi data](docs/SUPABASE_DATA_MIGRATION.md)
 5. Cek aturan rewrite/headers, PHP, DB, TLS, sesi dan media di staging. Konfirmasi Apache/LiteSpeed `AllowOverride FileInfo Options`, rewrite inheritance, ACME, compression, dan izin `open_basedir` membaca sibling. Atur HTTPS melalui panel sesuai konfigurasi provider dan aktifkan HSTS setelah verifikasi. [Preflight](docs/QWORDS_PREFLIGHT.md) · [Validasi](docs/QWORDS_VALIDATION.md)
@@ -17,15 +19,15 @@ Target produksi `https://visitigamedia.com`. React/Vite dirakit di mesin build a
 Set `VITE_SITE_URL`, `QWORDS_STAGING` dan, bila ada, `QWORDS_LEGACY_APPS` (koma). Siapkan `QWORDS_CONTENT_EXPORT` berisi path JSON publik yang dibuat via CLI `php server/qwords/tools/content-export.php PRIVATE_CONFIG`, atau `QWORDS_CONTENT_API` dan secret `QWORDS_EXPORT_KEY` untuk HTTP ekspor HTTPS. Masukkan DB config hanya di PHP privat. Database credentials tidak diperlukan oleh Vite.
 
 ```powershell
-npm ci
-npx playwright install chromium
+npm.cmd ci
+npx.cmd playwright install chromium
 $env:VITE_SITE_URL='https://STAGING_ORIGIN'
 $env:QWORDS_STAGING='true'
 $env:QWORDS_ALLOW_OFFLINE='false'
 $env:QWORDS_CONTENT_EXPORT='PATH_KE_SNAPSHOT_PUBLIK.json'
-npm run build:qwords
-npm run package:qwords
-npm run verify:qwords -- artifacts/qwords-staging.zip
+npm.cmd run build:qwords
+npm.cmd run package:qwords
+npm.cmd run verify:qwords -- artifacts/qwords-staging.zip
 ```
 
 Untuk produksi pilih snapshot yang diotorisasi dan ganti `VITE_SITE_URL=https://visitigamedia.com` serta `QWORDS_STAGING=false`. Jalankan perintah yang sama dengan `artifacts/qwords-production.zip`. Offline hanya untuk staging fixture. Tidak ada deployment otomatis. Verifikasi checksum eksternal dari `*.zip.report.json` dengan `Get-FileHash` atau `sha256sum`. ZIP memuat dua deployment directories dan manifest. SQL/tools berada dalam private folder. Data, upload, log, tes, konfigurasi nyata dan dump tidak masuk ZIP.

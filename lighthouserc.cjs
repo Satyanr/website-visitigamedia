@@ -21,13 +21,13 @@ module.exports = {
         'categories:accessibility': ['error', { minScore: 1 }],
         'categories:best-practices': ['error', { minScore: 1 }],
         'categories:seo': ['error', { minScore: 1 }],
-        // Keep these metrics available in uploaded Lighthouse reports, but do not
+        // Keep these metrics available in Lighthouse reports, but do not
         // fail deployment because simulated mobile runs fluctuate between CI hosts.
         'largest-contentful-paint': 'off',
         'cumulative-layout-shift': 'off',
         'total-blocking-time': 'off',
       },
     },
-    upload: { target: 'temporary-public-storage' },
+    upload: { target: 'filesystem', outputDir: 'artifacts/lighthouse-local' },
   },
 };

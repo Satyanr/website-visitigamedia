@@ -26,6 +26,9 @@ RewriteCond %{REQUEST_URI} \.(?:php[0-9]*|phps|phtml|phar|cgi|pl|asp|aspx|shtml)
 RewriteCond %{REQUEST_FILENAME} \.(?:php[0-9]*|phps|phtml|phar|cgi|pl|asp|aspx|shtml)(?:[./]|$) [NC]
 RewriteRule ^ - [F,END]
 
+# The package may allow one operator-verified file in the document root.
+# QWORDS_GOOGLE_VERIFICATION
+
 # Only built media/assets can bypass the dispatcher. Existing directories,
 # HTML and WordPress uploads never become public through a generic -f/-d.
 RewriteCond %{REQUEST_FILENAME} -f

@@ -137,7 +137,7 @@ test('real MariaDB/MySQL HTTP integration', { skip: !enabled && process.env.QWOR
     assert.ok(!('contact_messages' in (await exported.json()).tables));
     const file = new FormData();
     const media = `news/${randomUUID()}.png`;
-    const png = Buffer.from('iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVQIHWP4z8DwHwAFgAI/ScLbtAAAAABJRU5ErkJggg==','base64');
+    const png = Buffer.from('iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAIAAACQd1PeAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAADElEQVQImWNgYGAAAAAEAAGjChXjAAAAAElFTkSuQmCC','base64');
     file.set('path',media);
     file.set('file',new Blob([png],{type:'text/plain'}),'arbitrary-name.png');
     assert.equal((await http('/api/admin/media',{admin:true,method:'POST',body:file})).status,201);

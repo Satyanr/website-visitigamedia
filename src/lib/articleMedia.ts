@@ -68,6 +68,7 @@ export function sanitizeArticleHtml(html: string): string {
     FORBID_ATTR: ['srcdoc', 'srcset', 'poster', 'id', 'name'],
     RETURN_DOM_FRAGMENT: true,
   });
+  if (!fragment) return '';
   fragment.querySelectorAll('iframe, video, img').forEach((node) => {
     const src = node.getAttribute('src') ?? '';
     if (node.tagName === 'IMG') {

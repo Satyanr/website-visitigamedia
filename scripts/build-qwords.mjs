@@ -12,6 +12,9 @@ assertBuildEnvironment(env);
 const staging = env.QWORDS_STAGING !== 'false';
 const offline = env.QWORDS_ALLOW_OFFLINE === 'true';
 const legacy = legacyApps(env.QWORDS_LEGACY_APPS);
+const googleVerification = env.QWORDS_GOOGLE_VERIFICATION || '';
+if (googleVerification && !/^google[A-Fa-f0-9]{16}\.html$/.test(googleVerification)) throw new Error('Nama file verifikasi Google tidak valid.');
+if (env.QWORDS_DISPATCHER_PHP84 && !['true', 'false'].includes(env.QWORDS_DISPATCHER_PHP84)) throw new Error('QWORDS_DISPATCHER_PHP84 harus true atau false.');
 if (env.QWORDS_STAGING && !['true', 'false'].includes(env.QWORDS_STAGING)) throw new Error('QWORDS_STAGING harus true atau false.');
 if (offline && !staging) throw new Error('Build offline hanya diizinkan untuk staging.');
 if (!/^https:\/\/[a-z0-9.-]+(?::\d+)?$/i.test(env.VITE_SITE_URL || '')) throw new Error('Qwords memerlukan VITE_SITE_URL origin HTTPS eksplisit.');
@@ -35,6 +38,7 @@ await run(join(root, 'scripts/prerender.mjs'), []);
 await mkdir(join(root, 'dist-qwords'), { recursive: true });
 await writeFile(join(root, 'dist-qwords/qwords-build.json'), JSON.stringify({
   site_url: env.VITE_SITE_URL, backend: 'mysql', staging, offline,
+  dispatcher_php84: env.QWORDS_DISPATCHER_PHP84 === 'true', google_verification: googleVerification,
   built_at: new Date().toISOString(), static_routes: STATIC_ROUTES, legacy_apps: legacy,
 }, null, 2));
 console.log('[qwords] Build selesai. Jalankan npm run package:qwords.');

@@ -136,7 +136,7 @@ test('hero retains six real image assets, advances after 6000 ms and supports pa
 });
 
 test('Summernote uploads, saves and reloads article media across languages', async ({ page }) => {
-  const png = Buffer.from('iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVQIHWP4z8DwHwAFgAI/ScLbtAAAAABJRU5ErkJggg==', 'base64');
+  const png = Buffer.from('iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAIAAACQd1PeAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAADElEQVQImWNgYGAAAAAEAAGjChXjAAAAAElFTkSuQmCC', 'base64');
   const file = { name: 'article.png', mimeType: 'image/png', buffer: png };
   const uploaded: string[] = [];
   const removed: string[] = [];

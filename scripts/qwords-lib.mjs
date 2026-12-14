@@ -25,13 +25,22 @@ export function legacyApps(value = '') {
 
 export function renderHtaccess(template, hashes, build) {
   const apps = legacyApps((build.legacy_apps ?? []).join(',')).join('|') || '(?!)';
+  const verification = build.google_verification || '';
+  if (verification && !/^google[A-Fa-f0-9]{16}\.html$/.test(verification)) {
+    throw new Error('QWORDS_GOOGLE_VERIFICATION harus berupa nama file verifikasi Google yang valid.');
+  }
+  const verificationRule = verification
+    ? `RewriteCond %{REQUEST_FILENAME} -f\nRewriteCond %{REQUEST_URI} ^/${verification.replace('.', '\\.')}\$\nRewriteRule ^ - [END]`
+    : '';
+  const dispatcherHandler = build.dispatcher_php84 || (build.staging && build.site_url === 'https://staging.visitigamedia.com');
   const scope = `"expr=%{REQUEST_URI} !~ m#^/(?:(?:${apps})(?:/|$)|\\.well-known/acme-challenge/)#"`;
   return template.replaceAll('__QWORDS_LEGACY_APPS__(?!)', apps)
+    .replace('# QWORDS_GOOGLE_VERIFICATION', () => verificationRule)
     .replace(/script-src 'self'[^;]*;/, `script-src 'self' ${hashes.join(' ')};`)
     .replace(/^([ \t]+Header (?:always )?set .+)$/gm, `$1 ${scope}`)
     + (build.staging ? '\n<IfModule mod_headers.c>\n  Header always set X-Robots-Tag "noindex, nofollow"\n</IfModule>\n' : '')
-    + (build.staging && build.site_url === 'https://staging.visitigamedia.com'
-      ? '\n<FilesMatch "\\.(php|phtml|php3|php4|php5)$">\n  SetHandler application/x-httpd-php84\n</FilesMatch>\n' : '');
+    + (dispatcherHandler
+      ? '\n<Files "_qwords.php">\n  <If "%{REQUEST_URI} == \'/_qwords.php\'">\n    SetHandler application/x-httpd-php84\n  </If>\n</Files>\n' : '');
 }
 
 export function assertNoSecrets(text, secrets = []) {

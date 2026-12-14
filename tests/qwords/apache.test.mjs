@@ -35,7 +35,14 @@ test('real Apache .htaccess and PHP integration', { skip: available || required 
     await writeFile(join(publicRoot, 'backup/index.html'), 'BACKUP');
     await writeFile(join(publicRoot, 'wp-content/uploads/old.pdf'), 'OLD MEDIA');
     await writeFile(join(publicRoot, '.well-known/acme-challenge/Test_Token-1'), 'ACME');
+    await writeFile(join(publicRoot, 'google0123456789abcdef.html'), 'google-site-verification: google0123456789abcdef.html');
+    await writeFile(join(publicRoot, 'googleffffffffffffffff.html'), 'unapproved verification file');
+    await writeFile(join(publicRoot, 'beta/_qwords.php'), "<?php echo 'LEGACY NESTED PHP';");
     await writeFile(join(publicRoot, 'id/about/index.html'), '<h1>Static about</h1>'.repeat(100));
+    for (const route of ['about', 'services', 'news', 'contact', 'portfolio']) {
+      await mkdir(join(publicRoot, 'en', route), { recursive: true });
+      await writeFile(join(publicRoot, 'en', route, 'index.html'), `<h1>${route}</h1>`);
+    }
     await writeFile(join(publicRoot, 'id/news/current-news/index.html'), 'STALE MUST NEVER BE SERVED');
     await writeFile(join(publicRoot, 'admin/index.html'), '<h1>Admin login</h1>');
     await writeFile(join(publicRoot, '404.html'), '<h1>Not found</h1>');
@@ -49,10 +56,23 @@ test('real Apache .htaccess and PHP integration', { skip: available || required 
     await writeFile(join(publicRoot, '_qwords.php'), `<?php
 require '${path(resolve('server/qwords/runtime.php'))}';
 $config = ['site_url'=>'https://stage.example.test','supabase_url'=>'https://db.supabase.co','supabase_publishable_key'=>'sb_publishable_test_only','staging'=>false,'legacy_redirects'=>['/old-wordpress/'=>'/id/about/'],'migration_routes'=>[['source'=>'/index.php?p=42','target'=>'/id/about/','status'=>301,'evidence'=>'test fixture','preserve_query'=>['utm_source']]]];
-$build = ['site_url'=>$config['site_url'],'supabase_url'=>$config['supabase_url'],'staging'=>false,'static_routes'=>['/','/about']];
+$config['migration_routes'] = array_merge($config['migration_routes'], json_decode(file_get_contents('${path(resolve('docs/wordpress-redirects.json'))}'), true, 32, JSON_THROW_ON_ERROR));
+$build = ['site_url'=>$config['site_url'],'supabase_url'=>$config['supabase_url'],'staging'=>false,'static_routes'=>['/','/about','/services','/news','/contact','/portfolio']];
 $tables = json_decode(file_get_contents('${path(resolve('tests/qwords/browser-data.json'))}'),true);
+$migrationPortfolios = [];
+foreach ($config['migration_routes'] as $route) {
+    if (preg_match('~^/en/portfolio/([^/]+)/$~D', $route['target'], $match)) {
+        $migrationPortfolios[$match[1]] = ['slug' => $match[1], 'title' => $match[1], 'description' => 'Portfolio fixture'];
+    }
+}
 $http = static function($url,$headers) use($tables) { if(str_contains($url,'/auth/v1/user')) return ['status'=>200,'body'=>'{"id":"admin-1","app_metadata":{"role":"admin"}}']; parse_str(parse_url($url,PHP_URL_QUERY)??'', $query); $rows=$tables[basename(parse_url($url,PHP_URL_PATH))]??[]; if(isset($query['slug']) && $query['slug']!=='eq.test-news' && $query['slug']!=='eq.current-news') $rows=[]; if(isset($query['slug']) && $query['slug']==='eq.current-news' && $rows) $rows[0]['slug']='current-news'; return ['status'=>200,'body'=>json_encode($rows)]; };
-$config['_read'] = static function ($table,$select,$filters) use ($http) { return json_decode($http('https://fixture.example.test/rest/v1/'.$table.'?'.http_build_query($filters),[])['body'],true); };
+$config['_read'] = static function ($table,$select,$filters) use ($http, $migrationPortfolios) {
+    if ($table === 'portfolios' && isset($filters['slug'])) {
+        $project = $migrationPortfolios[substr($filters['slug'], 3)] ?? null;
+        if ($project) return [$project];
+    }
+    return json_decode($http('https://fixture.example.test/rest/v1/'.$table.'?'.http_build_query($filters),[])['body'],true);
+};
 $shell='<!doctype html><html><head><title>Shell</title></head><body><div id="root"></div></body></html>';
 $r=\\Visitiga\\Qwords\\handle(['uri'=>$_SERVER['REQUEST_URI'],'method'=>$_SERVER['REQUEST_METHOD'],'body'=>file_get_contents('php://input'),'origin'=>$_SERVER['HTTP_ORIGIN']??''],$config,$build,$shell,__DIR__,$http);
 http_response_code($r['status']); foreach($r['headers'] as $k=>$v) header($k.': '.$v); echo $r['body'];`);
@@ -112,6 +132,23 @@ DocumentRoot "${path(publicRoot)}"
       }
       assert.equal((await get('/lms/deep')).status, 404);
     });
+    await t.test('scopes the optional handler to the root dispatcher and serves one verification file', async () => {
+      const build = { legacy_apps: ['beta'], dispatcher_php84: true, google_verification: 'google0123456789abcdef.html' };
+      const rules = renderHtaccess(template, [], build);
+      assert.match(rules, /SetHandler application\/x-httpd-php84/);
+      // Set a visible handler marker to observe Apache's section matching.
+      await writeFile(join(publicRoot, '.htaccess'), rules.replace('SetHandler application/x-httpd-php84', 'Header always set X-Dispatcher-Handler matched'));
+      const publicPage = await get('/id/about/');
+      assert.equal(publicPage.status, 200);
+      assert.equal(publicPage.headers.get('x-dispatcher-handler'), 'matched');
+      const nested = await get('/beta/_qwords.php');
+      assert.equal(await nested.text(), 'LEGACY NESTED PHP');
+      assert.equal(nested.headers.get('x-dispatcher-handler'), null);
+      assert.equal((await get('/_qwords.php')).status, 403);
+      assert.equal(await (await get('/google0123456789abcdef.html')).text(), 'google-site-verification: google0123456789abcdef.html');
+      assert.equal((await get('/googleffffffffffffffff.html')).status, 404);
+      await writeFile(join(publicRoot, '.htaccess'), renderHtaccess(template, [], { legacy_apps: ['beta'] }));
+    });
     await t.test('prerender, canonical redirect and gzip', async () => {
       const response = await get('/id/about/', { headers: { 'Accept-Encoding': 'gzip' } });
       assert.equal(response.status, 200);
@@ -129,6 +166,18 @@ DocumentRoot "${path(publicRoot)}"
       const xml = await get('/sitemap.xml');
       assert.equal(xml.status, 200);
       assert.doesNotMatch(await xml.text(), /STALE/);
+    });
+    await t.test('WordPress redirect inventory returns a single 301 to a canonical page', async () => {
+      const mapping = JSON.parse(await readFile('docs/wordpress-redirects.json', 'utf8'));
+      for (const { source, target } of mapping) {
+        const tagged = source + (source.includes('?') ? '&' : '?') + 'utm_source=fixture&unlisted=omit';
+        for (const method of ['GET', 'HEAD']) {
+          const response = await get(tagged, { method });
+          assert.equal(response.status, 301, `${method} ${source}`);
+          assert.equal(response.headers.get('location'), target + '?utm_source=fixture');
+          assert.equal((await get(response.headers.get('location'), { method })).status, 200);
+        }
+      }
     });
     await t.test('admin deep links, 301 mapping and 404', async () => {
       for (const route of ['/admin', '/admin/login', '/admin/news']) {

@@ -63,6 +63,9 @@ async function publicSnapshot() {
       if ((table === 'news' && !row.published_at) || (table === 'careers_jobs' && row.status !== 'published')) throw new Error('Snapshot berisi konten belum terbit.');
       if (/https?:[^"\s]*\/storage\/v1\/object\//i.test(JSON.stringify(row))) throw new Error('Pindahkan referensi Supabase Storage ke media lokal sebelum build.');
       if (JSON.stringify(row).includes('/api/admin/files/')) throw new Error('Snapshot publik memuat referensi dokumen privat.');
+      if (qwordsStaticOnly && env.QWORDS_STAGING === 'false' && /\bstaging\.visitigamedia\.com\b/i.test(JSON.stringify(row))) {
+        throw new Error(`Snapshot produksi masih merujuk origin staging pada tabel ${table}.`);
+      }
     }
   }
   return value.tables;

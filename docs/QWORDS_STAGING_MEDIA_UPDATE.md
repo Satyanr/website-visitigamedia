@@ -30,9 +30,11 @@ Gambar asli untuk **Outdoor LED, Indoor Experience, Videotron Rental, Buy Your V
 4. Salin file yang berubah di `qwords-private/` ke path private staging. Ganti hanya file yang tercantum dalam daftar perubahan. `config.php`, penyimpanan sesi dan media, serta database menggunakan instalasi staging yang ada. Jalankan langkah berikutnya dalam jendela pemeliharaan agar HTML, shell, dan header tetap selaras.
 5. Salin HTML yang berubah ke path staging masing-masing. Terapkan `public_html/.htaccess` dari paket dengan mempertahankan aturan hosting khusus staging dari backup, termasuk challenge ACME dan mapping subaplikasi yang berlaku. Pastikan blok di bawah ada tepat sekali, forwarding Authorization tetap aktif, dan hash CSP berasal dari paket yang sama dengan HTML. Jika hosting mengirim CSP lain yang lebih ketat, sesuaikan aturan staging agar header tidak saling bertentangan.
    ```apacheconf
-   <FilesMatch "\.(php|phtml|php3|php4|php5)$">
+   <Files "_qwords.php">
+     <If "%{REQUEST_URI} == '/_qwords.php'">
        SetHandler application/x-httpd-php84
-   </FilesMatch>
+     </If>
+   </Files>
    ```
 6. Gunakan tab **Import** phpMyAdmin pada database staging untuk menjalankan `004_staging_hero_images.sql`. Hasil `patched_rows=1` menunjukkan gambar pertama dipulihkan. Patch membatasi target ke `id=1`, bentuk enam slide, judul Advertising di indeks pertama, dan URL yang kosong atau belum ada. Recovery seed dan SQL instalasi tidak diperlukan untuk update ini.
 7. Jika cache HTML, LiteSpeed, atau OPcache menahan file lama, purge cache staging melalui panel. Periksa HTTPS, header `X-Robots-Tag`, direct URL dan reload artikel EN/ID, login, serta hero pada desktop dan mobile. Uji unggah JPG/PNG/WebP, URL dari CDN, dan Video dengan satu video YouTube serta satu video Vimeo yang mengizinkan embed di domain staging. MP4/WebM menggunakan path aset staging yang sudah tersedia di `/videos/`.

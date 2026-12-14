@@ -29,7 +29,7 @@ test('CSP hashes emitted executable scripts and excludes data/external scripts',
   assert.match(rules, /E=HTTP_AUTHORIZATION:%\{HTTP:Authorization\}/);
   assert.doesNotMatch(rules, /application\/x-httpd-php84/);
   assert.match(renderHtaccess(template, hashes, { staging: true, site_url: 'https://staging.visitigamedia.com' }),
-    /<FilesMatch "\\\.\(php\|phtml\|php3\|php4\|php5\)\$">\n  SetHandler application\/x-httpd-php84\n<\/FilesMatch>/);
+    /<Files "_qwords\.php">\n  <If "%\{REQUEST_URI\} == '\/_qwords\.php'">\n    SetHandler application\/x-httpd-php84\n  <\/If>\n<\/Files>/);
 });
 const php = process.env.PHP_BINARY || 'php';
 const available = spawnSync(php, ['-v']).status === 0;

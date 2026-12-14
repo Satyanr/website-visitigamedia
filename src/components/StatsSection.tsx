@@ -16,8 +16,8 @@ export default function StatsSection({ content }: { content: HomepageContent }) 
         {stats.map((stat, i) => (
           <motion.div
             key={stat.label}
-            initial={reducedMotion ? false : { opacity: 0, y: 12 }}
-            animate={isInView ? { opacity: 1, y: 0 } : {}}
+            initial={reducedMotion ? false : { y: 12 }}
+            animate={isInView ? { y: 0 } : {}}
             transition={{ duration: reducedMotion ? 0 : 0.32, delay: reducedMotion ? 0 : i * 0.06 }}
             className="stats-editorial__item text-left px-3 py-5 sm:px-6 lg:px-8"
           >

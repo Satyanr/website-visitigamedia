@@ -2,6 +2,8 @@
 
 Mulai dengan ekspor sitemap WordPress, export konten/permalink, log publik, Search Console atau crawl yang sudah ditinjau. Gabungkan dengan manifest build Qwords dan route CMS publik. Simpan inventaris asli privat dengan tanggal dan sumber. Biarkan mapping kosong sampai tersedia bukti. Kategori, media, proyek dan halaman lama dapat memiliki status berbeda.
 
+Persiapan Visitiga per 14 Desember 2026 tercatat di [inventaris URL](wordpress-url-inventory.csv), [mapping 301](wordpress-redirects.json), dan [laporan kesiapan](QWORDS_PRODUCTION_READINESS.md).
+
 | Tipe | Bukti dan field yang harus dikumpulkan |
 | --- | --- |
 | Page, post, project, category | URL/path persis, canonical lama, bukti kesetaraan dan target canonical id/en |
