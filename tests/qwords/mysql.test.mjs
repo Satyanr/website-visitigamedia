@@ -77,6 +77,7 @@ test('real MariaDB/MySQL HTTP integration', { skip: !enabled && process.env.QWOR
     const byId = '?filters=' + encodeURIComponent(JSON.stringify([['id','eq',newsId]]));
     assert.equal((await (await http('/api/content/news'+byId)).json()).rows.length,0);
     assert.equal((await http('/id/news/'+slug+'/')).status,404);
+    assert.equal((await http('/id/news/never-created-'+suffix+'/')).status,404);
     const publication = await http('/api/admin/news'+byId,{admin:true,method:'PATCH',payload:{published_at:'2026-01-01T01:00:00+01:00'}});
     assert.equal(publication.status,200);
     assert.match(await (await http('/en/news/'+slug+'/')).text(),/Fixture news body/);
@@ -85,8 +86,12 @@ test('real MariaDB/MySQL HTTP integration', { skip: !enabled && process.env.QWOR
     const edit = await http('/api/admin/news'+byId,{admin:true,method:'PATCH',payload:{
       slug:editedSlug,seo_title:'Manual fixture title',seo_description:'Manual fixture head',cover_image:'/news/edited.webp',content:'<p>Edited fixture body</p>' }});
     assert.equal(edit.status,200);
-    assert.equal((await http('/id/news/'+slug+'/')).headers.get('location'),'/id/news/'+editedSlug+'/');
-    const editedHtml = await (await http('/id/news/'+editedSlug+'/')).text();
+    const oldUrl = await http('/id/news/'+slug+'/');
+    assert.equal(oldUrl.status,301);
+    assert.equal(oldUrl.headers.get('location'),'/id/news/'+editedSlug+'/');
+    const target = await http(oldUrl.headers.get('location'));
+    assert.equal(target.status,200);
+    const editedHtml = await target.text();
     assert.match(editedHtml, /name="description" content="Manual fixture head"/);
     const visible = editedHtml.match(/<article>([\s\S]*?)<\/article>/)[1];
     assert.doesNotMatch(visible,/Manual fixture head|Fixture excerpt/);
@@ -96,6 +101,7 @@ test('real MariaDB/MySQL HTTP integration', { skip: !enabled && process.env.QWOR
     assert.equal(restoreSlug.status,200);
     assert.equal((await http('/id/news/'+editedSlug+'/')).headers.get('location'),'/id/news/'+slug+'/');
     const localizedSeo = {
+      slug,
       seo_title:'SEO English fixture',seo_description:'English SEO description fixture',
       content_en:{source_language:'en',title:'Fixture English visible title',content:'<p>English Summernote fixture body.</p>',
         author:'Fixture English',category:'English news',excerpt:'English editorial teaser fixture',seo_title:'SEO English fixture',
@@ -115,7 +121,9 @@ test('real MariaDB/MySQL HTTP integration', { skip: !enabled && process.env.QWOR
       assert.equal(localized.seo_title,locale === 'en' ? 'SEO English fixture' : 'SEO Indonesia fixture');
       assert.equal(localized.seo_description,description);
       assert.equal(localized.title,title);
-      const initialHtml = await (await http('/'+locale+'/news/'+slug+'/')).text();
+      const detail = await http('/'+locale+'/news/'+slug+'/');
+      assert.equal(detail.status,200);
+      const initialHtml = await detail.text();
       assert.match(initialHtml,new RegExp(`<meta name="description" content="${description}">`));
       assert.match(initialHtml,new RegExp(`<h1>${title}</h1>`));
       const articleHtml = initialHtml.match(/<article>([\s\S]*?)<\/article>/)?.[1];

@@ -16,11 +16,6 @@ file_put_contents($argv[1] . '/config.php', '<?php return ' . var_export($config
 file_put_contents($argv[1] . '/build.json', json_encode(['site_url'=>$config['site_url'],'staging'=>true,'static_routes'=>['/','/about']]));
 file_put_contents($argv[1] . '/shell.html','<html lang="en"><head><title>Fixture</title></head><body><div id="root"></div></body></html>');
 $db=\Visitiga\Qwords\db($config);
-$schema = file_get_contents(dirname(__DIR__,2) . '/server/qwords/database/001_initial.sql');
-if ($schema === false) throw new RuntimeException('Could not read the initial database schema.');
-foreach (explode(';', $schema) as $statement) {
-    if (trim($statement) !== '') $db->exec($statement);
-}
 // Round-trip the additive migration in this empty fixture before exercising content writes.
 $migrate = static function (string $mode) use ($argv): void {
     $process = proc_open([PHP_BINARY, dirname(__DIR__,2) . '/server/qwords/tools/seo-migration.php', $mode, $argv[1] . '/config.php'],

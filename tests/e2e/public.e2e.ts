@@ -1,5 +1,12 @@
 import { expect, test } from '@playwright/test';
 import { readFileSync } from 'node:fs';
+import fixtures from '../qwords/browser-data.json' with { type: 'json' };
+
+const bilingualNews = {
+  ...fixtures.news[0],
+  content_id: { ...fixtures.news[0].content_id, source_language: 'id', content: '<p>Isi artikel untuk pengujian browser.</p>' },
+  content_en: { ...fixtures.news[0].content_en, source_language: 'id', content: '<p>English article for browser testing.</p>' },
+};
 
 const publicRoutes = ['/id/', '/id/about/', '/id/services/', '/id/product/', '/id/portfolio/', '/id/video/', '/id/contact/', '/id/news/', '/id/faq/', '/id/privacy/', '/id/careers/'];
 const navigation = { waitUntil: 'domcontentloaded' } as const;
@@ -81,23 +88,42 @@ test('navigation, language, article, 404, and admin redirect remain functional',
 });
 
 test('article navigation keeps localized metadata out of the Summernote body', async ({ page }) => {
-  for (const locale of ['id','en']) {
-    const data = snapshot('news/').news[0];
-    await page.goto('/' + locale + '/news/');
+  const data = structuredClone(bilingualNews);
+  const excerpts = {
+    id: 'Indonesian fallback excerpt unique to this regression test.',
+    en: 'English fallback excerpt unique to this regression test.',
+  };
+  data.excerpt = excerpts.id;
+  data.seo_description = '';
+  data.content_id = { ...data.content_id, excerpt: excerpts.id, seo_description: '' };
+  data.content_en = { ...data.content_en, excerpt: excerpts.en, seo_description: '' };
+
+  await page.route(/\/api\/content\/news(?:\?|$)/, async (route) => {
+    const url = new URL(route.request().url());
+    let rows = [data];
+    const filters = JSON.parse(url.searchParams.get('filters') ?? '[]');
+    for (const [field, operator, value] of filters) {
+      if (operator === 'eq') rows = rows.filter((row) => String(row[field]) === String(value));
+      if (operator === 'not-null') rows = rows.filter((row) => row[field] != null);
+    }
+    await route.fulfill({ json: { rows } });
+  });
+
+  for (const locale of ['id','en'] as const) {
+    await page.goto('/' + locale + '/news/', navigation);
     await page.locator('#root a[href="/' + locale + '/news/' + data.slug + '/"]').first().click();
     const heading = page.locator('#root article h1');
     const copy = { ...data, ...data['content_' + locale] };
     await expect(heading).toHaveText(copy.title);
-    await expect(page.locator('meta[name="description"]')).toHaveAttribute('content',copy.seo_description);
-    await expect(page.locator('#root article')).not.toContainText(copy.seo_description);
-    await expect(page.locator('#root article header')).not.toContainText(copy.excerpt);
+    await expect(page.locator('meta[name="description"]')).toHaveAttribute('content', excerpts[locale]);
+    await expect(page.locator('#root article')).not.toContainText(excerpts[locale]);
     await expect(page.locator('[data-article-media]')).toContainText(copy.content.replace(/<[^>]*>/g,''));
     await expect(page.locator('link[rel="canonical"]')).toHaveCount(1);
   }
 });
 
 test('CMS News SEO fields save and reload independently for English and Indonesian', async ({ page }) => {
-  let saved = JSON.parse(JSON.stringify(snapshot('news/').news[0])) as Record<string, unknown>;
+  let saved: Record<string, unknown> = structuredClone(bilingualNews);
   let writes = 0;
   await page.route('**/api/session', route => route.fulfill({
     json: { user: { id: 'local-fixture', role: 'admin', email: 'fixture@example.test' }, csrf: 'local-csrf', translationEnabled: false },
@@ -112,7 +138,10 @@ test('CMS News SEO fields save and reload independently for English and Indonesi
 
   await page.goto('/admin/news');
   await page.getByRole('button', { name: 'Edit' }).first().click();
+  const translationDetails = page.locator('details').filter({ has: page.locator('textarea[name="article_translation"]') });
+  await translationDetails.locator(':scope > summary').click();
   const english = page.getByRole('region', { name: 'SEO en', exact: true });
+  await expect(english).toBeVisible();
   await english.getByLabel('SEO Title', { exact: true }).fill('English editorial SEO title | Visitiga Media');
   await english.getByLabel('SEO Description (Ringkasan Google)').fill('English manual description saved locally for this browser regression.');
   await expect(english.getByText(/karakter pada preview/)).toBeVisible();
@@ -125,8 +154,8 @@ test('CMS News SEO fields save and reload independently for English and Indonesi
   await expect(english.getByLabel('SEO Description (Ringkasan Google)')).toHaveValue('English manual description saved locally for this browser regression.');
   await expect(page.getByLabel('Judul artikel')).toHaveValue('Test news');
 
-  await page.locator('details').filter({ has: page.locator('textarea[name="article_translation"]') }).locator('summary').first().click();
   const indonesian = page.getByRole('region', { name: 'SEO id', exact: true });
+  await expect(indonesian).toBeVisible();
   await indonesian.getByLabel('SEO Title', { exact: true }).fill('Judul SEO editorial Indonesia | Visitiga Media');
   await indonesian.getByLabel('SEO Description (Ringkasan Google)').fill('Deskripsi manual bahasa Indonesia untuk pengujian penyimpanan lokal.');
   await expect(indonesian.getByText('Judul SEO editorial Indonesia | Visitiga Media', { exact: true })).toBeVisible();
@@ -141,13 +170,16 @@ test('CMS News SEO fields save and reload independently for English and Indonesi
   expect((saved.content_id as Record<string, unknown>).seo_description).toBe('Deskripsi manual bahasa Indonesia untuk pengujian penyimpanan lokal.');
 
   await page.getByRole('button', { name: 'Edit' }).first().click();
+  const reopenedTranslationDetails = page.locator('details').filter({ has: page.locator('textarea[name="article_translation"]') });
+  await reopenedTranslationDetails.locator(':scope > summary').click();
   const reopenedEnglish = page.getByRole('region', { name: 'SEO en', exact: true });
+  await expect(reopenedEnglish).toBeVisible();
   await expect(reopenedEnglish.getByLabel('SEO Title', { exact: true })).toHaveValue('English editorial SEO title | Visitiga Media');
   await expect(reopenedEnglish.getByLabel('SEO Description (Ringkasan Google)')).toHaveValue('English manual description saved locally for this browser regression.');
   await expect(reopenedEnglish.getByText('English editorial SEO title | Visitiga Media', { exact: true })).toBeVisible();
   await expect(reopenedEnglish.getByText('English manual description saved locally for this browser regression.', { exact: true }).last()).toBeVisible();
-  await page.locator('details').filter({ has: page.locator('textarea[name="article_translation"]') }).locator('summary').first().click();
   const reopenedIndonesian = page.getByRole('region', { name: 'SEO id', exact: true });
+  await expect(reopenedIndonesian).toBeVisible();
   await expect(reopenedIndonesian.getByLabel('SEO Title', { exact: true })).toHaveValue('Judul SEO editorial Indonesia | Visitiga Media');
   await expect(reopenedIndonesian.getByLabel('SEO Description (Ringkasan Google)')).toHaveValue('Deskripsi manual bahasa Indonesia untuk pengujian penyimpanan lokal.');
   await expect(reopenedIndonesian.getByText('Judul SEO editorial Indonesia | Visitiga Media', { exact: true })).toBeVisible();
