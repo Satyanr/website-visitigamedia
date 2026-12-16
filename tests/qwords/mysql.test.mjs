@@ -24,6 +24,11 @@ test('real MariaDB/MySQL HTTP integration', { skip: !enabled && process.env.QWOR
     await writeFile(join(publicRoot,'en/about/index.html'),'<h1>About fixture</h1>');
     const fixture = JSON.parse(execFileSync(php,['tests/qwords/mysql-fixture.php',privateRoot],{encoding:'utf8'}));
     assert.equal(fixture.heroPatchPassed, true, 'Manual patch changes only the verified hero image and is idempotent');
+    if (process.env.QWORDS_SEO_EXPORT && process.env.QWORDS_SEO_MEDIA) {
+      const report = execFileSync(php,['tests/qwords/seo-snapshot.php',join(privateRoot,'config.php'),process.env.QWORDS_SEO_EXPORT,
+        process.env.QWORDS_SEO_MEDIA,'artifacts/qwords/public_html','artifacts/qwords/qwords-private/build.json'],{encoding:'utf8'});
+      console.log(report.trim());
+    }
     processServer = spawn(php,['-S','127.0.0.1:4189','-t',publicRoot,'tests/qwords/mysql-router.php'],{
       env:{...process.env,QWORDS_TEST_PUBLIC_ROOT:publicRoot,QWORDS_TEST_PRIVATE_ROOT:privateRoot},stdio:'ignore',
     });
@@ -76,6 +81,48 @@ test('real MariaDB/MySQL HTTP integration', { skip: !enabled && process.env.QWOR
     assert.equal(publication.status,200);
     assert.match(await (await http('/en/news/'+slug+'/')).text(),/Fixture news body/);
     assert.match(await (await http('/sitemap.xml')).text(),new RegExp(slug));
+    const editedSlug = slug + '-edited';
+    const edit = await http('/api/admin/news'+byId,{admin:true,method:'PATCH',payload:{
+      slug:editedSlug,seo_title:'Manual fixture title',seo_description:'Manual fixture head',cover_image:'/news/edited.webp',content:'<p>Edited fixture body</p>' }});
+    assert.equal(edit.status,200);
+    assert.equal((await http('/id/news/'+slug+'/')).headers.get('location'),'/id/news/'+editedSlug+'/');
+    const editedHtml = await (await http('/id/news/'+editedSlug+'/')).text();
+    assert.match(editedHtml, /name="description" content="Manual fixture head"/);
+    const visible = editedHtml.match(/<article>([\s\S]*?)<\/article>/)[1];
+    assert.doesNotMatch(visible,/Manual fixture head|Fixture excerpt/);
+    assert.match(visible,/edited\.webp[\s\S]*Edited fixture body/);
+    assert.match(await (await http('/sitemap.xml')).text(), new RegExp(editedSlug));
+    const restoreSlug = await http('/api/admin/news'+byId,{admin:true,method:'PATCH',payload:{slug}});
+    assert.equal(restoreSlug.status,200);
+    assert.equal((await http('/id/news/'+editedSlug+'/')).headers.get('location'),'/id/news/'+slug+'/');
+    const localizedSeo = {
+      seo_title:'SEO English fixture',seo_description:'English SEO description fixture',
+      content_en:{source_language:'en',title:'Fixture English visible title',content:'<p>English Summernote fixture body.</p>',
+        author:'Fixture English',category:'English news',excerpt:'English editorial teaser fixture',seo_title:'SEO English fixture',
+        seo_description:'English SEO description fixture',cover_alt:'English cover',target_keyword:''},
+      content_id:{source_language:'id',title:'Judul Indonesia terlihat',content:'<p>Isi Summernote Indonesia.</p>',
+        author:'Fixture Indonesia',category:'Berita Indonesia',excerpt:'Ringkasan editorial Indonesia fixture',seo_title:'SEO Indonesia fixture',
+        seo_description:'Deskripsi SEO Indonesia fixture',cover_alt:'Sampul Indonesia',target_keyword:''},
+    };
+    const localizedSave = await http('/api/admin/news'+byId,{admin:true,method:'PATCH',payload:localizedSeo});
+    assert.equal(localizedSave.status,200);
+    const localizedRead = (await (await http('/api/content/news'+byId)).json()).rows[0];
+    for (const [locale, title, description, excerpt] of [
+      ['en','Fixture English visible title','English SEO description fixture','English editorial teaser fixture'],
+      ['id','Judul Indonesia terlihat','Deskripsi SEO Indonesia fixture','Ringkasan editorial Indonesia fixture'],
+    ]) {
+      const localized = localizedRead['content_'+locale];
+      assert.equal(localized.seo_title,locale === 'en' ? 'SEO English fixture' : 'SEO Indonesia fixture');
+      assert.equal(localized.seo_description,description);
+      assert.equal(localized.title,title);
+      const initialHtml = await (await http('/'+locale+'/news/'+slug+'/')).text();
+      assert.match(initialHtml,new RegExp(`<meta name="description" content="${description}">`));
+      assert.match(initialHtml,new RegExp(`<h1>${title}</h1>`));
+      const articleHtml = initialHtml.match(/<article>([\s\S]*?)<\/article>/)?.[1];
+      assert.ok(articleHtml,'Initial article HTML is present');
+      assert.doesNotMatch(articleHtml,new RegExp(`${description}|${excerpt}|SEO (?:English|Indonesia) fixture`));
+      assert.match(articleHtml,/Summernote/);
+    }
     const comment = {p_news_id:newsId,p_name:'Fixture Visitor',p_body:'Useful synthetic comment',p_honeypot:'',p_submission_key:randomUUID()};
     assert.equal((await http('/api/actions/submit_news_comment',{method:'POST',payload:comment})).status,200);
     const commentRows = await (await http('/api/content/news_comments?filters='+encodeURIComponent(JSON.stringify([['news_id','eq',newsId]])))).json();
@@ -180,6 +227,8 @@ test('real MariaDB/MySQL HTTP integration', { skip: !enabled && process.env.QWOR
     assert.equal((await http('/api/admin/media',{admin:true,method:'DELETE',payload:{paths:[media]}})).status,409);
     assert.equal((await http('/api/admin/news'+byId,{admin:true,method:'DELETE'})).status,200);
     assert.equal((await http('/en/news/'+slug+'/')).status,404);
+    assert.equal((await http('/id/news/'+editedSlug+'/')).status,404);
+    assert.ok(!(await (await http('/sitemap.xml')).text()).includes(slug));
     assert.equal((await http('/api/admin/media',{admin:true,method:'DELETE',payload:{paths:[media]}})).status,200);
     assert.equal((await http('/api/admin/media',{admin:true,method:'DELETE',payload:{paths:[secondMedia]}})).status,200);
     const document = `documents/${randomUUID()}.png`;

@@ -1,3 +1,4 @@
+import { contentSnippet } from '@/lib/seoText';
 import { useEffect, useState } from 'react';
 import { ArrowRight, LoaderCircle } from 'lucide-react';
 import { LocalizedLink as Link } from '@/components/LocalizedLink';
@@ -59,7 +60,8 @@ export default function NewsPage() {
                     {...responsiveImageSources(article.cover_image)}
                     width="800"
                     height="450"
-                    alt={article.title}
+                    alt={article.cover_alt?.trim() || article.title}
+                    loading={index === 0 ? 'eager' : 'lazy'}
                     fetchPriority={index === 0 ? 'high' : 'auto'}
                     decoding="async"
                     className="public-media-placeholder aspect-[16/9] w-full object-cover transition duration-500 group-hover:scale-[1.025]"
@@ -71,7 +73,7 @@ export default function NewsPage() {
                     <Link to={`/news/${article.slug}`} className="rounded-sm transition-colors hover:text-orange-600 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500">{article.title}</Link>
                   </h2>
                   <Link to={`/news/${article.slug}`} className="public-muted mt-3 block rounded-sm text-sm leading-6 transition-colors hover:text-orange-600 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500">
-                    <span className="line-clamp-3">{article.excerpt}</span>
+                    <span className="line-clamp-3">{contentSnippet(article.content)}</span>
                   </Link>
                   <p className="public-muted mt-5 text-xs">
                     {article.author} · {new Date(article.published_at!).toLocaleDateString(en ? 'en-US' : 'id-ID')}

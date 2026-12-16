@@ -458,7 +458,7 @@ export function LanguageProvider({ children }: { children: ReactNode }) {
 
   useEffect(() => {
     writeLocalStorage('lang', lang);
-    document.documentElement.lang = lang;
+    if (window.location.pathname.startsWith('/admin')) document.documentElement.lang = lang;
   }, [lang]);
 
   const dict = useMemo(() => translations[lang], [lang]);

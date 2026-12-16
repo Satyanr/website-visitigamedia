@@ -110,6 +110,10 @@
     "portfolio_id": "uuid",
     "position": "int"
   },
+  "news_slug_aliases": {
+    "old_slug": "slug",
+    "news_id": "uuid"
+  },
   "portfolio_slug_aliases": {
     "old_slug": "slug",
     "portfolio_id": "uuid"

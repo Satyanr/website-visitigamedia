@@ -43,6 +43,6 @@ export default function NewsManagerPage() {
       </table>
     </div>
     {commentsArticle && <NewsCommentsModal article={commentsArticle} onClose={() => setCommentsArticle(null)} />}
-    {(creating || editing) && <NewsEditor key={editing?.id ?? 'new'} article={editing} onClose={() => { setCreating(false); setEditing(null); }} onSaved={load} />}
+    {(creating || editing) && <NewsEditor peers={items} key={editing?.id ?? 'new'} article={editing} onClose={() => { setCreating(false); setEditing(null); }} onSaved={load} />}
   </div>;
 }

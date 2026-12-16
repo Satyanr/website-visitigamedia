@@ -32,7 +32,7 @@ export function renderHtaccess(template, hashes, build) {
   const verificationRule = verification
     ? `RewriteCond %{REQUEST_FILENAME} -f\nRewriteCond %{REQUEST_URI} ^/${verification.replace('.', '\\.')}\$\nRewriteRule ^ - [END]`
     : '';
-  const dispatcherHandler = build.dispatcher_php84 || (build.staging && build.site_url === 'https://staging.visitigamedia.com');
+  const dispatcherHandler = build.dispatcher_php84 === true;
   const scope = `"expr=%{REQUEST_URI} !~ m#^/(?:(?:${apps})(?:/|$)|\\.well-known/acme-challenge/)#"`;
   return template.replaceAll('__QWORDS_LEGACY_APPS__(?!)', apps)
     .replace('# QWORDS_GOOGLE_VERIFICATION', () => verificationRule)

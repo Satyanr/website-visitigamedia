@@ -1,3 +1,4 @@
+import { metaTitle as resolveTitle, metaDescription as resolveDescription } from '@/lib/seoText';
 import { useEffect, useMemo, useState } from 'react';
 import { ArrowLeft, ArrowRight, Check } from 'lucide-react';
 import { Navigate, useParams } from 'react-router-dom';
@@ -51,7 +52,7 @@ export default function ServiceLandingPage() {
       { '@type': 'ListItem', position: 3, name: copy?.title ?? '', item: localizedAbsoluteUrl(pathname, lang) },
     ],
   }), [copy?.title, lang, pathname]);
-  usePageMeta({ title: metaTitle, description: metaDescription, pathname, image: heroImage, imageAlt: copy?.title, structuredData, noIndex: !validSlug, lang });
+  usePageMeta({ title: resolveTitle(metaTitle, copy?.title || ''), description: resolveDescription(metaDescription, copy?.description, copy?.intro || ''), pathname, image: heroImage, imageAlt: copy?.title, structuredData: [structuredData, { '@context': 'https://schema.org', '@type': 'Service', name: copy?.title, description: copy?.description, url: localizedAbsoluteUrl(pathname, lang), provider: { '@type':'Organization', name:'Visitiga Media' } }], noIndex: !validSlug, lang });
 
   if (!validSlug) return <Navigate to={localizedPublicPath('/services/', lang)} replace />;
   if (!service || !copy) return <div className="flex min-h-[calc(100vh-5rem)] items-center justify-center px-6" role="alert"><p className="text-center text-sm text-red-700">{error || 'Layanan tidak tersedia.'}</p></div>;

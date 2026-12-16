@@ -10,7 +10,7 @@ if (!filter_var($email, FILTER_VALIDATE_EMAIL) || strlen($email) > 254 || strlen
 $emailSql = "CONVERT(0x" . bin2hex($email) . " USING utf8mb4)";
 $hashSql = "CONVERT(0x" . bin2hex(password_hash($password, PASSWORD_DEFAULT)) . " USING utf8mb4)";
 if (($argv[2] ?? '') === '--recover') {
-    echo "UPDATE admin_users SET password_hash=$hashSql,role='admin',session_version=session_version+1 WHERE email=$emailSql;\n";
+    echo "UPDATE admin_users SET password_hash=$hashSql,role='admin',session_version=session_version+1 WHERE BINARY LOWER(email)=0x" . bin2hex($email) . ";\n";
 } else {
     echo "INSERT INTO admin_users (id,email,password_hash,role) VALUES (UUID(),$emailSql,$hashSql,'admin');\n";
 }

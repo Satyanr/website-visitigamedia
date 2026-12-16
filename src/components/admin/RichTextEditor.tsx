@@ -9,6 +9,7 @@ type Props = {
   initial?: string;
   folder?: 'news' | 'portfolios';
   onUploadState: (pending: boolean) => boolean | void;
+  onContentChange?: (value: string) => void;
   onUploaded: (path: string) => void;
 };
 
@@ -29,7 +30,7 @@ function verifyImage(url: string): Promise<void> {
   });
 }
 
-export function RichTextEditor({ name, initial = '', folder = 'news', onUploadState, onUploaded }: Props) {
+export function RichTextEditor({ name, initial = '', folder = 'news', onUploadState, onUploaded, onContentChange }: Props) {
   const id = useId();
   const editorRef = useRef<HTMLTextAreaElement>(null);
   const videoRange = useRef<Range | null>(null);
@@ -37,6 +38,7 @@ export function RichTextEditor({ name, initial = '', folder = 'news', onUploadSt
   const observers = useRef({ onUploadState, onUploaded });
   observers.current = { onUploadState, onUploaded };
   const [content, setContent] = useState(initial);
+  useEffect(() => { onContentChange?.(content); }, [content, onContentChange]);
   const [ready, setReady] = useState(false);
   const [editorError, setEditorError] = useState(false);
   const [mediaError, setMediaError] = useState('');

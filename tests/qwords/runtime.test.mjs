@@ -28,7 +28,8 @@ test('CSP hashes emitted executable scripts and excludes data/external scripts',
   assert.match(rules, /frame-src [^;]+ https:\/\/www\.youtube\.com https:\/\/www\.youtube-nocookie\.com https:\/\/player\.vimeo\.com;/);
   assert.match(rules, /E=HTTP_AUTHORIZATION:%\{HTTP:Authorization\}/);
   assert.doesNotMatch(rules, /application\/x-httpd-php84/);
-  assert.match(renderHtaccess(template, hashes, { staging: true, site_url: 'https://staging.visitigamedia.com' }),
+  assert.doesNotMatch(renderHtaccess(template, hashes, { staging: true, site_url: 'https://staging.visitigamedia.com' }), /SetHandler/);
+  assert.match(renderHtaccess(template, hashes, { staging: true, dispatcher_php84: true }),
     /<Files "_qwords\.php">\n  <If "%\{REQUEST_URI\} == '\/_qwords\.php'">\n    SetHandler application\/x-httpd-php84\n  <\/If>\n<\/Files>/);
 });
 const php = process.env.PHP_BINARY || 'php';

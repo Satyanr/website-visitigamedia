@@ -15,7 +15,7 @@ foreach (['id', 'en'] as $lang) foreach (['', 'about/', 'careers/'] as $route) {
 $config = ['site_url' => 'https://stage.example.test', 'supabase_url' => 'https://db.supabase.co', 'supabase_publishable_key' => 'sb_publishable_test-only', 'deepl_auth_key' => 'test-provider-not-a-secret:fx', 'staging' => false, 'legacy_redirects' => ['/audited-old/' => '/id/about/']];
 $build = ['site_url' => $config['site_url'], 'supabase_url' => $config['supabase_url'], 'staging' => false, 'static_routes' => ['/', '/about', '/careers']];
 $shell = '<!doctype html><html><head><meta charset="UTF-8"><title>Old title</title><meta name="description" content="old"><link rel="canonical" href="/old/"><meta property="og:image" content="/old.png"></head><body><div id="root"></div><script type="module" src="/assets/app-abcdefgh.js"></script></body></html>';
-$article = ['id' => 'news-1', 'slug' => 'current-news', 'title' => 'Current title', 'excerpt' => 'Current excerpt', 'content' => '<p>Full crawler content</p>', 'category' => 'LED', 'cover_image' => '/news/cover.webp', 'author' => 'Visitiga', 'published_at' => '2026-01-01T00:00:00Z', 'updated_at' => '2026-11-01T00:00:00Z', 'content_id' => ['title' => 'Judul terkini', 'seo_title' => 'SEO Indonesia'], 'content_en' => ['title' => 'English title']];
+$article = ['id' => 'news-1', 'slug' => 'current-news', 'title' => 'Current title', 'excerpt' => 'Current excerpt', 'content' => '<p>Full crawler content</p>', 'category' => 'LED', 'cover_image' => '/news/cover.webp', 'author' => 'Visitiga', 'published_at' => '2026-01-01T00:00:00Z', 'updated_at' => '2026-11-01T00:00:00Z', 'content_id' => ['title' => 'Judul terkini', 'seo_title' => 'SEO Indonesia', 'content' => '<p>Isi <strong>lengkap</strong></p>', 'seo_description' => 'Metadata khusus Indonesia'], 'content_en' => ['title' => 'English title', 'source_language'=>'en', 'content'=>'<p>English <strong>body</strong></p>', 'seo_description'=>'English head only']];
 $portfolio = ['id' => '11111111-1111-1111-1111-111111111111', 'slug' => 'current-project', 'title' => 'Current project', 'description' => 'Project description', 'overview' => 'Project overview', 'image_url' => '/portfolio/project.webp', 'updated_at' => '2026-11-01T00:00:00Z'];
 $mode = 'normal';
 $requests = [];
@@ -65,7 +65,28 @@ foreach (['/admin', '/admin/login', '/admin/news', '/admin/careers/submissions']
 $response = $call('/id/news/current-news/');
 $check('localized dynamic news SEO', $response['status'] === 200 && str_contains($response['body'], 'SEO Indonesia') && str_contains($response['body'], '<h1>Judul terkini</h1>'));
 $check('canonical hreflang and JSON-LD', str_contains($response['body'], 'https://stage.example.test/id/news/current-news/') && str_contains($response['body'], 'hreflang="en"') && str_contains($response['body'], 'hreflang="x-default"') && str_contains($response['body'], 'Article') && str_contains($response['body'], 'BreadcrumbList'));
+foreach (['id'=>'Metadata khusus Indonesia','en'=>'English head only'] as $language=>$expected) {
+    $doc = new DOMDocument();
+    @$doc->loadHTML($call('/' . $language . '/news/current-news/')['body']);
+    $xpath = new DOMXPath($doc);
+    $check('initial head only ' . $language, $xpath->evaluate('string(//head/meta[@name="description"]/@content)') === $expected
+        && !str_contains($xpath->evaluate('string(//article)'), $expected) && !str_contains($xpath->evaluate('string(//article)'), 'Current excerpt')
+        && $xpath->evaluate('count(//article/img/following-sibling::p/strong)') === 1.0);
+}
 $check('dynamic cache bypasses browser and LiteSpeed cache', $response['headers']['Cache-Control'] === 'no-store' && $response['headers']['X-LiteSpeed-Cache-Control'] === 'no-cache');
+$original = $article;
+unset($article['content_id'], $article['content_en']);
+$article['seo_description'] = ''; $article['excerpt'] = ''; $article['content'] = '<p>Fallback satu</p><p>dua.</p>';
+$doc = new DOMDocument();
+@$doc->loadHTML($call('/en/news/current-news/')['body']);
+$x = new DOMXPath($doc);
+$check('untranslated fallback canonical robots and hreflang', $x->evaluate('string(//html/@lang)') === 'id'
+    && $x->evaluate('string(//link[@rel="canonical"]/@href)') === $config['site_url'] . '/id/news/current-news/'
+    && $x->evaluate('string(//meta[@name="robots"]/@content)') === 'noindex, follow'
+    && $x->evaluate('count(//link[@hreflang="en"])') === 0.0
+    && $x->evaluate('string(//meta[@name="description"]/@content)') === 'Fallback satu dua.');
+$check('untranslated page excluded from sitemap', !str_contains($call('/sitemap.xml')['body'], '/en/news/current-news/'));
+$article = $original;
 $article['content_id']['seo_title'] = 'SEO EDITED';
 $check('CMS edits visible on next request', str_contains($call('/id/news/current-news/')['body'], 'SEO EDITED'));
 $check('dynamic portfolio SEO', $call('/en/portfolio/current-project/')['status'] === 200 && str_contains($call('/en/portfolio/current-project/')['body'], 'CreativeWork'));

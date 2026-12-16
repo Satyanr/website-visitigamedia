@@ -90,7 +90,8 @@ export function getStaticSeo(pathname: string, lang: Lang): SeoCopy {
 }
 
 export function absoluteUrl(pathname: string) {
-  return `${siteUrl}${pathname === '/' ? '/' : pathname}`;
+  const origin = typeof document !== 'undefined' && (window.__VISITIGA_SITE_URL__ || document.documentElement.dataset.siteUrl);
+  return (origin || siteUrl) + pathname;
 }
 
 export function localizedAbsoluteUrl(pathname: string, lang: Lang) {

@@ -20,7 +20,7 @@ export default function PageMeta() {
     ? { title: lang === 'id' ? 'Halaman Tidak Ditemukan — Visitiga' : 'Page Not Found — Visitiga', description: lang === 'id' ? 'Halaman yang Anda cari tidak ditemukan.' : 'The page you are looking for could not be found.' }
     : getStaticSeo(staticPath, lang);
   const structuredData = useMemo(() => {
-    const breadcrumbNames: Record<string, string> = { '/about': 'Tentang Kami', '/services': 'Layanan', '/product': 'Produk', '/portfolio': 'Portofolio', '/video': 'Video', '/contact': 'Kontak', '/news': 'Berita', '/faq': 'FAQ', '/privacy': 'Kebijakan Privasi', '/careers': 'Karier & Kemitraan' };
+    const breadcrumbNames: Record<string, string> = lang === 'en' ? { '/about':'About us','/services':'Services','/product':'Products','/portfolio':'Portfolio','/video':'Video','/contact':'Contact','/news':'News','/faq':'FAQ','/privacy':'Privacy','/careers':'Careers' } : { '/about': 'Tentang Kami', '/services': 'Layanan', '/product': 'Produk', '/portfolio': 'Portofolio', '/video': 'Video', '/contact': 'Kontak', '/news': 'Berita', '/faq': 'FAQ', '/privacy': 'Kebijakan Privasi', '/careers': 'Karier & Kemitraan' };
     const currentName = breadcrumbNames[path] || (isServiceLanding ? getStaticSeo(path, lang).title.split('|')[0].trim() : '');
     const breadcrumbs = path !== '/' && currentName ? {
       '@context': 'https://schema.org', '@type': 'BreadcrumbList',
@@ -39,12 +39,13 @@ export default function PageMeta() {
     }
     if (path === '/') {
       return [
-        { '@context': 'https://schema.org', '@type': 'Organization', '@id': `${localizedAbsoluteUrl('/', lang)}#organization`, name: 'Visitiga Media', url: localizedAbsoluteUrl('/', lang), logo: absoluteUrl('/visitiga-media-logo.png'), email: 'marcomm@visitiga.com', telephone: '+62 822 5878 8780' },
+        { '@context': 'https://schema.org', '@type': 'Organization', '@id': `${localizedAbsoluteUrl('/', lang)}#organization`, name: 'Visitiga Media', url: localizedAbsoluteUrl('/', lang), logo: absoluteUrl('/visitiga-media-logo.png') },
         { '@context': 'https://schema.org', '@type': 'WebSite', '@id': `${localizedAbsoluteUrl('/', lang)}#website`, name: 'Visitiga Media', url: localizedAbsoluteUrl('/', lang), publisher: { '@id': `${localizedAbsoluteUrl('/', lang)}#organization` }, inLanguage: lang === 'en' ? 'en-US' : 'id-ID' },
       ];
     }
+    if (path === '/contact') return [{ '@context': 'https://schema.org', '@type': 'ContactPage', inLanguage: lang, url: localizedAbsoluteUrl('/contact/', lang) }, breadcrumbs!];
     return breadcrumbs;
   }, [dict.faq.items, isServiceLanding, lang, path]);
-  usePageMeta({ ...meta, pathname: canonicalPublicPath(path), structuredData, noIndex: notFound, lang, disabled: isNewsDetail || isCaseStudy || isServiceLanding });
+  usePageMeta({ ...meta, pathname: canonicalPublicPath(path), structuredData, noIndex: notFound, availableLanguages: notFound ? [] : undefined, lang, disabled: isNewsDetail || isCaseStudy || isServiceLanding });
   return null;
 }

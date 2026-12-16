@@ -5,9 +5,10 @@ import sharp from 'sharp';
 import data from '../qwords/browser-data.json' with { type: 'json' };
 
 const origin = process.env.QWORDS_TEST_BROWSER_ORIGIN || 'https://qwords-stage.example.test';
+const buildRoot = process.env.QWORDS_TEST_DIST_QWORDS === 'true' ? '../../dist-qwords' : '../../artifacts/qwords/public_html';
 
 function bootstrap(route: string): Record<string, unknown> {
-  const html = readFileSync(new URL(`../../artifacts/qwords/public_html/id/${route}index.html`, import.meta.url), 'utf8');
+  const html = readFileSync(new URL(`${buildRoot}/id/${route}index.html`, import.meta.url), 'utf8');
   return JSON.parse(html.match(/<script[^>]*id="visitiga-prerender-data"[^>]*>([\s\S]*?)<\/script>/)![1]);
 }
 const staticRows: Record<string, unknown[]> = {
@@ -135,6 +136,28 @@ test('hero retains six real image assets, advances after 6000 ms and supports pa
   await expect(tabs.nth(4)).toHaveAttribute('aria-selected', 'true');
 });
 
+test('mobile SEO preview and generation preserve the manual value until approved', async ({ page }, testInfo) => {
+  await page.setViewportSize({width:390,height:844});
+  await page.route('**/api/session', route => route.fulfill({json:{user:{id:'fixture',role:'admin',email:'fixture@example.test'},csrf:'test-csrf'}}));
+  await page.route('**/api/admin/news?*', route => route.fulfill({json:{rows:data.news}}));
+  await page.goto('/admin/news');
+  await page.getByRole('button',{name:'Edit'}).click();
+  const panel = page.getByRole('region',{name:'SEO en',exact:true});
+  await panel.getByLabel('SEO Title',{exact:true}).fill('LED display | Visitiga Media');
+  await panel.getByLabel('SEO Description (Ringkasan Google)').fill('Manual preview description');
+  await panel.getByRole('button',{name:'Mobile',exact:true}).click();
+  await expect(panel.getByText('LED display | Visitiga Media',{exact:true})).toBeVisible();
+  page.once('dialog', dialog => dialog.dismiss());
+  await panel.getByRole('button',{name:'Generate from Content'}).click();
+  await expect(panel.getByLabel('SEO Description (Ringkasan Google)')).toHaveValue('Manual preview description');
+  page.once('dialog', dialog => dialog.accept());
+  await panel.getByRole('button',{name:'Generate from Content'}).click();
+  await expect(panel.getByLabel('SEO Description (Ringkasan Google)')).toHaveValue('Article content for browser regression.');
+  expect((await panel.boundingBox())!.width).toBeLessThanOrEqual(390);
+  await panel.getByRole('button',{name:'Mobile',exact:true}).scrollIntoViewIfNeeded();
+  await page.screenshot({path:testInfo.outputPath('seo-panel-mobile.png')});
+});
+
 test('Summernote uploads, saves and reloads article media across languages', async ({ page }) => {
   const png = Buffer.from('iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAIAAACQd1PeAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAADElEQVQImWNgYGAAAAAEAAGjChXjAAAAAElFTkSuQmCC', 'base64');
   const file = { name: 'article.png', mimeType: 'image/png', buffer: png };
@@ -142,7 +165,7 @@ test('Summernote uploads, saves and reloads article media across languages', asy
   const removed: string[] = [];
   const external = 'https://images.example.test/photo.png';
   const title = 'Test news';
-  let row = { ...data.news[0], content: '<p>Before after</p>', content_id: { content: '<p>Teks Indonesia</p>' } };
+  let row = { ...data.news[0], content: '<p>Before after</p>', content_id: { title, content: '<p>Teks Indonesia</p>' } };
   let writes = 0;
   let releaseUpload!: () => void;
   const hold = new Promise<void>((resolve) => { releaseUpload = resolve; });

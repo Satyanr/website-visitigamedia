@@ -7,7 +7,7 @@ const retired = JSON.parse(readFileSync(join(process.cwd(), 'scripts/retired-por
 
 describe('SEO build generator', () => {
   it('includes portfolio details and news in the sitemap', () => {
-    const sitemap = buildSitemap(STATIC_ROUTES, [{ slug: 'published-article', updated_at: '2026-09-02T00:00:00.000Z' }], 'https://example.com', [{ slug: 'totem-minitron-sampoerna-palembang', updated_at: '2026-09-22T00:00:00.000Z' }]);
+    const sitemap = buildSitemap(STATIC_ROUTES, [{ title: 'Berita', content: 'Isi', content_en: { title: 'News', content: 'Body' }, slug: 'published-article', updated_at: '2026-09-02T00:00:00.000Z' }], 'https://example.com', [{ slug: 'totem-minitron-sampoerna-palembang', updated_at: '2026-09-22T00:00:00.000Z' }]);
     expect(sitemap).toContain('<loc>https://example.com/id/portfolio/</loc>');
     expect(sitemap).toContain('<loc>https://example.com/en/services/led-indoor/</loc>');
     expect(sitemap).toContain('<loc>https://example.com/id/news/published-article/</loc>');

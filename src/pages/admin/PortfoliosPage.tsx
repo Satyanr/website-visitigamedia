@@ -1,3 +1,5 @@
+import { SeoPanel } from '@/components/admin/SeoPanel';
+import { detailLanguages } from '@/lib/detailLanguages.mjs';
 import { LocalizedEditor } from '@/components/admin/LocalizedEditor';
 import { useEffect, useRef, useState } from 'react';
 import { deletePortfolio, listPortfolios, savePortfolio } from '@/lib/adminApi';
@@ -9,11 +11,6 @@ import { AdminAlert, AdminPageHeader, AdminRowActions, AdminTableState } from '@
 import { PORTFOLIO_SLUG_PATTERN, slugifyPortfolioTitle } from '@/lib/portfolioSlug';
 import type { Portfolio, PortfolioInput } from '@/types/admin';
 
-function TextArea({ label, name, initial = '', required = false }: { label: string; name: string; initial?: string; required?: boolean }) {
-  return <label className="text-sm font-medium sm:col-span-2">{label}
-    <textarea name={name} required={required} defaultValue={initial} rows={4} className="mt-2 w-full rounded-xl border border-slate-300 px-3 py-2 outline-none focus:border-orange-500" />
-  </label>;
-}
 
 export default function PortfoliosPage() {
   const [items, setItems] = useState<Portfolio[]>([]);
@@ -25,6 +22,11 @@ export default function PortfoliosPage() {
   const [title, setTitle] = useState('');
   const [slug, setSlug] = useState('');
   const [slugEdited, setSlugEdited] = useState(false);
+  const [overview, setOverview] = useState('');
+  const [cover, setCover] = useState('');
+  const [description, setDescription] = useState('');
+  const sourceLanguage = editing ? detailLanguages(editing)[0] : 'en';
+  const otherLanguage = sourceLanguage === 'en' ? 'id' : 'en';
   const [bodyUploading, setBodyUploading] = useState(false);
   const saving = useRef(false);
   const uploaded = useRef(new Set<string>());
@@ -38,6 +40,7 @@ export default function PortfoliosPage() {
   useEffect(() => { void load(); }, []);
 
   const openEditor = (item?: Portfolio) => {
+    setOverview(item?.overview || ''); setCover(item?.image_url || ''); setDescription(item?.description || '');
     setEditing(item ?? null); setCreating(!item);
     setTitle(item?.title ?? ''); setSlug(item?.slug ?? ''); setSlugEdited(Boolean(item)); setModalError('');
   };
@@ -60,7 +63,7 @@ export default function PortfoliosPage() {
       if (!input.image_url) throw new Error('Silakan unggah gambar proyek terlebih dahulu.');
       if (!PORTFOLIO_SLUG_PATTERN.test(input.slug) || input.slug.length > 100) throw new Error('Slug hanya boleh berisi huruf kecil, angka, dan tanda hubung (maksimal 100 karakter).');
       if (items.some((item) => item.slug === input.slug && item.id !== editing?.id)) throw new Error('Slug sudah dipakai proyek lain.');
-      await savePortfolio(input, editing?.id, editing?.content_id, form);
+      await savePortfolio(input, editing, form);
       for (const path of uploaded.current) {
         if (input.overview.includes(api.media.getPublicUrl(path).data.publicUrl)) uploaded.current.delete(path);
       }
@@ -94,12 +97,12 @@ export default function PortfoliosPage() {
       <label className="text-sm font-medium">Judul proyek<input required value={title} onChange={(event) => { setTitle(event.target.value); if (!slugEdited) setSlug(slugifyPortfolioTitle(event.target.value)); }} className="mt-2 w-full rounded-xl border border-slate-300 px-3 py-2" /></label>
       <label className="text-sm font-medium">Slug URL<input required value={slug} maxLength={100} pattern="[a-z0-9]+(-[a-z0-9]+)*" onChange={(event) => { setSlug(event.target.value); setSlugEdited(true); }} className="mt-2 w-full rounded-xl border border-slate-300 px-3 py-2" /><span className="mt-1 block text-xs text-slate-500">/portfolio/{slug || 'nama-proyek'}/</span></label>
       <InputField label="Klien" name="client" initial={editing?.client} /><label className="text-sm font-medium">Tanggal proyek (opsional)<input type="text" name="project_date" defaultValue={editing?.project_date ?? ''} placeholder="YYYY, YYYY-MM, atau YYYY-MM-DD" pattern="[0-9]{4}(-[0-9]{2})?(-[0-9]{2})?" className="mt-2 w-full rounded-xl border border-slate-300 px-3 py-2" /><span className="mt-1 block text-xs text-slate-500">Boleh diisi tahun saja atau dikosongkan.</span></label><InputField label="Kategori" name="category" initial={editing?.category} />
-      <ImageUploadField label="Gambar proyek" name="image_url" initial={editing?.image_url} folder="portfolios" />
-      <TextArea label="Deskripsi singkat" name="description" initial={editing?.description} required />
-      <RichTextEditor name="overview" initial={editing?.overview} folder="portfolios"
+      <ImageUploadField onUrlChange={setCover} label="Gambar proyek" name="image_url" initial={editing?.image_url} folder="portfolios" />
+      <label className="sm:col-span-2">Deskripsi singkat<textarea required name="description" className="mt-1 w-full rounded-lg border p-2" value={description} onChange={e => setDescription(e.target.value)} /></label>
+      <RichTextEditor onContentChange={setOverview} name="overview" initial={editing?.overview} folder="portfolios"
         onUploadState={(value) => { if (value && saving.current) return false; setBodyUploading(value); }}
         onUploaded={(path) => uploaded.current.add(path)} />
-      <details className="sm:col-span-2"><summary className="cursor-pointer font-semibold">SEO (opsional)</summary><div className="mt-4 grid gap-5"><InputField label="Meta title" name="seo_title" initial={editing?.seo_title} required={false} /><TextArea label="Meta description" name="seo_description" initial={editing?.seo_description} /></div></details>
-    <LocalizedEditor value={editing?.content_id} /></ContentModal>}
+      <SeoPanel kind="portfolio" language={sourceLanguage} slug={slug} title={title} content={overview} fallback={description} cover={cover} initial={editing ?? undefined} peers={items.filter(i => i.id !== editing?.id)} />
+    <LocalizedEditor language={otherLanguage} name={'locale_' + otherLanguage} value={editing?.[`content_${otherLanguage}`]} /></ContentModal>}
   </div>;
 }

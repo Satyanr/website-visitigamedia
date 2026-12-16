@@ -94,7 +94,7 @@ function check_content_urls(array $tree): void
 {
     foreach ($tree as $name => $value) {
         if (is_array($value)) check_content_urls($value);
-        elseif (is_string($value) && is_string($name) && preg_match('/(?:^url$|_url$|Url$)/', $name)
+        elseif (is_string($value) && is_string($name) && preg_match('/(?:^url$|_url$|Url$|^social_image$)/', $name)
             && !safe_content_url($value, str_contains(strtolower($name), 'button'))) throw new ApiProblem(422, 'URL konten tidak valid.');
     }
 }
@@ -178,6 +178,7 @@ function collection(PDO $db, string $table, bool $admin, array $options = []): a
     if (!$admin) {
         if ($table === 'news') $where[] = 'published_at IS NOT NULL';
         if ($table === 'careers_jobs') $where[] = "status = 'published'";
+        if ($table === 'news_slug_aliases') $where[] = 'EXISTS (SELECT 1 FROM news WHERE news.id = news_slug_aliases.news_id AND published_at IS NOT NULL)';
         if ($table === 'news_comments') $where[] = 'EXISTS (SELECT 1 FROM news WHERE news.id = news_comments.news_id AND published_at IS NOT NULL)';
     }
     if (isset($options['before'])) {

@@ -1,3 +1,4 @@
+import { detailLanguages } from '@/lib/detailLanguages.mjs';
 import NewsComments from '@/components/NewsComments';
 import { useEffect, useMemo, useState } from 'react';
 import { ArrowLeft, Check, Facebook, Link as LinkIcon, Linkedin, LoaderCircle, Mail } from 'lucide-react';
@@ -10,7 +11,8 @@ import type { NewsRecord } from '@/types/admin';
 import { useTranslation } from '@/i18n';
 import { usePageMeta } from '@/hooks/usePageMeta';
 import { absoluteUrl, canonicalPublicPath, localizedAbsoluteUrl } from '@/lib/seo';
-import { localizedPublicPath } from '@/lib/localizedRoutes';
+import NotFoundPage from './NotFoundPage';
+import { metaTitle, metaDescription } from '@/lib/seoText';
 import LightReveal from '@/components/LightReveal';
 import { getPrerenderData } from '@/lib/prerenderData';
 import { localizedNews } from '@/lib/contentLocale';
@@ -41,9 +43,9 @@ function getRelatedServices(article: NewsRecord) {
   return (matches.length > 0 ? matches : SERVICE_LINKS).slice(0, 2);
 }
 
-function formatPublishedDate(value: string | null) {
+function formatPublishedDate(value: string | null, lang: string) {
   if (!value) return '';
-  return new Intl.DateTimeFormat('id-ID', { day: 'numeric', month: 'long', year: 'numeric' }).format(new Date(value));
+  return new Intl.DateTimeFormat(lang, { day: 'numeric', month: 'long', year: 'numeric' }).format(new Date(value));
 }
 
 export default function NewsDetailPage() {
@@ -56,35 +58,40 @@ export default function NewsDetailPage() {
   const [article, setArticle] = useState<NewsRecord | null | undefined>(initialArticle);
   const [allArticles, setAllArticles] = useState<NewsRecord[]>(initialData?.news ?? []);
   const [loadError, setLoadError] = useState('');
+  const [aliasTarget, setAliasTarget] = useState('');
   const [relatedError, setRelatedError] = useState(false);
   const [copied, setCopied] = useState(false);
-  const displayArticle = useMemo(() => article ? localizedNews(article, lang) : article, [article, lang]);
+  const languages = useMemo(() => article ? detailLanguages(article) : undefined, [article]);
+  const language = languages && !languages.includes(lang) ? languages[0] : lang;
+  const displayArticle = useMemo(() => article ? localizedNews(article, language) : article, [article, language]);
   const articleHtml = useMemo(() => {
     if (!article || !displayArticle) return '';
-    const source = article.content_en?.content || article.content;
+    const sourceLanguage = detailLanguages(article)[0];
+    const source = article[`content_${sourceLanguage}`]?.content || article.content;
     const localized = displayArticle.content?.trim() ? displayArticle.content : source;
     const clean = sanitizeArticleHtml(localized);
-    return lang === 'id' && localized !== source ? appendMissingArticleMedia(clean, sanitizeArticleHtml(source)) : clean;
-  }, [article, displayArticle, lang]);
+    return language !== sourceLanguage && localized !== source ? appendMissingArticleMedia(clean, sanitizeArticleHtml(source)) : clean;
+  }, [article, displayArticle, language]);
   const displayArticles = useMemo(() => allArticles.map((item) => localizedNews(item, lang)), [allArticles, lang]);
-  const seoTitle = displayArticle?.seo_title?.trim() || displayArticle?.title;
-  const seoDescription = displayArticle?.seo_description?.trim() || displayArticle?.excerpt;
+  const seoTitle = displayArticle && metaTitle(displayArticle.seo_title, displayArticle.title);
+  const seoDescription = displayArticle && metaDescription(displayArticle.seo_description, displayArticle.excerpt, displayArticle.content);
 
   usePageMeta({
-    title: seoTitle ? `${seoTitle} — Visitiga` : (en ? 'News — Visitiga' : 'Berita — Visitiga'),
+    title: seoTitle || (article === null ? (en ? 'Article not found' : 'Artikel tidak ditemukan') : en ? 'News — Visitiga' : 'Berita — Visitiga'),
     description: seoDescription || (en ? 'Latest news and articles from Visitiga Media.' : 'Berita dan artikel terbaru dari Visitiga Media.'),
     pathname: canonicalPublicPath(slug ? `/news/${slug}` : '/news'),
-    image: displayArticle?.cover_image,
+    image: displayArticle?.social_image || displayArticle?.cover_image || undefined,
     type: displayArticle ? 'article' : 'website',
     imageAlt: displayArticle?.cover_alt?.trim() || displayArticle?.title,
-    lang,
-    noIndex: !article,
+    lang: language,
+    availableLanguages: article === null ? [] : languages,
+    noIndex: !article || language !== lang,
     structuredData: displayArticle ? [
-      { '@context': 'https://schema.org', '@type': 'Article', headline: displayArticle.title, description: seoDescription || displayArticle.excerpt, image: displayArticle.cover_image.startsWith('http') ? displayArticle.cover_image : absoluteUrl(displayArticle.cover_image), datePublished: displayArticle.published_at, dateModified: displayArticle.updated_at, mainEntityOfPage: localizedAbsoluteUrl(canonicalPublicPath(`/news/${displayArticle.slug}`), lang), author: { '@type': 'Person', name: displayArticle.author }, publisher: { '@type': 'Organization', name: 'Visitiga Media', logo: { '@type': 'ImageObject', url: absoluteUrl('/visitiga-media-logo.png') } }, ...(displayArticle.target_keyword?.trim() ? { keywords: displayArticle.target_keyword.trim() } : {}) },
+      { '@context': 'https://schema.org', '@type': 'Article', headline: displayArticle.title, inLanguage: language, description: seoDescription, image: displayArticle.cover_image ? (displayArticle.cover_image.startsWith('https://') ? displayArticle.cover_image : absoluteUrl(displayArticle.cover_image)) : undefined, datePublished: displayArticle.published_at, dateModified: displayArticle.updated_at, mainEntityOfPage: localizedAbsoluteUrl(canonicalPublicPath(`/news/${displayArticle.slug}`), language), author: { '@type': 'Person', name: displayArticle.author }, publisher: { '@type': 'Organization', name: 'Visitiga Media', logo: { '@type': 'ImageObject', url: absoluteUrl('/visitiga-media-logo.png') } } },
       { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
-        { '@type': 'ListItem', position: 1, name: en ? 'Home' : 'Beranda', item: localizedAbsoluteUrl('/', lang) },
-        { '@type': 'ListItem', position: 2, name: en ? 'News' : 'Berita', item: localizedAbsoluteUrl(canonicalPublicPath('/news'), lang) },
-        { '@type': 'ListItem', position: 3, name: displayArticle.title, item: localizedAbsoluteUrl(canonicalPublicPath(`/news/${displayArticle.slug}`), lang) },
+        { '@type': 'ListItem', position: 1, name: en ? 'Home' : 'Beranda', item: localizedAbsoluteUrl('/', language) },
+        { '@type': 'ListItem', position: 2, name: en ? 'News' : 'Berita', item: localizedAbsoluteUrl(canonicalPublicPath('/news'), language) },
+        { '@type': 'ListItem', position: 3, name: displayArticle.title, item: localizedAbsoluteUrl(canonicalPublicPath(`/news/${displayArticle.slug}`), language) },
       ] },
     ] : undefined,
   });
@@ -98,6 +105,7 @@ export default function NewsDetailPage() {
         return;
       }
       if (!initialArticle) setArticle(undefined);
+      setAliasTarget('');
       setLoadError('');
       setRelatedError(false);
       const [articleResult, relatedResult] = await Promise.allSettled([getPublicNews(slug), listPublicNews()]);
@@ -109,6 +117,7 @@ export default function NewsDetailPage() {
         return;
       }
 
+      if (articleResult.value && articleResult.value.slug !== slug) setAliasTarget('/' + lang + '/news/' + articleResult.value.slug + '/');
       setArticle(articleResult.value);
       if (relatedResult.status === 'fulfilled') {
         setAllArticles(relatedResult.value);
@@ -120,7 +129,7 @@ export default function NewsDetailPage() {
 
     void loadPage();
     return () => { active = false; };
-  }, [en, slug, initialArticle]);
+  }, [en, lang, slug, initialArticle]);
 
   const relatedArticles = useMemo(
     () => (displayArticle ? getRelatedArticles(displayArticle, displayArticles) : []),
@@ -137,7 +146,8 @@ export default function NewsDetailPage() {
     );
   }
 
-  if (!article && !loadError) return <Navigate to={localizedPublicPath('/news/', lang)} replace />;
+  if (aliasTarget) return <Navigate to={aliasTarget} replace />;
+  if (!article && !loadError) return <NotFoundPage />;
 
   if (!article) {
     return (
@@ -153,7 +163,7 @@ export default function NewsDetailPage() {
     );
   }
 
-  if (!displayArticle) return <Navigate to={localizedPublicPath('/news/', lang)} replace />;
+  if (!displayArticle) return <NotFoundPage />;
 
   const pageUrl = window.location.href;
   const encodedUrl = encodeURIComponent(pageUrl);
@@ -186,13 +196,14 @@ export default function NewsDetailPage() {
         <div className="mt-5 grid items-start gap-10 lg:grid-cols-[minmax(0,1fr)_22rem] xl:gap-14">
           <main className="min-w-0">
             <LightReveal><header>
+              {language !== lang && <p lang={lang}>{en ? 'This article is available in Indonesian.' : 'Artikel ini tersedia dalam bahasa Inggris.'}</p>}
               <p className="text-xs font-bold uppercase tracking-[.2em] text-orange-600">{displayArticle.category}</p>
               <h1 className="mt-3 max-w-5xl text-3xl font-black leading-[1.08] tracking-tight sm:text-5xl lg:text-[3.5rem]">{displayArticle.title}</h1>
               <div className="mt-5 flex flex-wrap items-center gap-x-2 gap-y-1 text-sm text-[#735c4d]">
-                <span className="font-semibold text-[#3d2a20]">{article.author}</span><span aria-hidden="true">·</span><span>{article.category}</span>
-                {article.published_at && <><span aria-hidden="true">·</span><time dateTime={article.published_at}>{formatPublishedDate(article.published_at)}</time></>}
+                <span className="font-semibold text-[#3d2a20]">{displayArticle.author}</span><span aria-hidden="true">·</span><span>{displayArticle.category}</span>
+                {article.published_at && <><span aria-hidden="true">·</span><time dateTime={article.published_at}>{formatPublishedDate(article.published_at, lang)}</time></>}
               </div>
-              {displayArticle.excerpt && <p className="mt-6 max-w-4xl text-base leading-7 text-[#735c4d] sm:text-lg sm:leading-8">{displayArticle.excerpt}</p>}
+
             </header></LightReveal>
 
             {displayArticle.cover_image && <LightReveal delay={0.04} className="mt-8"><img src={optimizedImageUrl(displayArticle.cover_image)} alt={displayArticle.cover_alt?.trim() || displayArticle.title} decoding="async" fetchPriority="high" className="news-detail-cover aspect-[16/9] w-full rounded-2xl bg-[#f3e5d7] object-cover shadow-sm" /></LightReveal>}
@@ -227,7 +238,7 @@ export default function NewsDetailPage() {
                 <div className="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-1">
                   {relatedArticles.map((related) => (
                     <Link key={related.id} to={`/news/${related.slug}`} className="related-article-link group grid grid-cols-[6.5rem_minmax(0,1fr)] gap-3 rounded-xl focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500">
-                      <img src={optimizedImageUrl(related.cover_image)} alt="" decoding="async" className="aspect-[4/3] w-full rounded-xl bg-[#f3e5d7] object-cover" />
+                      <img src={optimizedImageUrl(related.cover_image)} alt="" loading="lazy" decoding="async" className="aspect-[4/3] w-full rounded-xl bg-[#f3e5d7] object-cover" />
                       <div className="min-w-0 py-0.5"><h3 className="line-clamp-3 text-sm font-bold leading-5 transition group-hover:text-orange-600">{related.title}</h3><p className="mt-2 truncate text-xs text-[#735c4d]">{related.category}</p></div>
                     </Link>
                   ))}

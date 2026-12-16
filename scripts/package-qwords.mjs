@@ -23,7 +23,7 @@ if (build.backend !== 'mysql' || typeof build.staging !== 'boolean' || (!build.s
   throw new Error('Mode produksi tidak valid pada build metadata.');
 }
 await artifactManifest(source, secrets); // Scan BEFORE creating any uploadable package.
-const requiredHtml = new Set(['index.html', '404.html', 'admin/index.html',
+const requiredHtml = new Set(['index.html', '404.html', 'en/404.html', 'admin/index.html',
   ...STATIC_ROUTES.flatMap((route) => SEO_LANGUAGES.map((lang) => localizedRoute(route, lang).slice(1) + 'index.html'))]);
 const staticAsset = /^(?:assets\/.+\.(?:css|js|woff2?|ttf|eot|png|jpe?g|gif|webp|avif|svg|ico)|(?:installation-icons|news|portfolio|products|videos)\/.+\.(?:png|jpe?g|gif|webp|avif|svg|ico|mp4|webm|pdf)|(?:hero-(?:640|960|1600)|installation-area-map|social-preview|video-cover|visitiga-media-logo)\.(?:webp|png))$/i;
 const publicFiles = [];
@@ -50,8 +50,8 @@ for (const { path, name } of publicFiles) {
 await cp(join(root, 'server/qwords/runtime.php'), join(privateRoot, 'runtime.php'));
 const privateFiles = {
   app: ['api.php','content.php','database.php','forms.php','media.php','schema.php','schema.json','security.php'],
-  database: ['001_initial.sql','002_report_index.sql'],
-  tools: ['admin-sql.php','content-export.php','import.php','maintenance.php','private-cli.php'],
+  database: ['001_initial.sql','002_report_index.sql','003_news_slug_aliases.sql'],
+  tools: ['admin-sql.php','content-export.php','import.php','maintenance.php','private-cli.php','seo-migration.php'],
 };
 for (const [folder, files] of Object.entries(privateFiles)) {
   await mkdir(join(privateRoot, folder));

@@ -1,3 +1,4 @@
+import { SeoPanel } from './SeoPanel';
 import { LocalizedEditor } from '@/components/admin/LocalizedEditor';
 import { useEffect, useState } from 'react';
 import { ExternalLink, LoaderCircle, Save } from 'lucide-react';
@@ -29,6 +30,7 @@ function localeFromForm(form: FormData, locale: 'id' | 'en'): ServiceLandingLoca
 export function ServiceLandingManager() {
   const [slug, setSlug] = useState<ServiceLandingSlug>('videotron-outdoor');
   const [landing, setLanding] = useState<ServiceLandingContent>(defaultServiceLandings['videotron-outdoor']);
+  const [draft, setDraft] = useState<Partial<Record<'id' | 'en', Partial<ServiceLandingLocaleContent>>>>({});
   const [portfolios, setPortfolios] = useState<Portfolio[]>([]);
   const [loading, setLoading] = useState(true);
   const [saving, setSaving] = useState(false);
@@ -37,7 +39,7 @@ export function ServiceLandingManager() {
 
   useEffect(() => {
     let active = true;
-    setLoading(true); setError(''); setMessage('');
+    setLoading(true); setDraft({}); setError(''); setMessage('');
     void Promise.all([getServiceLanding(slug), listPortfolios()]).then(([record, projects]) => {
       if (!active) return;
       setLanding(record ?? defaultServiceLandings[slug]); setPortfolios(projects);
@@ -69,12 +71,21 @@ export function ServiceLandingManager() {
     <div className="mb-7 flex flex-wrap gap-2" role="tablist" aria-label="Pilih halaman layanan">{serviceLandingSlugs.map((item) => <button key={item} type="button" role="tab" aria-selected={slug === item} onClick={() => setSlug(item)} className={`rounded-full px-4 py-2 text-sm font-semibold ${slug === item ? 'bg-orange-500 text-white' : 'bg-white text-slate-700 ring-1 ring-slate-200 hover:bg-slate-50'}`}>{labels[item]}</button>)}</div>
     {error && <p role="alert" className="mb-5 rounded-xl bg-red-50 px-4 py-3 text-sm text-red-700">{error}</p>}{message && <p role="status" className="mb-5 rounded-xl bg-emerald-50 px-4 py-3 text-sm text-emerald-700">{message}</p>}
     {loading ? <div className="rounded-2xl border border-slate-200 bg-white py-16 text-center text-sm text-slate-500"><LoaderCircle className="mr-2 inline h-5 w-5 animate-spin" />Memuat detail layanan...</div> :
-      <form key={`${slug}-${landing.updated_at}`} onSubmit={(event) => { event.preventDefault(); void submit(new FormData(event.currentTarget)); }} className="space-y-7">
+      <form key={`${slug}-${landing.updated_at}`} onInput={(event) => {
+        const input = event.target as HTMLInputElement;
+        if (input.name === 'locale_id') { try { const id = JSON.parse(input.value); setDraft(old => ({ ...old, id })); } catch { /* Incomplete JSON. */ } }
+        if (['en_title','en_description','en_intro'].includes(input.name)) setDraft(old => ({ ...old, en: { ...old.en, [input.name.slice(3)]: input.value } }));
+      }} onSubmit={(event) => { event.preventDefault(); void submit(new FormData(event.currentTarget)); }} className="space-y-7">
         <Panel title="Gambar hero"><ImageUploadField name="hero_image_url" label="Gambar hero (opsional)" initial={landing.hero_image_url} folder="services" allowClear /><p className="text-xs text-slate-500 sm:col-span-2">Jika kosong, gambar portofolio terkait urutan pertama akan digunakan.</p></Panel>
         <LocalePanel locale="en" title="English content" content={landing.content_en} />
         <LocalizedEditor value={landing.content_id} />
         <Panel title="Portofolio terkait (maksimal 3)"><PortfolioSelects projects={portfolios} selected={landing.related_portfolio_ids} /></Panel>
-        <Panel title="SEO"><Field name="seo_title_id" label="Meta title — Indonesia" initial={landing.seo_title_id} /><Area name="seo_description_id" label="Meta description — Indonesia" initial={landing.seo_description_id} /><Field name="seo_title_en" label="Meta title — English" initial={landing.seo_title_en} /><Area name="seo_description_en" label="Meta description — English" initial={landing.seo_description_en} /></Panel>
+        {(['id','en'] as const).map(language => {
+          const copy = { ...landing[`content_${language}`], ...draft[language] };
+          return <SeoPanel key={language} kind="services" language={language} title={String(copy.title || '')} slug={slug} content={String(copy.intro || '')}
+            fallback={String(copy.description || '')} cover={landing.hero_image_url} suffix={'_' + language}
+            initial={{ seo_title: landing[`seo_title_${language}`], seo_description: landing[`seo_description_${language}`] }} />;
+        })}
         <div className="sticky bottom-4 flex justify-end"><button disabled={saving} className="inline-flex items-center gap-2 rounded-xl bg-orange-500 px-5 py-3 text-sm font-bold text-white shadow-lg hover:bg-orange-600 disabled:opacity-50">{saving ? <LoaderCircle className="h-4 w-4 animate-spin" /> : <Save className="h-4 w-4" />}{saving ? 'Menyimpan...' : 'Simpan halaman detail'}</button></div>
       </form>}
   </section>;

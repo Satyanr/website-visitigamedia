@@ -80,6 +80,80 @@ test('navigation, language, article, 404, and admin redirect remain functional',
   await expect(page).toHaveURL(/\/admin\/login$/);
 });
 
+test('article navigation keeps localized metadata out of the Summernote body', async ({ page }) => {
+  for (const locale of ['id','en']) {
+    const data = snapshot('news/').news[0];
+    await page.goto('/' + locale + '/news/');
+    await page.locator('#root a[href="/' + locale + '/news/' + data.slug + '/"]').first().click();
+    const heading = page.locator('#root article h1');
+    const copy = { ...data, ...data['content_' + locale] };
+    await expect(heading).toHaveText(copy.title);
+    await expect(page.locator('meta[name="description"]')).toHaveAttribute('content',copy.seo_description);
+    await expect(page.locator('#root article')).not.toContainText(copy.seo_description);
+    await expect(page.locator('#root article header')).not.toContainText(copy.excerpt);
+    await expect(page.locator('[data-article-media]')).toContainText(copy.content.replace(/<[^>]*>/g,''));
+    await expect(page.locator('link[rel="canonical"]')).toHaveCount(1);
+  }
+});
+
+test('CMS News SEO fields save and reload independently for English and Indonesian', async ({ page }) => {
+  let saved = JSON.parse(JSON.stringify(snapshot('news/').news[0])) as Record<string, unknown>;
+  let writes = 0;
+  await page.route('**/api/session', route => route.fulfill({
+    json: { user: { id: 'local-fixture', role: 'admin', email: 'fixture@example.test' }, csrf: 'local-csrf', translationEnabled: false },
+  }));
+  await page.route('**/api/admin/news?*', async route => {
+    if (route.request().method() === 'PATCH') {
+      saved = { ...saved, ...route.request().postDataJSON() as Record<string, unknown> };
+      writes++;
+    }
+    await route.fulfill({ json: { rows: [saved] } });
+  });
+
+  await page.goto('/admin/news');
+  await page.getByRole('button', { name: 'Edit' }).first().click();
+  const english = page.getByRole('region', { name: 'SEO en', exact: true });
+  await english.getByLabel('SEO Title', { exact: true }).fill('English editorial SEO title | Visitiga Media');
+  await english.getByLabel('SEO Description (Ringkasan Google)').fill('English manual description saved locally for this browser regression.');
+  await expect(english.getByText(/karakter pada preview/)).toBeVisible();
+  await expect(english.getByText(/\d+ karakter\./)).toBeVisible();
+  await expect(english.getByText('English editorial SEO title | Visitiga Media', { exact: true })).toBeVisible();
+  await expect(english.getByText('English manual description saved locally for this browser regression.', { exact: true }).last()).toBeVisible();
+  await expect(english.getByText('Simulasi hasil pencarian. Google dapat memilih judul dan cuplikan berbeda.')).toBeVisible();
+  page.once('dialog', dialog => dialog.dismiss());
+  await english.getByRole('button', { name: 'Generate from Content' }).click();
+  await expect(english.getByLabel('SEO Description (Ringkasan Google)')).toHaveValue('English manual description saved locally for this browser regression.');
+  await expect(page.getByLabel('Judul artikel')).toHaveValue('Test news');
+
+  await page.locator('details').filter({ has: page.locator('textarea[name="article_translation"]') }).locator('summary').first().click();
+  const indonesian = page.getByRole('region', { name: 'SEO id', exact: true });
+  await indonesian.getByLabel('SEO Title', { exact: true }).fill('Judul SEO editorial Indonesia | Visitiga Media');
+  await indonesian.getByLabel('SEO Description (Ringkasan Google)').fill('Deskripsi manual bahasa Indonesia untuk pengujian penyimpanan lokal.');
+  await expect(indonesian.getByText('Judul SEO editorial Indonesia | Visitiga Media', { exact: true })).toBeVisible();
+  await expect(indonesian.getByText('Deskripsi manual bahasa Indonesia untuk pengujian penyimpanan lokal.', { exact: true }).last()).toBeVisible();
+
+  await page.getByRole('button', { name: 'Simpan', exact: true }).click();
+  await expect(page.getByRole('dialog')).toBeHidden();
+  expect(writes).toBe(1);
+  expect((saved.content_en as Record<string, unknown>).seo_title).toBe('English editorial SEO title | Visitiga Media');
+  expect((saved.content_en as Record<string, unknown>).seo_description).toBe('English manual description saved locally for this browser regression.');
+  expect((saved.content_id as Record<string, unknown>).seo_title).toBe('Judul SEO editorial Indonesia | Visitiga Media');
+  expect((saved.content_id as Record<string, unknown>).seo_description).toBe('Deskripsi manual bahasa Indonesia untuk pengujian penyimpanan lokal.');
+
+  await page.getByRole('button', { name: 'Edit' }).first().click();
+  const reopenedEnglish = page.getByRole('region', { name: 'SEO en', exact: true });
+  await expect(reopenedEnglish.getByLabel('SEO Title', { exact: true })).toHaveValue('English editorial SEO title | Visitiga Media');
+  await expect(reopenedEnglish.getByLabel('SEO Description (Ringkasan Google)')).toHaveValue('English manual description saved locally for this browser regression.');
+  await expect(reopenedEnglish.getByText('English editorial SEO title | Visitiga Media', { exact: true })).toBeVisible();
+  await expect(reopenedEnglish.getByText('English manual description saved locally for this browser regression.', { exact: true }).last()).toBeVisible();
+  await page.locator('details').filter({ has: page.locator('textarea[name="article_translation"]') }).locator('summary').first().click();
+  const reopenedIndonesian = page.getByRole('region', { name: 'SEO id', exact: true });
+  await expect(reopenedIndonesian.getByLabel('SEO Title', { exact: true })).toHaveValue('Judul SEO editorial Indonesia | Visitiga Media');
+  await expect(reopenedIndonesian.getByLabel('SEO Description (Ringkasan Google)')).toHaveValue('Deskripsi manual bahasa Indonesia untuk pengujian penyimpanan lokal.');
+  await expect(reopenedIndonesian.getByText('Judul SEO editorial Indonesia | Visitiga Media', { exact: true })).toBeVisible();
+  await expect(reopenedIndonesian.getByText('Deskripsi manual bahasa Indonesia untuk pengujian penyimpanan lokal.', { exact: true }).last()).toBeVisible();
+});
+
 test('contact form handles a successful RPC response', async ({ page }) => {
   const submitted = page.waitForRequest((request) =>
     new URL(request.url()).pathname === '/api/actions/submit_contact_message' && request.method() === 'POST');

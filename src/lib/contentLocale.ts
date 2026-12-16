@@ -1,3 +1,4 @@
+import { detailLanguages } from './detailLanguages.mjs';
 import type { Lang } from '@/i18n';
 import type { NewsRecord, Portfolio, Product, ServiceContent } from '@/types/admin';
 import { defaultServiceContent } from '@/lib/serviceContent';
@@ -31,12 +32,19 @@ export function portfolioCategoryLabel(category: string, lang: Lang): string {
 
 export function localizedPortfolio(item: Portfolio, lang: Lang): Portfolio {
   const locale = lang === 'id' ? item.content_id : item.content_en;
-  return locale && Object.keys(locale).length > 0 ? { ...item, ...locale } : item;
+  if (!locale || !Object.keys(locale).length) return item;
+  const source = detailLanguages(item)[0] === lang;
+  return { ...item, ...locale, seo_title: locale.seo_title ?? (source ? item.seo_title : ''),
+    seo_description: locale.seo_description ?? (source ? item.seo_description : '') };
 }
 
 export function localizedNews(item: NewsRecord, lang: Lang): NewsRecord {
   const locale = lang === 'id' ? item.content_id : item.content_en;
-  return locale && Object.keys(locale).length > 0 ? { ...item, ...locale } : item;
+  if (!locale || !Object.keys(locale).length) return item;
+  const source = detailLanguages(item)[0] === lang;
+  return { ...item, ...locale, seo_title: locale.seo_title ?? (source ? item.seo_title : ''),
+    seo_description: locale.seo_description ?? (source ? item.seo_description : ''),
+    excerpt: locale.excerpt ?? (source ? item.excerpt : ''), cover_alt: locale.cover_alt ?? (source ? item.cover_alt : '') };
 }
 
 export function localizedProduct(item: Product, lang: Lang): Product {

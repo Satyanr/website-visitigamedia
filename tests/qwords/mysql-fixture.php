@@ -16,6 +16,19 @@ file_put_contents($argv[1] . '/config.php', '<?php return ' . var_export($config
 file_put_contents($argv[1] . '/build.json', json_encode(['site_url'=>$config['site_url'],'staging'=>true,'static_routes'=>['/','/about']]));
 file_put_contents($argv[1] . '/shell.html','<html lang="en"><head><title>Fixture</title></head><body><div id="root"></div></body></html>');
 $db=\Visitiga\Qwords\db($config);
+$schema = file_get_contents(dirname(__DIR__,2) . '/server/qwords/database/001_initial.sql');
+if ($schema === false) throw new RuntimeException('Could not read the initial database schema.');
+foreach (explode(';', $schema) as $statement) {
+    if (trim($statement) !== '') $db->exec($statement);
+}
+// Round-trip the additive migration in this empty fixture before exercising content writes.
+$migrate = static function (string $mode) use ($argv): void {
+    $process = proc_open([PHP_BINARY, dirname(__DIR__,2) . '/server/qwords/tools/seo-migration.php', $mode, $argv[1] . '/config.php'],
+        [1=>['pipe','w']], $pipes);
+    stream_get_contents($pipes[1]); fclose($pipes[1]);
+    if (proc_close($process) !== 0) throw new RuntimeException('Alias migration failed.');
+};
+foreach (['--dry-run','--rollback','--dry-run','--apply','--apply'] as $mode) $migrate($mode);
 $slides = array_map(static fn ($title) => ['image_url'=>'','content_en'=>['title'=>$title],'content_id'=>['title'=>'Teks tetap']],
     ['ADVERTISING','OUTDOOR LED','INDOOR EXPERIENCE','VIDEOTRON RENTAL','BUY YOUR VIDEOTRON','EVENT IMPACT']);
 \Visitiga\Qwords\insert_values($db, 'homepage_content', [
@@ -40,6 +53,19 @@ $admin=\Visitiga\Qwords\uuid();
 $password=bin2hex(random_bytes(16));
 $email=$admin . '@example.test';
 \Visitiga\Qwords\insert_values($db,'admin_users',['id'=>$admin,'email'=>$email,'password_hash'=>password_hash($password,PASSWORD_DEFAULT),'role'=>'admin']);
+// Exercise the emitted SQL against the isolated database using a different connection collation.
+$db->beginTransaction();
+try {
+    $db->exec("SET collation_connection='utf8mb4_general_ci'");
+    $process = proc_open([PHP_BINARY, dirname(__DIR__,2) . '/server/qwords/tools/admin-sql.php', strtoupper($email), '--recover'],
+        [0=>['pipe','r'],1=>['pipe','w']], $pipes);
+    $replacement = bin2hex(random_bytes(16));
+    fwrite($pipes[0], $replacement . PHP_EOL); fclose($pipes[0]);
+    $statement = stream_get_contents($pipes[1]); fclose($pipes[1]);
+    if (proc_close($process) !== 0 || $db->exec($statement) !== 1) throw new RuntimeException('Recovery SQL failed.');
+    $stored = \Visitiga\Qwords\sql($db, 'SELECT password_hash FROM admin_users WHERE id=?', [$admin])->fetchColumn();
+    if (!password_verify($replacement,$stored)) throw new RuntimeException('Recovery SQL hash mismatch.');
+} finally { $db->rollBack(); }
 $disabled = 'disabled-' . $email;
 \Visitiga\Qwords\insert_values($db,'admin_users',['id'=>\Visitiga\Qwords\uuid(),'email'=>$disabled,'password_hash'=>password_hash($password,PASSWORD_DEFAULT),'role'=>'disabled']);
 echo json_encode(['email'=>$email,'disabledEmail'=>$disabled,'password'=>$password,'exportKey'=>$config['export_key'],'heroPatchPassed'=>$heroPatchPassed]);

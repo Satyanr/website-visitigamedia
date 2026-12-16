@@ -1,4 +1,7 @@
-import { LocalizedEditor } from '@/components/admin/LocalizedEditor';
+import { useAuth } from '@/contexts/AuthContext';
+import { SeoPanel } from '@/components/admin/SeoPanel';
+import { detailLanguages } from '@/lib/detailLanguages.mjs';
+import { localizedNews } from '@/lib/contentLocale';
 import { useEffect, useRef, useState } from 'react';
 import { api } from '@/lib/api';
 import { saveNews } from '@/lib/adminApi';
@@ -9,8 +12,21 @@ import { AdminAlert } from '@/components/admin/AdminUi';
 import { NEWS_SLUG_PATTERN, slugifyNewsTitle } from '@/lib/newsSlug';
 import type { NewsRecord } from '@/types/admin';
 
-export function NewsEditor({ article, onClose, onSaved }: { article: NewsRecord | null; onClose: () => void; onSaved: () => Promise<void> }) {
-  const [title, setTitle] = useState(article?.title ?? '');
+export function NewsEditor({ article, peers = [], onClose, onSaved }: { peers?: NewsRecord[]; article: NewsRecord | null; onClose: () => void; onSaved: () => Promise<void> }) {
+  const { session } = useAuth();
+  const [language, setLanguage] = useState<'id' | 'en'>(article ? detailLanguages(article)[0] : 'en');
+  const other = language === 'en' ? 'id' : 'en';
+  const source = article ? localizedNews(article, language) : undefined;
+  const translation = article?.[`content_${other}`];
+  const [title, setTitle] = useState(source?.title ?? '');
+  const [content, setContent] = useState(source?.content ?? '');
+  const [cover, setCover] = useState(article?.cover_image ?? '');
+  const [translationText, setTranslationText] = useState(() => translation ? JSON.stringify({
+    title: translation.title, content: translation.content, author: translation.author, category: translation.category,
+  }, null, 2) : '');
+  let translated: { title?: string; content?: string } = {};
+  try { translated = JSON.parse(translationText) || {}; } catch { /* Validation runs on save. */ }
+
   const [slug, setSlug] = useState(article?.slug ?? '');
   const [slugEdited, setSlugEdited] = useState(Boolean(article));
   const [error, setError] = useState('');
@@ -46,14 +62,14 @@ export function NewsEditor({ article, onClose, onSaved }: { article: NewsRecord 
       const saved = await saveNews({
         title: title.trim(), slug, author: String(form.get('author')).trim(),
         category: String(form.get('category')).trim(), cover_image: coverImage,
-        excerpt: String(form.get('excerpt')).trim(), content,
+        excerpt: source?.excerpt ?? '', content,
         seo_title: String(form.get('seo_title')).trim(), seo_description: String(form.get('seo_description')).trim(),
         cover_alt: String(form.get('cover_alt')).trim(), target_keyword: String(form.get('target_keyword')).trim(),
         published_at: date ? (date === article?.published_at?.slice(0, 10) ? article.published_at : new Date(`${date}T00:00:00`).toISOString()) : null,
       }, article, form);
       for (const path of uploadedPaths.current) {
         const url = api.media.getPublicUrl(path).data.publicUrl;
-        if (saved.content.includes(url) || saved.content_id.content.includes(url) || saved.cover_image === url) uploadedPaths.current.delete(path);
+        if (saved.content.includes(url) || saved.content_id?.content?.includes(url) || saved.content_en?.content?.includes(url) || saved.cover_image === url) uploadedPaths.current.delete(path);
       }
       await onSaved();
       onClose();
@@ -66,6 +82,11 @@ export function NewsEditor({ article, onClose, onSaved }: { article: NewsRecord 
 
   return <ContentModal title={article ? 'Edit berita' : 'Tambah berita'} onClose={onClose} onSubmit={submit} submitDisabled={mediaPending}>
     {error && <div className="sm:col-span-2"><AdminAlert>{error}</AdminAlert></div>}
+    <input type="hidden" name="source_language" value={language} />
+    {!article?.content_en?.title && !article?.content_id?.title && <label className="text-sm font-medium">Bahasa sumber
+      <select value={language} onChange={e => setLanguage(e.target.value as 'id' | 'en')} className="mt-2 block w-full rounded-xl border p-2">
+        <option value="id">Bahasa Indonesia</option><option value="en">English</option>
+      </select></label>}
     <label className="text-sm font-medium sm:col-span-2">Judul artikel
       <input name="title" required maxLength={200} value={title} onChange={(event) => {
         const nextTitle = event.target.value;
@@ -79,22 +100,21 @@ export function NewsEditor({ article, onClose, onSaved }: { article: NewsRecord 
         <input name="slug" required maxLength={120} pattern="[a-z0-9]+(-[a-z0-9]+)*" value={slug} onChange={(event) => { setSlug(event.target.value); setSlugEdited(true); }} className="min-w-0 flex-1 px-3 py-2 outline-none" />
       </span>
     </label>
-    <InputField label="Penulis" name="author" initial={article?.author} />
-    <InputField label="Kategori" name="category" initial={article?.category} />
+    <InputField label="Penulis" name="author" initial={source?.author} />
+    <InputField label="Kategori" name="category" initial={source?.category} />
     <InputField label="Tanggal publikasi" name="published_at" type="date" required={false} initial={article?.published_at?.slice(0, 10)} />
-    <ImageUploadField label="Cover berita" name="cover_image" initial={article?.cover_image} folder="news" onUploadState={(value) => updatePending('cover', value)} onUploaded={(path) => uploadedPaths.current.add(path)} />
-    <label className="text-sm font-medium sm:col-span-2">Ringkasan
-      <textarea name="excerpt" required={!article || !!article.excerpt} defaultValue={article?.excerpt ?? ''} rows={3} className="mt-2 w-full rounded-xl border border-slate-300 px-3 py-2 outline-none focus:border-orange-500" />
-    </label>
-    <details className="sm:col-span-2">
-      <summary className="cursor-pointer font-semibold">SEO artikel</summary>
-      <div className="mt-4 grid gap-5 sm:grid-cols-2">
-        <InputField label="SEO title (opsional)" name="seo_title" initial={article?.seo_title} required={false} maxLength={70} />
-        <InputField label="Target keyword (internal)" name="target_keyword" initial={article?.target_keyword} required={false} maxLength={100} />
-        <label className="text-sm font-medium sm:col-span-2">Meta description (opsional)<textarea name="seo_description" maxLength={180} defaultValue={article?.seo_description ?? ''} rows={3} className="mt-2 w-full rounded-xl border border-slate-300 px-3 py-2 outline-none focus:border-orange-500" /></label>
-        <label className="text-sm font-medium sm:col-span-2">Alt text cover (opsional)<input name="cover_alt" maxLength={180} defaultValue={article?.cover_alt ?? ''} className="mt-2 w-full rounded-xl border border-slate-300 px-3 py-2 outline-none focus:border-orange-500" /></label>
-      </div>
+    <ImageUploadField onUrlChange={setCover} label="Cover berita" name="cover_image" initial={article?.cover_image} folder="news" onUploadState={(value) => updatePending('cover', value)} onUploaded={(path) => uploadedPaths.current.add(path)} />
+    <RichTextEditor name="content" initial={source?.content} onContentChange={setContent} onUploadState={(value) => updatePending('body', value)} onUploaded={(path) => uploadedPaths.current.add(path)} />
+    <SeoPanel kind="news" language={language} title={title} slug={slug} content={content} cover={cover} initial={source}
+      peers={peers.filter(p => p.id !== article?.id).map(p => localizedNews(p, language))} />
+    <details className="rounded-xl border p-4 sm:col-span-2"><summary className="cursor-pointer font-bold">{other === 'en' ? 'English translation' : 'Bahasa Indonesia'}</summary>
+      <label className="my-3 block text-sm">Terjemahan manual (JSON)
+        <textarea name="article_translation" value={translationText} onChange={e => setTranslationText(e.target.value)}
+          placeholder={'{"title":"","content":"","author":"","category":""}'} rows={7} className="mt-1 w-full rounded-lg border p-2 font-mono" />
+      </label>
+      {other === 'id' && session?.translationEnabled && <label className="mb-3 flex gap-2"><input type="checkbox" name="auto_locale_id" />Buat ulang terjemahan isi dengan DeepL saat menyimpan</label>}
+      <SeoPanel kind="news" suffix="_translation" language={other} title={typeof translated.title === 'string' ? translated.title : ''} slug={slug}
+        content={typeof translated.content === 'string' ? translated.content : ''} cover={cover} initial={translation} />
     </details>
-    <RichTextEditor name="content" initial={article?.content_en?.content || article?.content} onUploadState={(value) => updatePending('body', value)} onUploaded={(path) => uploadedPaths.current.add(path)} />
-  <LocalizedEditor value={article?.content_id} /></ContentModal>;
+  </ContentModal>;
 }

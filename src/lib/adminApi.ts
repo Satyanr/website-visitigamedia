@@ -1,3 +1,5 @@
+import { detailLanguages } from './detailLanguages.mjs';
+import { seoText } from './seoText';
 import { api } from '@/lib/api';
 import { localize, translateContent } from '@/lib/translation';
 import { normalizeArticleHeadings } from '@/lib/articleSeo';
@@ -74,7 +76,7 @@ export async function listPortfolioAliases(): Promise<PortfolioSlugAlias[]> {
   return data as unknown as PortfolioSlugAlias[];
 }
 
-export async function savePortfolio(input: PortfolioInput, id?: string, previous?: Portfolio["content_id"], form?: FormData): Promise<void> {
+export async function savePortfolio(input: PortfolioInput, project?: Portfolio | null, form?: FormData): Promise<void> {
   assertSafeMediaUrl(input.image_url, 'URL gambar project');
   const projectDate = input.project_date.trim();
     const validProjectDate = projectDate === ''
@@ -83,8 +85,15 @@ export async function savePortfolio(input: PortfolioInput, id?: string, previous
       || (/^\d{4}-(0[1-9]|1[0-2])-([0-2]\d|3[01])$/.test(projectDate) && !Number.isNaN(new Date(`${projectDate}T00:00:00Z`).getTime()));
   if (!validProjectDate) throw new Error('Tanggal proyek harus kosong, tahun, tahun-bulan, atau tanggal lengkap.');
   const contentEn = { title: input.title, client: input.client, category: input.category, description: input.description, overview: input.overview, seo_title: input.seo_title, seo_description: input.seo_description };
-  const contentId = await localize(contentEn, previous, form);
-  const payload = { ...input, project_date: projectDate || null, content_en: contentEn, content_id: contentId };
+  const language = project ? detailLanguages(project)[0] : 'en';
+  const other = language === 'en' ? 'id' : 'en';
+  const field = 'locale_' + other;
+  const previous = project?.[`content_${other}`];
+  const translated = form?.get(field) || form?.get('auto_' + field) === 'on'
+    ? await localize(contentEn, previous, form, field) : previous || null;
+  const source = { ...contentEn, source_language: language };
+  const payload = { ...input, project_date: projectDate || null, content_en: language === 'en' ? source : translated, content_id: language === 'id' ? source : translated };
+  const id = project?.id;
   const query = id ? client().from('portfolios').update(payload).eq('id', id) : client().from('portfolios').insert(payload);
   const { error } = await query;
   if (error) throw error;
@@ -110,36 +119,66 @@ export async function listPublicNews(): Promise<NewsRecord[]> {
 export async function getPublicNews(slug: string): Promise<NewsRecord | null> {
   const { data, error } = await client().from('news').select('*').eq('slug', slug).not('published_at', 'is', null).maybeSingle();
   if (error) throw error;
-  return data as unknown as NewsRecord | null;
+  if (data) return data as unknown as NewsRecord;
+  const alias = await client().from('news_slug_aliases').select('news_id').eq('old_slug', slug).maybeSingle();
+  if (alias.error) throw alias.error;
+  if (!alias.data) return null;
+  const target = await client().from('news').select('*').eq('id', alias.data.news_id).not('published_at', 'is', null).maybeSingle();
+  if (target.error) throw target.error;
+  return target.data as unknown as NewsRecord | null;
 }
 
 export async function saveNews(input: NewsInput, article?: NewsRecord | null, form?: FormData) {
-  assertSafeMediaUrl(input.cover_image, 'URL cover berita');
-  if (!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(input.slug) || input.slug.length > 100) throw new Error('Slug hanya boleh berisi huruf kecil, angka, dan tanda hubung (maksimal 100 karakter).');
+  if (input.cover_image) assertSafeMediaUrl(input.cover_image, 'URL cover berita');
+  if (!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(input.slug) || input.slug.length > 120) throw new Error('Slug hanya boleh berisi huruf kecil, angka, dan tanda hubung (maksimal 120 karakter).');
   if ((input.seo_title?.length ?? 0) > 70) throw new Error('SEO title maksimal 70 karakter.');
   if ((input.seo_description?.length ?? 0) > 180) throw new Error('Meta description maksimal 180 karakter.');
   if ((input.cover_alt?.length ?? 0) > 180) throw new Error('Alt text cover maksimal 180 karakter.');
   if ((input.target_keyword?.length ?? 0) > 100) throw new Error('Target keyword maksimal 100 karakter.');
   const content = normalizeArticleHeadings(sanitizeArticleHtml(input.content));
   if (!content.trim() || content === '<p><br></p>') throw new Error('Isi artikel tidak boleh kosong.');
-  const contentEn = { title: input.title, content, author: input.author, category: input.category, excerpt: input.excerpt, seo_title: input.seo_title ?? '', seo_description: input.seo_description ?? '', cover_alt: input.cover_alt ?? '', target_keyword: input.target_keyword ?? '' };
-  let contentId;
-  if (form?.get('auto_locale_id') === 'on') {
-    let translated = contentEn;
-    const body = await translateArticleMedia(content, async (masked) => {
-      translated = await translateContent({ ...contentEn, content: masked });
+  const selected = form?.get('source_language');
+  const language = !article?.content_en?.title && !article?.content_id?.title && (selected === 'id' || selected === 'en')
+    ? selected : article ? detailLanguages(article)[0] : 'en';
+  const source = { ...article?.[`content_${language}`], title: input.title, content, author: input.author, category: input.category, excerpt: input.excerpt,
+    seo_title: seoText(input.seo_title), seo_description: seoText(input.seo_description), cover_alt: input.cover_alt || '',
+    target_keyword: input.target_keyword || '', social_image: String(form?.get('social_image') ?? article?.[`content_${language}`]?.social_image ?? '').trim(), source_language: language };
+  if (source.social_image) assertSafeMediaUrl(source.social_image, 'Social Sharing Image');
+  const other = language === 'en' ? 'id' : 'en';
+  let translation = article?.[`content_${other}`] ?? null;
+  const manual = form?.get('article_translation');
+  const translationMetadata = ['seo_title','seo_description','cover_alt','target_keyword','social_image']
+    .some(field => String(form?.get(field + '_translation') || '').trim());
+  if (typeof manual === 'string' && (manual.trim() || translationMetadata)) {
+    let values;
+    try { values = manual.trim() ? JSON.parse(manual) : {}; } catch { throw new Error('Format JSON terjemahan tidak valid.'); }
+    if (!values || Array.isArray(values) || typeof values !== 'object' ||
+        Object.entries(values).some(([k,v]) => !['title','content','author','category'].includes(k) || typeof v !== 'string')) throw new Error('Periksa kolom terjemahan manual.');
+    // Preserve older partial translations, including their editorial metadata.
+    const oldBody = article?.[`content_${language}`]?.content || article?.content;
+    const localizedBody = normalizeArticleHeadings(sanitizeArticleHtml(values.content ?? translation?.content ?? ''));
+    const mirrored = oldBody && localizedBody === normalizeArticleHeadings(sanitizeArticleHtml(oldBody));
+    translation = { ...translation, ...values, excerpt: translation?.excerpt || '',
+      title: values.title ?? translation?.title ?? '', author: values.author ?? source.author, category: values.category ?? source.category,
+      content: !localizedBody ? '' : mirrored ? source.content : appendMissingArticleMedia(localizedBody, source.content),
+      seo_title: seoText(String(form?.get('seo_title_translation') ?? translation?.seo_title ?? '')),
+      seo_description: seoText(String(form?.get('seo_description_translation') ?? translation?.seo_description ?? '')),
+      cover_alt: String(form?.get('cover_alt_translation') ?? translation?.cover_alt ?? ''),
+      social_image: String(form?.get('social_image_translation') ?? translation?.social_image ?? '').trim(),
+      target_keyword: String(form?.get('target_keyword_translation') ?? translation?.target_keyword ?? '') };
+    if (translation?.social_image) assertSafeMediaUrl(translation.social_image, 'Social Sharing Image');
+  }
+  if (form?.get('auto_locale_id') === 'on' && language === 'en') {
+    let translated = source;
+    const body = await translateArticleMedia(content, async masked => {
+      translated = await translateContent({ ...source, content: masked });
       return translated.content;
     });
-    contentId = { ...translated, content: body };
-  } else {
-    const localized = await localize(contentEn, article?.content_id, form);
-    const body = normalizeArticleHeadings(sanitizeArticleHtml(localized.content || content));
-    const previousSource = article && (article.content_en?.content || article.content);
-    // A locale that still mirrors the old source should follow edits or removal in the new source.
-    const mirrored = previousSource && body === normalizeArticleHeadings(sanitizeArticleHtml(previousSource));
-    contentId = { ...localized, content: mirrored ? content : appendMissingArticleMedia(body, content) };
+    translation = { ...translated, content: body, seo_title: translation?.seo_title || translated.seo_title,
+      seo_description: translation?.seo_description || translated.seo_description };
   }
-  const payload = { ...input, content, content_en: contentEn, content_id: contentId };
+  const payload = { ...input, excerpt: article?.excerpt ?? input.excerpt, seo_title: source.seo_title, seo_description: source.seo_description, content,
+    content_en: language === 'en' ? source : translation, content_id: language === 'id' ? source : translation };
   const query = article ? client().from('news').update(payload).eq('id', article.id) : client().from('news').insert(payload);
   const { error } = await query;
   if (error?.code === '23505') throw new Error('Slug sudah digunakan oleh berita lain. Pilih slug yang berbeda.');

@@ -82,9 +82,10 @@ try {
       const result = await http(path);
       assert.equal(result.status,200,path);
       const html = await result.text();
-      assert.ok(html.includes(`rel="canonical" href="${site+path}"`),path);
+      const sourcePath = row.target.replace(/^\/(en|id)\//,'/id/');
+      assert.ok(html.includes(`rel="canonical" href="${site+sourcePath}"`),path);
       assert.doesNotMatch(html,/wp-content\/uploads|staging\.visitigamedia\.com/i,path);
-      assert.ok(sitemap.includes(`<loc>${site+path}</loc>`),path);
+      assert.equal(sitemap.includes(`<loc>${site+path}</loc>`),locale === 'id',path);
       assert.equal((await http(path,{method:'HEAD'})).status,200,path);
     }
   }

@@ -14,6 +14,7 @@ type PageMeta = {
   imageHeight?: number;
   lang?: 'id' | 'en';
   disabled?: boolean;
+  availableLanguages?: ('id' | 'en')[];
 };
 
 function setMeta(selector: string, attribute: 'name' | 'property', key: string, content: string) {
@@ -35,13 +36,15 @@ function getSiteOrigin() {
   return canonical ? new URL(canonical).origin : window.location.origin;
 }
 
-export function usePageMeta({ title, description, pathname, image = '/social-preview.png', type = 'website', structuredData, noIndex = false, imageAlt, imageWidth, imageHeight, lang = 'en', disabled = false }: PageMeta) {
+export function usePageMeta({ title, description, pathname, image = '/social-preview.png', type = 'website', structuredData, noIndex = false, imageAlt, imageWidth, imageHeight, lang = 'en', disabled = false, availableLanguages }: PageMeta) {
   useEffect(() => {
     if (disabled) return;
+    document.head.querySelectorAll('meta[property^="article:"]').forEach(node => node.remove());
     const publicPath = stripLanguagePrefix(pathname);
     const siteOrigin = getSiteOrigin();
     const canonicalUrl = `${siteOrigin}${localizedPublicPath(publicPath, lang)}`;
-    const imageUrl = image.startsWith('http') ? image : `${siteOrigin}${image}`;
+    const validImage = /^https:\/\/[^\s<>"'\\]+$/i.test(image) || /^\/(?!\/)[^\s<>"'\\]*$/.test(image) ? image : '/social-preview.png';
+    const imageUrl = validImage.startsWith('https://') ? validImage : siteOrigin + validImage;
     document.title = title;
     setMeta('meta[name="description"]', 'name', 'description', description);
     setMeta('meta[property="og:title"]', 'property', 'og:title', title);
@@ -65,7 +68,8 @@ export function usePageMeta({ title, description, pathname, image = '/social-pre
     setMeta('meta[name="twitter:description"]', 'name', 'twitter:description', description);
     setMeta('meta[name="twitter:image"]', 'name', 'twitter:image', imageUrl);
     setMeta('meta[name="twitter:image:alt"]', 'name', 'twitter:image:alt', imageAlt || title);
-    setMeta('meta[name="robots"]', 'name', 'robots', noIndex || import.meta.env.VITE_NOINDEX === 'true' ? 'noindex, follow' : 'index, follow');
+    const staging = document.documentElement.dataset.staging === 'true' || new URL(siteOrigin).hostname === 'staging.visitigamedia.com';
+    setMeta('meta[name="robots"]', 'name', 'robots', noIndex || staging || import.meta.env.VITE_NOINDEX === 'true' ? 'noindex, follow' : 'index, follow');
     document.documentElement.lang = lang;
     document.documentElement.dataset.siteUrl = new URL(canonicalUrl).origin;
 
@@ -79,6 +83,7 @@ export function usePageMeta({ title, description, pathname, image = '/social-pre
 
     for (const alternateLanguage of ['id', 'en'] as const) {
       let alternate = document.head.querySelector<HTMLLinkElement>(`link[rel="alternate"][hreflang="${alternateLanguage}"]`);
+      if (availableLanguages && !availableLanguages.includes(alternateLanguage)) { alternate?.remove(); continue; }
       if (!alternate) {
         alternate = document.createElement('link');
         alternate.rel = 'alternate';
@@ -94,7 +99,9 @@ export function usePageMeta({ title, description, pathname, image = '/social-pre
       defaultAlternate.hreflang = 'x-default';
       document.head.appendChild(defaultAlternate);
     }
-    defaultAlternate.href = `${siteOrigin}${localizedPublicPath(publicPath, 'en')}`;
+    defaultAlternate.href = `${siteOrigin}${localizedPublicPath(publicPath, availableLanguages?.includes('en') === false ? 'id' : 'en')}`;
+
+    if (availableLanguages?.length === 0) { canonical.remove(); defaultAlternate.remove(); }
 
     const scriptId = 'page-structured-data';
     document.getElementById(scriptId)?.remove();
@@ -106,5 +113,5 @@ export function usePageMeta({ title, description, pathname, image = '/social-pre
       document.head.appendChild(script);
     }
     return () => document.getElementById(scriptId)?.remove();
-  }, [description, disabled, image, imageAlt, imageHeight, imageWidth, lang, noIndex, pathname, structuredData, title, type]);
+  }, [availableLanguages, description, disabled, image, imageAlt, imageHeight, imageWidth, lang, noIndex, pathname, structuredData, title, type]);
 }

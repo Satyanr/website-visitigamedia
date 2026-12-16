@@ -1,3 +1,5 @@
+import { detailLanguages } from '../src/lib/detailLanguages.mjs';
+import { JSDOM } from 'jsdom';
 import { spawn } from 'node:child_process';
 import { once } from 'node:events';
 import { mkdir, readFile, writeFile } from 'node:fs/promises';
@@ -6,7 +8,7 @@ import process from 'node:process';
 import { pathToFileURL } from 'node:url';
 import { chromium } from 'playwright';
 import { loadEnv } from 'vite';
-import { buildRedirects, buildSitemap, canonicalRoute, localizedRoute, SEO_LANGUAGES, STATIC_ROUTES } from './seo-build-lib.mjs';
+import { buildRedirects, buildSitemap, localizedRoute, SEO_LANGUAGES, STATIC_ROUTES } from './seo-build-lib.mjs';
 import { offlineBuildContent } from './prerender-defaults.mjs';
 
 const projectRoot = process.cwd();
@@ -16,6 +18,9 @@ const siteUrl = (env.VITE_SITE_URL || 'https://visitigamedia.com').replace(/\/$/
 if (!/^https:\/\/[a-z0-9.-]+(?::\d+)?$/i.test(siteUrl)) {
   throw new Error('VITE_SITE_URL harus berupa origin HTTPS tanpa path.');
 }
+const port = Number(env.SEO_PREVIEW_PORT || 4173);
+if (!Number.isInteger(port) || port < 1024 || port > 65535) throw new Error('Invalid local prerender port.');
+const previewOrigin = 'http://127.0.0.1:' + port;
 const requireNews = env.SEO_REQUIRE_NEWS === 'true';
 const qwordsStaticOnly = env.QWORDS_STATIC_ONLY === 'true';
 const publicTables = ['news','portfolios','products','service_content','service_landings','product_catalogue',
@@ -141,7 +146,7 @@ async function stopServer(child) {
 }
 
 async function snapshot(page, path, content, outputOverride) {
-  const response = await page.goto(`http://127.0.0.1:4173${path}`, { waitUntil: 'domcontentloaded' });
+  const response = await page.goto(`${previewOrigin}${path}`, { waitUntil: 'domcontentloaded' });
   if (!response?.ok()) throw new Error(`${path} mengembalikan status ${response?.status() ?? 'tanpa respons'}.`);
   const publicPath = (path.replace(/^\/(?:id|en)(?=\/|$)/, '').replace(/\/+$/, '') || '/');
   // Detail pages can render either an article shell or a fallback state while
@@ -156,16 +161,22 @@ async function snapshot(page, path, content, outputOverride) {
       return !text.includes('Memuat berita') && !text.includes('Loading news');
     }, undefined, { timeout: 15_000 });
   }
-  await page.waitForFunction(() => {
+  await page.waitForFunction((missing) => {
     const canonical = document.querySelector('link[rel="canonical"]');
-    return Boolean(document.title && canonical && document.querySelector('meta[name="description"]'));
-  });
+    return Boolean(document.title && (missing || canonical) && document.querySelector('meta[name="description"]'));
+  }, publicPath === '/__not-found');
   if (publicPath !== '/__not-found') {
+    const language = path.split('/')[1];
+    const row = dataForRoute(path, content);
+    const record = row.article || row.portfolio;
+    const languages = record ? detailLanguages(record) : SEO_LANGUAGES;
+    const effective = languages.includes(language) ? language : languages[0];
+    const noIndex = effective !== language || env.VITE_NOINDEX === 'true' || new URL(siteUrl).hostname === 'staging.visitigamedia.com';
     await page.waitForFunction((expected) => {
       const canonical = document.querySelector('link[rel="canonical"]');
       const robots = document.querySelector('meta[name="robots"]');
       return canonical?.href === expected.url && robots?.content === expected.robots;
-    }, { url: `${siteUrl}${canonicalRoute(path.startsWith('/id/') || path.startsWith('/en/') ? path : localizedRoute(path, 'en'))}`, robots: env.VITE_NOINDEX === 'true' ? 'noindex, follow' : 'index, follow' });
+    }, { url: siteUrl + localizedRoute(publicPath, effective), robots: noIndex ? 'noindex, follow' : 'index, follow' });
   }
   const routeData = dataForRoute(path, content);
   await page.evaluate((data) => {
@@ -195,14 +206,25 @@ async function snapshot(page, path, content, outputOverride) {
   await writeFile(output, html, 'utf8');
 }
 
-async function validateOutput(routes) {
+async function validateOutput(routes, content) {
   for (const path of routes) {
     const output = path === '/' ? join(distDir, 'index.html') : join(distDir, path.slice(1), 'index.html');
     const html = await readFile(output, 'utf8');
-    const required = ['<title>', 'name="description"', 'rel="canonical"', 'property="og:title"', 'name="twitter:card"',
-      'hreflang="id"', 'hreflang="en"', 'hreflang="x-default"', 'application/ld+json', '<h1'];
-    for (const marker of required) if (!html.includes(marker)) throw new Error(`${output} tidak memiliki ${marker}.`);
-    if (!html.includes(`${siteUrl}${canonicalRoute(path)}`)) throw new Error(`${output} memiliki canonical yang salah.`);
+    const doc = new JSDOM(html).window.document;
+    const row = dataForRoute(path, content);
+    const record = row.article || row.portfolio;
+    const languages = record ? detailLanguages(record) : SEO_LANGUAGES;
+    const requested = path.split('/')[1];
+    const locale = languages.includes(requested) ? requested : languages[0];
+    const canonical = siteUrl + path.replace(/^\/(id|en)\//, '/' + locale + '/');
+    for (const selector of ['title','meta[name="description"]','link[rel="canonical"]','meta[property="og:title"]','meta[name="twitter:card"]','script[type="application/ld+json"]','h1']) {
+      const nodes = doc.querySelectorAll(selector);
+      if (nodes.length !== 1 || !(nodes[0].content || nodes[0].textContent || nodes[0].getAttribute('href'))?.trim()) throw new Error(path + ' invalid ' + selector);
+    }
+    if (doc.querySelector('link[rel="canonical"]').getAttribute('href') !== canonical) throw new Error(path + ' canonical mismatch');
+    const alternates = [...doc.querySelectorAll('link[hreflang]')].map(node => node.hreflang).sort();
+    if (alternates.join() !== [...languages, 'x-default'].sort().join()) throw new Error(path + ' hreflang mismatch');
+    JSON.parse(doc.querySelector('script[type="application/ld+json"]').textContent);
     if (html.includes('Memuat berita…') || html.includes('Loading news…')) throw new Error(`${output} masih berisi placeholder pemuatan.`);
   }
 }
@@ -220,10 +242,10 @@ async function main() {
   const baseRoutes = qwordsStaticOnly ? STATIC_ROUTES : [...STATIC_ROUTES, ...articleRoutes, ...portfolioRoutes];
   const routes = baseRoutes.flatMap((path) => SEO_LANGUAGES.map((language) => localizedRoute(path, language)));
   const viteBin = join(projectRoot, 'node_modules', 'vite', 'bin', 'vite.js');
-  const server = spawn(process.execPath, [viteBin, 'preview', '--outDir', distDir, '--host', '127.0.0.1', '--port', '4173', '--strictPort'], { stdio: 'inherit' });
+  const server = spawn(process.execPath, [viteBin, 'preview', '--outDir', distDir, '--host', '127.0.0.1', '--port', String(port), '--strictPort'], { stdio: 'inherit' });
   let browser;
   try {
-    await waitForServer('http://127.0.0.1:4173/', server);
+    await waitForServer(previewOrigin + '/', server);
     browser = await chromium.launch({ headless: true });
     const page = await browser.newPage();
     await page.route('**/api/**', (route) => {
@@ -273,6 +295,7 @@ async function main() {
       console.log(`[seo] prerendered ${path}`);
     }
     await snapshot(page, '/id/__not-found', content, join(distDir, '404.html'));
+    await snapshot(page, '/en/__not-found', content, join(distDir, 'en/404.html'));
     console.log('[seo] prerendered 404');
     if (!qwordsStaticOnly) await writeFile(join(distDir, '_redirects'), buildRedirects(articles), 'utf8');
   } finally {
@@ -288,8 +311,8 @@ async function main() {
   await writeFile(join(distDir, 'portfolio-fallback.html'), appShell, 'utf8');
   await writeFile(join(distDir, '_routes.json'), JSON.stringify({ version: 1, include: ['/api/*', '/sitemap.xml', '/news/*', '/portfolio/*', '/id/news/*', '/en/news/*', '/id/portfolio/*', '/en/portfolio/*'], exclude: [] }), 'utf8');
   await writeFile(join(distDir, 'sitemap.xml'), buildSitemap(STATIC_ROUTES, articles, siteUrl, content.portfolios ?? []), 'utf8');
-  await writeFile(join(distDir, 'robots.txt'), `User-agent: *\nAllow: /\nDisallow: /admin\n\nSitemap: ${siteUrl}/sitemap.xml\n`, 'utf8');
-  await validateOutput(routes);
+  await writeFile(join(distDir, 'robots.txt'), env.VITE_NOINDEX === 'true' || new URL(siteUrl).hostname === 'staging.visitigamedia.com' ? 'User-agent: *\nDisallow: /\n' : `User-agent: *\nAllow: /\nDisallow: /admin\n\nSitemap: ${siteUrl}/sitemap.xml\n`, 'utf8');
+  await validateOutput(routes, content);
   console.log(`[seo] ${routes.length} halaman tervalidasi; sitemap dan robots.txt dibuat.`);
 }
 

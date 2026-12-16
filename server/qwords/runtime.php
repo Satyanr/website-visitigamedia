@@ -38,6 +38,7 @@ function origin_valid(string $url): bool
 
 function validate_config(array $config, array $build): void
 {
+    if (($config['site_url'] ?? '') === 'https://staging.visitigamedia.com' && !($config['staging'] ?? true)) throw new RuntimeException('Staging indexing configuration mismatch');
     if (!origin_valid($config['site_url'] ?? '') || $config['site_url'] !== ($build['site_url'] ?? '')
         || ($config['staging'] ?? true) !== ($build['staging'] ?? true)) throw new RuntimeException('Build configuration mismatch');
 }
@@ -83,13 +84,12 @@ function query_one(array $config, string $table, string $column, string $value):
     return query($config, $table, '*', [$column => 'eq.' . $value, 'limit' => '1'])[0] ?? null;
 }
 
-function query_all(array $config, string $table, string $select, array $filters): array
+function sitemap_rows(array $config, string $table, string $select, array $filters): \Generator
 {
-    $all = [];
-    for ($offset = 0; $offset < 50000; $offset += 500) {
-        $page = query($config, $table, $select, $filters + ['limit' => '500', 'offset' => (string) $offset]);
-        array_push($all, ...$page);
-        if (count($page) < 500) return $all;
+    for ($offset = 0; $offset < 50000; $offset += 50) {
+        $page = query($config, $table, $select, $filters + ['limit' => '50', 'offset' => (string) $offset]);
+        yield from $page;
+        if (count($page) < 50) return;
     }
     throw new RuntimeException('Sitemap needs pagination into multiple files');
 }
@@ -215,9 +215,38 @@ function migration_response(array $row, array $query, callable $resolveDetail, c
 
 function plain(string $value): string
 {
+    $value = preg_replace('~<(script|style|template|noscript|iframe|video)\b[^>]*>.*?</\1\s*>~is', '', $value);
+    $value = preg_replace('~<(?:br\b[^>]*|/(?:p|div|li|section|blockquote|h[1-6]|td|tr))>~i', ' ', $value);
     return trim((string) preg_replace('/\s+/u', ' ', html_entity_decode(strip_tags($value), ENT_QUOTES | ENT_HTML5, 'UTF-8')));
 }
 
+function snippet(string $html): string
+{
+    $text = plain($html);
+    if (mb_strlen($text) <= 160) return $text;
+    $start = mb_substr($text, 0, 159);
+    if (!str_contains($start, ' ')) return explode(' ', $text, 2)[0];
+    return rtrim(preg_replace('/\s+\S*$/u', '', $start)) . '…';
+}
+
+function detail_languages(array $row): array
+{
+    $body = array_key_exists('content', $row) ? 'content' : (!empty($row['overview']) ? 'overview' : 'description');
+    $en = $row['content_en'] ?? [];
+    $id = $row['content_id'] ?? [];
+    $source = $en['source_language'] ?? $id['source_language'] ?? '';
+    if (!in_array($source, ['en','id'], true)) {
+        $source = (!empty($en['title']) && $en['title'] === $row['title']) || (!empty($id['title']) && $id['title'] !== $row['title']) ? 'en' : 'id';
+    }
+    $other = $source === 'id' ? 'en' : 'id';
+    $translation = $row['content_' . $other] ?? [];
+    foreach ($body === 'content' ? ['content'] : ['overview','description'] as $field) {
+        $base = ($row['content_' . $source][$field] ?? '') ?: ($row[$field] ?? '');
+        $translated = $translation[$field] ?? '';
+        if (!empty($translation['title']) && is_string($translated) && trim($translated) !== '' && trim($translated) !== trim($base)) return [$source, $other];
+    }
+    return [$source];
+}
 function image_url(string $image, string $site): string
 {
     if (preg_match('~^https://[^\s<>"\x27]+$~D', $image)) return $image;
@@ -229,20 +258,26 @@ function localized(array $row, string $locale): array
 {
     $content = $row['content_' . $locale] ?? [];
     // Locale payloads may change text, never identity, publication state or URLs.
-    $fields = ['title', 'excerpt', 'content', 'author', 'category', 'description', 'overview', 'client', 'seo_title', 'seo_description', 'cover_alt', 'target_keyword'];
+    $fields = ['title', 'excerpt', 'content', 'author', 'category', 'description', 'overview', 'client', 'seo_title', 'seo_description', 'cover_alt', 'social_image'];
+    if ($locale !== detail_languages($row)[0]) foreach (['seo_title','seo_description','excerpt','cover_alt'] as $field) $row[$field] = '';
     foreach ($fields as $field) if (isset($content[$field]) && is_string($content[$field])) $row[$field] = $content[$field];
     return $row;
 }
 
 /** Same crawler preview model as Pages Functions; React renders the existing UI. */
-function render_document(string $shell, array $row, string $kind, string $locale, array $config): string
+function render_document(string $shell, array $row, string $kind, string $locale, array $config, array $related = []): string
 {
+    $languages = detail_languages($row);
+    $requested = $locale;
+    if (!in_array($locale, $languages, true)) $locale = $languages[0];
     $display = localized($row, $locale);
     $site = $config['site_url'];
     $route = '/' . $locale . '/' . $kind . '/' . $row['slug'] . '/';
-    $title = (trim($display['seo_title'] ?? '') ?: $display['title']) . ($kind === 'news' ? ' — Visitiga' : ' | Visitiga Media');
-    $description = trim($display['seo_description'] ?? '') ?: ($display['excerpt'] ?? $display['description'] ?? mb_substr(plain($display['content'] ?? ''), 0, 160));
-    $image = image_url($row[$kind === 'news' ? 'cover_image' : 'image_url'] ?? '', $site);
+    $title = plain($display['seo_title'] ?? '') ?: plain($display['title']);
+    if (!preg_match('/\bvisitiga(?: media)?\s*$/iu', $title)) $title .= ' | Visitiga Media';
+    $description = plain($display['seo_description'] ?? '') ?: plain($display[$kind === 'news' ? 'excerpt' : 'description'] ?? '') ?: snippet($display[$kind === 'news' ? 'content' : 'overview'] ?? '');
+    $cover = $row[$kind === 'news' ? 'cover_image' : 'image_url'] ?? '';
+    $image = image_url(($display['social_image'] ?? '') ?: $cover, $site);
     $canonical = $site . $route;
     $document = new \DOMDocument('1.0', 'UTF-8');
     $previousErrors = libxml_use_internal_errors(true);
@@ -257,9 +292,9 @@ function render_document(string $shell, array $row, string $kind, string $locale
     $titleNode->appendChild($document->createTextNode($title));
     $head->appendChild($titleNode);
     $metas = [
-        'description' => $description, 'robots' => ($config['staging'] ?? true) ? 'noindex, follow' : 'index, follow',
+        'description' => $description, 'robots' => ($config['staging'] ?? true) || $requested !== $locale ? 'noindex, follow' : 'index, follow',
         'og:title' => $title, 'og:description' => $description, 'og:type' => $kind === 'news' ? 'article' : 'website',
-        'og:url' => $canonical, 'og:image' => $image, 'og:image:alt' => $display['cover_alt'] ?? $display['title'],
+        'og:url' => $canonical, 'og:image' => $image, 'og:image:alt' => ($display['cover_alt'] ?? '') ?: $display['title'],
         'og:locale' => $locale === 'id' ? 'id_ID' : 'en_US', 'og:site_name' => 'Visitiga Media',
         'twitter:card' => 'summary_large_image', 'twitter:title' => $title, 'twitter:description' => $description, 'twitter:image' => $image,
     ];
@@ -273,7 +308,7 @@ function render_document(string $shell, array $row, string $kind, string $locale
         $node->setAttribute('content', (string) $value);
         $head->appendChild($node);
     }
-    foreach (['canonical' => $locale, 'id' => 'id', 'en' => 'en', 'x-default' => 'en'] as $key => $language) {
+    foreach (['canonical' => $locale] + array_combine($languages, $languages) + ['x-default' => in_array('en', $languages, true) ? 'en' : 'id'] as $key => $language) {
         $node = $document->createElement('link');
         $node->setAttribute('rel', $key === 'canonical' ? 'canonical' : 'alternate');
         if ($key !== 'canonical') $node->setAttribute('hreflang', $key);
@@ -283,16 +318,17 @@ function render_document(string $shell, array $row, string $kind, string $locale
     $schema = [
         '@context' => 'https://schema.org', '@type' => $kind === 'news' ? 'Article' : 'CreativeWork',
         $kind === 'news' ? 'headline' : 'name' => $display['title'], 'description' => $description, 'image' => $image,
-        'url' => $canonical, 'mainEntityOfPage' => $canonical,
+        'url' => $canonical, 'mainEntityOfPage' => $canonical, 'inLanguage' => $locale,
         'publisher' => ['@type' => 'Organization', 'name' => 'Visitiga Media', 'logo' => ['@type' => 'ImageObject', 'url' => $site . '/visitiga-media-logo.png']],
     ];
+    if (!$cover && empty($display['social_image'])) unset($schema['image']);
     if ($kind === 'news') $schema += ['datePublished' => $row['published_at'], 'dateModified' => $row['updated_at'] ?? $row['published_at'], 'author' => ['@type' => 'Person', 'name' => $display['author'] ?? 'Visitiga Media']];
     $breadcrumbs = ['@context' => 'https://schema.org', '@type' => 'BreadcrumbList', 'itemListElement' => [
         ['@type' => 'ListItem', 'position' => 1, 'name' => $locale === 'id' ? 'Beranda' : 'Home', 'item' => $site . '/' . $locale . '/'],
         ['@type' => 'ListItem', 'position' => 2, 'name' => $kind === 'news' ? ($locale === 'id' ? 'Berita' : 'News') : 'Portfolio', 'item' => $site . '/' . $locale . '/' . $kind . '/'],
         ['@type' => 'ListItem', 'position' => 3, 'name' => $display['title'], 'item' => $canonical],
     ]];
-    $bootstrap = ['route' => $route] + ($kind === 'news' ? ['article' => $row, 'news' => [$row]] : ['portfolio' => $row, 'portfolios' => [$row]]);
+    $bootstrap = ['route' => '/' . $requested . '/' . $kind . '/' . $row['slug'] . '/'] + ($kind === 'news' ? ['article' => $row, 'news' => [$row]] : ['portfolio' => $row, 'portfolios' => [$row]]);
     foreach ([['page-structured-data', 'application/ld+json', [$schema, $breadcrumbs]], ['visitiga-prerender-data', 'application/json', $bootstrap]] as [$id, $type, $data]) {
         $node = $document->createElement('script');
         $node->setAttribute('id', $id);
@@ -304,20 +340,59 @@ function render_document(string $shell, array $row, string $kind, string $locale
     $html->setAttribute('lang', $locale);
     $html->setAttribute('data-prerendered', 'true');
     $html->setAttribute('data-site-url', $site);
+    $html->setAttribute('data-staging', ($config['staging'] ?? true) ? 'true' : 'false');
     $preview = $document->createElement('div');
     $preview->setAttribute('id', 'prerender-content');
     $main = $document->createElement('main');
     $main->setAttribute('id', 'main-content');
     $article = $document->createElement('article');
-    foreach ([['p', $display['category'] ?? ''], ['h1', $display['title']], ['p', $display['excerpt'] ?? $display['description'] ?? ''], ['p', plain($display['content'] ?? $display['overview'] ?? '')]] as [$tag, $text]) {
+    $byline = implode(' · ', array_filter([$display['author'] ?? '', $display['category'] ?? '', substr($row['published_at'] ?? '', 0, 10)]));
+    $header = [['p', $display['category'] ?? ''], ['h1', $display['title']], ['p', $kind === 'news' ? $byline : ($display['description'] ?? '')]];
+    if ($requested !== $locale) array_unshift($header, ['p', $requested === 'en' ? 'This page is available in Indonesian.' : 'Halaman ini tersedia dalam bahasa Inggris.']);
+    foreach ($header as [$tag, $text]) {
         $node = $document->createElement($tag);
         $node->appendChild($document->createTextNode((string) $text));
         $article->appendChild($node);
     }
     $img = $document->createElement('img');
-    $img->setAttribute('src', $image);
-    $img->setAttribute('alt', $display['cover_alt'] ?? $display['title']);
-    $article->appendChild($img);
+    $img->setAttribute('src', image_url($cover, $site));
+    $img->setAttribute('alt', ($display['cover_alt'] ?? '') ?: $display['title']);
+    $img->setAttribute('fetchpriority', 'high');
+    if ($cover !== '') $article->appendChild($img);
+    $body = article_body($display[$kind === 'news' ? 'content' : 'overview'] ?? '');
+    foreach (iterator_to_array($body->getElementsByTagName('h1')) as $heading) {
+        $section = $body->ownerDocument->createElement('h2');
+        while ($heading->firstChild) $section->appendChild($heading->firstChild);
+        $heading->parentNode->replaceChild($section,$heading);
+    }
+    foreach ($body->childNodes as $child) $article->appendChild($document->importNode($child, true));
+    if ($kind === 'news') {
+        $encoded = rawurlencode($canonical);
+        $share = ['LinkedIn'=>'https://www.linkedin.com/sharing/share-offsite/?url=' . $encoded, 'WhatsApp'=>'https://wa.me/?text=' . $encoded,
+            'X'=>'https://twitter.com/intent/tweet?url=' . $encoded, 'Facebook'=>'https://www.facebook.com/sharer/sharer.php?u=' . $encoded,
+            'Email'=>'mailto:?subject=' . rawurlencode($display['title']) . '&body=' . $encoded];
+        $article->appendChild($document->createElement('h2',$locale === 'id' ? 'Bagikan' : 'Share'));
+        $links = [];
+        foreach ($related as $item) {
+            if (!slug_valid($item['slug'] ?? '') || $item['slug'] === $row['slug']) continue;
+            $links['/' . $locale . '/news/' . $item['slug'] . '/'] = ($item['content_' . $locale]['title'] ?? '') ?: $item['title'];
+            if (count($links) === 6) break;
+        }
+        foreach ($share as $name=>$href) {
+            $link = $document->createElement('a',$name);
+            $link->setAttribute('href',$href);
+            $article->appendChild($link);
+            $article->appendChild($document->createTextNode(' '));
+        }
+        if ($links) {
+            $article->appendChild($document->createElement('h2',$locale === 'id' ? 'Artikel terkait' : 'Related articles'));
+            $list = $article->appendChild($document->createElement('ul'));
+            foreach ($links as $href=>$text) {
+                $link = $document->createElement('a'); $link->appendChild($document->createTextNode($text)); $link->setAttribute('href',$href);
+                $list->appendChild($document->createElement('li'))->appendChild($link);
+            }
+        }
+    }
     $main->appendChild($article);
     $preview->appendChild($main);
     $root = $document->getElementById('root');
@@ -335,31 +410,33 @@ function detail(array $config, string $shell, string $locale, string $kind, stri
     $row = $kind === 'news'
         ? query($config, 'news', '*', ['slug' => 'eq.' . $slug, 'published_at' => 'not.is.null', 'limit' => '1'])[0] ?? null
         : query_one($config, 'portfolios', 'slug', $slug);
-    if ($kind === 'portfolio' && !$row) {
-        $alias = query_one($config, 'portfolio_slug_aliases', 'old_slug', $slug);
-        if ($alias && preg_match('/^[a-f0-9-]{36}$/iD', $alias['portfolio_id'] ?? '')) $row = query_one($config, 'portfolios', 'id', $alias['portfolio_id']);
-        if ($row && slug_valid($row['slug'] ?? '') && $row['slug'] !== $slug) return redirect('/' . $locale . '/portfolio/' . $row['slug'] . '/');
+    if (!$row) {
+        $alias = query_one($config, $kind . '_slug_aliases', 'old_slug', $slug);
+        if ($alias && preg_match('/^[a-f0-9-]{36}$/iD', $alias[$kind . '_id'] ?? '')) $row = query_one($config, $kind === 'news' ? 'news' : 'portfolios', 'id', $alias[$kind . '_id']);
+        if ($row && ($kind !== 'news' || !empty($row['published_at'])) && slug_valid($row['slug'] ?? '') && $row['slug'] !== $slug) return redirect('/' . $locale . '/' . $kind . '/' . $row['slug'] . '/');
     }
     if (!$row || ($kind === 'news' && empty($row['published_at']))) return result(404, 'Content not found', 'text/plain; charset=utf-8', ['X-Robots-Tag' => 'noindex']);
     if (!slug_valid($row['slug'] ?? '') || $row['slug'] !== $slug) throw new RuntimeException('Invalid record identity');
-    return result(200, render_document($shell, $row, $kind, $locale, $config));
+    $related = $kind === 'news' ? query($config, 'news', 'slug,title,content_id,content_en', ['published_at'=>'not.is.null','order'=>'published_at.desc','limit'=>'7']) : [];
+    return result(200, render_document($shell, $row, $kind, $locale, $config, $related));
 }
 
 function sitemap(array $config, array $build): array
 {
-    $news = query_all($config, 'news', 'slug,updated_at,published_at', ['published_at' => 'not.is.null', 'order' => 'slug.asc']);
-    $portfolios = query_all($config, 'portfolios', 'slug,updated_at', ['order' => 'slug.asc']);
+    $news = sitemap_rows($config, 'news', 'slug,updated_at,published_at,title,content,content_id,content_en', ['published_at' => 'not.is.null', 'order' => 'slug.asc']);
+    $portfolios = sitemap_rows($config, 'portfolios', 'slug,updated_at,title,overview,description,content_id,content_en', ['order' => 'slug.asc']);
     $routes = array_map(static fn ($path) => ['path' => $path], $build['static_routes']);
     foreach (['news' => $news, 'portfolio' => $portfolios] as $kind => $rows) foreach ($rows as $row) {
         if (!slug_valid($row['slug'] ?? '')) throw new RuntimeException('Invalid sitemap slug');
-        $routes[] = ['path' => '/' . $kind . '/' . $row['slug'], 'lastmod' => $row['updated_at'] ?? $row['published_at'] ?? null];
+        $routes[] = ['path' => '/' . $kind . '/' . $row['slug'], 'languages' => detail_languages($row), 'lastmod' => $row['updated_at'] ?? $row['published_at'] ?? null];
     }
     if (count($routes) > 25000) throw new RuntimeException('Sitemap needs multiple files');
     $xml = '<?xml version="1.0" encoding="UTF-8"?>' . "\n" . '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">';
-    foreach ($routes as $entry) foreach (['id', 'en'] as $locale) {
+    foreach ($routes as $entry) foreach (($entry['languages'] ?? ['id', 'en']) as $locale) {
         $path = $entry['path'] === '/' ? '/' : rtrim($entry['path'], '/') . '/';
         $xml .= '<url><loc>' . escape($config['site_url'] . '/' . $locale . $path) . '</loc>';
-        foreach (['id' => 'id', 'en' => 'en', 'x-default' => 'en'] as $alternate => $language) $xml .= '<xhtml:link rel="alternate" hreflang="' . $alternate . '" href="' . escape($config['site_url'] . '/' . $language . $path) . '" />';
+        $languages = $entry['languages'] ?? ['id', 'en'];
+        foreach (array_combine($languages,$languages) + ['x-default' => in_array('en',$languages,true) ? 'en' : 'id'] as $alternate => $language) $xml .= '<xhtml:link rel="alternate" hreflang="' . $alternate . '" href="' . escape($config['site_url'] . '/' . $language . $path) . '" />';
         if (!empty($entry['lastmod'])) {
             $time = strtotime($entry['lastmod']);
             if ($time === false) throw new RuntimeException('Invalid modification date');
@@ -441,6 +518,13 @@ function translate(array $request, array $config, callable $http): array
     return json_result(200, ['content' => $content]);
 }
 
+function missing_page(string $root, string $path): array
+{
+    $name = str_starts_with($path,'/en/') && is_file($root . '/en/404.html') ? '/en/404.html' : '/404.html';
+    $html = is_file($root . $name) ? file_get_contents($root . $name) : 'Not found';
+    return result(404, $html ?: 'Not found', 'text/html; charset=utf-8', ['X-Robots-Tag'=>'noindex']);
+}
+
 /** Pure dispatcher, shared by PHP integration tests and the production entry. */
 function handle(array $request, array $config, array $build, string $shell, string $publicRoot, callable $http): array
 {
@@ -480,6 +564,7 @@ function handle(array $request, array $config, array $build, string $shell, stri
             if (!slug_valid($matches[3])) return result(404, 'Not found');
             // Confirm existence before adding slash: missing content stays a 404.
             $response = $resolveDetail($matches[1], $matches[2], $matches[3]);
+            if ($response['status'] === 404) return missing_page($publicRoot,$path);
             if ($response['status'] === 200 && !str_ends_with($path, '/')) return redirect($path . '/');
             return $response;
         }
@@ -502,8 +587,7 @@ function handle(array $request, array $config, array $build, string $shell, stri
             if ($html === false) throw new RuntimeException('Missing prerender');
             return result(200, $html, 'text/html; charset=utf-8', ['Cache-Control' => 'no-cache, max-age=0, must-revalidate']);
         }
-        $notFound = file_get_contents($publicRoot . '/404.html');
-        return result(404, $notFound === false ? 'Not found' : $notFound, 'text/html; charset=utf-8', ['X-Robots-Tag' => 'noindex']);
+        return missing_page($publicRoot,$path);
     } catch (ApiProblem $error) {
         return json_result($error->status, ['error'=>$error->getMessage(), 'code'=>$error->apiCode]);
     } catch (\PDOException $error) {

@@ -69,7 +69,7 @@ npm.cmd run test:lighthouse
 - [ ] Referensi snapshot, hash, dan pemeriksaan operator tentang database/media dicatat. Keputusan per kelompok URL, mapping final dan hasil uji GET/HEAD disetujui.
 - [ ] Qwords mengonfirmasi handler `application/x-httpd-php84` bekerja hanya untuk `/_qwords.php` setelah rewrite internal. Pada replika, gunakan probe privat sementara dan hilangkan setelah verifikasi. Pastikan PHP yang digunakan aplikasi legacy tetap sesuai, fungsi child rewrite dan Authorization bekerja, dan PHP tidak tersaji sebagai source. Aktifkan `QWORDS_DISPATCHER_PHP84=true` setelah bukti ini tersedia. Jika handler domain sudah memberikan PHP 8.4 kepada dispatcher secara terisolasi dan terbukti, dokumentasikan konfigurasi itu.
 - [ ] Selesaikan [uji Smart Classroom dan UAI](QWORDS_LEGACY_AUDIT.md), termasuk dependensi silang, baseline subdomain dan rules child. Pastikan salinan replika tidak mengakses data produksi untuk tindakan tulis.
-- [ ] Verifikasi backup lokal WordPress, dotfiles, symlink yang sah, aset, hak akses direktori, dan jalur rollback. Ukur inode aktual dari DirectAdmin.
+- [ ] Verifikasi backup lokal WordPress, dotfiles, symlink yang sah, aset, hak akses direktori, dan jalur rollback. Ukur inode aktual dari cPanel.
 - [ ] Simpan HTML Search Console yang asli jika dipakai dan aturan ACME yang sah. Tetapkan filename persis serta jadwalkan jeda edit CMS dan jendela pemulihan.
 
 ## Inventaris pemindahan dan penyimpanan
@@ -89,7 +89,9 @@ Gunakan lokasi sumber dan tujuan persis dari File Manager. Tinjau per file untuk
 2. Buat direktori arsip privat bertanggal pada filesystem yang sama. Di jendela cutover, gunakan **Move** di File Manager, simpan struktur folder dan dotfiles, serta catat pasangan jalur untuk rollback. Konfirmasi arsip dapat dibaca dari File Manager dan tak memiliki alias publik.
 3. Verifikasi URL root legacy inactive memberi hasil sesuai keputusan migrasi. Pertahankan database aplikasi, akun dan pengaturan vhost. Simpan folder hasil Move sampai periode rollback berakhir.
 
-## Deployment manual di DirectAdmin
+## Deployment manual di cPanel
+
+Document root produksi adalah `/home/visitiga/public_html/`. Simpan konfigurasi, storage dan arsip di luar root tersebut. [Lokasi staging dan produksi](../DEPLOY_QWORDS.md)
 
 1. Unggah ZIP final ke `deployment-production/` di luar document root. Verifikasi ulang hash. Ekstrak ke direktori privat itu melalui File Manager. Periksa manifest dan isi `public_html/` serta `qwords-private/`. Tempatkan konfigurasi privat di sibling `qwords-private/`. Simpan data di sibling `visitiga-data/` dengan subdirektori `media/`, `documents/`, dan `sessions/` serta izin minimum yang diperbolehkan hosting.
 2. Simpan salinan `.htaccess` lama, konfigurasi privat, aturan provider dan isi manifest lama. Siapkan daftar lokasi sumber-ke-tujuan dan pastikan ruang tersedia untuk rollback. Salin mapping JSON ke sibling privat dan validasi formatnya.

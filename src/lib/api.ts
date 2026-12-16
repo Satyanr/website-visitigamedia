@@ -103,7 +103,7 @@ export const api = {
     },
     getPublicUrl: (path: string) => ({ data: { publicUrl: `/media/${path.split('/').map(encodeURIComponent).join('/')}` } }),
     list: (folder: string, options: { limit: number; offset: number }) =>
-      safe(() => request<{ name: string }[]>(`admin/media?${new URLSearchParams({ folder, limit: String(options.limit), offset: String(options.offset) })}`), []),
+      safe(() => request<{ name: string; bytes: number; mime: string }[]>(`admin/media?${new URLSearchParams({ folder, limit: String(options.limit), offset: String(options.offset) })}`), []),
     remove: (paths: string[]) => safe(() => request('admin/media', 'DELETE', { paths }), null),
   },
 };

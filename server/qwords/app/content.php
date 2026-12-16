@@ -20,7 +20,7 @@ function content_rows(PDO $db, string $table, string $select, array $filters): a
 {
     $options = ['fields' => $select, 'filters' => []];
     foreach ($filters as $key => $value) {
-        if ($key === 'order') $options['sort'] = [[$value === 'slug.asc' ? 'slug' : $value, true]];
+        if ($key === 'order') $options['sort'] = $value === 'published_at.desc' ? [['published_at', false]] : [[$value === 'slug.asc' ? 'slug' : $value, true]];
         elseif ($key === 'limit' || $key === 'offset') $options[$key] = (int) $value;
         elseif ($value === 'not.is.null') $options['filters'][] = [$key, 'not-null', null];
         elseif (str_starts_with($value, 'eq.')) $options['filters'][] = [$key, 'eq', substr($value, 3)];
@@ -62,7 +62,7 @@ function content_write(PDO $db, string $table, string $method, array $record, ar
             sql($db, "DELETE FROM `$table` WHERE id=?", [$id]);
             return ['rows' => [['id' => $id]]];
         }
-        if ($table === 'portfolios' && isset($record['slug'])) check_portfolio_slug($db, $record['slug'], $id, $old['slug'] ?? null);
+        if (in_array($table, ['portfolios','news'], true) && isset($record['slug'])) check_detail_slug($db, $table, $record['slug'], $id, $old['slug'] ?? null);
         $newId = $id ?? uuid();
         if ($method === 'PATCH') {
             $assignments = implode(',', array_map(static fn ($key) => "`$key`=?", array_keys($record)));
@@ -149,11 +149,19 @@ function article_direct_video(string $path): bool
 function sanitize_article(string $html): string
 {
     if (!str_contains($html, '<')) return $html;
+    $body = article_body($html);
+    $result = '';
+    foreach ($body->childNodes as $node) $result .= $body->ownerDocument->saveHTML($node);
+    return $result;
+}
+
+function article_body(string $html): \DOMElement
+{
     $document = new \DOMDocument();
     $document->loadHTML('<html><head><meta charset="UTF-8"></head><body>' . $html . '</body></html>',
         LIBXML_NONET | LIBXML_NOERROR | LIBXML_NOWARNING);
     $body = $document->getElementsByTagName('body')->item(0);
-    if (!$body) return '';
+    if (!$body) return $document->createElement('body');
     $nodes = iterator_to_array($body->getElementsByTagName('*'));
     $allowed = ['p','br','span','div','strong','em','u','b','i','s','strike','sub','sup','h1','h2','h3','h4','h5','h6',
         'blockquote','ol','ul','li','a','img','hr','pre','code','table','tbody','thead','tfoot','tr','td','th','figure','figcaption'];
@@ -199,18 +207,17 @@ function sanitize_article(string $html): string
         }
         if ($node->tagName === 'img' && !$node->hasAttribute('src')) $node->parentNode?->removeChild($node);
     }
-    $result = '';
-    foreach ($body->childNodes as $node) $result .= $document->saveHTML($node);
-    return $result;
+    return $body;
 }
 
-function check_portfolio_slug(PDO $db, string $slug, ?string $id, ?string $previous): void
+function check_detail_slug(PDO $db, string $table, string $slug, ?string $id, ?string $previous): void
 {
     if ($slug === $previous) return;
-    $alias = sql($db, 'SELECT portfolio_id FROM portfolio_slug_aliases WHERE old_slug=?', [$slug])->fetchColumn();
+    [$aliases, $key] = $table === 'news' ? ['news_slug_aliases','news_id'] : ['portfolio_slug_aliases','portfolio_id'];
+    $alias = sql($db, "SELECT $key FROM $aliases WHERE old_slug=?", [$slug])->fetchColumn();
     if ($alias && $alias !== $id) throw new ApiProblem(409, 'Slug sudah digunakan.', '23505');
-    if ($alias) sql($db, 'DELETE FROM portfolio_slug_aliases WHERE old_slug=?', [$slug]);
-    if ($id && $previous) insert_values($db, 'portfolio_slug_aliases', ['old_slug'=>$previous,'portfolio_id'=>$id]);
+    if ($alias) sql($db, "DELETE FROM $aliases WHERE old_slug=?", [$slug]);
+    if ($id && $previous) insert_values($db, $aliases, ['old_slug'=>$previous,$key=>$id]);
 }
 
 function save_service_landing(PDO $db, array $input): void
