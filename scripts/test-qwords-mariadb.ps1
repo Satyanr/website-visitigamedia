@@ -36,12 +36,17 @@ CREATE USER '$fixtureUser'@'127.0.0.1' IDENTIFIED BY '$fixturePassword';
 GRANT ALL ON $database.* TO '$fixtureUser'@'127.0.0.1';
 CREATE DATABASE migration_003_test CHARACTER SET utf8mb4;
 GRANT ALL ON migration_003_test.* TO '$fixtureUser'@'127.0.0.1';
+CREATE DATABASE content_sync_test CHARACTER SET utf8mb4;
+GRANT ALL ON content_sync_test.* TO '$fixtureUser'@'127.0.0.1';
 "@ | & "$MariaBin/mysql.exe" @client
         Assert-Exit 'Fixture database creation'
         foreach ($migration in (Get-ChildItem 'server/qwords/database/0*.sql' | Sort-Object Name)) {
             Get-Content -Raw -Encoding UTF8 -LiteralPath $migration.FullName |
                 & "$MariaBin/mysql.exe" @client --default-character-set=utf8mb4 $database
             Assert-Exit $migration.Name
+            Get-Content -Raw -Encoding UTF8 -LiteralPath $migration.FullName |
+                & "$MariaBin/mysql.exe" @client --default-character-set=utf8mb4 content_sync_test
+            Assert-Exit "Content sync fixture $($migration.Name)"
         }
 
         $settings = @{
@@ -62,6 +67,8 @@ GRANT ALL ON migration_003_test.* TO '$fixtureUser'@'127.0.0.1';
             & "$MariaBin/mysqld.exe" --version
             php tests/qwords/migration-003.php
             Assert-Exit 'Migration 003 integration'
+            php tests/qwords/content-sync.php
+            Assert-Exit 'Content sync integration'
             npm.cmd run test:qwords
             Assert-Exit 'Qwords regression'
         } finally {

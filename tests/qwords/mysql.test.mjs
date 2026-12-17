@@ -167,12 +167,24 @@ test('real MariaDB/MySQL HTTP integration', { skip: !enabled && process.env.QWOR
     const renamed = await http('/api/admin/portfolios?filters='+encodeURIComponent(JSON.stringify([['id','eq',projectId]])),
       {admin:true,method:'PATCH',payload:{slug:'renamed-'+suffix}});
     assert.equal(renamed.status,200);
-    assert.equal((await http('/id/portfolio/'+project.slug+'/')).headers.get('location'),'/id/portfolio/renamed-'+suffix+'/');
+    const previousProject = await http('/id/portfolio/'+project.slug+'/');
+    assert.equal(previousProject.status,301);
+    assert.equal(previousProject.headers.get('location'),'/id/portfolio/renamed-'+suffix+'/');
+    assert.equal((await http('/id/portfolio/renamed-'+suffix+'/')).status,200);
     const landing = seed.service_landings[0], related = {p_portfolio_ids:[projectId]};
     for (const [field,value] of Object.entries(landing)) if (field !== 'updated_at') related['p_'+field] = value;
     assert.equal((await http('/api/actions/save_service_landing',{admin:true,method:'POST',payload:related})).status,200);
     const service = '/api/content/service_landings?fields='+encodeURIComponent('*,service_landing_portfolios(portfolio_id,position)');
     assert.ok((await (await http(service)).json()).rows.some((row)=>row.service_landing_portfolios[0]?.portfolio_id===projectId));
+    // Exercise deletion only on a new, unrelated synthetic project in the loopback test database.
+    const disposable = await http('/api/admin/portfolios',{admin:true,method:'POST',payload:{...project,slug:'temporary-'+suffix}});
+    assert.equal(disposable.status,200);
+    const temporaryId = (await disposable.json()).rows[0].id;
+    assert.ok(temporaryId && temporaryId !== projectId);
+    const temporaryFilter = '?filters='+encodeURIComponent(JSON.stringify([['id','eq',temporaryId]]));
+    assert.equal((await http('/api/admin/portfolios'+temporaryFilter,{admin:true,method:'DELETE'})).status,200);
+    assert.equal((await http('/id/portfolio/temporary-'+suffix+'/')).status,404);
+    assert.equal((await http('/id/portfolio/renamed-'+suffix+'/')).status,200);
     const job = { title:'Fixture job',department:'Fixture',location:'Fixture',employment_type:'Fixture',
       description:'A private draft test',qualifications:[],responsibilities:[],deadline:null,status:'draft',sort_order:0 };
     const createdJob = await http('/api/admin/careers_jobs',{admin:true,method:'POST',payload:job});
