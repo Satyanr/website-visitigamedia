@@ -34,6 +34,8 @@ try {
 CREATE DATABASE $database CHARACTER SET utf8mb4;
 CREATE USER '$fixtureUser'@'127.0.0.1' IDENTIFIED BY '$fixturePassword';
 GRANT ALL ON $database.* TO '$fixtureUser'@'127.0.0.1';
+CREATE DATABASE migration_003_test CHARACTER SET utf8mb4;
+GRANT ALL ON migration_003_test.* TO '$fixtureUser'@'127.0.0.1';
 "@ | & "$MariaBin/mysql.exe" @client
         Assert-Exit 'Fixture database creation'
         foreach ($migration in (Get-ChildItem 'server/qwords/database/0*.sql' | Sort-Object Name)) {
@@ -58,6 +60,8 @@ GRANT ALL ON $database.* TO '$fixtureUser'@'127.0.0.1';
                 [Environment]::SetEnvironmentVariable($key, $settings[$key])
             }
             & "$MariaBin/mysqld.exe" --version
+            php tests/qwords/migration-003.php
+            Assert-Exit 'Migration 003 integration'
             npm.cmd run test:qwords
             Assert-Exit 'Qwords regression'
         } finally {

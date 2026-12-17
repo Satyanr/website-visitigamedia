@@ -27,7 +27,7 @@ try {
 ```
 
 3. Bandingkan jumlah dan ID record terbit, timestamp revisi, enam slide homepage, dan sampel artikel/portfolio bilingual dengan CMS staging dan salinan produksi. Pastikan file yang direferensikan di `/media/` ada di storage privat produksi dengan metadata database yang cocok, termasuk gambar hero dan embed video same-origin. Build menolak referensi ke origin staging maupun dokumen privat. Catat media hilang dan selesaikan dengan operator sebelum build.
-4. Simpan snapshot dan catatan provenance secara privat. Gunakan `.env.example` untuk pengaturan build dan `qwords-production.config.example.php` untuk PHP. Isi kredensial hanya di `qwords-private/config.php` pada hosting dan simpan `wordpress-redirects.json` di lokasi privat yang sama. Pertahankan administrator, data CMS, dan skema versi 1 serta 2 pada database dedicated yang sudah disiapkan.
+4. Simpan snapshot dan catatan provenance secara privat. Gunakan `.env.example` untuk pengaturan build dan `qwords-production.config.example.php` untuk PHP. Isi kredensial hanya di `qwords-private/config.php` pada hosting dan simpan `wordpress-redirects.json` di lokasi privat yang sama. Pertahankan administrator, data CMS, dan skema versi 1 serta 2 pada database dedicated yang sudah disiapkan. Setelah disetujui, [impor hanya 003 dan verifikasi](MYSQL_DATABASE_SETUP.md#upgrade-002-ke-003) sebelum mengaktifkan CMS.
 
 ## Build dan verifikasi lokal
 

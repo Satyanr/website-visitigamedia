@@ -23,7 +23,7 @@ Pengujian lokal 25 November 2026 (WIB). MariaDB 10.4.32 berjalan pada loopback d
 
 ## Staging sebelum cutover
 
-1. Pilih PHP 8.4 untuk domain dan jalankan probe. Konfirmasi ekstensi, MySQL/MariaDB vendor, skema versi 2, TLS, akses private folder, `open_basedir`, FastCGI dan kebutuhan `AllowOverride`. Uji LiteSpeed redirect/cache, HSTS setelah Force HTTPS, CSP dan gzip/Brotli.
+1. Pilih PHP 8.4 untuk domain dan jalankan probe. Konfirmasi ekstensi, MySQL/MariaDB vendor, skema versi 1, 2 dan 3 serta tabel alias News, TLS, akses private folder, `open_basedir`, FastCGI dan kebutuhan `AllowOverride`. Uji LiteSpeed redirect/cache, HSTS setelah Force HTTPS, CSP dan gzip/Brotli.
 2. Dengan database staging terisolasi, periksa admin login/logout, idle/absolut expiry, disabled role, CSRF, session fixation, update password dan read-after-write. Lakukan edit kedua bahasa, draft/publish/delete, upload image/PDF/video, komentar, leads, Careers, dashboard dan observability.
 3. Bandingkan inventory data/media asli dengan data hasil import. Uji dry-run FK/checksum dan QA manual untuk media yang hilang. Verifikasi private downloads dan hilangnya sumber data eksternal pada browser/network.
 4. Uji canonical, hreflang, Open Graph/Twitter, JSON-LD, sitemap dan status 200/301/404/410/503 setelah CMS berubah. Uji staging noindex, admin noindex dan konfigurasi produksi indexable. Rebuild artifact dari snapshot publik untuk halaman statis. Bandingkan CWV/TTFB dengan profil yang sama di staging. Budget aset lokal hanya mengukur bundle, CSS, hero dan logo terkait.

@@ -23,7 +23,11 @@ $migrate = static function (string $mode) use ($argv): void {
     stream_get_contents($pipes[1]); fclose($pipes[1]);
     if (proc_close($process) !== 0) throw new RuntimeException('Alias migration failed.');
 };
+$versions = static fn () => $db->query('SELECT version, applied_at FROM schema_versions ORDER BY version')->fetchAll();
+$installed = $versions();
+if (array_column($installed, 'version') !== [1, 2, 3]) throw new RuntimeException('Incomplete migration history.');
 foreach (['--dry-run','--rollback','--dry-run','--apply','--apply'] as $mode) $migrate($mode);
+if ($versions() !== $installed) throw new RuntimeException('Migration history changed on reapply.');
 $slides = array_map(static fn ($title) => ['image_url'=>'','content_en'=>['title'=>$title],'content_id'=>['title'=>'Teks tetap']],
     ['ADVERTISING','OUTDOOR LED','INDOOR EXPERIENCE','VIDEOTRON RENTAL','BUY YOUR VIDEOTRON','EVENT IMPACT']);
 \Visitiga\Qwords\insert_values($db, 'homepage_content', [

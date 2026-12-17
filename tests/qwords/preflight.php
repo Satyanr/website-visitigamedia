@@ -37,7 +37,9 @@ try {
     if (($build['staging'] ?? false) !== true || ($build['offline'] ?? true)) throw new RuntimeException();
     \Visitiga\Qwords\validate_config($config, $build);
     $db = \Visitiga\Qwords\db($config);
-    $checks['database_schema'] = (int) \Visitiga\Qwords\sql($db, 'SELECT MAX(version) FROM schema_versions')->fetchColumn() === 2;
+    $checks['database_schema'] = \Visitiga\Qwords\sql($db, 'SELECT version FROM schema_versions ORDER BY version')
+        ->fetchAll(PDO::FETCH_COLUMN) === [1, 2, 3]
+        && \Visitiga\Qwords\sql($db, 'SELECT old_slug, news_id FROM news_slug_aliases LIMIT 0') !== false;
     $checks['private_storage'] = is_writable($config['session_path'] ?? '') && is_writable($config['media_path'] ?? '')
         && is_writable($config['private_media_path'] ?? '');
 } catch (Throwable) {

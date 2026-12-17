@@ -10,12 +10,24 @@ try {
     $active = in_array('news_slug_aliases',$tables,true);
     $archive = in_array('news_slug_aliases_archive',$tables,true);
     if ($active && $archive) throw new RuntimeException('Both alias tables exist. Review before continuing.');
-    $apply = $archive ? 'RENAME TABLE news_slug_aliases_archive TO news_slug_aliases' : file_get_contents(dirname(__DIR__) . '/database/003_news_slug_aliases.sql');
+    $apply = ($archive ? "RENAME TABLE news_slug_aliases_archive TO news_slug_aliases;\n" : '') . file_get_contents(dirname(__DIR__) . '/database/003_news_slug_aliases.sql');
     $rollback = 'RENAME TABLE news_slug_aliases TO news_slug_aliases_archive';
     if ($mode === '--dry-run') {
-        echo $active ? "Alias table installed.\n" : "Pending SQL\n" . $apply . "\n";
+        echo "SQL to apply and validate migration 003\n" . $apply . "\n";
         echo "Rollback preserves alias rows\n$rollback\n";
-    } elseif ($mode === '--apply' && !$active) { $pdo->exec($apply); echo "Installed.\n"; }
+    } elseif ($mode === '--apply') {
+        // Consume all results so errors after CREATE cannot go unnoticed.
+        $pdo->setAttribute(PDO::ATTR_EMULATE_PREPARES, true);
+        $statement = $pdo->query($apply);
+        $result = [];
+        do {
+            if ($statement->columnCount()) $result = $statement->fetch() ?: [];
+        } while ($statement->nextRowset());
+        if ((int) ($result['migration_003_ok'] ?? 0) !== 1 || (int) ($result['version_3_present'] ?? 0) !== 1) {
+            throw new RuntimeException('Migration 003 validation failed.');
+        }
+        echo "Migration 003 verified.\n";
+    }
     elseif ($mode === '--rollback' && $active) { $pdo->exec($rollback); echo "Archived.\n"; }
     else echo "Already in requested state.\n";
 } catch (Throwable $error) { fwrite(STDERR,"Migration failed. Inspect the private database configuration and alias table state.\n"); exit(1); }

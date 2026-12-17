@@ -18,7 +18,8 @@ function verify_zip(ZipArchive $zip): void
     }
     foreach (['public_html/.htaccess', 'public_html/_qwords.php', 'public_html/index.html', 'qwords-private/runtime.php',
         'qwords-private/config.example.php', 'qwords-private/shell.html', 'qwords-private/build.json',
-        'qwords-private/app/api.php','qwords-private/database/001_initial.sql'] as $required) {
+        'qwords-private/app/api.php','qwords-private/database/001_initial.sql',
+        'qwords-private/database/002_report_index.sql','qwords-private/database/003_news_slug_aliases.sql'] as $required) {
         if (!isset($expected[$required])) throw new RuntimeException('Required archive file missing');
     }
     $seen = [];
