@@ -1,0 +1,3836 @@
+[
+  {
+    "source": "/about/",
+    "previous": "/en/about/",
+    "failed": false,
+    "decision": "301",
+    "target": "/en/about/",
+    "reason": "WordPress About Visi Tiga Media and staging About Visitiga both describe the company and its solutions.",
+    "before": "301"
+  },
+  {
+    "source": "/services/",
+    "previous": "/en/services/",
+    "failed": false,
+    "decision": "301",
+    "target": "/en/services/",
+    "reason": "Both pages present the company service offering.",
+    "before": "301"
+  },
+  {
+    "source": "/news/",
+    "previous": "/en/news/",
+    "failed": false,
+    "decision": "301",
+    "target": "/en/news/",
+    "reason": "Both pages serve as the company article index.",
+    "before": "301"
+  },
+  {
+    "source": "/contact/",
+    "previous": "/en/contact/",
+    "failed": false,
+    "decision": "301",
+    "target": "/en/contact/",
+    "reason": "Both pages provide company contact information and inquiries.",
+    "before": "301"
+  },
+  {
+    "source": "/projects/",
+    "previous": "/en/portfolio/",
+    "failed": false,
+    "decision": "301",
+    "target": "/en/portfolio/",
+    "reason": "Both pages showcase Visitiga project installations.",
+    "before": "301"
+  },
+  {
+    "source": "/project/",
+    "previous": "/en/portfolio/",
+    "failed": false,
+    "decision": "301",
+    "target": "/en/portfolio/",
+    "reason": "The WordPress Portfolio Archive and staging Portfolio both list Visitiga projects.",
+    "before": "301"
+  },
+  {
+    "source": "/?p=5",
+    "previous": "/en/about/",
+    "failed": false,
+    "decision": "301",
+    "target": "/en/about/",
+    "reason": "Public WordPress GET redirects to /about/, which identifies page ID 5.",
+    "before": "301"
+  },
+  {
+    "source": "/?page_id=5",
+    "previous": "/en/about/",
+    "failed": false,
+    "decision": "301",
+    "target": "/en/about/",
+    "reason": "Public WordPress GET redirects to /about/, which identifies page ID 5.",
+    "before": "301"
+  },
+  {
+    "source": "/index.php?p=5",
+    "previous": "/en/about/",
+    "failed": false,
+    "decision": "301",
+    "target": "/en/about/",
+    "reason": "Public WordPress GET redirects to /about/, which identifies page ID 5.",
+    "before": "301"
+  },
+  {
+    "source": "/?p=7",
+    "previous": "/en/services/",
+    "failed": false,
+    "decision": "301",
+    "target": "/en/services/",
+    "reason": "Public WordPress GET redirects to /services/, which identifies page ID 7.",
+    "before": "301"
+  },
+  {
+    "source": "/?p=13",
+    "previous": "/en/contact/",
+    "failed": false,
+    "decision": "301",
+    "target": "/en/contact/",
+    "reason": "Public WordPress GET redirects to /contact/, which identifies page ID 13.",
+    "before": "301"
+  },
+  {
+    "source": "/?p=1594",
+    "previous": "/en/news/",
+    "failed": false,
+    "decision": "301",
+    "target": "/en/news/",
+    "reason": "Public WordPress GET redirects to /news/, which identifies page ID 1594.",
+    "before": "301"
+  },
+  {
+    "source": "/?p=1995",
+    "previous": "/en/portfolio/",
+    "failed": false,
+    "decision": "301",
+    "target": "/en/portfolio/",
+    "reason": "Public WordPress GET redirects to /projects/, which identifies page ID 1995.",
+    "before": "301"
+  },
+  {
+    "source": "/project/bandara-soekarno-hatta-terminal-2/",
+    "previous": "/en/portfolio/bandara-soekarno-hatta-terminal-2/",
+    "failed": false,
+    "decision": "301",
+    "target": "/id/portfolio/bandara-soekarno-hatta-terminal-2/",
+    "reason": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "before": "301"
+  },
+  {
+    "source": "/?p=54934",
+    "previous": "/en/portfolio/bandara-soekarno-hatta-terminal-2/",
+    "failed": false,
+    "decision": "301",
+    "target": "/id/portfolio/bandara-soekarno-hatta-terminal-2/",
+    "reason": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "before": "301"
+  },
+  {
+    "source": "/project/bank-bpd-diy/",
+    "previous": "/en/portfolio/bank-bpd-diy/",
+    "failed": false,
+    "decision": "301",
+    "target": "/id/portfolio/bank-bpd-diy/",
+    "reason": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "before": "301"
+  },
+  {
+    "source": "/?p=54929",
+    "previous": "/en/portfolio/bank-bpd-diy/",
+    "failed": false,
+    "decision": "301",
+    "target": "/id/portfolio/bank-bpd-diy/",
+    "reason": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "before": "301"
+  },
+  {
+    "source": "/project/bank-bpd-diy-2/",
+    "previous": "/en/portfolio/bank-bpd-diy-2/",
+    "failed": false,
+    "decision": "301",
+    "target": "/id/portfolio/bank-bpd-diy-2/",
+    "reason": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "before": "301"
+  },
+  {
+    "source": "/?p=54945",
+    "previous": "/en/portfolio/bank-bpd-diy-2/",
+    "failed": false,
+    "decision": "301",
+    "target": "/id/portfolio/bank-bpd-diy-2/",
+    "reason": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "before": "301"
+  },
+  {
+    "source": "/project/bank-bpd-diy-senopati/",
+    "previous": "/en/portfolio/bank-bpd-diy-senopati/",
+    "failed": false,
+    "decision": "301",
+    "target": "/id/portfolio/bank-bpd-diy-senopati/",
+    "reason": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "before": "301"
+  },
+  {
+    "source": "/?p=54976",
+    "previous": "/en/portfolio/bank-bpd-diy-senopati/",
+    "failed": false,
+    "decision": "301",
+    "target": "/id/portfolio/bank-bpd-diy-senopati/",
+    "reason": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "before": "301"
+  },
+  {
+    "source": "/project/display-booth/",
+    "previous": "/en/portfolio/display-booth/",
+    "failed": false,
+    "decision": "301",
+    "target": "/id/portfolio/display-booth/",
+    "reason": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "before": "301"
+  },
+  {
+    "source": "/?p=54950",
+    "previous": "/en/portfolio/display-booth/",
+    "failed": false,
+    "decision": "301",
+    "target": "/id/portfolio/display-booth/",
+    "reason": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "before": "301"
+  },
+  {
+    "source": "/project/event-dynamix/",
+    "previous": "/en/portfolio/event-dynamix/",
+    "failed": false,
+    "decision": "301",
+    "target": "/id/portfolio/event-dynamix/",
+    "reason": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "before": "301"
+  },
+  {
+    "source": "/?p=54924",
+    "previous": "/en/portfolio/event-dynamix/",
+    "failed": false,
+    "decision": "301",
+    "target": "/id/portfolio/event-dynamix/",
+    "reason": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "before": "301"
+  },
+  {
+    "source": "/project/event-motogp-internasional-2025-sirkuit-mandalika/",
+    "previous": "/en/portfolio/event-motogp-internasional-2025-sirkuit-mandalika/",
+    "failed": false,
+    "decision": "301",
+    "target": "/id/portfolio/event-motogp-internasional-2025-sirkuit-mandalika/",
+    "reason": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "before": "301"
+  },
+  {
+    "source": "/?p=55419",
+    "previous": "/en/portfolio/event-motogp-internasional-2025-sirkuit-mandalika/",
+    "failed": false,
+    "decision": "301",
+    "target": "/id/portfolio/event-motogp-internasional-2025-sirkuit-mandalika/",
+    "reason": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "before": "301"
+  },
+  {
+    "source": "/project/event-pupuk-kujang/",
+    "previous": "/en/portfolio/event-pupuk-kujang/",
+    "failed": false,
+    "decision": "301",
+    "target": "/id/portfolio/event-pupuk-kujang/",
+    "reason": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "before": "301"
+  },
+  {
+    "source": "/?p=55320",
+    "previous": "/en/portfolio/event-pupuk-kujang/",
+    "failed": false,
+    "decision": "301",
+    "target": "/id/portfolio/event-pupuk-kujang/",
+    "reason": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "before": "301"
+  },
+  {
+    "source": "/project/gedung-dpr-mpr/",
+    "previous": "/en/portfolio/gedung-dpr-mpr/",
+    "failed": false,
+    "decision": "301",
+    "target": "/id/portfolio/gedung-dpr-mpr/",
+    "reason": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "before": "301"
+  },
+  {
+    "source": "/?p=54940",
+    "previous": "/en/portfolio/gedung-dpr-mpr/",
+    "failed": false,
+    "decision": "301",
+    "target": "/id/portfolio/gedung-dpr-mpr/",
+    "reason": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "before": "301"
+  },
+  {
+    "source": "/project/indonesia-international-motor-show-surabaya/",
+    "previous": "/en/portfolio/indonesia-international-motor-show-surabaya/",
+    "failed": false,
+    "decision": "301",
+    "target": "/id/portfolio/indonesia-international-motor-show-surabaya/",
+    "reason": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "before": "301"
+  },
+  {
+    "source": "/?p=55334",
+    "previous": "/en/portfolio/indonesia-international-motor-show-surabaya/",
+    "failed": false,
+    "decision": "301",
+    "target": "/id/portfolio/indonesia-international-motor-show-surabaya/",
+    "reason": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "before": "301"
+  },
+  {
+    "source": "/project/jci-national-convention-padma-hotel/",
+    "previous": "/en/portfolio/jci-national-convention-padma-hotel/",
+    "failed": false,
+    "decision": "301",
+    "target": "/id/portfolio/jci-national-convention-padma-hotel/",
+    "reason": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "before": "301"
+  },
+  {
+    "source": "/?p=55426",
+    "previous": "/en/portfolio/jci-national-convention-padma-hotel/",
+    "failed": false,
+    "decision": "301",
+    "target": "/id/portfolio/jci-national-convention-padma-hotel/",
+    "reason": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "before": "301"
+  },
+  {
+    "source": "/project/led-videotron-indoor-2-5-gedung-graha-dirgantara/",
+    "previous": "/en/portfolio/led-videotron-indoor-2-5-gedung-graha-dirgantara/",
+    "failed": false,
+    "decision": "301",
+    "target": "/id/portfolio/led-videotron-indoor-2-5-gedung-graha-dirgantara/",
+    "reason": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "before": "301"
+  },
+  {
+    "source": "/?p=55508",
+    "previous": "/en/portfolio/led-videotron-indoor-2-5-gedung-graha-dirgantara/",
+    "failed": false,
+    "decision": "301",
+    "target": "/id/portfolio/led-videotron-indoor-2-5-gedung-graha-dirgantara/",
+    "reason": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "before": "301"
+  },
+  {
+    "source": "/project/led-videotron-indoor-2-5-jambore/",
+    "previous": "/en/portfolio/led-videotron-indoor-2-5-jambore/",
+    "failed": false,
+    "decision": "301",
+    "target": "/id/portfolio/led-videotron-indoor-2-5-jambore/",
+    "reason": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "before": "301"
+  },
+  {
+    "source": "/?p=55461",
+    "previous": "/en/portfolio/led-videotron-indoor-2-5-jambore/",
+    "failed": false,
+    "decision": "301",
+    "target": "/id/portfolio/led-videotron-indoor-2-5-jambore/",
+    "reason": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "before": "301"
+  },
+  {
+    "source": "/project/led-videotron-p3-9-outdoor-lombok-mandalika/",
+    "previous": "/en/portfolio/led-videotron-p3-9-outdoor-lombok-mandalika/",
+    "failed": false,
+    "decision": "301",
+    "target": "/id/portfolio/led-videotron-p3-9-outdoor-lombok-mandalika/",
+    "reason": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "before": "301"
+  },
+  {
+    "source": "/?p=55413",
+    "previous": "/en/portfolio/led-videotron-p3-9-outdoor-lombok-mandalika/",
+    "failed": false,
+    "decision": "301",
+    "target": "/id/portfolio/led-videotron-p3-9-outdoor-lombok-mandalika/",
+    "reason": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "before": "301"
+  },
+  {
+    "source": "/project/led-videotron-p3-9-outdoor-lombok-mandalika-2/",
+    "previous": "/en/portfolio/led-videotron-p3-9-outdoor-lombok-mandalika-2/",
+    "failed": false,
+    "decision": "301",
+    "target": "/id/portfolio/led-videotron-p3-9-outdoor-lombok-mandalika-2/",
+    "reason": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "before": "301"
+  },
+  {
+    "source": "/?p=55416",
+    "previous": "/en/portfolio/led-videotron-p3-9-outdoor-lombok-mandalika-2/",
+    "failed": false,
+    "decision": "301",
+    "target": "/id/portfolio/led-videotron-p3-9-outdoor-lombok-mandalika-2/",
+    "reason": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "before": "301"
+  },
+  {
+    "source": "/project/led-videotron-p6-outdoor-lombok-mandalika/",
+    "previous": "/en/portfolio/led-videotron-p6-outdoor-lombok-mandalika/",
+    "failed": false,
+    "decision": "301",
+    "target": "/id/portfolio/led-videotron-p6-outdoor-lombok-mandalika/",
+    "reason": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "before": "301"
+  },
+  {
+    "source": "/?p=55409",
+    "previous": "/en/portfolio/led-videotron-p6-outdoor-lombok-mandalika/",
+    "failed": false,
+    "decision": "301",
+    "target": "/id/portfolio/led-videotron-p6-outdoor-lombok-mandalika/",
+    "reason": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "before": "301"
+  },
+  {
+    "source": "/project/led-videotron-p8-outdoor-sanur-bali/",
+    "previous": "/en/portfolio/led-videotron-p8-outdoor-sanur-bali/",
+    "failed": false,
+    "decision": "301",
+    "target": "/id/portfolio/led-videotron-p8-outdoor-sanur-bali/",
+    "reason": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "before": "301"
+  },
+  {
+    "source": "/?p=55423",
+    "previous": "/en/portfolio/led-videotron-p8-outdoor-sanur-bali/",
+    "failed": false,
+    "decision": "301",
+    "target": "/id/portfolio/led-videotron-p8-outdoor-sanur-bali/",
+    "reason": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "before": "301"
+  },
+  {
+    "source": "/project/led-videotron-p8-simpang-lima-semarang/",
+    "previous": "/en/portfolio/led-videotron-p8-simpang-lima-semarang/",
+    "failed": false,
+    "decision": "301",
+    "target": "/id/portfolio/led-videotron-p8-simpang-lima-semarang/",
+    "reason": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "before": "301"
+  },
+  {
+    "source": "/?p=55369",
+    "previous": "/en/portfolio/led-videotron-p8-simpang-lima-semarang/",
+    "failed": false,
+    "decision": "301",
+    "target": "/id/portfolio/led-videotron-p8-simpang-lima-semarang/",
+    "reason": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "before": "301"
+  },
+  {
+    "source": "/project/letter-sign-kuta-mandalika/",
+    "previous": "/en/portfolio/letter-sign-kuta-mandalika/",
+    "failed": false,
+    "decision": "301",
+    "target": "/id/portfolio/letter-sign-kuta-mandalika/",
+    "reason": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "before": "301"
+  },
+  {
+    "source": "/?p=55272",
+    "previous": "/en/portfolio/letter-sign-kuta-mandalika/",
+    "failed": false,
+    "decision": "301",
+    "target": "/id/portfolio/letter-sign-kuta-mandalika/",
+    "reason": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "before": "301"
+  },
+  {
+    "source": "/project/lightbox-outdoor/",
+    "previous": "/en/portfolio/lightbox-outdoor/",
+    "failed": false,
+    "decision": "301",
+    "target": "/id/portfolio/lightbox-outdoor/",
+    "reason": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "before": "301"
+  },
+  {
+    "source": "/?p=54955",
+    "previous": "/en/portfolio/lightbox-outdoor/",
+    "failed": false,
+    "decision": "301",
+    "target": "/id/portfolio/lightbox-outdoor/",
+    "reason": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "before": "301"
+  },
+  {
+    "source": "/project/main-gate-bandara-halim-perdana-kusuma/",
+    "previous": "/en/portfolio/main-gate-bandara-halim-perdana-kusuma/",
+    "failed": false,
+    "decision": "301",
+    "target": "/id/portfolio/main-gate-bandara-halim-perdana-kusuma/",
+    "reason": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "before": "301"
+  },
+  {
+    "source": "/?p=54695",
+    "previous": "/en/portfolio/main-gate-bandara-halim-perdana-kusuma/",
+    "failed": false,
+    "decision": "301",
+    "target": "/id/portfolio/main-gate-bandara-halim-perdana-kusuma/",
+    "reason": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "before": "301"
+  },
+  {
+    "source": "/project/mall-pesona-square/",
+    "previous": "/en/portfolio/mall-pesona-square/",
+    "failed": false,
+    "decision": "301",
+    "target": "/id/portfolio/mall-pesona-square/",
+    "reason": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "before": "301"
+  },
+  {
+    "source": "/?p=54716",
+    "previous": "/en/portfolio/mall-pesona-square/",
+    "failed": false,
+    "decision": "301",
+    "target": "/id/portfolio/mall-pesona-square/",
+    "reason": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "before": "301"
+  },
+  {
+    "source": "/project/matahari-mall/",
+    "previous": "/en/portfolio/matahari-mall/",
+    "failed": false,
+    "decision": "301",
+    "target": "/id/portfolio/matahari-mall/",
+    "reason": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "before": "301"
+  },
+  {
+    "source": "/?p=54721",
+    "previous": "/en/portfolio/matahari-mall/",
+    "failed": false,
+    "decision": "301",
+    "target": "/id/portfolio/matahari-mall/",
+    "reason": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "before": "301"
+  },
+  {
+    "source": "/project/meeting-room-sarinah/",
+    "previous": "/en/portfolio/meeting-room-sarinah/",
+    "failed": false,
+    "decision": "301",
+    "target": "/en/portfolio/meeting-room-sarinah/",
+    "reason": "Original WordPress record 55450 migrated into Qwords. Historical evidence: Published project 55450 has the same slug and normalized title in both CMS exports. GET on WordPress and staging returned 200. Staging identified this target as canonical.",
+    "before": "301"
+  },
+  {
+    "source": "/?p=55450",
+    "previous": "/en/portfolio/meeting-room-sarinah/",
+    "failed": false,
+    "decision": "301",
+    "target": "/en/portfolio/meeting-room-sarinah/",
+    "reason": "Original WordPress record 55450 migrated into Qwords. Historical evidence: WordPress redirected this query to /project/meeting-room-sarinah/. Published project 55450 has the same slug and normalized title in both CMS exports. GET on WordPress and staging returned 200. Staging identified this target as canonical.",
+    "before": "301"
+  },
+  {
+    "source": "/project/menara-t-tower/",
+    "previous": "/en/portfolio/menara-t-tower/",
+    "failed": false,
+    "decision": "301",
+    "target": "/id/portfolio/menara-t-tower/",
+    "reason": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "before": "301"
+  },
+  {
+    "source": "/?p=54702",
+    "previous": "/en/portfolio/menara-t-tower/",
+    "failed": false,
+    "decision": "301",
+    "target": "/id/portfolio/menara-t-tower/",
+    "reason": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "before": "301"
+  },
+  {
+    "source": "/project/metro-tanah-abang/",
+    "previous": "/en/portfolio/metro-tanah-abang/",
+    "failed": false,
+    "decision": "301",
+    "target": "/id/portfolio/metro-tanah-abang/",
+    "reason": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "before": "301"
+  },
+  {
+    "source": "/?p=54691",
+    "previous": "/en/portfolio/metro-tanah-abang/",
+    "failed": false,
+    "decision": "301",
+    "target": "/id/portfolio/metro-tanah-abang/",
+    "reason": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "before": "301"
+  },
+  {
+    "source": "/project/moehi-sma-muhamadiyah-1-yogyakarta/",
+    "previous": "/en/portfolio/moehi-sma-muhamadiyah-1-yogyakarta/",
+    "failed": false,
+    "decision": "301",
+    "target": "/id/portfolio/moehi-sma-muhamadiyah-1-yogyakarta/",
+    "reason": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "before": "301"
+  },
+  {
+    "source": "/?p=55392",
+    "previous": "/en/portfolio/moehi-sma-muhamadiyah-1-yogyakarta/",
+    "failed": false,
+    "decision": "301",
+    "target": "/id/portfolio/moehi-sma-muhamadiyah-1-yogyakarta/",
+    "reason": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "before": "301"
+  },
+  {
+    "source": "/project/pemerintahan-kabupaten-bojonegoro/",
+    "previous": "/en/portfolio/pemerintahan-kabupaten-bojonegoro/",
+    "failed": false,
+    "decision": "301",
+    "target": "/id/portfolio/pemerintahan-kabupaten-bojonegoro/",
+    "reason": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "before": "301"
+  },
+  {
+    "source": "/?p=54707",
+    "previous": "/en/portfolio/pemerintahan-kabupaten-bojonegoro/",
+    "failed": false,
+    "decision": "301",
+    "target": "/id/portfolio/pemerintahan-kabupaten-bojonegoro/",
+    "reason": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "before": "301"
+  },
+  {
+    "source": "/project/plaza-indonesia/",
+    "previous": "/en/portfolio/plaza-indonesia/",
+    "failed": false,
+    "decision": "301",
+    "target": "/id/portfolio/plaza-indonesia/",
+    "reason": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "before": "301"
+  },
+  {
+    "source": "/?p=54973",
+    "previous": "/en/portfolio/plaza-indonesia/",
+    "failed": false,
+    "decision": "301",
+    "target": "/id/portfolio/plaza-indonesia/",
+    "reason": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "before": "301"
+  },
+  {
+    "source": "/project/rs-emc-alam-sutera/",
+    "previous": "/en/portfolio/rs-emc-alam-sutera/",
+    "failed": false,
+    "decision": "301",
+    "target": "/id/portfolio/rs-emc-alam-sutera/",
+    "reason": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "before": "301"
+  },
+  {
+    "source": "/?p=54995",
+    "previous": "/en/portfolio/rs-emc-alam-sutera/",
+    "failed": false,
+    "decision": "301",
+    "target": "/id/portfolio/rs-emc-alam-sutera/",
+    "reason": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "before": "301"
+  },
+  {
+    "source": "/project/rs-emc-pekayon/",
+    "previous": "/en/portfolio/rs-emc-pekayon/",
+    "failed": false,
+    "decision": "301",
+    "target": "/id/portfolio/rs-emc-pekayon/",
+    "reason": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "before": "301"
+  },
+  {
+    "source": "/?p=54990",
+    "previous": "/en/portfolio/rs-emc-pekayon/",
+    "failed": false,
+    "decision": "301",
+    "target": "/id/portfolio/rs-emc-pekayon/",
+    "reason": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "before": "301"
+  },
+  {
+    "source": "/project/signature-park-pierre-tendean/",
+    "previous": "/en/portfolio/signature-park-pierre-tendean/",
+    "failed": false,
+    "decision": "301",
+    "target": "/id/portfolio/signature-park-pierre-tendean/",
+    "reason": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "before": "301"
+  },
+  {
+    "source": "/?p=54961",
+    "previous": "/en/portfolio/signature-park-pierre-tendean/",
+    "failed": false,
+    "decision": "301",
+    "target": "/id/portfolio/signature-park-pierre-tendean/",
+    "reason": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "before": "301"
+  },
+  {
+    "source": "/project/simpang-lima-semarang/",
+    "previous": "/en/portfolio/simpang-lima-semarang/",
+    "failed": false,
+    "decision": "301",
+    "target": "/id/portfolio/simpang-lima-semarang/",
+    "reason": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "before": "301"
+  },
+  {
+    "source": "/?p=54982",
+    "previous": "/en/portfolio/simpang-lima-semarang/",
+    "failed": false,
+    "decision": "301",
+    "target": "/id/portfolio/simpang-lima-semarang/",
+    "reason": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "before": "301"
+  },
+  {
+    "source": "/project/stasiun-railink-sudirman/",
+    "previous": "/en/portfolio/stasiun-railink-sudirman/",
+    "failed": false,
+    "decision": "301",
+    "target": "/id/portfolio/stasiun-railink-sudirman/",
+    "reason": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "before": "301"
+  },
+  {
+    "source": "/?p=54732",
+    "previous": "/en/portfolio/stasiun-railink-sudirman/",
+    "failed": false,
+    "decision": "301",
+    "target": "/id/portfolio/stasiun-railink-sudirman/",
+    "reason": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "before": "301"
+  },
+  {
+    "source": "/project/toko-taurus-braga/",
+    "previous": "/en/portfolio/toko-taurus-braga/",
+    "failed": false,
+    "decision": "301",
+    "target": "/id/portfolio/toko-taurus-braga/",
+    "reason": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "before": "301"
+  },
+  {
+    "source": "/?p=54738",
+    "previous": "/en/portfolio/toko-taurus-braga/",
+    "failed": false,
+    "decision": "301",
+    "target": "/id/portfolio/toko-taurus-braga/",
+    "reason": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "before": "301"
+  },
+  {
+    "source": "/project/wisuda-ugm/",
+    "previous": "/en/portfolio/wisuda-ugm/",
+    "failed": false,
+    "decision": "301",
+    "target": "/id/portfolio/wisuda-ugm/",
+    "reason": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "before": "301"
+  },
+  {
+    "source": "/?p=55331",
+    "previous": "/en/portfolio/wisuda-ugm/",
+    "failed": false,
+    "decision": "301",
+    "target": "/id/portfolio/wisuda-ugm/",
+    "reason": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "before": "301"
+  },
+  {
+    "source": "/project/totem-minitron-sampoerna/",
+    "previous": "/en/portfolio/totem-minitron-sampoerna/",
+    "failed": true,
+    "decision": "301",
+    "target": "/en/portfolio/totem-minitron-sampoerna-palembang/",
+    "reason": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "before": "301"
+  },
+  {
+    "source": "/?p=54710",
+    "previous": "/en/portfolio/totem-minitron-sampoerna/",
+    "failed": true,
+    "decision": "301",
+    "target": "/en/portfolio/totem-minitron-sampoerna-palembang/",
+    "reason": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "before": "301"
+  },
+  {
+    "source": "/project/paramount-petals/",
+    "previous": "/en/portfolio/paramount-petals/",
+    "failed": true,
+    "decision": "301",
+    "target": "/en/portfolio/billboard-paramount-petals/",
+    "reason": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "before": "301"
+  },
+  {
+    "source": "/?p=54967",
+    "previous": "/en/portfolio/paramount-petals/",
+    "failed": true,
+    "decision": "301",
+    "target": "/en/portfolio/billboard-paramount-petals/",
+    "reason": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "before": "301"
+  },
+  {
+    "source": "/project/55267/",
+    "previous": "/en/portfolio/55267/",
+    "failed": true,
+    "decision": "301",
+    "target": "/id/portfolio/jpo-depan-plaza-lawu-madiun/",
+    "reason": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "before": "301"
+  },
+  {
+    "source": "/?p=55267",
+    "previous": "/en/portfolio/55267/",
+    "failed": true,
+    "decision": "301",
+    "target": "/id/portfolio/jpo-depan-plaza-lawu-madiun/",
+    "reason": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "before": "301"
+  },
+  {
+    "source": "/project/event-nobar-videotron-madiun/",
+    "previous": "/en/portfolio/event-nobar-videotron-madiun/",
+    "failed": true,
+    "decision": "301",
+    "target": "/en/portfolio/rental-led-nobar-madiun/",
+    "reason": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "before": "301"
+  },
+  {
+    "source": "/?p=55304",
+    "previous": "/en/portfolio/event-nobar-videotron-madiun/",
+    "failed": true,
+    "decision": "301",
+    "target": "/en/portfolio/rental-led-nobar-madiun/",
+    "reason": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "before": "301"
+  },
+  {
+    "source": "/project/event-ynot-games-vol2/",
+    "previous": "/en/portfolio/event-ynot-games-vol2/",
+    "failed": true,
+    "decision": "301",
+    "target": "/id/portfolio/event-ynot-games-vol-2/",
+    "reason": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "before": "301"
+  },
+  {
+    "source": "/?p=55306",
+    "previous": "/en/portfolio/event-ynot-games-vol2/",
+    "failed": true,
+    "decision": "301",
+    "target": "/id/portfolio/event-ynot-games-vol-2/",
+    "reason": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "before": "301"
+  },
+  {
+    "source": "/project/led-videotron-p2-5-al-azhar/",
+    "previous": "/en/portfolio/led-videotron-p2-5-al-azhar/",
+    "failed": true,
+    "decision": "301",
+    "target": "/en/portfolio/videotron-indoor-universitas-al-azhar/",
+    "reason": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "before": "301"
+  },
+  {
+    "source": "/?p=55365",
+    "previous": "/en/portfolio/led-videotron-p2-5-al-azhar/",
+    "failed": true,
+    "decision": "301",
+    "target": "/en/portfolio/videotron-indoor-universitas-al-azhar/",
+    "reason": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "before": "301"
+  },
+  {
+    "source": "/project/55405/",
+    "previous": "/en/portfolio/55405/",
+    "failed": true,
+    "decision": "301",
+    "target": "/en/portfolio/videotron-outdoor-mandalika/",
+    "reason": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "before": "301"
+  },
+  {
+    "source": "/?p=55405",
+    "previous": "/en/portfolio/55405/",
+    "failed": true,
+    "decision": "301",
+    "target": "/en/portfolio/videotron-outdoor-mandalika/",
+    "reason": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "before": "301"
+  },
+  {
+    "source": "/project/budhi-hartono-sanjajas-birthday/",
+    "previous": "/en/portfolio/budhi-hartono-sanjajas-birthday/",
+    "failed": true,
+    "decision": "301",
+    "target": "/id/portfolio/budhi-hartono-sanjaja-s-birthday/",
+    "reason": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "before": "301"
+  },
+  {
+    "source": "/?p=55429",
+    "previous": "/en/portfolio/budhi-hartono-sanjajas-birthday/",
+    "failed": true,
+    "decision": "301",
+    "target": "/id/portfolio/budhi-hartono-sanjaja-s-birthday/",
+    "reason": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "before": "301"
+  },
+  {
+    "source": "/project/marcell-reres-wedding/",
+    "previous": "/en/portfolio/marcell-reres-wedding/",
+    "failed": true,
+    "decision": "301",
+    "target": "/id/portfolio/marcell-rere-s-wedding/",
+    "reason": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "before": "301"
+  },
+  {
+    "source": "/?p=55432",
+    "previous": "/en/portfolio/marcell-reres-wedding/",
+    "failed": true,
+    "decision": "301",
+    "target": "/id/portfolio/marcell-rere-s-wedding/",
+    "reason": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "before": "301"
+  },
+  {
+    "source": "/project/55443/",
+    "previous": "/en/portfolio/55443/",
+    "failed": true,
+    "decision": "301",
+    "target": "/id/portfolio/indonesia-sport-summit-2025-gbk/",
+    "reason": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "before": "301"
+  },
+  {
+    "source": "/?p=55443",
+    "previous": "/en/portfolio/55443/",
+    "failed": true,
+    "decision": "301",
+    "target": "/id/portfolio/indonesia-sport-summit-2025-gbk/",
+    "reason": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "before": "301"
+  },
+  {
+    "source": "/project/led-videotron-indoor-p1-8-golomori-labuan-bajo-ntt/",
+    "previous": "/en/portfolio/led-videotron-indoor-p1-8-golomori-labuan-bajo-ntt/",
+    "failed": true,
+    "decision": "301",
+    "target": "/id/portfolio/golo-convention-golomori-labuan-bajo-ntt/",
+    "reason": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "before": "301"
+  },
+  {
+    "source": "/?p=55478",
+    "previous": "/en/portfolio/led-videotron-indoor-p1-8-golomori-labuan-bajo-ntt/",
+    "failed": true,
+    "decision": "301",
+    "target": "/id/portfolio/golo-convention-golomori-labuan-bajo-ntt/",
+    "reason": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "before": "301"
+  },
+  {
+    "source": "/digital-signage-bukan-sekedar-layar/",
+    "previous": "/id/news/digital-signage-bukan-sekedar-layar/",
+    "failed": true,
+    "decision": "301",
+    "target": "/id/news/digital-signage-bukan-sekadar-layar/",
+    "reason": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "before": "301"
+  },
+  {
+    "source": "/?p=55529",
+    "previous": "/id/news/digital-signage-bukan-sekedar-layar/",
+    "failed": true,
+    "decision": "301",
+    "target": "/id/news/digital-signage-bukan-sekadar-layar/",
+    "reason": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "before": "301"
+  },
+  {
+    "source": "/kenapa-iklan-digital-jauh-lebih-efektif-untuk-komersial/",
+    "previous": "/id/news/kenapa-iklan-digital-jauh-lebih-efektif-untuk-komersial/",
+    "failed": true,
+    "decision": "301",
+    "target": "/id/news/kenapa-iklan-digital-jauh-lebih-efektif-untuk-brand-anda/",
+    "reason": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "before": "301"
+  },
+  {
+    "source": "/?p=55527",
+    "previous": "/id/news/kenapa-iklan-digital-jauh-lebih-efektif-untuk-komersial/",
+    "failed": true,
+    "decision": "301",
+    "target": "/id/news/kenapa-iklan-digital-jauh-lebih-efektif-untuk-brand-anda/",
+    "reason": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "before": "301"
+  },
+  {
+    "source": "/led-outdoor-dan-led-indoor-manakah-yang-tepat-untuk-anda/",
+    "previous": "/id/news/led-outdoor-dan-led-indoor-manakah-yang-tepat-untuk-anda/",
+    "failed": true,
+    "decision": "301",
+    "target": "/id/news/led-indoor-vs-led-outdoor-kenapa-tidak-bisa-disamakan/",
+    "reason": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "before": "301"
+  },
+  {
+    "source": "/?p=55505",
+    "previous": "/id/news/led-outdoor-dan-led-indoor-manakah-yang-tepat-untuk-anda/",
+    "failed": true,
+    "decision": "301",
+    "target": "/id/news/led-indoor-vs-led-outdoor-kenapa-tidak-bisa-disamakan/",
+    "reason": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "before": "301"
+  },
+  {
+    "source": "/1-portfolio-grid-classic/",
+    "previous": "/en/portfolio/",
+    "failed": false,
+    "decision": "301",
+    "target": "/en/portfolio/",
+    "reason": "The legacy portfolio grid and the current portfolio index list the same Visitiga projects, including Golo Convention and Graha Dirgantara. Both public pages returned 200 and staging confirmed the target canonical.",
+    "before": "301"
+  },
+  {
+    "source": "/?page_id=15794",
+    "previous": "/en/portfolio/",
+    "failed": false,
+    "decision": "301",
+    "target": "/en/portfolio/",
+    "reason": "WordPress query redirects to /1-portfolio-grid-classic/. The legacy portfolio grid and the current portfolio index list the same Visitiga projects, including Golo Convention and Graha Dirgantara. Both public pages returned 200 and staging confirmed the target canonical.",
+    "before": "301"
+  },
+  {
+    "source": "/wp-content/uploads/2022/06/Billboard-Paramount-Petals.jpeg",
+    "previous": "/portfolio/conventional/Billboard-Paramount-Petals.jpeg",
+    "failed": false,
+    "decision": "301",
+    "target": "/media/imported/a1799307-cde4-5d7b-874a-e8c16989251a.jpeg",
+    "reason": "SHA-256 file pengguna cocok. Tujuan CMS ada dalam delta.",
+    "before": "301"
+  },
+  {
+    "source": "/wp-content/uploads/2022/06/Display-Booth.jpeg",
+    "previous": "/portfolio/conventional/Display-Booth.jpeg",
+    "failed": false,
+    "decision": "301",
+    "target": "/media/imported/a812e0f4-926b-5d7f-84f0-414a455bfaea.jpeg",
+    "reason": "SHA-256 file pengguna cocok. Tujuan CMS ada dalam delta.",
+    "before": "301"
+  },
+  {
+    "source": "/wp-content/uploads/2022/06/Lightbox-Indoor-Railink-Sudirman.jpeg",
+    "previous": "/portfolio/conventional/Lightbox-Indoor-Railink-Sudirman.jpeg",
+    "failed": false,
+    "decision": "301",
+    "target": "/media/imported/04a71ddf-5c4a-5533-80df-8aafd32a5dda.jpeg",
+    "reason": "SHA-256 file pengguna cocok. Tujuan CMS ada dalam delta.",
+    "before": "301"
+  },
+  {
+    "source": "/wp-content/uploads/2022/06/Lightbox-Outdoor.jpeg",
+    "previous": "/portfolio/conventional/Lightbox-Outdoor.jpeg",
+    "failed": false,
+    "decision": "301",
+    "target": "/media/imported/ec346437-ed39-5b1c-8e19-bcac66977284.jpeg",
+    "reason": "SHA-256 file pengguna cocok. Tujuan CMS ada dalam delta.",
+    "before": "301"
+  },
+  {
+    "source": "/wp-content/uploads/2022/06/Shopsign-Toko-Taurus-Braga-Bandung.jpeg",
+    "previous": "/portfolio/conventional/Shopsign-Toko-Taurus-Braga-Bandung.jpeg",
+    "failed": false,
+    "decision": "301",
+    "target": "/media/imported/f07b328c-813a-5c71-8c9d-51b4c2167b6c.jpeg",
+    "reason": "SHA-256 file pengguna cocok. Tujuan CMS ada dalam delta.",
+    "before": "301"
+  },
+  {
+    "source": "/wp-content/uploads/2025/04/Gambar-WhatsApp-2025-04-08-pukul-10.30.44_fca1b51d.jpg",
+    "previous": "/portfolio/conventional/Gambar-WhatsApp-2025-04-08-pukul-10.30.44_fca1b51d.jpg",
+    "failed": false,
+    "decision": "301",
+    "target": "/media/imported/9869a5a4-f7e3-539c-8725-0e295cdb35c4.jpg",
+    "reason": "SHA-256 file pengguna cocok. Tujuan CMS ada dalam delta.",
+    "before": "301"
+  },
+  {
+    "source": "/wp-content/uploads/2026/02/IMG_9584-scaled.jpg",
+    "previous": "/portfolio/audiovisual/IMG_9584-scaled.jpg",
+    "failed": false,
+    "decision": "200",
+    "target": "/wp-content/uploads/2026/02/IMG_9584-scaled.jpg",
+    "reason": "Pertahankan file asli di lokasi statis dengan allowlist.",
+    "before": "301"
+  },
+  {
+    "source": "/wp-content/uploads/2026/03/IMG_6406-scaled.jpg",
+    "previous": "/portfolio/audiovisual/IMG_6406-scaled.jpg",
+    "failed": false,
+    "decision": "200",
+    "target": "/wp-content/uploads/2026/03/IMG_6406-scaled.jpg",
+    "reason": "Pertahankan file asli di lokasi statis dengan allowlist.",
+    "before": "301"
+  },
+  {
+    "source": "/beta/about/",
+    "previous": "/en/about/",
+    "failed": false,
+    "decision": "301",
+    "target": "/en/about/",
+    "reason": "The existing public WordPress URL redirects directly to /about/. The destination matches the existing verified About mapping and survives archive of the beta app.",
+    "before": "301"
+  },
+  {
+    "source": "/av-systems-integrators-have-a-natural-advantage-when-it-comes-to-digital-signage-systems-for-hospitals/",
+    "previous": "/id/news/av-systems-integrators-have-a-natural-advantage-when-it-comes-to-digital-signage-systems-for-hospitals/",
+    "failed": false,
+    "decision": "404",
+    "target": null,
+    "reason": "Naskah mencantumkan sumber pihak ketiga. Perlu bukti izin atau revisi orisinal. Belum ada tujuan setara yang disetujui.",
+    "before": "404"
+  },
+  {
+    "source": "/the-future-of-digital-out-of-home-marketing/",
+    "previous": "/id/news/the-future-of-digital-out-of-home-marketing/",
+    "failed": true,
+    "decision": "404",
+    "target": null,
+    "reason": "Judul DOOH tidak sesuai isi LG SoC. Belum ada tujuan setara yang disetujui.",
+    "before": "404"
+  },
+  {
+    "source": "/jcdecaux-research-highlights-effectiveness-of-b2b-airport-advertising-for-reaching-decision-makers/",
+    "previous": "/id/news/jcdecaux-research-highlights-effectiveness-of-b2b-airport-advertising-for-reaching-decision-makers/",
+    "failed": false,
+    "decision": "404",
+    "target": null,
+    "reason": "Naskah mencantumkan sumber pihak ketiga. Perlu bukti izin atau revisi orisinal. Belum ada tujuan setara yang disetujui.",
+    "before": "404"
+  },
+  {
+    "source": "/microled-emerging-as-a-next-generation-display-technology/",
+    "previous": "/id/news/microled-emerging-as-a-next-generation-display-technology/",
+    "failed": false,
+    "decision": "404",
+    "target": null,
+    "reason": "Naskah mencantumkan sumber pihak ketiga. Perlu bukti izin atau revisi orisinal. Belum ada tujuan setara yang disetujui.",
+    "before": "404"
+  },
+  {
+    "source": "/why-google-netflix-and-microsoft-believe-in-billboards/",
+    "previous": "/id/news/why-google-netflix-and-microsoft-believe-in-billboards/",
+    "failed": false,
+    "decision": "404",
+    "target": null,
+    "reason": "Naskah mencantumkan sumber pihak ketiga. Perlu bukti izin atau revisi orisinal. Belum ada tujuan setara yang disetujui.",
+    "before": "404"
+  },
+  {
+    "source": "/how-will-5g-change-the-future-of-advertising-look-to-ooh-for-answers/",
+    "previous": "/id/news/how-will-5g-change-the-future-of-advertising-look-to-ooh-for-answers/",
+    "failed": false,
+    "decision": "404",
+    "target": null,
+    "reason": "Naskah mencantumkan sumber pihak ketiga. Perlu bukti izin atau revisi orisinal. Belum ada tujuan setara yang disetujui.",
+    "before": "404"
+  },
+  {
+    "source": "/how-location-data-can-predict-interests-better-than-online-data-and-what-this-means-for-out-of-home/",
+    "previous": "/id/news/how-location-data-can-predict-interests-better-than-online-data-and-what-this-means-for-out-of-home/",
+    "failed": false,
+    "decision": "404",
+    "target": null,
+    "reason": "Naskah mencantumkan sumber pihak ketiga. Perlu bukti izin atau revisi orisinal. Belum ada tujuan setara yang disetujui.",
+    "before": "404"
+  },
+  {
+    "source": "/what-is-dynamic-digital-signage-content/",
+    "previous": "/id/news/what-is-dynamic-digital-signage-content/",
+    "failed": false,
+    "decision": "404",
+    "target": null,
+    "reason": "Naskah mencantumkan sumber pihak ketiga. Perlu bukti izin atau revisi orisinal. Belum ada tujuan setara yang disetujui.",
+    "before": "404"
+  },
+  {
+    "source": "/digital-signage-and-smart-content-a-match-made-in-heaven/",
+    "previous": "/id/news/digital-signage-and-smart-content-a-match-made-in-heaven/",
+    "failed": false,
+    "decision": "404",
+    "target": null,
+    "reason": "Naskah mencantumkan sumber pihak ketiga. Perlu bukti izin atau revisi orisinal. Belum ada tujuan setara yang disetujui.",
+    "before": "404"
+  },
+  {
+    "source": "/p10-outdoor-led-screen-videotron/",
+    "previous": "/id/news/p10-outdoor-led-screen-videotron/",
+    "failed": false,
+    "decision": "301",
+    "target": "/en/news/p10-outdoor-led-screen-videotron/",
+    "reason": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "before": "301"
+  },
+  {
+    "source": "/digital-signage-and-programmatic-advertising/",
+    "previous": "/id/news/digital-signage-and-programmatic-advertising/",
+    "failed": false,
+    "decision": "301",
+    "target": "/en/news/digital-signage-and-programmatic-advertising/",
+    "reason": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "before": "301"
+  },
+  {
+    "source": "/ilusi-3d-anamorphic-pada-led-display-videotron/",
+    "previous": "/id/news/ilusi-3d-anamorphic-pada-led-display-videotron/",
+    "failed": true,
+    "decision": "404",
+    "target": null,
+    "reason": "Sematan iframe YouTube eksternal memerlukan keputusan sanitasi dan persetujuan terpisah. Belum ada tujuan setara yang disetujui.",
+    "before": "404"
+  },
+  {
+    "source": "/virtual-event-hanan-attaki-meteora/",
+    "previous": "/id/news/virtual-event-hanan-attaki-meteora/",
+    "failed": false,
+    "decision": "301",
+    "target": "/id/news/virtual-event-hanan-attaki-meteora/",
+    "reason": "Published record 2257 from the authorized WordPress database. Destination contains the migrated original.",
+    "before": "301"
+  },
+  {
+    "source": "/rutinitas-perawatan-videotron-dengan-melakukan-pencucian/",
+    "previous": "/id/news/rutinitas-perawatan-videotron-dengan-melakukan-pencucian/",
+    "failed": false,
+    "decision": "301",
+    "target": "/id/news/rutinitas-perawatan-videotron-dengan-melakukan-pencucian/",
+    "reason": "Published record 2273 from the authorized WordPress database. Destination contains the migrated original.",
+    "before": "301"
+  },
+  {
+    "source": "/pentingnya-kalibrasi-ulang-pada-videotron/",
+    "previous": "/id/news/pentingnya-kalibrasi-ulang-pada-videotron/",
+    "failed": false,
+    "decision": "301",
+    "target": "/id/news/pentingnya-kalibrasi-ulang-pada-videotron/",
+    "reason": "Published record 2282 from the authorized WordPress database. Destination contains the migrated original.",
+    "before": "301"
+  },
+  {
+    "source": "/pentingnya-monitoring-pada-media-publikasi-indoor-dan-outdoor/",
+    "previous": "/id/news/pentingnya-monitoring-pada-media-publikasi-indoor-dan-outdoor/",
+    "failed": false,
+    "decision": "301",
+    "target": "/id/news/pentingnya-monitoring-pada-media-publikasi-indoor-dan-outdoor/",
+    "reason": "Published record 2300 from the authorized WordPress database. Destination contains the migrated original.",
+    "before": "301"
+  },
+  {
+    "source": "/cms-dalam-dooh-dan-digital-signage/",
+    "previous": "/id/news/cms-dalam-dooh-dan-digital-signage/",
+    "failed": false,
+    "decision": "301",
+    "target": "/id/news/cms-dalam-dooh-dan-digital-signage/",
+    "reason": "Published record 2312 from the authorized WordPress database. Destination contains the migrated original.",
+    "before": "301"
+  },
+  {
+    "source": "/event-menkominfo-2021-di-hotel-hilton-bandung/",
+    "previous": "/id/news/event-menkominfo-2021-di-hotel-hilton-bandung/",
+    "failed": false,
+    "decision": "301",
+    "target": "/id/news/event-menkominfo-2021-di-hotel-hilton-bandung/",
+    "reason": "Published record 2323 from the authorized WordPress database. Destination contains the migrated original.",
+    "before": "301"
+  },
+  {
+    "source": "/acara-rakernas-bank-rakyat-indonesia-tahun-2021/",
+    "previous": "/id/news/acara-rakernas-bank-rakyat-indonesia-tahun-2021/",
+    "failed": false,
+    "decision": "301",
+    "target": "/id/news/acara-rakernas-bank-rakyat-indonesia-tahun-2021/",
+    "reason": "Published record 2345 from the authorized WordPress database. Destination contains the migrated original.",
+    "before": "301"
+  },
+  {
+    "source": "/perdana-peluncuran-provider-weave-connect/",
+    "previous": "/id/news/perdana-peluncuran-provider-weave-connect/",
+    "failed": true,
+    "decision": "404",
+    "target": null,
+    "reason": "Tanggal peluncuran cocok. Izin naskah pihak ketiga belum terbukti. Media WP sudah dikonfirmasi. Belum ada tujuan setara yang disetujui.",
+    "before": "404"
+  },
+  {
+    "source": "/perlu-diketahui-tentang-digital-signage-dengan-fitur-pendeteksi-wajah/",
+    "previous": "/id/news/perlu-diketahui-tentang-digital-signage-dengan-fitur-pendeteksi-wajah/",
+    "failed": false,
+    "decision": "301",
+    "target": "/id/news/perlu-diketahui-tentang-digital-signage-dengan-fitur-pendeteksi-wajah/",
+    "reason": "Published record 2375 from the authorized WordPress database. Destination contains the migrated original.",
+    "before": "301"
+  },
+  {
+    "source": "/project/paskal-23/",
+    "previous": "/id/portfolio/paskal-23/",
+    "failed": true,
+    "decision": "404",
+    "target": null,
+    "reason": "Tunggu identitas dan kategori Paskal/Pascal. Belum ada tujuan setara yang disetujui.",
+    "before": "404"
+  },
+  {
+    "source": "/mengenal-videotron-atau-layar-led-luar-ruang/",
+    "previous": "/id/news/mengenal-videotron-atau-layar-led-luar-ruang/",
+    "failed": false,
+    "decision": "404",
+    "target": null,
+    "reason": "Naskah mencantumkan sumber pihak ketiga. Perlu bukti izin atau revisi orisinal. Belum ada tujuan setara yang disetujui.",
+    "before": "404"
+  },
+  {
+    "source": "/apa-itu-digital-signage-bagaimana-dapat-membantu-bisnis-anda/",
+    "previous": "/id/news/apa-itu-digital-signage-bagaimana-dapat-membantu-bisnis-anda/",
+    "failed": false,
+    "decision": "404",
+    "target": null,
+    "reason": "Naskah mencantumkan sumber pihak ketiga. Perlu bukti izin atau revisi orisinal. Belum ada tujuan setara yang disetujui.",
+    "before": "404"
+  },
+  {
+    "source": "/mengenal-media-interaktif/",
+    "previous": "/id/news/mengenal-media-interaktif/",
+    "failed": false,
+    "decision": "404",
+    "target": null,
+    "reason": "Naskah mencantumkan sumber pihak ketiga. Perlu bukti izin atau revisi orisinal. Belum ada tujuan setara yang disetujui.",
+    "before": "404"
+  },
+  {
+    "source": "/sebuah-event-dan-led-rental/",
+    "previous": "/id/news/sebuah-event-dan-led-rental/",
+    "failed": false,
+    "decision": "404",
+    "target": null,
+    "reason": "Naskah mencantumkan sumber pihak ketiga. Perlu bukti izin atau revisi orisinal. Belum ada tujuan setara yang disetujui.",
+    "before": "404"
+  },
+  {
+    "source": "/refleksi-ke-mana-arah-industri-ooh-di-tahun-2023/",
+    "previous": "/id/news/refleksi-ke-mana-arah-industri-ooh-di-tahun-2023/",
+    "failed": false,
+    "decision": "404",
+    "target": null,
+    "reason": "Naskah mencantumkan sumber pihak ketiga. Perlu bukti izin atau revisi orisinal. Belum ada tujuan setara yang disetujui.",
+    "before": "404"
+  },
+  {
+    "source": "/mendukung-teknologi-berkelanjutan-pada-smart-cities-dengan-teknologi-kertas-digital/",
+    "previous": "/id/news/mendukung-teknologi-berkelanjutan-pada-smart-cities-dengan-teknologi-kertas-digital/",
+    "failed": false,
+    "decision": "404",
+    "target": null,
+    "reason": "Naskah mencantumkan sumber pihak ketiga. Perlu bukti izin atau revisi orisinal. Belum ada tujuan setara yang disetujui.",
+    "before": "404"
+  },
+  {
+    "source": "/digital-signage-terhubunganya-kota-dan-warganya-dalam-era-smart-city/",
+    "previous": "/id/news/digital-signage-terhubunganya-kota-dan-warganya-dalam-era-smart-city/",
+    "failed": true,
+    "decision": "404",
+    "target": null,
+    "reason": "Isi Weave tidak sesuai judul Smart City. Belum ada tujuan setara yang disetujui.",
+    "before": "404"
+  },
+  {
+    "source": "/peran-videotron-dalam-meningkatkan-pengalaman-publik-di-ruang-kota/",
+    "previous": "/id/news/peran-videotron-dalam-meningkatkan-pengalaman-publik-di-ruang-kota/",
+    "failed": false,
+    "decision": "301",
+    "target": "/id/news/peran-videotron-dalam-meningkatkan-pengalaman-publik-di-ruang-kota/",
+    "reason": "Published record 55092 from the authorized WordPress database. Destination contains the migrated original.",
+    "before": "301"
+  },
+  {
+    "source": "/led-videotron-yang-memukau-dan-interactive-displays-yang-mengundang-keterlibatan-inovasi-teknologi-untuk-masa-depan/",
+    "previous": "/id/news/led-videotron-yang-memukau-dan-interactive-displays-yang-mengundang-keterlibatan-inovasi-teknologi-untuk-masa-depan/",
+    "failed": false,
+    "decision": "301",
+    "target": "/id/news/led-videotron-yang-memukau-dan-interactive-displays-yang-mengundang-keterlibatan-inovasi-teknologi-untuk-masa-depan/",
+    "reason": "Published record 55125 from the authorized WordPress database. Destination contains the migrated original.",
+    "before": "301"
+  },
+  {
+    "source": "/professional-lighting-untuk-nuansa-sempurna-rahasia-menciptakan-atmosfer-yang-menakjubkan/",
+    "previous": "/id/news/professional-lighting-untuk-nuansa-sempurna-rahasia-menciptakan-atmosfer-yang-menakjubkan/",
+    "failed": false,
+    "decision": "404",
+    "target": null,
+    "reason": "Klaim penurunan kelelahan mata 30% belum didukung publikasi spesifik. Belum ada tujuan setara yang disetujui.",
+    "before": "404"
+  },
+  {
+    "source": "/peran-videotron-dalam-memperkaya-pengalaman-masyarakat-di-ruang-kota/",
+    "previous": "/id/news/peran-videotron-dalam-memperkaya-pengalaman-masyarakat-di-ruang-kota/",
+    "failed": false,
+    "decision": "301",
+    "target": "/id/news/peran-videotron-dalam-meningkatkan-pengalaman-publik-di-ruang-kota/",
+    "reason": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "before": "301"
+  },
+  {
+    "source": "/transformasi-iklan-out-of-home-digital-dooh-di-2025/",
+    "previous": "/id/news/transformasi-iklan-out-of-home-digital-dooh-di-2025/",
+    "failed": false,
+    "decision": "301",
+    "target": "/id/news/transformasi-iklan-out-of-home-digital-dooh-di-2025/",
+    "reason": "Published record 55172 from the authorized WordPress database. Destination contains the migrated original.",
+    "before": "301"
+  },
+  {
+    "source": "/the-future-of-digital-out-of-home-marketing-2/",
+    "previous": "/id/news/the-future-of-digital-out-of-home-marketing-2/",
+    "failed": true,
+    "decision": "404",
+    "target": null,
+    "reason": "Cakupan angka AS dan pembanding China perlu koreksi. Izin naskah belum terbukti. Belum ada tujuan setara yang disetujui.",
+    "before": "404"
+  },
+  {
+    "source": "/era-digital-saatnya-pindah-media-outdoor-konvensional-ke-videotron/",
+    "previous": "/id/news/era-digital-saatnya-pindah-media-outdoor-konvensional-ke-videotron/",
+    "failed": false,
+    "decision": "301",
+    "target": "/id/news/era-digital-saatnya-pindah-media-outdoor-konvensional-ke-videotron/",
+    "reason": "Published record 55192 from the authorized WordPress database. Destination contains the migrated original.",
+    "before": "301"
+  },
+  {
+    "source": "/videotron-outdoor-tren-terbaru-dalam-periklanan-luar-ruangan/",
+    "previous": "/id/news/videotron-outdoor-tren-terbaru-dalam-periklanan-luar-ruangan/",
+    "failed": false,
+    "decision": "301",
+    "target": "/id/news/videotron-outdoor-tren-terbaru-dalam-periklanan-luar-ruangan/",
+    "reason": "Published record 55205 from the authorized WordPress database. Destination contains the migrated original.",
+    "before": "301"
+  },
+  {
+    "source": "/solusi-led-videotron-dalam-ruangan-indoor/",
+    "previous": "/id/news/solusi-led-videotron-dalam-ruangan-indoor/",
+    "failed": false,
+    "decision": "301",
+    "target": "/id/news/solusi-led-videotron-dalam-ruangan-indoor/",
+    "reason": "Published record 55212 from the authorized WordPress database. Destination contains the migrated original.",
+    "before": "301"
+  },
+  {
+    "source": "/implementasi-letter-sign-dalam-berbagai-aspek-perusahaan/",
+    "previous": "/id/news/implementasi-letter-sign-dalam-berbagai-aspek-perusahaan/",
+    "failed": false,
+    "decision": "301",
+    "target": "/id/news/implementasi-letter-sign-dalam-berbagai-aspek-perusahaan/",
+    "reason": "Published record 55218 from the authorized WordPress database. Destination contains the migrated original.",
+    "before": "301"
+  },
+  {
+    "source": "/spesifikasi-dan-rekomendasi-teknis-untuk-videotron-indoor-dan-outdoor/",
+    "previous": "/id/news/spesifikasi-dan-rekomendasi-teknis-untuk-videotron-indoor-dan-outdoor/",
+    "failed": false,
+    "decision": "301",
+    "target": "/id/news/spesifikasi-dan-rekomendasi-teknis-untuk-videotron-indoor-dan-outdoor/",
+    "reason": "Published record 55225 from the authorized WordPress database. Destination contains the migrated original.",
+    "before": "301"
+  },
+  {
+    "source": "/strategi-pengendalian-videotron-menentukan-jarak-kontrol-dan-pilihan-transmisi-sinyal/",
+    "previous": "/id/news/strategi-pengendalian-videotron-menentukan-jarak-kontrol-dan-pilihan-transmisi-sinyal/",
+    "failed": false,
+    "decision": "301",
+    "target": "/id/news/strategi-pengendalian-videotron-menentukan-jarak-kontrol-dan-pilihan-transmisi-sinyal/",
+    "reason": "Published record 55249 from the authorized WordPress database. Destination contains the migrated original.",
+    "before": "301"
+  },
+  {
+    "source": "/mengenal-tipe-tipe-led-videotron-smd-dip-cob-transparent-dip/",
+    "previous": "/id/news/mengenal-tipe-tipe-led-videotron-smd-dip-cob-transparent-dip/",
+    "failed": false,
+    "decision": "301",
+    "target": "/id/news/mengenal-tipe-tipe-led-videotron-smd-dip-cob-transparent-dip/",
+    "reason": "Published record 55259 from the authorized WordPress database. Destination contains the migrated original.",
+    "before": "301"
+  },
+  {
+    "source": "/mengenal-manfaat-dan-fungsi-dari-panel-listrik/",
+    "previous": "/id/news/mengenal-manfaat-dan-fungsi-dari-panel-listrik/",
+    "failed": false,
+    "decision": "301",
+    "target": "/id/news/mengenal-manfaat-dan-fungsi-dari-panel-listrik/",
+    "reason": "Published record 55276 from the authorized WordPress database. Destination contains the migrated original.",
+    "before": "301"
+  },
+  {
+    "source": "/fungsi-dan-cara-kerja-power-supply-jantung-dari-sistem-videotron/",
+    "previous": "/id/news/fungsi-dan-cara-kerja-power-supply-jantung-dari-sistem-videotron/",
+    "failed": false,
+    "decision": "301",
+    "target": "/id/news/fungsi-dan-cara-kerja-power-supply-jantung-dari-sistem-videotron/",
+    "reason": "Published record 55290 from the authorized WordPress database. Destination contains the migrated original.",
+    "before": "301"
+  },
+  {
+    "source": "/memaksimalkan-efesiensi-energi-dan-keamanan-dengan-panel-kontrol-videotron/",
+    "previous": "/id/news/memaksimalkan-efesiensi-energi-dan-keamanan-dengan-panel-kontrol-videotron/",
+    "failed": false,
+    "decision": "301",
+    "target": "/id/news/memaksimalkan-efesiensi-energi-dan-keamanan-dengan-panel-kontrol-videotron/",
+    "reason": "Published record 55293 from the authorized WordPress database. Destination contains the migrated original.",
+    "before": "301"
+  },
+  {
+    "source": "/berapa-konsumsi-listrik-videotron-ini-yang-harus-kamu-ketahui/",
+    "previous": "/id/news/berapa-konsumsi-listrik-videotron-ini-yang-harus-kamu-ketahui/",
+    "failed": false,
+    "decision": "301",
+    "target": "/id/news/berapa-konsumsi-listrik-videotron-ini-yang-harus-kamu-ketahui/",
+    "reason": "Published record 55310 from the authorized WordPress database. Destination contains the migrated original.",
+    "before": "301"
+  },
+  {
+    "source": "/apa-yang-terjadi-jika-videotron-terkena-air-atau-panas-berlebih/",
+    "previous": "/id/news/apa-yang-terjadi-jika-videotron-terkena-air-atau-panas-berlebih/",
+    "failed": false,
+    "decision": "301",
+    "target": "/id/news/apa-yang-terjadi-jika-videotron-terkena-air-atau-panas-berlebih/",
+    "reason": "Published record 55325 from the authorized WordPress database. Destination contains the migrated original.",
+    "before": "301"
+  },
+  {
+    "source": "/project/chelseas-birthday-party/",
+    "previous": "/id/portfolio/chelseas-birthday-party/",
+    "failed": true,
+    "decision": "404",
+    "target": null,
+    "reason": "Chelsea tidak dipasangkan dengan Rental LED Event 1. Belum ada tujuan setara yang disetujui.",
+    "before": "404"
+  },
+  {
+    "source": "/apa-yang-menyebabkan-layar-videotron-berkedip-flicker/",
+    "previous": "/id/news/apa-yang-menyebabkan-layar-videotron-berkedip-flicker/",
+    "failed": false,
+    "decision": "301",
+    "target": "/id/news/apa-yang-menyebabkan-layar-videotron-berkedip-flicker/",
+    "reason": "Published record 55343 from the authorized WordPress database. Destination contains the migrated original.",
+    "before": "301"
+  },
+  {
+    "source": "/apa-itu-refresh-rate-dalam-videotron-dan-kenapa-penting/",
+    "previous": "/id/news/apa-itu-refresh-rate-dalam-videotron-dan-kenapa-penting/",
+    "failed": false,
+    "decision": "301",
+    "target": "/id/news/apa-itu-refresh-rate-dalam-videotron-dan-kenapa-penting/",
+    "reason": "Published record 55347 from the authorized WordPress database. Destination contains the migrated original.",
+    "before": "301"
+  },
+  {
+    "source": "/pasang-videotron-di-permukaan-tidak-rata-ini-tips-supaya-rata-dan-aman/",
+    "previous": "/id/news/pasang-videotron-di-permukaan-tidak-rata-ini-tips-supaya-rata-dan-aman/",
+    "failed": false,
+    "decision": "301",
+    "target": "/id/news/pasang-videotron-di-permukaan-tidak-rata-ini-tips-supaya-rata-dan-aman/",
+    "reason": "Published record 55351 from the authorized WordPress database. Destination contains the migrated original.",
+    "before": "301"
+  },
+  {
+    "source": "/ghosting-di-videotron-bikin-risih-begini-cara-mengatasinya/",
+    "previous": "/id/news/ghosting-di-videotron-bikin-risih-begini-cara-mengatasinya/",
+    "failed": false,
+    "decision": "301",
+    "target": "/id/news/ghosting-di-videotron-bikin-risih-begini-cara-mengatasinya/",
+    "reason": "Published record 55358 from the authorized WordPress database. Destination contains the migrated original.",
+    "before": "301"
+  },
+  {
+    "source": "/fan-dalam-kabinet-videotron-agar-tidak-overheat-ini-cara-kerjanya/",
+    "previous": "/id/news/fan-dalam-kabinet-videotron-agar-tidak-overheat-ini-cara-kerjanya/",
+    "failed": false,
+    "decision": "301",
+    "target": "/id/news/fan-dalam-kabinet-videotron-agar-tidak-overheat-ini-cara-kerjanya/",
+    "reason": "Published record 55362 from the authorized WordPress database. Destination contains the migrated original.",
+    "before": "301"
+  },
+  {
+    "source": "/konten-sudah-dikirim-tapi-layar-tetap-hitam-ini-kemungkinan-penyebabnya/",
+    "previous": "/id/news/konten-sudah-dikirim-tapi-layar-tetap-hitam-ini-kemungkinan-penyebabnya/",
+    "failed": false,
+    "decision": "301",
+    "target": "/id/news/konten-sudah-dikirim-tapi-layar-tetap-hitam-ini-kemungkinan-penyebabnya/",
+    "reason": "Published record 55375 from the authorized WordPress database. Destination contains the migrated original.",
+    "before": "301"
+  },
+  {
+    "source": "/konten-sudah-nyala-tapi-tidak-ada-suara-kenapa/",
+    "previous": "/id/news/konten-sudah-nyala-tapi-tidak-ada-suara-kenapa/",
+    "failed": false,
+    "decision": "301",
+    "target": "/id/news/konten-sudah-nyala-tapi-tidak-ada-suara-kenapa/",
+    "reason": "Published record 55379 from the authorized WordPress database. Destination contains the migrated original.",
+    "before": "301"
+  },
+  {
+    "source": "/tampilan-videotron-delay-saat-live-event-ini-3-faktor-utamanya/",
+    "previous": "/id/news/tampilan-videotron-delay-saat-live-event-ini-3-faktor-utamanya/",
+    "failed": false,
+    "decision": "301",
+    "target": "/id/news/tampilan-videotron-delay-saat-live-event-ini-3-faktor-utamanya/",
+    "reason": "Published record 55383 from the authorized WordPress database. Destination contains the migrated original.",
+    "before": "301"
+  },
+  {
+    "source": "/kenapa-videotron-terlihat-redup-saat-siang-hari/",
+    "previous": "/id/news/kenapa-videotron-terlihat-redup-saat-siang-hari/",
+    "failed": false,
+    "decision": "301",
+    "target": "/id/news/kenapa-videotron-terlihat-redup-saat-siang-hari/",
+    "reason": "Published record 55386 from the authorized WordPress database. Destination contains the migrated original.",
+    "before": "301"
+  },
+  {
+    "source": "/modul-videotron-blank-sebagian-kenali-penyebab-dan-cara-mengatasinya/",
+    "previous": "/id/news/modul-videotron-blank-sebagian-kenali-penyebab-dan-cara-mengatasinya/",
+    "failed": false,
+    "decision": "301",
+    "target": "/id/news/modul-videotron-blank-sebagian-kenali-penyebab-dan-cara-mengatasinya/",
+    "reason": "Published record 55389 from the authorized WordPress database. Destination contains the migrated original.",
+    "before": "301"
+  },
+  {
+    "source": "/pasang-videotron-outdoor-waspadai-posisi-matahari-dan-arah-pantulan-cahaya-2/",
+    "previous": "/id/news/pasang-videotron-outdoor-waspadai-posisi-matahari-dan-arah-pantulan-cahaya-2/",
+    "failed": false,
+    "decision": "301",
+    "target": "/id/news/pasang-videotron-outdoor-waspadai-posisi-matahari-dan-arah-pantulan-cahaya-2/",
+    "reason": "Published record 55440 from the authorized WordPress database. Destination contains the migrated original.",
+    "before": "301"
+  },
+  {
+    "source": "/faktor-yang-menentukan-kualitas-gambar-videotron-bukan-hanya-resolusi/",
+    "previous": "/id/news/faktor-yang-menentukan-kualitas-gambar-videotron-bukan-hanya-resolusi/",
+    "failed": false,
+    "decision": "301",
+    "target": "/id/news/faktor-yang-menentukan-kualitas-gambar-videotron-bukan-hanya-resolusi/",
+    "reason": "Published record 55471 from the authorized WordPress database. Destination contains the migrated original.",
+    "before": "301"
+  },
+  {
+    "source": "/apa-itu-tampilan-led-display-immersive/",
+    "previous": "/id/news/apa-itu-tampilan-led-display-immersive/",
+    "failed": false,
+    "decision": "301",
+    "target": "/id/news/apa-itu-tampilan-led-display-immersive/",
+    "reason": "Published record 55474 from the authorized WordPress database. Destination contains the migrated original.",
+    "before": "301"
+  },
+  {
+    "source": "/mengapa-led-menjadi-senjata-rahasia-pemasaran-produk-di-era-digital/",
+    "previous": "/id/news/mengapa-led-menjadi-senjata-rahasia-pemasaran-produk-di-era-digital/",
+    "failed": false,
+    "decision": "301",
+    "target": "/id/news/mengapa-led-menjadi-senjata-rahasia-pemasaran-produk-di-era-digital/",
+    "reason": "Published record 55489 from the authorized WordPress database. Destination contains the migrated original.",
+    "before": "301"
+  },
+  {
+    "source": "/transformasi-ruang-kelas-dari-konvensional-ke-smartroom-berbasis-ipad/",
+    "previous": "/id/news/transformasi-ruang-kelas-dari-konvensional-ke-smartroom-berbasis-ipad/",
+    "failed": false,
+    "decision": "301",
+    "target": "/id/news/transformasi-ruang-kelas-dari-konvensional-ke-smartroom-berbasis-ipad/",
+    "reason": "Published record 55517 from the authorized WordPress database. Destination contains the migrated original.",
+    "before": "301"
+  },
+  {
+    "source": "/?p=2169",
+    "previous": "/id/news/av-systems-integrators-have-a-natural-advantage-when-it-comes-to-digital-signage-systems-for-hospitals/",
+    "failed": false,
+    "decision": "404",
+    "target": null,
+    "reason": "Naskah mencantumkan sumber pihak ketiga. Perlu bukti izin atau revisi orisinal. Belum ada tujuan setara yang disetujui.",
+    "before": "404"
+  },
+  {
+    "source": "/?p=2184",
+    "previous": "/id/news/the-future-of-digital-out-of-home-marketing/",
+    "failed": true,
+    "decision": "404",
+    "target": null,
+    "reason": "Judul DOOH tidak sesuai isi LG SoC. Belum ada tujuan setara yang disetujui.",
+    "before": "404"
+  },
+  {
+    "source": "/?p=2187",
+    "previous": "/id/news/jcdecaux-research-highlights-effectiveness-of-b2b-airport-advertising-for-reaching-decision-makers/",
+    "failed": false,
+    "decision": "404",
+    "target": null,
+    "reason": "Naskah mencantumkan sumber pihak ketiga. Perlu bukti izin atau revisi orisinal. Belum ada tujuan setara yang disetujui.",
+    "before": "404"
+  },
+  {
+    "source": "/?p=2196",
+    "previous": "/id/news/microled-emerging-as-a-next-generation-display-technology/",
+    "failed": false,
+    "decision": "404",
+    "target": null,
+    "reason": "Naskah mencantumkan sumber pihak ketiga. Perlu bukti izin atau revisi orisinal. Belum ada tujuan setara yang disetujui.",
+    "before": "404"
+  },
+  {
+    "source": "/?p=2200",
+    "previous": "/id/news/why-google-netflix-and-microsoft-believe-in-billboards/",
+    "failed": false,
+    "decision": "404",
+    "target": null,
+    "reason": "Naskah mencantumkan sumber pihak ketiga. Perlu bukti izin atau revisi orisinal. Belum ada tujuan setara yang disetujui.",
+    "before": "404"
+  },
+  {
+    "source": "/?p=2202",
+    "previous": "/id/news/how-will-5g-change-the-future-of-advertising-look-to-ooh-for-answers/",
+    "failed": false,
+    "decision": "404",
+    "target": null,
+    "reason": "Naskah mencantumkan sumber pihak ketiga. Perlu bukti izin atau revisi orisinal. Belum ada tujuan setara yang disetujui.",
+    "before": "404"
+  },
+  {
+    "source": "/?p=2206",
+    "previous": "/id/news/how-location-data-can-predict-interests-better-than-online-data-and-what-this-means-for-out-of-home/",
+    "failed": false,
+    "decision": "404",
+    "target": null,
+    "reason": "Naskah mencantumkan sumber pihak ketiga. Perlu bukti izin atau revisi orisinal. Belum ada tujuan setara yang disetujui.",
+    "before": "404"
+  },
+  {
+    "source": "/?p=2209",
+    "previous": "/id/news/what-is-dynamic-digital-signage-content/",
+    "failed": false,
+    "decision": "404",
+    "target": null,
+    "reason": "Naskah mencantumkan sumber pihak ketiga. Perlu bukti izin atau revisi orisinal. Belum ada tujuan setara yang disetujui.",
+    "before": "404"
+  },
+  {
+    "source": "/?p=2213",
+    "previous": "/id/news/digital-signage-and-smart-content-a-match-made-in-heaven/",
+    "failed": false,
+    "decision": "404",
+    "target": null,
+    "reason": "Naskah mencantumkan sumber pihak ketiga. Perlu bukti izin atau revisi orisinal. Belum ada tujuan setara yang disetujui.",
+    "before": "404"
+  },
+  {
+    "source": "/?p=2216",
+    "previous": "/id/news/p10-outdoor-led-screen-videotron/",
+    "failed": false,
+    "decision": "301",
+    "target": "/en/news/p10-outdoor-led-screen-videotron/",
+    "reason": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "before": "301"
+  },
+  {
+    "source": "/?p=2219",
+    "previous": "/id/news/digital-signage-and-programmatic-advertising/",
+    "failed": false,
+    "decision": "301",
+    "target": "/en/news/digital-signage-and-programmatic-advertising/",
+    "reason": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "before": "301"
+  },
+  {
+    "source": "/?p=2244",
+    "previous": "/id/news/ilusi-3d-anamorphic-pada-led-display-videotron/",
+    "failed": true,
+    "decision": "404",
+    "target": null,
+    "reason": "Sematan iframe YouTube eksternal memerlukan keputusan sanitasi dan persetujuan terpisah. Belum ada tujuan setara yang disetujui.",
+    "before": "404"
+  },
+  {
+    "source": "/?p=2257",
+    "previous": "/id/news/virtual-event-hanan-attaki-meteora/",
+    "failed": false,
+    "decision": "301",
+    "target": "/id/news/virtual-event-hanan-attaki-meteora/",
+    "reason": "WordPress post ID 2257 belongs to the migrated original.",
+    "before": "301"
+  },
+  {
+    "source": "/?p=2273",
+    "previous": "/id/news/rutinitas-perawatan-videotron-dengan-melakukan-pencucian/",
+    "failed": false,
+    "decision": "301",
+    "target": "/id/news/rutinitas-perawatan-videotron-dengan-melakukan-pencucian/",
+    "reason": "WordPress post ID 2273 belongs to the migrated original.",
+    "before": "301"
+  },
+  {
+    "source": "/?p=2282",
+    "previous": "/id/news/pentingnya-kalibrasi-ulang-pada-videotron/",
+    "failed": false,
+    "decision": "301",
+    "target": "/id/news/pentingnya-kalibrasi-ulang-pada-videotron/",
+    "reason": "WordPress post ID 2282 belongs to the migrated original.",
+    "before": "301"
+  },
+  {
+    "source": "/?p=2300",
+    "previous": "/id/news/pentingnya-monitoring-pada-media-publikasi-indoor-dan-outdoor/",
+    "failed": false,
+    "decision": "301",
+    "target": "/id/news/pentingnya-monitoring-pada-media-publikasi-indoor-dan-outdoor/",
+    "reason": "WordPress post ID 2300 belongs to the migrated original.",
+    "before": "301"
+  },
+  {
+    "source": "/?p=2312",
+    "previous": "/id/news/cms-dalam-dooh-dan-digital-signage/",
+    "failed": false,
+    "decision": "301",
+    "target": "/id/news/cms-dalam-dooh-dan-digital-signage/",
+    "reason": "WordPress post ID 2312 belongs to the migrated original.",
+    "before": "301"
+  },
+  {
+    "source": "/?p=2323",
+    "previous": "/id/news/event-menkominfo-2021-di-hotel-hilton-bandung/",
+    "failed": false,
+    "decision": "301",
+    "target": "/id/news/event-menkominfo-2021-di-hotel-hilton-bandung/",
+    "reason": "WordPress post ID 2323 belongs to the migrated original.",
+    "before": "301"
+  },
+  {
+    "source": "/?p=2345",
+    "previous": "/id/news/acara-rakernas-bank-rakyat-indonesia-tahun-2021/",
+    "failed": false,
+    "decision": "301",
+    "target": "/id/news/acara-rakernas-bank-rakyat-indonesia-tahun-2021/",
+    "reason": "WordPress post ID 2345 belongs to the migrated original.",
+    "before": "301"
+  },
+  {
+    "source": "/?p=2355",
+    "previous": "/id/news/perdana-peluncuran-provider-weave-connect/",
+    "failed": true,
+    "decision": "404",
+    "target": null,
+    "reason": "Tanggal peluncuran cocok. Izin naskah pihak ketiga belum terbukti. Media WP sudah dikonfirmasi. Belum ada tujuan setara yang disetujui.",
+    "before": "404"
+  },
+  {
+    "source": "/?p=2375",
+    "previous": "/id/news/perlu-diketahui-tentang-digital-signage-dengan-fitur-pendeteksi-wajah/",
+    "failed": false,
+    "decision": "301",
+    "target": "/id/news/perlu-diketahui-tentang-digital-signage-dengan-fitur-pendeteksi-wajah/",
+    "reason": "WordPress post ID 2375 belongs to the migrated original.",
+    "before": "301"
+  },
+  {
+    "source": "/?p=54727",
+    "previous": "/id/portfolio/paskal-23/",
+    "failed": true,
+    "decision": "404",
+    "target": null,
+    "reason": "Tunggu identitas dan kategori Paskal/Pascal. Belum ada tujuan setara yang disetujui.",
+    "before": "404"
+  },
+  {
+    "source": "/?p=55003",
+    "previous": "/id/news/mengenal-videotron-atau-layar-led-luar-ruang/",
+    "failed": false,
+    "decision": "404",
+    "target": null,
+    "reason": "Naskah mencantumkan sumber pihak ketiga. Perlu bukti izin atau revisi orisinal. Belum ada tujuan setara yang disetujui.",
+    "before": "404"
+  },
+  {
+    "source": "/?p=55011",
+    "previous": "/id/news/apa-itu-digital-signage-bagaimana-dapat-membantu-bisnis-anda/",
+    "failed": false,
+    "decision": "404",
+    "target": null,
+    "reason": "Naskah mencantumkan sumber pihak ketiga. Perlu bukti izin atau revisi orisinal. Belum ada tujuan setara yang disetujui.",
+    "before": "404"
+  },
+  {
+    "source": "/?p=55018",
+    "previous": "/id/news/mengenal-media-interaktif/",
+    "failed": false,
+    "decision": "404",
+    "target": null,
+    "reason": "Naskah mencantumkan sumber pihak ketiga. Perlu bukti izin atau revisi orisinal. Belum ada tujuan setara yang disetujui.",
+    "before": "404"
+  },
+  {
+    "source": "/?p=55027",
+    "previous": "/id/news/sebuah-event-dan-led-rental/",
+    "failed": false,
+    "decision": "404",
+    "target": null,
+    "reason": "Naskah mencantumkan sumber pihak ketiga. Perlu bukti izin atau revisi orisinal. Belum ada tujuan setara yang disetujui.",
+    "before": "404"
+  },
+  {
+    "source": "/?p=55046",
+    "previous": "/id/news/refleksi-ke-mana-arah-industri-ooh-di-tahun-2023/",
+    "failed": false,
+    "decision": "404",
+    "target": null,
+    "reason": "Naskah mencantumkan sumber pihak ketiga. Perlu bukti izin atau revisi orisinal. Belum ada tujuan setara yang disetujui.",
+    "before": "404"
+  },
+  {
+    "source": "/?p=55052",
+    "previous": "/id/news/mendukung-teknologi-berkelanjutan-pada-smart-cities-dengan-teknologi-kertas-digital/",
+    "failed": false,
+    "decision": "404",
+    "target": null,
+    "reason": "Naskah mencantumkan sumber pihak ketiga. Perlu bukti izin atau revisi orisinal. Belum ada tujuan setara yang disetujui.",
+    "before": "404"
+  },
+  {
+    "source": "/?p=55077",
+    "previous": "/id/news/digital-signage-terhubunganya-kota-dan-warganya-dalam-era-smart-city/",
+    "failed": true,
+    "decision": "404",
+    "target": null,
+    "reason": "Isi Weave tidak sesuai judul Smart City. Belum ada tujuan setara yang disetujui.",
+    "before": "404"
+  },
+  {
+    "source": "/?p=55092",
+    "previous": "/id/news/peran-videotron-dalam-meningkatkan-pengalaman-publik-di-ruang-kota/",
+    "failed": false,
+    "decision": "301",
+    "target": "/id/news/peran-videotron-dalam-meningkatkan-pengalaman-publik-di-ruang-kota/",
+    "reason": "WordPress post ID 55092 belongs to the migrated original.",
+    "before": "301"
+  },
+  {
+    "source": "/?p=55125",
+    "previous": "/id/news/led-videotron-yang-memukau-dan-interactive-displays-yang-mengundang-keterlibatan-inovasi-teknologi-untuk-masa-depan/",
+    "failed": false,
+    "decision": "301",
+    "target": "/id/news/led-videotron-yang-memukau-dan-interactive-displays-yang-mengundang-keterlibatan-inovasi-teknologi-untuk-masa-depan/",
+    "reason": "WordPress post ID 55125 belongs to the migrated original.",
+    "before": "301"
+  },
+  {
+    "source": "/?p=55138",
+    "previous": "/id/news/professional-lighting-untuk-nuansa-sempurna-rahasia-menciptakan-atmosfer-yang-menakjubkan/",
+    "failed": false,
+    "decision": "404",
+    "target": null,
+    "reason": "Klaim penurunan kelelahan mata 30% belum didukung publikasi spesifik. Belum ada tujuan setara yang disetujui.",
+    "before": "404"
+  },
+  {
+    "source": "/?p=55149",
+    "previous": "/id/news/peran-videotron-dalam-memperkaya-pengalaman-masyarakat-di-ruang-kota/",
+    "failed": false,
+    "decision": "301",
+    "target": "/id/news/peran-videotron-dalam-meningkatkan-pengalaman-publik-di-ruang-kota/",
+    "reason": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "before": "301"
+  },
+  {
+    "source": "/?p=55172",
+    "previous": "/id/news/transformasi-iklan-out-of-home-digital-dooh-di-2025/",
+    "failed": false,
+    "decision": "301",
+    "target": "/id/news/transformasi-iklan-out-of-home-digital-dooh-di-2025/",
+    "reason": "WordPress post ID 55172 belongs to the migrated original.",
+    "before": "301"
+  },
+  {
+    "source": "/?p=55179",
+    "previous": "/id/news/the-future-of-digital-out-of-home-marketing-2/",
+    "failed": true,
+    "decision": "404",
+    "target": null,
+    "reason": "Cakupan angka AS dan pembanding China perlu koreksi. Izin naskah belum terbukti. Belum ada tujuan setara yang disetujui.",
+    "before": "404"
+  },
+  {
+    "source": "/?p=55192",
+    "previous": "/id/news/era-digital-saatnya-pindah-media-outdoor-konvensional-ke-videotron/",
+    "failed": false,
+    "decision": "301",
+    "target": "/id/news/era-digital-saatnya-pindah-media-outdoor-konvensional-ke-videotron/",
+    "reason": "WordPress post ID 55192 belongs to the migrated original.",
+    "before": "301"
+  },
+  {
+    "source": "/?p=55205",
+    "previous": "/id/news/videotron-outdoor-tren-terbaru-dalam-periklanan-luar-ruangan/",
+    "failed": false,
+    "decision": "301",
+    "target": "/id/news/videotron-outdoor-tren-terbaru-dalam-periklanan-luar-ruangan/",
+    "reason": "WordPress post ID 55205 belongs to the migrated original.",
+    "before": "301"
+  },
+  {
+    "source": "/?p=55212",
+    "previous": "/id/news/solusi-led-videotron-dalam-ruangan-indoor/",
+    "failed": false,
+    "decision": "301",
+    "target": "/id/news/solusi-led-videotron-dalam-ruangan-indoor/",
+    "reason": "WordPress post ID 55212 belongs to the migrated original.",
+    "before": "301"
+  },
+  {
+    "source": "/?p=55218",
+    "previous": "/id/news/implementasi-letter-sign-dalam-berbagai-aspek-perusahaan/",
+    "failed": false,
+    "decision": "301",
+    "target": "/id/news/implementasi-letter-sign-dalam-berbagai-aspek-perusahaan/",
+    "reason": "WordPress post ID 55218 belongs to the migrated original.",
+    "before": "301"
+  },
+  {
+    "source": "/?p=55225",
+    "previous": "/id/news/spesifikasi-dan-rekomendasi-teknis-untuk-videotron-indoor-dan-outdoor/",
+    "failed": false,
+    "decision": "301",
+    "target": "/id/news/spesifikasi-dan-rekomendasi-teknis-untuk-videotron-indoor-dan-outdoor/",
+    "reason": "WordPress post ID 55225 belongs to the migrated original.",
+    "before": "301"
+  },
+  {
+    "source": "/?p=55249",
+    "previous": "/id/news/strategi-pengendalian-videotron-menentukan-jarak-kontrol-dan-pilihan-transmisi-sinyal/",
+    "failed": false,
+    "decision": "301",
+    "target": "/id/news/strategi-pengendalian-videotron-menentukan-jarak-kontrol-dan-pilihan-transmisi-sinyal/",
+    "reason": "WordPress post ID 55249 belongs to the migrated original.",
+    "before": "301"
+  },
+  {
+    "source": "/?p=55259",
+    "previous": "/id/news/mengenal-tipe-tipe-led-videotron-smd-dip-cob-transparent-dip/",
+    "failed": false,
+    "decision": "301",
+    "target": "/id/news/mengenal-tipe-tipe-led-videotron-smd-dip-cob-transparent-dip/",
+    "reason": "WordPress post ID 55259 belongs to the migrated original.",
+    "before": "301"
+  },
+  {
+    "source": "/?p=55276",
+    "previous": "/id/news/mengenal-manfaat-dan-fungsi-dari-panel-listrik/",
+    "failed": false,
+    "decision": "301",
+    "target": "/id/news/mengenal-manfaat-dan-fungsi-dari-panel-listrik/",
+    "reason": "WordPress post ID 55276 belongs to the migrated original.",
+    "before": "301"
+  },
+  {
+    "source": "/?p=55290",
+    "previous": "/id/news/fungsi-dan-cara-kerja-power-supply-jantung-dari-sistem-videotron/",
+    "failed": false,
+    "decision": "301",
+    "target": "/id/news/fungsi-dan-cara-kerja-power-supply-jantung-dari-sistem-videotron/",
+    "reason": "WordPress post ID 55290 belongs to the migrated original.",
+    "before": "301"
+  },
+  {
+    "source": "/?p=55293",
+    "previous": "/id/news/memaksimalkan-efesiensi-energi-dan-keamanan-dengan-panel-kontrol-videotron/",
+    "failed": false,
+    "decision": "301",
+    "target": "/id/news/memaksimalkan-efesiensi-energi-dan-keamanan-dengan-panel-kontrol-videotron/",
+    "reason": "WordPress post ID 55293 belongs to the migrated original.",
+    "before": "301"
+  },
+  {
+    "source": "/?p=55310",
+    "previous": "/id/news/berapa-konsumsi-listrik-videotron-ini-yang-harus-kamu-ketahui/",
+    "failed": false,
+    "decision": "301",
+    "target": "/id/news/berapa-konsumsi-listrik-videotron-ini-yang-harus-kamu-ketahui/",
+    "reason": "WordPress post ID 55310 belongs to the migrated original.",
+    "before": "301"
+  },
+  {
+    "source": "/?p=55325",
+    "previous": "/id/news/apa-yang-terjadi-jika-videotron-terkena-air-atau-panas-berlebih/",
+    "failed": false,
+    "decision": "301",
+    "target": "/id/news/apa-yang-terjadi-jika-videotron-terkena-air-atau-panas-berlebih/",
+    "reason": "WordPress post ID 55325 belongs to the migrated original.",
+    "before": "301"
+  },
+  {
+    "source": "/?p=55338",
+    "previous": "/id/portfolio/chelseas-birthday-party/",
+    "failed": true,
+    "decision": "404",
+    "target": null,
+    "reason": "Chelsea tidak dipasangkan dengan Rental LED Event 1. Belum ada tujuan setara yang disetujui.",
+    "before": "404"
+  },
+  {
+    "source": "/?p=55343",
+    "previous": "/id/news/apa-yang-menyebabkan-layar-videotron-berkedip-flicker/",
+    "failed": false,
+    "decision": "301",
+    "target": "/id/news/apa-yang-menyebabkan-layar-videotron-berkedip-flicker/",
+    "reason": "WordPress post ID 55343 belongs to the migrated original.",
+    "before": "301"
+  },
+  {
+    "source": "/?p=55347",
+    "previous": "/id/news/apa-itu-refresh-rate-dalam-videotron-dan-kenapa-penting/",
+    "failed": false,
+    "decision": "301",
+    "target": "/id/news/apa-itu-refresh-rate-dalam-videotron-dan-kenapa-penting/",
+    "reason": "WordPress post ID 55347 belongs to the migrated original.",
+    "before": "301"
+  },
+  {
+    "source": "/?p=55351",
+    "previous": "/id/news/pasang-videotron-di-permukaan-tidak-rata-ini-tips-supaya-rata-dan-aman/",
+    "failed": false,
+    "decision": "301",
+    "target": "/id/news/pasang-videotron-di-permukaan-tidak-rata-ini-tips-supaya-rata-dan-aman/",
+    "reason": "WordPress post ID 55351 belongs to the migrated original.",
+    "before": "301"
+  },
+  {
+    "source": "/?p=55358",
+    "previous": "/id/news/ghosting-di-videotron-bikin-risih-begini-cara-mengatasinya/",
+    "failed": false,
+    "decision": "301",
+    "target": "/id/news/ghosting-di-videotron-bikin-risih-begini-cara-mengatasinya/",
+    "reason": "WordPress post ID 55358 belongs to the migrated original.",
+    "before": "301"
+  },
+  {
+    "source": "/?p=55362",
+    "previous": "/id/news/fan-dalam-kabinet-videotron-agar-tidak-overheat-ini-cara-kerjanya/",
+    "failed": false,
+    "decision": "301",
+    "target": "/id/news/fan-dalam-kabinet-videotron-agar-tidak-overheat-ini-cara-kerjanya/",
+    "reason": "WordPress post ID 55362 belongs to the migrated original.",
+    "before": "301"
+  },
+  {
+    "source": "/?p=55375",
+    "previous": "/id/news/konten-sudah-dikirim-tapi-layar-tetap-hitam-ini-kemungkinan-penyebabnya/",
+    "failed": false,
+    "decision": "301",
+    "target": "/id/news/konten-sudah-dikirim-tapi-layar-tetap-hitam-ini-kemungkinan-penyebabnya/",
+    "reason": "WordPress post ID 55375 belongs to the migrated original.",
+    "before": "301"
+  },
+  {
+    "source": "/?p=55379",
+    "previous": "/id/news/konten-sudah-nyala-tapi-tidak-ada-suara-kenapa/",
+    "failed": false,
+    "decision": "301",
+    "target": "/id/news/konten-sudah-nyala-tapi-tidak-ada-suara-kenapa/",
+    "reason": "WordPress post ID 55379 belongs to the migrated original.",
+    "before": "301"
+  },
+  {
+    "source": "/?p=55383",
+    "previous": "/id/news/tampilan-videotron-delay-saat-live-event-ini-3-faktor-utamanya/",
+    "failed": false,
+    "decision": "301",
+    "target": "/id/news/tampilan-videotron-delay-saat-live-event-ini-3-faktor-utamanya/",
+    "reason": "WordPress post ID 55383 belongs to the migrated original.",
+    "before": "301"
+  },
+  {
+    "source": "/?p=55386",
+    "previous": "/id/news/kenapa-videotron-terlihat-redup-saat-siang-hari/",
+    "failed": false,
+    "decision": "301",
+    "target": "/id/news/kenapa-videotron-terlihat-redup-saat-siang-hari/",
+    "reason": "WordPress post ID 55386 belongs to the migrated original.",
+    "before": "301"
+  },
+  {
+    "source": "/?p=55389",
+    "previous": "/id/news/modul-videotron-blank-sebagian-kenali-penyebab-dan-cara-mengatasinya/",
+    "failed": false,
+    "decision": "301",
+    "target": "/id/news/modul-videotron-blank-sebagian-kenali-penyebab-dan-cara-mengatasinya/",
+    "reason": "WordPress post ID 55389 belongs to the migrated original.",
+    "before": "301"
+  },
+  {
+    "source": "/?p=55440",
+    "previous": "/id/news/pasang-videotron-outdoor-waspadai-posisi-matahari-dan-arah-pantulan-cahaya-2/",
+    "failed": false,
+    "decision": "301",
+    "target": "/id/news/pasang-videotron-outdoor-waspadai-posisi-matahari-dan-arah-pantulan-cahaya-2/",
+    "reason": "WordPress post ID 55440 belongs to the migrated original.",
+    "before": "301"
+  },
+  {
+    "source": "/?p=55471",
+    "previous": "/id/news/faktor-yang-menentukan-kualitas-gambar-videotron-bukan-hanya-resolusi/",
+    "failed": false,
+    "decision": "301",
+    "target": "/id/news/faktor-yang-menentukan-kualitas-gambar-videotron-bukan-hanya-resolusi/",
+    "reason": "WordPress post ID 55471 belongs to the migrated original.",
+    "before": "301"
+  },
+  {
+    "source": "/?p=55474",
+    "previous": "/id/news/apa-itu-tampilan-led-display-immersive/",
+    "failed": false,
+    "decision": "301",
+    "target": "/id/news/apa-itu-tampilan-led-display-immersive/",
+    "reason": "WordPress post ID 55474 belongs to the migrated original.",
+    "before": "301"
+  },
+  {
+    "source": "/?p=55489",
+    "previous": "/id/news/mengapa-led-menjadi-senjata-rahasia-pemasaran-produk-di-era-digital/",
+    "failed": false,
+    "decision": "301",
+    "target": "/id/news/mengapa-led-menjadi-senjata-rahasia-pemasaran-produk-di-era-digital/",
+    "reason": "WordPress post ID 55489 belongs to the migrated original.",
+    "before": "301"
+  },
+  {
+    "source": "/?p=55517",
+    "previous": "/id/news/transformasi-ruang-kelas-dari-konvensional-ke-smartroom-berbasis-ipad/",
+    "failed": false,
+    "decision": "301",
+    "target": "/id/news/transformasi-ruang-kelas-dari-konvensional-ke-smartroom-berbasis-ipad/",
+    "reason": "WordPress post ID 55517 belongs to the migrated original.",
+    "before": "301"
+  },
+  {
+    "source": "/wp-content/uploads/2020/10/1500x1000-4.jpg",
+    "previous": "/media/imported/a7beadb6-3e0c-51e4-8592-4720557c68ca.jpg",
+    "failed": false,
+    "decision": "301",
+    "target": "/media/imported/a7beadb6-3e0c-51e4-8592-4720557c68ca.jpg",
+    "reason": "SHA-256 file pengguna cocok. Tujuan CMS ada dalam delta.",
+    "before": "404"
+  },
+  {
+    "source": "/?attachment_id=1816",
+    "previous": "/media/imported/a7beadb6-3e0c-51e4-8592-4720557c68ca.jpg",
+    "failed": false,
+    "decision": "301",
+    "target": "/media/imported/a7beadb6-3e0c-51e4-8592-4720557c68ca.jpg",
+    "reason": "SHA-256 file pengguna cocok. Tujuan CMS ada dalam delta.",
+    "before": "404"
+  },
+  {
+    "source": "/wp-content/uploads/2021/02/VHf7mmGFE9AcyphmtzvqJD-650-80.png",
+    "previous": "/media/imported/adf1991e-542b-5a24-8850-b8de8ea1bc57.png",
+    "failed": false,
+    "decision": "301",
+    "target": "/media/imported/adf1991e-542b-5a24-8850-b8de8ea1bc57.png",
+    "reason": "SHA-256 file pengguna cocok. Tujuan CMS ada dalam delta.",
+    "before": "404"
+  },
+  {
+    "source": "/?attachment_id=2170",
+    "previous": "/media/imported/adf1991e-542b-5a24-8850-b8de8ea1bc57.png",
+    "failed": false,
+    "decision": "301",
+    "target": "/media/imported/adf1991e-542b-5a24-8850-b8de8ea1bc57.png",
+    "reason": "SHA-256 file pengguna cocok. Tujuan CMS ada dalam delta.",
+    "before": "404"
+  },
+  {
+    "source": "/wp-content/uploads/2021/02/489336-625x417-1.jpg",
+    "previous": "/media/imported/33e3cd37-3d10-5f8f-88d1-81b6888a47cd.jpg",
+    "failed": false,
+    "decision": "301",
+    "target": "/media/imported/33e3cd37-3d10-5f8f-88d1-81b6888a47cd.jpg",
+    "reason": "SHA-256 file pengguna cocok. Tujuan CMS ada dalam delta.",
+    "before": "404"
+  },
+  {
+    "source": "/?attachment_id=2185",
+    "previous": "/media/imported/33e3cd37-3d10-5f8f-88d1-81b6888a47cd.jpg",
+    "failed": false,
+    "decision": "301",
+    "target": "/media/imported/33e3cd37-3d10-5f8f-88d1-81b6888a47cd.jpg",
+    "reason": "SHA-256 file pengguna cocok. Tujuan CMS ada dalam delta.",
+    "before": "404"
+  },
+  {
+    "source": "/wp-content/uploads/2021/02/JCD-B2B-audience-Jupiter-Asset-Management-1024x682-1.jpg",
+    "previous": "/media/imported/b2eff4be-238f-59ab-80c7-99599e01a99a.jpg",
+    "failed": false,
+    "decision": "301",
+    "target": "/media/imported/b2eff4be-238f-59ab-80c7-99599e01a99a.jpg",
+    "reason": "SHA-256 file pengguna cocok. Tujuan CMS ada dalam delta.",
+    "before": "404"
+  },
+  {
+    "source": "/?attachment_id=2188",
+    "previous": "/media/imported/b2eff4be-238f-59ab-80c7-99599e01a99a.jpg",
+    "failed": false,
+    "decision": "301",
+    "target": "/media/imported/b2eff4be-238f-59ab-80c7-99599e01a99a.jpg",
+    "reason": "SHA-256 file pengguna cocok. Tujuan CMS ada dalam delta.",
+    "before": "404"
+  },
+  {
+    "source": "/wp-content/uploads/2021/02/Picture1_microled.jpg",
+    "previous": "/media/imported/3de5ca2b-52d7-5db5-8279-953ba699db78.jpg",
+    "failed": false,
+    "decision": "301",
+    "target": "/media/imported/3de5ca2b-52d7-5db5-8279-953ba699db78.jpg",
+    "reason": "SHA-256 file pengguna cocok. Tujuan CMS ada dalam delta.",
+    "before": "404"
+  },
+  {
+    "source": "/?attachment_id=2197",
+    "previous": "/media/imported/3de5ca2b-52d7-5db5-8279-953ba699db78.jpg",
+    "failed": false,
+    "decision": "301",
+    "target": "/media/imported/3de5ca2b-52d7-5db5-8279-953ba699db78.jpg",
+    "reason": "SHA-256 file pengguna cocok. Tujuan CMS ada dalam delta.",
+    "before": "404"
+  },
+  {
+    "source": "/wp-content/uploads/2021/02/mvix-digital-signage-corporate-01-1-e1560964261342.png",
+    "previous": "/media/imported/0b9e17ba-a72f-5019-8b48-13f5acd47334.png",
+    "failed": false,
+    "decision": "301",
+    "target": "/media/imported/0b9e17ba-a72f-5019-8b48-13f5acd47334.png",
+    "reason": "SHA-256 file pengguna cocok. Tujuan CMS ada dalam delta.",
+    "before": "404"
+  },
+  {
+    "source": "/?attachment_id=2214",
+    "previous": "/media/imported/0b9e17ba-a72f-5019-8b48-13f5acd47334.png",
+    "failed": false,
+    "decision": "301",
+    "target": "/media/imported/0b9e17ba-a72f-5019-8b48-13f5acd47334.png",
+    "reason": "SHA-256 file pengguna cocok. Tujuan CMS ada dalam delta.",
+    "before": "404"
+  },
+  {
+    "source": "/wp-content/uploads/2021/02/digital-signage-display-screen-768x429-1.jpg",
+    "previous": "/media/imported/83d79aea-7f74-5ae2-8ec3-0bb471a4bd7e.jpg",
+    "failed": false,
+    "decision": "301",
+    "target": "/media/imported/83d79aea-7f74-5ae2-8ec3-0bb471a4bd7e.jpg",
+    "reason": "SHA-256 file pengguna cocok. Tujuan CMS ada dalam delta.",
+    "before": "404"
+  },
+  {
+    "source": "/?attachment_id=2220",
+    "previous": "/media/imported/83d79aea-7f74-5ae2-8ec3-0bb471a4bd7e.jpg",
+    "failed": false,
+    "decision": "301",
+    "target": "/media/imported/83d79aea-7f74-5ae2-8ec3-0bb471a4bd7e.jpg",
+    "reason": "SHA-256 file pengguna cocok. Tujuan CMS ada dalam delta.",
+    "before": "404"
+  },
+  {
+    "source": "/wp-content/uploads/2021/07/Led-Videotron-Ilusi-Anamorphic.jpg",
+    "previous": "/media/imported/076c85eb-b12e-510a-802e-fc43f7bffb31.jpg",
+    "failed": false,
+    "decision": "301",
+    "target": "/media/imported/076c85eb-b12e-510a-802e-fc43f7bffb31.jpg",
+    "reason": "SHA-256 file pengguna cocok. Tujuan CMS ada dalam delta.",
+    "before": "404"
+  },
+  {
+    "source": "/?attachment_id=2247",
+    "previous": "/media/imported/076c85eb-b12e-510a-802e-fc43f7bffb31.jpg",
+    "failed": false,
+    "decision": "301",
+    "target": "/media/imported/076c85eb-b12e-510a-802e-fc43f7bffb31.jpg",
+    "reason": "SHA-256 file pengguna cocok. Tujuan CMS ada dalam delta.",
+    "before": "404"
+  },
+  {
+    "source": "/wp-content/uploads/2021/07/Led-Videotron-Ilusi-Anamorphic-1.jpg",
+    "previous": "/media/imported/2d33c49a-ea71-534a-8a8b-2666ad218613.jpg",
+    "failed": false,
+    "decision": "301",
+    "target": "/media/imported/2d33c49a-ea71-534a-8a8b-2666ad218613.jpg",
+    "reason": "SHA-256 file pengguna cocok. Tujuan CMS ada dalam delta.",
+    "before": "404"
+  },
+  {
+    "source": "/?attachment_id=2252",
+    "previous": "/media/imported/2d33c49a-ea71-534a-8a8b-2666ad218613.jpg",
+    "failed": false,
+    "decision": "301",
+    "target": "/media/imported/2d33c49a-ea71-534a-8a8b-2666ad218613.jpg",
+    "reason": "SHA-256 file pengguna cocok. Tujuan CMS ada dalam delta.",
+    "before": "404"
+  },
+  {
+    "source": "/wp-content/uploads/2021/08/hanan-attaki-meteora-1.jpg",
+    "previous": "/media/imported/7d2b3589-abe9-5e4d-8eba-7bd5dffabc53.jpg",
+    "failed": false,
+    "decision": "301",
+    "target": "/media/imported/7d2b3589-abe9-5e4d-8eba-7bd5dffabc53.jpg",
+    "reason": "SHA-256 file pengguna cocok. Tujuan CMS ada dalam delta.",
+    "before": "404"
+  },
+  {
+    "source": "/?attachment_id=2261",
+    "previous": "/media/imported/7d2b3589-abe9-5e4d-8eba-7bd5dffabc53.jpg",
+    "failed": false,
+    "decision": "301",
+    "target": "/media/imported/7d2b3589-abe9-5e4d-8eba-7bd5dffabc53.jpg",
+    "reason": "SHA-256 file pengguna cocok. Tujuan CMS ada dalam delta.",
+    "before": "404"
+  },
+  {
+    "source": "/wp-content/uploads/2021/08/hanan-attaki-meteora-2.jpg",
+    "previous": "/media/imported/dab1c1b5-6e3b-5b80-8713-52ab0bc5ce85.jpg",
+    "failed": false,
+    "decision": "301",
+    "target": "/media/imported/dab1c1b5-6e3b-5b80-8713-52ab0bc5ce85.jpg",
+    "reason": "SHA-256 file pengguna cocok. Tujuan CMS ada dalam delta.",
+    "before": "404"
+  },
+  {
+    "source": "/?attachment_id=2262",
+    "previous": "/media/imported/dab1c1b5-6e3b-5b80-8713-52ab0bc5ce85.jpg",
+    "failed": false,
+    "decision": "301",
+    "target": "/media/imported/dab1c1b5-6e3b-5b80-8713-52ab0bc5ce85.jpg",
+    "reason": "SHA-256 file pengguna cocok. Tujuan CMS ada dalam delta.",
+    "before": "404"
+  },
+  {
+    "source": "/wp-content/uploads/2021/08/hanan-attaki-meteora-3.jpg",
+    "previous": "/media/imported/188b07b4-39f2-5843-8b3a-87bddb16d1cb.jpg",
+    "failed": false,
+    "decision": "301",
+    "target": "/media/imported/188b07b4-39f2-5843-8b3a-87bddb16d1cb.jpg",
+    "reason": "SHA-256 file pengguna cocok. Tujuan CMS ada dalam delta.",
+    "before": "404"
+  },
+  {
+    "source": "/?attachment_id=2264",
+    "previous": "/media/imported/188b07b4-39f2-5843-8b3a-87bddb16d1cb.jpg",
+    "failed": false,
+    "decision": "301",
+    "target": "/media/imported/188b07b4-39f2-5843-8b3a-87bddb16d1cb.jpg",
+    "reason": "SHA-256 file pengguna cocok. Tujuan CMS ada dalam delta.",
+    "before": "404"
+  },
+  {
+    "source": "/wp-content/uploads/2021/08/hanan-attaki-meteora-4.jpg",
+    "previous": "/media/imported/3b5f17fb-b864-570b-869f-98bac4474d3d.jpg",
+    "failed": false,
+    "decision": "301",
+    "target": "/media/imported/3b5f17fb-b864-570b-869f-98bac4474d3d.jpg",
+    "reason": "SHA-256 file pengguna cocok. Tujuan CMS ada dalam delta.",
+    "before": "404"
+  },
+  {
+    "source": "/?attachment_id=2265",
+    "previous": "/media/imported/3b5f17fb-b864-570b-869f-98bac4474d3d.jpg",
+    "failed": false,
+    "decision": "301",
+    "target": "/media/imported/3b5f17fb-b864-570b-869f-98bac4474d3d.jpg",
+    "reason": "SHA-256 file pengguna cocok. Tujuan CMS ada dalam delta.",
+    "before": "404"
+  },
+  {
+    "source": "/wp-content/uploads/2021/09/sebelum-pencucian-led.jpeg",
+    "previous": "/media/imported/88e05d6b-714d-5c1d-8ca4-10d5aa483be9.jpeg",
+    "failed": false,
+    "decision": "301",
+    "target": "/media/imported/88e05d6b-714d-5c1d-8ca4-10d5aa483be9.jpeg",
+    "reason": "SHA-256 file pengguna cocok. Tujuan CMS ada dalam delta.",
+    "before": "404"
+  },
+  {
+    "source": "/?attachment_id=2276",
+    "previous": "/media/imported/88e05d6b-714d-5c1d-8ca4-10d5aa483be9.jpeg",
+    "failed": false,
+    "decision": "301",
+    "target": "/media/imported/88e05d6b-714d-5c1d-8ca4-10d5aa483be9.jpeg",
+    "reason": "SHA-256 file pengguna cocok. Tujuan CMS ada dalam delta.",
+    "before": "404"
+  },
+  {
+    "source": "/wp-content/uploads/2021/09/proses-pencucian-led.jpeg",
+    "previous": "/media/imported/40519d22-bda0-5ee2-8775-d80020b711c8.jpeg",
+    "failed": false,
+    "decision": "301",
+    "target": "/media/imported/40519d22-bda0-5ee2-8775-d80020b711c8.jpeg",
+    "reason": "SHA-256 file pengguna cocok. Tujuan CMS ada dalam delta.",
+    "before": "404"
+  },
+  {
+    "source": "/?attachment_id=2277",
+    "previous": "/media/imported/40519d22-bda0-5ee2-8775-d80020b711c8.jpeg",
+    "failed": false,
+    "decision": "301",
+    "target": "/media/imported/40519d22-bda0-5ee2-8775-d80020b711c8.jpeg",
+    "reason": "SHA-256 file pengguna cocok. Tujuan CMS ada dalam delta.",
+    "before": "404"
+  },
+  {
+    "source": "/wp-content/uploads/2021/09/sesudah-pencucian-led.jpeg",
+    "previous": "/media/imported/ae97a6e6-b982-575c-8ca2-790157d85cf7.jpeg",
+    "failed": false,
+    "decision": "301",
+    "target": "/media/imported/ae97a6e6-b982-575c-8ca2-790157d85cf7.jpeg",
+    "reason": "SHA-256 file pengguna cocok. Tujuan CMS ada dalam delta.",
+    "before": "404"
+  },
+  {
+    "source": "/?attachment_id=2278",
+    "previous": "/media/imported/ae97a6e6-b982-575c-8ca2-790157d85cf7.jpeg",
+    "failed": false,
+    "decision": "301",
+    "target": "/media/imported/ae97a6e6-b982-575c-8ca2-790157d85cf7.jpeg",
+    "reason": "SHA-256 file pengguna cocok. Tujuan CMS ada dalam delta.",
+    "before": "404"
+  },
+  {
+    "source": "/wp-content/uploads/2021/09/Monitoring-1.jpg",
+    "previous": "/media/imported/5ca1db1d-e98c-5447-8140-7ae29e279b71.jpg",
+    "failed": false,
+    "decision": "301",
+    "target": "/media/imported/5ca1db1d-e98c-5447-8140-7ae29e279b71.jpg",
+    "reason": "SHA-256 file pengguna cocok. Tujuan CMS ada dalam delta.",
+    "before": "404"
+  },
+  {
+    "source": "/?attachment_id=2305",
+    "previous": "/media/imported/5ca1db1d-e98c-5447-8140-7ae29e279b71.jpg",
+    "failed": false,
+    "decision": "301",
+    "target": "/media/imported/5ca1db1d-e98c-5447-8140-7ae29e279b71.jpg",
+    "reason": "SHA-256 file pengguna cocok. Tujuan CMS ada dalam delta.",
+    "before": "404"
+  },
+  {
+    "source": "/wp-content/uploads/2021/09/Monitoring-3.jpg",
+    "previous": "/media/imported/f9fb0401-fd7a-5a88-8530-e16133aa7b5c.jpg",
+    "failed": false,
+    "decision": "301",
+    "target": "/media/imported/f9fb0401-fd7a-5a88-8530-e16133aa7b5c.jpg",
+    "reason": "SHA-256 file pengguna cocok. Tujuan CMS ada dalam delta.",
+    "before": "404"
+  },
+  {
+    "source": "/?attachment_id=2307",
+    "previous": "/media/imported/f9fb0401-fd7a-5a88-8530-e16133aa7b5c.jpg",
+    "failed": false,
+    "decision": "301",
+    "target": "/media/imported/f9fb0401-fd7a-5a88-8530-e16133aa7b5c.jpg",
+    "reason": "SHA-256 file pengguna cocok. Tujuan CMS ada dalam delta.",
+    "before": "404"
+  },
+  {
+    "source": "/wp-content/uploads/2021/09/brochure-icon-play-2-1-1.jpg",
+    "previous": "/media/imported/79d5b66f-ff98-5cd0-8015-b52e8832c360.jpg",
+    "failed": false,
+    "decision": "301",
+    "target": "/media/imported/79d5b66f-ff98-5cd0-8015-b52e8832c360.jpg",
+    "reason": "SHA-256 file pengguna cocok. Tujuan CMS ada dalam delta.",
+    "before": "404"
+  },
+  {
+    "source": "/?attachment_id=2318",
+    "previous": "/media/imported/79d5b66f-ff98-5cd0-8015-b52e8832c360.jpg",
+    "failed": false,
+    "decision": "301",
+    "target": "/media/imported/79d5b66f-ff98-5cd0-8015-b52e8832c360.jpg",
+    "reason": "SHA-256 file pengguna cocok. Tujuan CMS ada dalam delta.",
+    "before": "404"
+  },
+  {
+    "source": "/wp-content/uploads/2021/09/Menkominfo-2021.jpg",
+    "previous": "/media/imported/ce6e38ff-c254-5b6f-8af3-245e0b22de34.jpg",
+    "failed": false,
+    "decision": "301",
+    "target": "/media/imported/ce6e38ff-c254-5b6f-8af3-245e0b22de34.jpg",
+    "reason": "SHA-256 file pengguna cocok. Tujuan CMS ada dalam delta.",
+    "before": "404"
+  },
+  {
+    "source": "/?attachment_id=2329",
+    "previous": "/media/imported/ce6e38ff-c254-5b6f-8af3-245e0b22de34.jpg",
+    "failed": false,
+    "decision": "301",
+    "target": "/media/imported/ce6e38ff-c254-5b6f-8af3-245e0b22de34.jpg",
+    "reason": "SHA-256 file pengguna cocok. Tujuan CMS ada dalam delta.",
+    "before": "404"
+  },
+  {
+    "source": "/wp-content/uploads/2021/09/Menkominfo-2021.mp4",
+    "previous": "/media/imported/1212059e-537f-5eec-82d3-cde8d8bc0019.mp4",
+    "failed": false,
+    "decision": "301",
+    "target": "/media/imported/1212059e-537f-5eec-82d3-cde8d8bc0019.mp4",
+    "reason": "SHA-256 file pengguna cocok. Tujuan CMS ada dalam delta.",
+    "before": "404"
+  },
+  {
+    "source": "/?attachment_id=2330",
+    "previous": "/media/imported/1212059e-537f-5eec-82d3-cde8d8bc0019.mp4",
+    "failed": false,
+    "decision": "301",
+    "target": "/media/imported/1212059e-537f-5eec-82d3-cde8d8bc0019.mp4",
+    "reason": "SHA-256 file pengguna cocok. Tujuan CMS ada dalam delta.",
+    "before": "404"
+  },
+  {
+    "source": "/wp-content/uploads/2021/10/Rakernas-BRI-2021-1.jpg",
+    "previous": "/media/imported/8436e8f4-4ee2-5d03-8228-0909b1d7372b.jpg",
+    "failed": false,
+    "decision": "301",
+    "target": "/media/imported/8436e8f4-4ee2-5d03-8228-0909b1d7372b.jpg",
+    "reason": "SHA-256 file pengguna cocok. Tujuan CMS ada dalam delta.",
+    "before": "404"
+  },
+  {
+    "source": "/?attachment_id=2349",
+    "previous": "/media/imported/8436e8f4-4ee2-5d03-8228-0909b1d7372b.jpg",
+    "failed": false,
+    "decision": "301",
+    "target": "/media/imported/8436e8f4-4ee2-5d03-8228-0909b1d7372b.jpg",
+    "reason": "SHA-256 file pengguna cocok. Tujuan CMS ada dalam delta.",
+    "before": "404"
+  },
+  {
+    "source": "/wp-content/uploads/2021/10/Rakernas-BRI-2021-2.jpg",
+    "previous": "/media/imported/4d22a1f0-b15e-5a9d-84f3-836d4ce0aa1e.jpg",
+    "failed": false,
+    "decision": "301",
+    "target": "/media/imported/4d22a1f0-b15e-5a9d-84f3-836d4ce0aa1e.jpg",
+    "reason": "SHA-256 file pengguna cocok. Tujuan CMS ada dalam delta.",
+    "before": "404"
+  },
+  {
+    "source": "/?attachment_id=2350",
+    "previous": "/media/imported/4d22a1f0-b15e-5a9d-84f3-836d4ce0aa1e.jpg",
+    "failed": false,
+    "decision": "301",
+    "target": "/media/imported/4d22a1f0-b15e-5a9d-84f3-836d4ce0aa1e.jpg",
+    "reason": "SHA-256 file pengguna cocok. Tujuan CMS ada dalam delta.",
+    "before": "404"
+  },
+  {
+    "source": "/wp-content/uploads/2021/10/Rakernas-BRI-2021-3.jpg",
+    "previous": "/media/imported/14e61c62-fbd7-5909-81f7-0ec4b67de3e5.jpg",
+    "failed": false,
+    "decision": "301",
+    "target": "/media/imported/14e61c62-fbd7-5909-81f7-0ec4b67de3e5.jpg",
+    "reason": "SHA-256 file pengguna cocok. Tujuan CMS ada dalam delta.",
+    "before": "404"
+  },
+  {
+    "source": "/?attachment_id=2351",
+    "previous": "/media/imported/14e61c62-fbd7-5909-81f7-0ec4b67de3e5.jpg",
+    "failed": false,
+    "decision": "301",
+    "target": "/media/imported/14e61c62-fbd7-5909-81f7-0ec4b67de3e5.jpg",
+    "reason": "SHA-256 file pengguna cocok. Tujuan CMS ada dalam delta.",
+    "before": "404"
+  },
+  {
+    "source": "/wp-content/uploads/2021/10/Weave-Connect-1.jpg",
+    "previous": "/media/imported/a16726bf-c84d-529d-8362-83e46d66c4d9.jpg",
+    "failed": false,
+    "decision": "301",
+    "target": "/media/imported/a16726bf-c84d-529d-8362-83e46d66c4d9.jpg",
+    "reason": "SHA-256 file pengguna cocok. Tujuan CMS ada dalam delta.",
+    "before": "404"
+  },
+  {
+    "source": "/?attachment_id=2359",
+    "previous": "/media/imported/a16726bf-c84d-529d-8362-83e46d66c4d9.jpg",
+    "failed": false,
+    "decision": "301",
+    "target": "/media/imported/a16726bf-c84d-529d-8362-83e46d66c4d9.jpg",
+    "reason": "SHA-256 file pengguna cocok. Tujuan CMS ada dalam delta.",
+    "before": "404"
+  },
+  {
+    "source": "/wp-content/uploads/2021/10/Weave-Connect-2.jpg",
+    "previous": "/media/imported/36c7b299-7b62-5bde-8f80-613d27ebeb29.jpg",
+    "failed": false,
+    "decision": "301",
+    "target": "/media/imported/36c7b299-7b62-5bde-8f80-613d27ebeb29.jpg",
+    "reason": "SHA-256 file pengguna cocok. Tujuan CMS ada dalam delta.",
+    "before": "404"
+  },
+  {
+    "source": "/?attachment_id=2360",
+    "previous": "/media/imported/36c7b299-7b62-5bde-8f80-613d27ebeb29.jpg",
+    "failed": false,
+    "decision": "301",
+    "target": "/media/imported/36c7b299-7b62-5bde-8f80-613d27ebeb29.jpg",
+    "reason": "SHA-256 file pengguna cocok. Tujuan CMS ada dalam delta.",
+    "before": "404"
+  },
+  {
+    "source": "/wp-content/uploads/2021/10/Weave-Connect-3.jpg",
+    "previous": "/media/imported/92e46722-95e3-5bf9-8162-e97685243412.jpg",
+    "failed": false,
+    "decision": "301",
+    "target": "/media/imported/92e46722-95e3-5bf9-8162-e97685243412.jpg",
+    "reason": "SHA-256 file pengguna cocok. Tujuan CMS ada dalam delta.",
+    "before": "404"
+  },
+  {
+    "source": "/?attachment_id=2361",
+    "previous": "/media/imported/92e46722-95e3-5bf9-8162-e97685243412.jpg",
+    "failed": false,
+    "decision": "301",
+    "target": "/media/imported/92e46722-95e3-5bf9-8162-e97685243412.jpg",
+    "reason": "SHA-256 file pengguna cocok. Tujuan CMS ada dalam delta.",
+    "before": "404"
+  },
+  {
+    "source": "/wp-content/uploads/2022/06/Main-Gate-Bandara-Halim-Perdana-Kusuma.jpeg",
+    "previous": "/media/imported/4b90bc8b-2800-5229-8d0f-b81b4baf80bc.jpeg",
+    "failed": false,
+    "decision": "301",
+    "target": "/media/imported/4b90bc8b-2800-5229-8d0f-b81b4baf80bc.jpeg",
+    "reason": "SHA-256 file pengguna cocok. Tujuan CMS ada dalam delta.",
+    "before": "404"
+  },
+  {
+    "source": "/?attachment_id=54698",
+    "previous": "/media/imported/4b90bc8b-2800-5229-8d0f-b81b4baf80bc.jpeg",
+    "failed": false,
+    "decision": "301",
+    "target": "/media/imported/4b90bc8b-2800-5229-8d0f-b81b4baf80bc.jpeg",
+    "reason": "SHA-256 file pengguna cocok. Tujuan CMS ada dalam delta.",
+    "before": "404"
+  },
+  {
+    "source": "/wp-content/uploads/2022/06/T-Tower.jpeg",
+    "previous": "/media/imported/142c54e6-349a-5d91-8f28-02a6740a3d33.jpeg",
+    "failed": false,
+    "decision": "301",
+    "target": "/media/imported/142c54e6-349a-5d91-8f28-02a6740a3d33.jpeg",
+    "reason": "SHA-256 file pengguna cocok. Tujuan CMS ada dalam delta.",
+    "before": "404"
+  },
+  {
+    "source": "/?attachment_id=54704",
+    "previous": "/media/imported/142c54e6-349a-5d91-8f28-02a6740a3d33.jpeg",
+    "failed": false,
+    "decision": "301",
+    "target": "/media/imported/142c54e6-349a-5d91-8f28-02a6740a3d33.jpeg",
+    "reason": "SHA-256 file pengguna cocok. Tujuan CMS ada dalam delta.",
+    "before": "404"
+  },
+  {
+    "source": "/wp-content/uploads/2022/06/Pemkab-Bojonegoro.jpeg",
+    "previous": "/media/imported/8471fdd4-2a32-543e-83e4-ca83b871a9ec.jpeg",
+    "failed": false,
+    "decision": "301",
+    "target": "/media/imported/8471fdd4-2a32-543e-83e4-ca83b871a9ec.jpeg",
+    "reason": "SHA-256 file pengguna cocok. Tujuan CMS ada dalam delta.",
+    "before": "404"
+  },
+  {
+    "source": "/?attachment_id=54708",
+    "previous": "/media/imported/8471fdd4-2a32-543e-83e4-ca83b871a9ec.jpeg",
+    "failed": false,
+    "decision": "301",
+    "target": "/media/imported/8471fdd4-2a32-543e-83e4-ca83b871a9ec.jpeg",
+    "reason": "SHA-256 file pengguna cocok. Tujuan CMS ada dalam delta.",
+    "before": "404"
+  },
+  {
+    "source": "/wp-content/uploads/2022/06/Totem-Minitron-Palembang.jpg",
+    "previous": "/media/imported/4cede198-62d1-5498-8736-45aa6a6449ae.jpg",
+    "failed": false,
+    "decision": "301",
+    "target": "/media/imported/4cede198-62d1-5498-8736-45aa6a6449ae.jpg",
+    "reason": "SHA-256 file pengguna cocok. Tujuan CMS ada dalam delta.",
+    "before": "404"
+  },
+  {
+    "source": "/?attachment_id=54714",
+    "previous": "/media/imported/4cede198-62d1-5498-8736-45aa6a6449ae.jpg",
+    "failed": false,
+    "decision": "301",
+    "target": "/media/imported/4cede198-62d1-5498-8736-45aa6a6449ae.jpg",
+    "reason": "SHA-256 file pengguna cocok. Tujuan CMS ada dalam delta.",
+    "before": "404"
+  },
+  {
+    "source": "/wp-content/uploads/2022/06/LED-P3.9-Pesona-Square-Mall.jpeg",
+    "previous": "/media/imported/2dba363e-116c-59d0-8d10-0c9f1f03f813.jpeg",
+    "failed": false,
+    "decision": "301",
+    "target": "/media/imported/2dba363e-116c-59d0-8d10-0c9f1f03f813.jpeg",
+    "reason": "SHA-256 file pengguna cocok. Tujuan CMS ada dalam delta.",
+    "before": "404"
+  },
+  {
+    "source": "/?attachment_id=54719",
+    "previous": "/media/imported/2dba363e-116c-59d0-8d10-0c9f1f03f813.jpeg",
+    "failed": false,
+    "decision": "301",
+    "target": "/media/imported/2dba363e-116c-59d0-8d10-0c9f1f03f813.jpeg",
+    "reason": "SHA-256 file pengguna cocok. Tujuan CMS ada dalam delta.",
+    "before": "404"
+  },
+  {
+    "source": "/wp-content/uploads/2022/06/MATAHARI-DEPT-STORE-KARAWACI.jpeg",
+    "previous": "/media/imported/338c0ab1-16d3-59cb-88b0-d814eb7bfaf5.jpeg",
+    "failed": false,
+    "decision": "301",
+    "target": "/media/imported/338c0ab1-16d3-59cb-88b0-d814eb7bfaf5.jpeg",
+    "reason": "SHA-256 file pengguna cocok. Tujuan CMS ada dalam delta.",
+    "before": "404"
+  },
+  {
+    "source": "/?attachment_id=54724",
+    "previous": "/media/imported/338c0ab1-16d3-59cb-88b0-d814eb7bfaf5.jpeg",
+    "failed": false,
+    "decision": "301",
+    "target": "/media/imported/338c0ab1-16d3-59cb-88b0-d814eb7bfaf5.jpeg",
+    "reason": "SHA-256 file pengguna cocok. Tujuan CMS ada dalam delta.",
+    "before": "404"
+  },
+  {
+    "source": "/wp-content/uploads/2022/06/LED-Videotron-Rental-Paskal-23-Bandung.jpeg",
+    "previous": "/media/imported/a54342f6-80f3-5058-8c2c-6532fc03bf80.jpeg",
+    "failed": false,
+    "decision": "301",
+    "target": "/media/imported/a54342f6-80f3-5058-8c2c-6532fc03bf80.jpeg",
+    "reason": "SHA-256 file pengguna cocok. Tujuan CMS ada dalam delta.",
+    "before": "404"
+  },
+  {
+    "source": "/?attachment_id=54729",
+    "previous": "/media/imported/a54342f6-80f3-5058-8c2c-6532fc03bf80.jpeg",
+    "failed": false,
+    "decision": "301",
+    "target": "/media/imported/a54342f6-80f3-5058-8c2c-6532fc03bf80.jpeg",
+    "reason": "SHA-256 file pengguna cocok. Tujuan CMS ada dalam delta.",
+    "before": "404"
+  },
+  {
+    "source": "/?attachment_id=54735",
+    "previous": "/media/imported/04a71ddf-5c4a-5533-80df-8aafd32a5dda.jpeg",
+    "failed": false,
+    "decision": "301",
+    "target": "/media/imported/04a71ddf-5c4a-5533-80df-8aafd32a5dda.jpeg",
+    "reason": "SHA-256 file pengguna cocok. Tujuan CMS ada dalam delta.",
+    "before": "404"
+  },
+  {
+    "source": "/?attachment_id=54740",
+    "previous": "/media/imported/f07b328c-813a-5c71-8c9d-51b4c2167b6c.jpeg",
+    "failed": false,
+    "decision": "301",
+    "target": "/media/imported/f07b328c-813a-5c71-8c9d-51b4c2167b6c.jpeg",
+    "reason": "SHA-256 file pengguna cocok. Tujuan CMS ada dalam delta.",
+    "before": "404"
+  },
+  {
+    "source": "/wp-content/uploads/2022/06/LED-Rental-P3.9-event-dynamix-tasikmalaya.jpg",
+    "previous": "/media/imported/b135a1a3-4794-58d8-8654-74dddb37a7af.jpg",
+    "failed": false,
+    "decision": "301",
+    "target": "/media/imported/b135a1a3-4794-58d8-8654-74dddb37a7af.jpg",
+    "reason": "SHA-256 file pengguna cocok. Tujuan CMS ada dalam delta.",
+    "before": "404"
+  },
+  {
+    "source": "/?attachment_id=54927",
+    "previous": "/media/imported/b135a1a3-4794-58d8-8654-74dddb37a7af.jpg",
+    "failed": false,
+    "decision": "301",
+    "target": "/media/imported/b135a1a3-4794-58d8-8654-74dddb37a7af.jpg",
+    "reason": "SHA-256 file pengguna cocok. Tujuan CMS ada dalam delta.",
+    "before": "404"
+  },
+  {
+    "source": "/wp-content/uploads/2022/06/Bank-BPD-DIY-LED-Indoor-P2.5.jpg",
+    "previous": "/media/imported/46611fcd-a7d7-5281-87f1-b96f2c2c5fc6.jpg",
+    "failed": false,
+    "decision": "301",
+    "target": "/media/imported/46611fcd-a7d7-5281-87f1-b96f2c2c5fc6.jpg",
+    "reason": "SHA-256 file pengguna cocok. Tujuan CMS ada dalam delta.",
+    "before": "404"
+  },
+  {
+    "source": "/?attachment_id=54932",
+    "previous": "/media/imported/46611fcd-a7d7-5281-87f1-b96f2c2c5fc6.jpg",
+    "failed": false,
+    "decision": "301",
+    "target": "/media/imported/46611fcd-a7d7-5281-87f1-b96f2c2c5fc6.jpg",
+    "reason": "SHA-256 file pengguna cocok. Tujuan CMS ada dalam delta.",
+    "before": "404"
+  },
+  {
+    "source": "/wp-content/uploads/2022/06/Indoor-LED-P3.9-Bandara-soekarno-Hatta-T2.jpeg",
+    "previous": "/media/imported/f80e0ae1-b352-536f-8975-9feb58f47f37.jpeg",
+    "failed": false,
+    "decision": "301",
+    "target": "/media/imported/f80e0ae1-b352-536f-8975-9feb58f47f37.jpeg",
+    "reason": "SHA-256 file pengguna cocok. Tujuan CMS ada dalam delta.",
+    "before": "404"
+  },
+  {
+    "source": "/?attachment_id=54938",
+    "previous": "/media/imported/f80e0ae1-b352-536f-8975-9feb58f47f37.jpeg",
+    "failed": false,
+    "decision": "301",
+    "target": "/media/imported/f80e0ae1-b352-536f-8975-9feb58f47f37.jpeg",
+    "reason": "SHA-256 file pengguna cocok. Tujuan CMS ada dalam delta.",
+    "before": "404"
+  },
+  {
+    "source": "/wp-content/uploads/2022/06/Gedung-DPR-MPR-LED-Indoor.jpeg",
+    "previous": "/media/imported/a1d3c556-1e65-5b31-84f4-7dc26d412606.jpeg",
+    "failed": false,
+    "decision": "301",
+    "target": "/media/imported/a1d3c556-1e65-5b31-84f4-7dc26d412606.jpeg",
+    "reason": "SHA-256 file pengguna cocok. Tujuan CMS ada dalam delta.",
+    "before": "404"
+  },
+  {
+    "source": "/?attachment_id=54943",
+    "previous": "/media/imported/a1d3c556-1e65-5b31-84f4-7dc26d412606.jpeg",
+    "failed": false,
+    "decision": "301",
+    "target": "/media/imported/a1d3c556-1e65-5b31-84f4-7dc26d412606.jpeg",
+    "reason": "SHA-256 file pengguna cocok. Tujuan CMS ada dalam delta.",
+    "before": "404"
+  },
+  {
+    "source": "/wp-content/uploads/2022/06/Bank-BPD-DIY.jpeg",
+    "previous": "/media/imported/3db3e3e3-9d36-5545-8b71-fb5263f6104c.jpeg",
+    "failed": false,
+    "decision": "301",
+    "target": "/media/imported/3db3e3e3-9d36-5545-8b71-fb5263f6104c.jpeg",
+    "reason": "SHA-256 file pengguna cocok. Tujuan CMS ada dalam delta.",
+    "before": "404"
+  },
+  {
+    "source": "/?attachment_id=54948",
+    "previous": "/media/imported/3db3e3e3-9d36-5545-8b71-fb5263f6104c.jpeg",
+    "failed": false,
+    "decision": "301",
+    "target": "/media/imported/3db3e3e3-9d36-5545-8b71-fb5263f6104c.jpeg",
+    "reason": "SHA-256 file pengguna cocok. Tujuan CMS ada dalam delta.",
+    "before": "404"
+  },
+  {
+    "source": "/?attachment_id=54953",
+    "previous": "/media/imported/a812e0f4-926b-5d7f-84f0-414a455bfaea.jpeg",
+    "failed": false,
+    "decision": "301",
+    "target": "/media/imported/a812e0f4-926b-5d7f-84f0-414a455bfaea.jpeg",
+    "reason": "SHA-256 file pengguna cocok. Tujuan CMS ada dalam delta.",
+    "before": "404"
+  },
+  {
+    "source": "/?attachment_id=54958",
+    "previous": "/media/imported/ec346437-ed39-5b1c-8e19-bcac66977284.jpeg",
+    "failed": false,
+    "decision": "301",
+    "target": "/media/imported/ec346437-ed39-5b1c-8e19-bcac66977284.jpeg",
+    "reason": "SHA-256 file pengguna cocok. Tujuan CMS ada dalam delta.",
+    "before": "404"
+  },
+  {
+    "source": "/wp-content/uploads/2022/06/Videotron-Signature-Park-Pierre-Tendean.jpg",
+    "previous": "/media/imported/5b2c0e2a-8044-5b80-8808-bb59b6e58d84.jpg",
+    "failed": false,
+    "decision": "301",
+    "target": "/media/imported/5b2c0e2a-8044-5b80-8808-bb59b6e58d84.jpg",
+    "reason": "SHA-256 file pengguna cocok. Tujuan CMS ada dalam delta.",
+    "before": "404"
+  },
+  {
+    "source": "/?attachment_id=54965",
+    "previous": "/media/imported/5b2c0e2a-8044-5b80-8808-bb59b6e58d84.jpg",
+    "failed": false,
+    "decision": "301",
+    "target": "/media/imported/5b2c0e2a-8044-5b80-8808-bb59b6e58d84.jpg",
+    "reason": "SHA-256 file pengguna cocok. Tujuan CMS ada dalam delta.",
+    "before": "404"
+  },
+  {
+    "source": "/?attachment_id=54970",
+    "previous": "/media/imported/a1799307-cde4-5d7b-874a-e8c16989251a.jpeg",
+    "failed": false,
+    "decision": "301",
+    "target": "/media/imported/a1799307-cde4-5d7b-874a-e8c16989251a.jpeg",
+    "reason": "SHA-256 file pengguna cocok. Tujuan CMS ada dalam delta.",
+    "before": "404"
+  },
+  {
+    "source": "/wp-content/uploads/2022/08/LCD-IQOS-Plaza-Indonesia.jpg",
+    "previous": "/media/imported/4a5ff917-6ea8-523a-8774-dfae836fe786.jpg",
+    "failed": false,
+    "decision": "301",
+    "target": "/media/imported/4a5ff917-6ea8-523a-8774-dfae836fe786.jpg",
+    "reason": "SHA-256 file pengguna cocok. Tujuan CMS ada dalam delta.",
+    "before": "404"
+  },
+  {
+    "source": "/?attachment_id=54974",
+    "previous": "/media/imported/4a5ff917-6ea8-523a-8774-dfae836fe786.jpg",
+    "failed": false,
+    "decision": "301",
+    "target": "/media/imported/4a5ff917-6ea8-523a-8774-dfae836fe786.jpg",
+    "reason": "SHA-256 file pengguna cocok. Tujuan CMS ada dalam delta.",
+    "before": "404"
+  },
+  {
+    "source": "/wp-content/uploads/2022/08/10-JUNI-LED-BPD-DIY-SENOPATI-2.jpeg",
+    "previous": "/media/imported/9a2c3c7b-6e3d-5cf3-8abe-ae8c466a87ee.jpeg",
+    "failed": false,
+    "decision": "301",
+    "target": "/media/imported/9a2c3c7b-6e3d-5cf3-8abe-ae8c466a87ee.jpeg",
+    "reason": "SHA-256 file pengguna cocok. Tujuan CMS ada dalam delta.",
+    "before": "404"
+  },
+  {
+    "source": "/?attachment_id=54979",
+    "previous": "/media/imported/9a2c3c7b-6e3d-5cf3-8abe-ae8c466a87ee.jpeg",
+    "failed": false,
+    "decision": "301",
+    "target": "/media/imported/9a2c3c7b-6e3d-5cf3-8abe-ae8c466a87ee.jpeg",
+    "reason": "SHA-256 file pengguna cocok. Tujuan CMS ada dalam delta.",
+    "before": "404"
+  },
+  {
+    "source": "/wp-content/uploads/2022/08/Simpang-Lima-Semarang.jpg",
+    "previous": "/media/imported/c5fb0201-4b9a-5fa2-849f-d747947ba0f0.jpg",
+    "failed": false,
+    "decision": "301",
+    "target": "/media/imported/c5fb0201-4b9a-5fa2-849f-d747947ba0f0.jpg",
+    "reason": "SHA-256 file pengguna cocok. Tujuan CMS ada dalam delta.",
+    "before": "404"
+  },
+  {
+    "source": "/?attachment_id=54985",
+    "previous": "/media/imported/c5fb0201-4b9a-5fa2-849f-d747947ba0f0.jpg",
+    "failed": false,
+    "decision": "301",
+    "target": "/media/imported/c5fb0201-4b9a-5fa2-849f-d747947ba0f0.jpg",
+    "reason": "SHA-256 file pengguna cocok. Tujuan CMS ada dalam delta.",
+    "before": "404"
+  },
+  {
+    "source": "/wp-content/uploads/2022/08/RS-EMC-Pekayon.jpg",
+    "previous": "/media/imported/09f91a60-4b23-57f0-8a74-f538d5540827.jpg",
+    "failed": false,
+    "decision": "301",
+    "target": "/media/imported/09f91a60-4b23-57f0-8a74-f538d5540827.jpg",
+    "reason": "SHA-256 file pengguna cocok. Tujuan CMS ada dalam delta.",
+    "before": "404"
+  },
+  {
+    "source": "/?attachment_id=54993",
+    "previous": "/media/imported/09f91a60-4b23-57f0-8a74-f538d5540827.jpg",
+    "failed": false,
+    "decision": "301",
+    "target": "/media/imported/09f91a60-4b23-57f0-8a74-f538d5540827.jpg",
+    "reason": "SHA-256 file pengguna cocok. Tujuan CMS ada dalam delta.",
+    "before": "404"
+  },
+  {
+    "source": "/wp-content/uploads/2022/08/RS-EMC-Alam-Sutera.jpg",
+    "previous": "/media/imported/b956c461-0efa-5deb-8a08-1fb785e238e8.jpg",
+    "failed": false,
+    "decision": "301",
+    "target": "/media/imported/b956c461-0efa-5deb-8a08-1fb785e238e8.jpg",
+    "reason": "SHA-256 file pengguna cocok. Tujuan CMS ada dalam delta.",
+    "before": "404"
+  },
+  {
+    "source": "/?attachment_id=54998",
+    "previous": "/media/imported/b956c461-0efa-5deb-8a08-1fb785e238e8.jpg",
+    "failed": false,
+    "decision": "301",
+    "target": "/media/imported/b956c461-0efa-5deb-8a08-1fb785e238e8.jpg",
+    "reason": "SHA-256 file pengguna cocok. Tujuan CMS ada dalam delta.",
+    "before": "404"
+  },
+  {
+    "source": "/wp-content/uploads/2022/10/digital-signage-1.jpg",
+    "previous": "/media/imported/da7b4c07-84ce-507d-8caa-ba222b1e2f90.jpg",
+    "failed": false,
+    "decision": "301",
+    "target": "/media/imported/da7b4c07-84ce-507d-8caa-ba222b1e2f90.jpg",
+    "reason": "SHA-256 file pengguna cocok. Tujuan CMS ada dalam delta.",
+    "before": "404"
+  },
+  {
+    "source": "/?attachment_id=55015",
+    "previous": "/media/imported/da7b4c07-84ce-507d-8caa-ba222b1e2f90.jpg",
+    "failed": false,
+    "decision": "301",
+    "target": "/media/imported/da7b4c07-84ce-507d-8caa-ba222b1e2f90.jpg",
+    "reason": "SHA-256 file pengguna cocok. Tujuan CMS ada dalam delta.",
+    "before": "404"
+  },
+  {
+    "source": "/wp-content/uploads/2022/01/cover_image_1639147303.jpg.760x400_q85_crop_upscale.jpg",
+    "previous": "/media/imported/b591a2c7-defe-5ec4-8e74-324c941daf22.jpg",
+    "failed": false,
+    "decision": "301",
+    "target": "/media/imported/b591a2c7-defe-5ec4-8e74-324c941daf22.jpg",
+    "reason": "SHA-256 file pengguna cocok. Tujuan CMS ada dalam delta.",
+    "before": "404"
+  },
+  {
+    "source": "/?attachment_id=55032",
+    "previous": "/media/imported/b591a2c7-defe-5ec4-8e74-324c941daf22.jpg",
+    "failed": false,
+    "decision": "301",
+    "target": "/media/imported/b591a2c7-defe-5ec4-8e74-324c941daf22.jpg",
+    "reason": "SHA-256 file pengguna cocok. Tujuan CMS ada dalam delta.",
+    "before": "404"
+  },
+  {
+    "source": "/wp-content/uploads/2022/11/times-square-ga7ed8aab3_1280.jpg",
+    "previous": "/media/imported/90f4ce07-cb8f-5c19-89a5-0ecb80165487.jpg",
+    "failed": false,
+    "decision": "301",
+    "target": "/media/imported/90f4ce07-cb8f-5c19-89a5-0ecb80165487.jpg",
+    "reason": "SHA-256 file pengguna cocok. Tujuan CMS ada dalam delta.",
+    "before": "404"
+  },
+  {
+    "source": "/?attachment_id=55049",
+    "previous": "/media/imported/90f4ce07-cb8f-5c19-89a5-0ecb80165487.jpg",
+    "failed": false,
+    "decision": "301",
+    "target": "/media/imported/90f4ce07-cb8f-5c19-89a5-0ecb80165487.jpg",
+    "reason": "SHA-256 file pengguna cocok. Tujuan CMS ada dalam delta.",
+    "before": "404"
+  },
+  {
+    "source": "/wp-content/uploads/2022/11/cover_image_1667311224.jpg.760x400_q85_crop_upscale.jpg",
+    "previous": "/media/imported/2da52193-20d1-56bf-8297-e3997abd7f98.jpg",
+    "failed": false,
+    "decision": "301",
+    "target": "/media/imported/2da52193-20d1-56bf-8297-e3997abd7f98.jpg",
+    "reason": "SHA-256 file pengguna cocok. Tujuan CMS ada dalam delta.",
+    "before": "404"
+  },
+  {
+    "source": "/?attachment_id=55063",
+    "previous": "/media/imported/2da52193-20d1-56bf-8297-e3997abd7f98.jpg",
+    "failed": false,
+    "decision": "301",
+    "target": "/media/imported/2da52193-20d1-56bf-8297-e3997abd7f98.jpg",
+    "reason": "SHA-256 file pengguna cocok. Tujuan CMS ada dalam delta.",
+    "before": "404"
+  },
+  {
+    "source": "/wp-content/uploads/2025/02/img-DNFj1dSGIdIghrLEQViU6.jpg",
+    "previous": "/media/imported/89c38d1c-32c1-552a-801f-34353ee26ebf.jpg",
+    "failed": false,
+    "decision": "301",
+    "target": "/media/imported/89c38d1c-32c1-552a-801f-34353ee26ebf.jpg",
+    "reason": "SHA-256 file pengguna cocok. Tujuan CMS ada dalam delta.",
+    "before": "404"
+  },
+  {
+    "source": "/?attachment_id=55107",
+    "previous": "/media/imported/89c38d1c-32c1-552a-801f-34353ee26ebf.jpg",
+    "failed": false,
+    "decision": "301",
+    "target": "/media/imported/89c38d1c-32c1-552a-801f-34353ee26ebf.jpg",
+    "reason": "SHA-256 file pengguna cocok. Tujuan CMS ada dalam delta.",
+    "before": "404"
+  },
+  {
+    "source": "/wp-content/uploads/2025/02/015e3431-1e40-47dd-ba47-86a0800e092d.png",
+    "previous": "/media/imported/f0ed56b0-a7b8-5064-8b59-0baecb3d6454.png",
+    "failed": false,
+    "decision": "301",
+    "target": "/media/imported/f0ed56b0-a7b8-5064-8b59-0baecb3d6454.png",
+    "reason": "SHA-256 file pengguna cocok. Tujuan CMS ada dalam delta.",
+    "before": "404"
+  },
+  {
+    "source": "/?attachment_id=55112",
+    "previous": "/media/imported/f0ed56b0-a7b8-5064-8b59-0baecb3d6454.png",
+    "failed": false,
+    "decision": "301",
+    "target": "/media/imported/f0ed56b0-a7b8-5064-8b59-0baecb3d6454.png",
+    "reason": "SHA-256 file pengguna cocok. Tujuan CMS ada dalam delta.",
+    "before": "404"
+  },
+  {
+    "source": "/wp-content/uploads/2025/02/img-N3C9ao5ZNhzzW7YkMFALv.jpg",
+    "previous": "/media/imported/9d9c0ab7-6092-5ecc-8c79-214b59d01af6.jpg",
+    "failed": false,
+    "decision": "301",
+    "target": "/media/imported/9d9c0ab7-6092-5ecc-8c79-214b59d01af6.jpg",
+    "reason": "SHA-256 file pengguna cocok. Tujuan CMS ada dalam delta.",
+    "before": "404"
+  },
+  {
+    "source": "/?attachment_id=55128",
+    "previous": "/media/imported/9d9c0ab7-6092-5ecc-8c79-214b59d01af6.jpg",
+    "failed": false,
+    "decision": "301",
+    "target": "/media/imported/9d9c0ab7-6092-5ecc-8c79-214b59d01af6.jpg",
+    "reason": "SHA-256 file pengguna cocok. Tujuan CMS ada dalam delta.",
+    "before": "404"
+  },
+  {
+    "source": "/wp-content/uploads/2025/02/image.png",
+    "previous": "/media/imported/43875731-ae94-50c4-8cf9-5f0b4e33ea75.png",
+    "failed": false,
+    "decision": "301",
+    "target": "/media/imported/43875731-ae94-50c4-8cf9-5f0b4e33ea75.png",
+    "reason": "SHA-256 file pengguna cocok. Tujuan CMS ada dalam delta.",
+    "before": "404"
+  },
+  {
+    "source": "/?attachment_id=55141",
+    "previous": "/media/imported/43875731-ae94-50c4-8cf9-5f0b4e33ea75.png",
+    "failed": false,
+    "decision": "301",
+    "target": "/media/imported/43875731-ae94-50c4-8cf9-5f0b4e33ea75.png",
+    "reason": "SHA-256 file pengguna cocok. Tujuan CMS ada dalam delta.",
+    "before": "404"
+  },
+  {
+    "source": "/wp-content/uploads/2025/02/WhatsApp-Image-2025-02-21-at-15.38.59.jpeg",
+    "previous": "/media/imported/d286eda2-c3aa-5af9-8d02-f8f2328629d3.jpeg",
+    "failed": false,
+    "decision": "301",
+    "target": "/media/imported/d286eda2-c3aa-5af9-8d02-f8f2328629d3.jpeg",
+    "reason": "SHA-256 file pengguna cocok. Tujuan CMS ada dalam delta.",
+    "before": "404"
+  },
+  {
+    "source": "/?attachment_id=55165",
+    "previous": "/media/imported/d286eda2-c3aa-5af9-8d02-f8f2328629d3.jpeg",
+    "failed": false,
+    "decision": "301",
+    "target": "/media/imported/d286eda2-c3aa-5af9-8d02-f8f2328629d3.jpeg",
+    "reason": "SHA-256 file pengguna cocok. Tujuan CMS ada dalam delta.",
+    "before": "404"
+  },
+  {
+    "source": "/wp-content/uploads/2025/02/ooh-1.jpg",
+    "previous": "/media/imported/529682d3-1cb0-5d67-8164-52b60abd1c15.jpg",
+    "failed": false,
+    "decision": "301",
+    "target": "/media/imported/529682d3-1cb0-5d67-8164-52b60abd1c15.jpg",
+    "reason": "SHA-256 file pengguna cocok. Tujuan CMS ada dalam delta.",
+    "before": "404"
+  },
+  {
+    "source": "/?attachment_id=55175",
+    "previous": "/media/imported/529682d3-1cb0-5d67-8164-52b60abd1c15.jpg",
+    "failed": false,
+    "decision": "301",
+    "target": "/media/imported/529682d3-1cb0-5d67-8164-52b60abd1c15.jpg",
+    "reason": "SHA-256 file pengguna cocok. Tujuan CMS ada dalam delta.",
+    "before": "404"
+  },
+  {
+    "source": "/wp-content/uploads/2025/02/image-1.png",
+    "previous": "/media/imported/7244e625-6c1c-515e-821a-1b4ae6a0085f.png",
+    "failed": false,
+    "decision": "301",
+    "target": "/media/imported/7244e625-6c1c-515e-821a-1b4ae6a0085f.png",
+    "reason": "SHA-256 file pengguna cocok. Tujuan CMS ada dalam delta.",
+    "before": "404"
+  },
+  {
+    "source": "/?attachment_id=55181",
+    "previous": "/media/imported/7244e625-6c1c-515e-821a-1b4ae6a0085f.png",
+    "failed": false,
+    "decision": "301",
+    "target": "/media/imported/7244e625-6c1c-515e-821a-1b4ae6a0085f.png",
+    "reason": "SHA-256 file pengguna cocok. Tujuan CMS ada dalam delta.",
+    "before": "404"
+  },
+  {
+    "source": "/wp-content/uploads/2025/02/WhatsApp-Image-2025-02-22-at-04.48.10.jpeg",
+    "previous": "/media/imported/fc30599d-f361-58b8-8677-7533cb467457.jpeg",
+    "failed": false,
+    "decision": "301",
+    "target": "/media/imported/fc30599d-f361-58b8-8677-7533cb467457.jpeg",
+    "reason": "SHA-256 file pengguna cocok. Tujuan CMS ada dalam delta.",
+    "before": "404"
+  },
+  {
+    "source": "/?attachment_id=55194",
+    "previous": "/media/imported/fc30599d-f361-58b8-8677-7533cb467457.jpeg",
+    "failed": false,
+    "decision": "301",
+    "target": "/media/imported/fc30599d-f361-58b8-8677-7533cb467457.jpeg",
+    "reason": "SHA-256 file pengguna cocok. Tujuan CMS ada dalam delta.",
+    "before": "404"
+  },
+  {
+    "source": "/wp-content/uploads/2025/02/WhatsApp-Image-2025-02-22-at-04.48.09-2.jpeg",
+    "previous": "/media/imported/5a61ae46-416c-57c4-8572-8dd11c59ee75.jpeg",
+    "failed": false,
+    "decision": "301",
+    "target": "/media/imported/5a61ae46-416c-57c4-8572-8dd11c59ee75.jpeg",
+    "reason": "SHA-256 file pengguna cocok. Tujuan CMS ada dalam delta.",
+    "before": "404"
+  },
+  {
+    "source": "/?attachment_id=55206",
+    "previous": "/media/imported/5a61ae46-416c-57c4-8572-8dd11c59ee75.jpeg",
+    "failed": false,
+    "decision": "301",
+    "target": "/media/imported/5a61ae46-416c-57c4-8572-8dd11c59ee75.jpeg",
+    "reason": "SHA-256 file pengguna cocok. Tujuan CMS ada dalam delta.",
+    "before": "404"
+  },
+  {
+    "source": "/wp-content/uploads/2025/03/Gambar-WhatsApp-2025-02-12-pukul-11.44.40_7ff54917.jpg",
+    "previous": "/media/imported/2293a7b7-4bb6-5eab-850f-4fd184218518.jpg",
+    "failed": false,
+    "decision": "301",
+    "target": "/media/imported/2293a7b7-4bb6-5eab-850f-4fd184218518.jpg",
+    "reason": "SHA-256 file pengguna cocok. Tujuan CMS ada dalam delta.",
+    "before": "404"
+  },
+  {
+    "source": "/?attachment_id=55214",
+    "previous": "/media/imported/2293a7b7-4bb6-5eab-850f-4fd184218518.jpg",
+    "failed": false,
+    "decision": "301",
+    "target": "/media/imported/2293a7b7-4bb6-5eab-850f-4fd184218518.jpg",
+    "reason": "SHA-256 file pengguna cocok. Tujuan CMS ada dalam delta.",
+    "before": "404"
+  },
+  {
+    "source": "/wp-content/uploads/2025/03/WhatsApp-Image-2025-02-22-at-04.48.09-1.jpeg",
+    "previous": "/media/imported/197092bd-9188-51df-8c32-950cc31b5811.jpeg",
+    "failed": false,
+    "decision": "301",
+    "target": "/media/imported/197092bd-9188-51df-8c32-950cc31b5811.jpeg",
+    "reason": "SHA-256 file pengguna cocok. Tujuan CMS ada dalam delta.",
+    "before": "404"
+  },
+  {
+    "source": "/?attachment_id=55219",
+    "previous": "/media/imported/197092bd-9188-51df-8c32-950cc31b5811.jpeg",
+    "failed": false,
+    "decision": "301",
+    "target": "/media/imported/197092bd-9188-51df-8c32-950cc31b5811.jpeg",
+    "reason": "SHA-256 file pengguna cocok. Tujuan CMS ada dalam delta.",
+    "before": "404"
+  },
+  {
+    "source": "/wp-content/uploads/2025/03/Picture1.png",
+    "previous": "/media/imported/a8fb5fce-dc75-537a-892c-8fa64c5bd518.png",
+    "failed": false,
+    "decision": "301",
+    "target": "/media/imported/a8fb5fce-dc75-537a-892c-8fa64c5bd518.png",
+    "reason": "SHA-256 file pengguna cocok. Tujuan CMS ada dalam delta.",
+    "before": "404"
+  },
+  {
+    "source": "/?attachment_id=55228",
+    "previous": "/media/imported/a8fb5fce-dc75-537a-892c-8fa64c5bd518.png",
+    "failed": false,
+    "decision": "301",
+    "target": "/media/imported/a8fb5fce-dc75-537a-892c-8fa64c5bd518.png",
+    "reason": "SHA-256 file pengguna cocok. Tujuan CMS ada dalam delta.",
+    "before": "404"
+  },
+  {
+    "source": "/wp-content/uploads/2025/03/image-1.jpeg",
+    "previous": "/media/imported/75db8023-6461-52d2-89b7-eaadfd27fb79.jpeg",
+    "failed": false,
+    "decision": "301",
+    "target": "/media/imported/75db8023-6461-52d2-89b7-eaadfd27fb79.jpeg",
+    "reason": "SHA-256 file pengguna cocok. Tujuan CMS ada dalam delta.",
+    "before": "404"
+  },
+  {
+    "source": "/?attachment_id=55250",
+    "previous": "/media/imported/75db8023-6461-52d2-89b7-eaadfd27fb79.jpeg",
+    "failed": false,
+    "decision": "301",
+    "target": "/media/imported/75db8023-6461-52d2-89b7-eaadfd27fb79.jpeg",
+    "reason": "SHA-256 file pengguna cocok. Tujuan CMS ada dalam delta.",
+    "before": "404"
+  },
+  {
+    "source": "/wp-content/uploads/2025/04/IMG-20250425-WA0108-e1745892039904.jpg",
+    "previous": "/media/imported/43a7d26c-83c2-5dca-8c47-2ac4cc07a4c0.jpg",
+    "failed": false,
+    "decision": "301",
+    "target": "/media/imported/43a7d26c-83c2-5dca-8c47-2ac4cc07a4c0.jpg",
+    "reason": "SHA-256 file pengguna cocok. Tujuan CMS ada dalam delta.",
+    "before": "404"
+  },
+  {
+    "source": "/?attachment_id=55268",
+    "previous": "/media/imported/43a7d26c-83c2-5dca-8c47-2ac4cc07a4c0.jpg",
+    "failed": false,
+    "decision": "301",
+    "target": "/media/imported/43a7d26c-83c2-5dca-8c47-2ac4cc07a4c0.jpg",
+    "reason": "SHA-256 file pengguna cocok. Tujuan CMS ada dalam delta.",
+    "before": "404"
+  },
+  {
+    "source": "/?attachment_id=55273",
+    "previous": "/media/imported/9869a5a4-f7e3-539c-8725-0e295cdb35c4.jpg",
+    "failed": false,
+    "decision": "301",
+    "target": "/media/imported/9869a5a4-f7e3-539c-8725-0e295cdb35c4.jpg",
+    "reason": "SHA-256 file pengguna cocok. Tujuan CMS ada dalam delta.",
+    "before": "404"
+  },
+  {
+    "source": "/wp-content/uploads/2025/04/pANEL-2.png",
+    "previous": "/media/imported/58c44f97-3e3f-5628-861f-e2735573c20c.png",
+    "failed": false,
+    "decision": "301",
+    "target": "/media/imported/58c44f97-3e3f-5628-861f-e2735573c20c.png",
+    "reason": "SHA-256 file pengguna cocok. Tujuan CMS ada dalam delta.",
+    "before": "404"
+  },
+  {
+    "source": "/?attachment_id=55283",
+    "previous": "/media/imported/58c44f97-3e3f-5628-861f-e2735573c20c.png",
+    "failed": false,
+    "decision": "301",
+    "target": "/media/imported/58c44f97-3e3f-5628-861f-e2735573c20c.png",
+    "reason": "SHA-256 file pengguna cocok. Tujuan CMS ada dalam delta.",
+    "before": "404"
+  },
+  {
+    "source": "/wp-content/uploads/2025/04/Panel-Listrik.jpg",
+    "previous": "/media/imported/cce547d3-29ec-5550-8b7e-6bf48efae39d.jpg",
+    "failed": false,
+    "decision": "301",
+    "target": "/media/imported/cce547d3-29ec-5550-8b7e-6bf48efae39d.jpg",
+    "reason": "SHA-256 file pengguna cocok. Tujuan CMS ada dalam delta.",
+    "before": "404"
+  },
+  {
+    "source": "/?attachment_id=55284",
+    "previous": "/media/imported/cce547d3-29ec-5550-8b7e-6bf48efae39d.jpg",
+    "failed": false,
+    "decision": "301",
+    "target": "/media/imported/cce547d3-29ec-5550-8b7e-6bf48efae39d.jpg",
+    "reason": "SHA-256 file pengguna cocok. Tujuan CMS ada dalam delta.",
+    "before": "404"
+  },
+  {
+    "source": "/wp-content/uploads/2025/05/Power-Supply-V2.jpg",
+    "previous": "/media/imported/433881e5-7457-5be7-87dc-2cd3f84a4078.jpg",
+    "failed": false,
+    "decision": "301",
+    "target": "/media/imported/433881e5-7457-5be7-87dc-2cd3f84a4078.jpg",
+    "reason": "SHA-256 file pengguna cocok. Tujuan CMS ada dalam delta.",
+    "before": "404"
+  },
+  {
+    "source": "/?attachment_id=55291",
+    "previous": "/media/imported/433881e5-7457-5be7-87dc-2cd3f84a4078.jpg",
+    "failed": false,
+    "decision": "301",
+    "target": "/media/imported/433881e5-7457-5be7-87dc-2cd3f84a4078.jpg",
+    "reason": "SHA-256 file pengguna cocok. Tujuan CMS ada dalam delta.",
+    "before": "404"
+  },
+  {
+    "source": "/wp-content/uploads/2025/05/Panel-Listrik.jpg",
+    "previous": "/media/imported/89cb36e6-1e3d-55b0-835e-bf3597620d60.jpg",
+    "failed": false,
+    "decision": "301",
+    "target": "/media/imported/89cb36e6-1e3d-55b0-835e-bf3597620d60.jpg",
+    "reason": "SHA-256 file pengguna cocok. Tujuan CMS ada dalam delta.",
+    "before": "404"
+  },
+  {
+    "source": "/?attachment_id=55294",
+    "previous": "/media/imported/89cb36e6-1e3d-55b0-835e-bf3597620d60.jpg",
+    "failed": false,
+    "decision": "301",
+    "target": "/media/imported/89cb36e6-1e3d-55b0-835e-bf3597620d60.jpg",
+    "reason": "SHA-256 file pengguna cocok. Tujuan CMS ada dalam delta.",
+    "before": "404"
+  },
+  {
+    "source": "/wp-content/uploads/2025/05/Konsumsi-Listrik.png",
+    "previous": "/media/imported/5ede062d-1d8e-5dbd-8a84-f47f6ea8f6da.png",
+    "failed": false,
+    "decision": "301",
+    "target": "/media/imported/5ede062d-1d8e-5dbd-8a84-f47f6ea8f6da.png",
+    "reason": "SHA-256 file pengguna cocok. Tujuan CMS ada dalam delta.",
+    "before": "404"
+  },
+  {
+    "source": "/?attachment_id=55308",
+    "previous": "/media/imported/5ede062d-1d8e-5dbd-8a84-f47f6ea8f6da.png",
+    "failed": false,
+    "decision": "301",
+    "target": "/media/imported/5ede062d-1d8e-5dbd-8a84-f47f6ea8f6da.png",
+    "reason": "SHA-256 file pengguna cocok. Tujuan CMS ada dalam delta.",
+    "before": "404"
+  },
+  {
+    "source": "/wp-content/uploads/2025/06/Panas-dan-air-Videotron.png",
+    "previous": "/media/imported/45b4c3de-4328-561f-8d46-02d6e9a56007.png",
+    "failed": false,
+    "decision": "301",
+    "target": "/media/imported/45b4c3de-4328-561f-8d46-02d6e9a56007.png",
+    "reason": "SHA-256 file pengguna cocok. Tujuan CMS ada dalam delta.",
+    "before": "404"
+  },
+  {
+    "source": "/?attachment_id=55326",
+    "previous": "/media/imported/45b4c3de-4328-561f-8d46-02d6e9a56007.png",
+    "failed": false,
+    "decision": "301",
+    "target": "/media/imported/45b4c3de-4328-561f-8d46-02d6e9a56007.png",
+    "reason": "SHA-256 file pengguna cocok. Tujuan CMS ada dalam delta.",
+    "before": "404"
+  },
+  {
+    "source": "/wp-content/uploads/2025/06/ac0271fe-ad4f-48b1-a58d-24a969e7b4b2.jpg",
+    "previous": "/media/imported/0dc16d10-4d3c-50a3-8524-8b6b2b8f4d54.jpg",
+    "failed": false,
+    "decision": "301",
+    "target": "/media/imported/0dc16d10-4d3c-50a3-8524-8b6b2b8f4d54.jpg",
+    "reason": "SHA-256 file pengguna cocok. Tujuan CMS ada dalam delta.",
+    "before": "404"
+  },
+  {
+    "source": "/?attachment_id=55332",
+    "previous": "/media/imported/0dc16d10-4d3c-50a3-8524-8b6b2b8f4d54.jpg",
+    "failed": false,
+    "decision": "301",
+    "target": "/media/imported/0dc16d10-4d3c-50a3-8524-8b6b2b8f4d54.jpg",
+    "reason": "SHA-256 file pengguna cocok. Tujuan CMS ada dalam delta.",
+    "before": "404"
+  },
+  {
+    "source": "/wp-content/uploads/2025/07/Refresh-Rate.png",
+    "previous": "/media/imported/ebd4d2be-7628-571d-890a-1cfb36e832af.png",
+    "failed": false,
+    "decision": "301",
+    "target": "/media/imported/ebd4d2be-7628-571d-890a-1cfb36e832af.png",
+    "reason": "SHA-256 file pengguna cocok. Tujuan CMS ada dalam delta.",
+    "before": "404"
+  },
+  {
+    "source": "/?attachment_id=55348",
+    "previous": "/media/imported/ebd4d2be-7628-571d-890a-1cfb36e832af.png",
+    "failed": false,
+    "decision": "301",
+    "target": "/media/imported/ebd4d2be-7628-571d-890a-1cfb36e832af.png",
+    "reason": "SHA-256 file pengguna cocok. Tujuan CMS ada dalam delta.",
+    "before": "404"
+  },
+  {
+    "source": "/wp-content/uploads/2025/07/Artc-Ghosting.png",
+    "previous": "/media/imported/60249ed7-37b3-5d6a-870e-414546507b79.png",
+    "failed": false,
+    "decision": "301",
+    "target": "/media/imported/60249ed7-37b3-5d6a-870e-414546507b79.png",
+    "reason": "SHA-256 file pengguna cocok. Tujuan CMS ada dalam delta.",
+    "before": "404"
+  },
+  {
+    "source": "/?attachment_id=55359",
+    "previous": "/media/imported/60249ed7-37b3-5d6a-870e-414546507b79.png",
+    "failed": false,
+    "decision": "301",
+    "target": "/media/imported/60249ed7-37b3-5d6a-870e-414546507b79.png",
+    "reason": "SHA-256 file pengguna cocok. Tujuan CMS ada dalam delta.",
+    "before": "404"
+  },
+  {
+    "source": "/wp-content/uploads/2025/07/Artc-Fan.png",
+    "previous": "/media/imported/7b5f206b-1a2b-5fc6-847f-9b06d307424f.png",
+    "failed": false,
+    "decision": "301",
+    "target": "/media/imported/7b5f206b-1a2b-5fc6-847f-9b06d307424f.png",
+    "reason": "SHA-256 file pengguna cocok. Tujuan CMS ada dalam delta.",
+    "before": "404"
+  },
+  {
+    "source": "/?attachment_id=55363",
+    "previous": "/media/imported/7b5f206b-1a2b-5fc6-847f-9b06d307424f.png",
+    "failed": false,
+    "decision": "301",
+    "target": "/media/imported/7b5f206b-1a2b-5fc6-847f-9b06d307424f.png",
+    "reason": "SHA-256 file pengguna cocok. Tujuan CMS ada dalam delta.",
+    "before": "404"
+  },
+  {
+    "source": "/wp-content/uploads/2025/07/UAI.jpg",
+    "previous": "/media/imported/d14d614b-ea1e-5a72-8447-08ac3539af9c.jpg",
+    "failed": false,
+    "decision": "301",
+    "target": "/media/imported/d14d614b-ea1e-5a72-8447-08ac3539af9c.jpg",
+    "reason": "SHA-256 file pengguna cocok. Tujuan CMS ada dalam delta.",
+    "before": "404"
+  },
+  {
+    "source": "/?attachment_id=55366",
+    "previous": "/media/imported/d14d614b-ea1e-5a72-8447-08ac3539af9c.jpg",
+    "failed": false,
+    "decision": "301",
+    "target": "/media/imported/d14d614b-ea1e-5a72-8447-08ac3539af9c.jpg",
+    "reason": "SHA-256 file pengguna cocok. Tujuan CMS ada dalam delta.",
+    "before": "404"
+  },
+  {
+    "source": "/wp-content/uploads/2025/08/simpang-5.jpg",
+    "previous": "/media/imported/36616b20-987b-5214-815b-e22a046f7952.jpg",
+    "failed": false,
+    "decision": "301",
+    "target": "/media/imported/36616b20-987b-5214-815b-e22a046f7952.jpg",
+    "reason": "SHA-256 file pengguna cocok. Tujuan CMS ada dalam delta.",
+    "before": "404"
+  },
+  {
+    "source": "/?attachment_id=55370",
+    "previous": "/media/imported/36616b20-987b-5214-815b-e22a046f7952.jpg",
+    "failed": false,
+    "decision": "301",
+    "target": "/media/imported/36616b20-987b-5214-815b-e22a046f7952.jpg",
+    "reason": "SHA-256 file pengguna cocok. Tujuan CMS ada dalam delta.",
+    "before": "404"
+  },
+  {
+    "source": "/wp-content/uploads/2025/08/Artc-Konten-Tidak-Tampil.png",
+    "previous": "/media/imported/8c28c437-788e-56e5-8a3f-5bed73ee5852.png",
+    "failed": false,
+    "decision": "301",
+    "target": "/media/imported/8c28c437-788e-56e5-8a3f-5bed73ee5852.png",
+    "reason": "SHA-256 file pengguna cocok. Tujuan CMS ada dalam delta.",
+    "before": "404"
+  },
+  {
+    "source": "/?attachment_id=55376",
+    "previous": "/media/imported/8c28c437-788e-56e5-8a3f-5bed73ee5852.png",
+    "failed": false,
+    "decision": "301",
+    "target": "/media/imported/8c28c437-788e-56e5-8a3f-5bed73ee5852.png",
+    "reason": "SHA-256 file pengguna cocok. Tujuan CMS ada dalam delta.",
+    "before": "404"
+  },
+  {
+    "source": "/wp-content/uploads/2025/08/Artc-Muted-LED.png",
+    "previous": "/media/imported/f42ee0dc-3ab7-5957-879b-9b4472281d49.png",
+    "failed": false,
+    "decision": "301",
+    "target": "/media/imported/f42ee0dc-3ab7-5957-879b-9b4472281d49.png",
+    "reason": "SHA-256 file pengguna cocok. Tujuan CMS ada dalam delta.",
+    "before": "404"
+  },
+  {
+    "source": "/?attachment_id=55380",
+    "previous": "/media/imported/f42ee0dc-3ab7-5957-879b-9b4472281d49.png",
+    "failed": false,
+    "decision": "301",
+    "target": "/media/imported/f42ee0dc-3ab7-5957-879b-9b4472281d49.png",
+    "reason": "SHA-256 file pengguna cocok. Tujuan CMS ada dalam delta.",
+    "before": "404"
+  },
+  {
+    "source": "/wp-content/uploads/2025/08/Artc-Delay-Vdtrn.png",
+    "previous": "/media/imported/336cd5d7-9122-5c54-81cd-864f70760a20.png",
+    "failed": false,
+    "decision": "301",
+    "target": "/media/imported/336cd5d7-9122-5c54-81cd-864f70760a20.png",
+    "reason": "SHA-256 file pengguna cocok. Tujuan CMS ada dalam delta.",
+    "before": "404"
+  },
+  {
+    "source": "/?attachment_id=55384",
+    "previous": "/media/imported/336cd5d7-9122-5c54-81cd-864f70760a20.png",
+    "failed": false,
+    "decision": "301",
+    "target": "/media/imported/336cd5d7-9122-5c54-81cd-864f70760a20.png",
+    "reason": "SHA-256 file pengguna cocok. Tujuan CMS ada dalam delta.",
+    "before": "404"
+  },
+  {
+    "source": "/wp-content/uploads/2025/09/Artc-Redup-Vdtrn.png",
+    "previous": "/media/imported/0b678875-b074-563e-8840-bc20c737a7b4.png",
+    "failed": false,
+    "decision": "301",
+    "target": "/media/imported/0b678875-b074-563e-8840-bc20c737a7b4.png",
+    "reason": "SHA-256 file pengguna cocok. Tujuan CMS ada dalam delta.",
+    "before": "404"
+  },
+  {
+    "source": "/?attachment_id=55387",
+    "previous": "/media/imported/0b678875-b074-563e-8840-bc20c737a7b4.png",
+    "failed": false,
+    "decision": "301",
+    "target": "/media/imported/0b678875-b074-563e-8840-bc20c737a7b4.png",
+    "reason": "SHA-256 file pengguna cocok. Tujuan CMS ada dalam delta.",
+    "before": "404"
+  },
+  {
+    "source": "/wp-content/uploads/2025/09/we-e1756873434878.jpg",
+    "previous": "/media/imported/feed5cd9-9777-5089-87e4-4fd011235192.jpg",
+    "failed": false,
+    "decision": "301",
+    "target": "/media/imported/feed5cd9-9777-5089-87e4-4fd011235192.jpg",
+    "reason": "SHA-256 file pengguna cocok. Tujuan CMS ada dalam delta.",
+    "before": "404"
+  },
+  {
+    "source": "/?attachment_id=55396",
+    "previous": "/media/imported/feed5cd9-9777-5089-87e4-4fd011235192.jpg",
+    "failed": false,
+    "decision": "301",
+    "target": "/media/imported/feed5cd9-9777-5089-87e4-4fd011235192.jpg",
+    "reason": "SHA-256 file pengguna cocok. Tujuan CMS ada dalam delta.",
+    "before": "404"
+  },
+  {
+    "source": "/wp-content/uploads/2025/09/Artc-Posisi-Matahari.png",
+    "previous": "/media/imported/d0333c06-4f5a-59b9-83e5-efa733684287.png",
+    "failed": false,
+    "decision": "301",
+    "target": "/media/imported/d0333c06-4f5a-59b9-83e5-efa733684287.png",
+    "reason": "SHA-256 file pengguna cocok. Tujuan CMS ada dalam delta.",
+    "before": "404"
+  },
+  {
+    "source": "/?attachment_id=55401",
+    "previous": "/media/imported/d0333c06-4f5a-59b9-83e5-efa733684287.png",
+    "failed": false,
+    "decision": "301",
+    "target": "/media/imported/d0333c06-4f5a-59b9-83e5-efa733684287.png",
+    "reason": "SHA-256 file pengguna cocok. Tujuan CMS ada dalam delta.",
+    "before": "404"
+  },
+  {
+    "source": "/wp-content/uploads/2025/11/frame-1-2.jpg",
+    "previous": "/media/imported/13a98669-ffcf-577d-81b1-81250200dee0.jpg",
+    "failed": false,
+    "decision": "301",
+    "target": "/media/imported/13a98669-ffcf-577d-81b1-81250200dee0.jpg",
+    "reason": "SHA-256 file pengguna cocok. Tujuan CMS ada dalam delta.",
+    "before": "404"
+  },
+  {
+    "source": "/?attachment_id=55420",
+    "previous": "/media/imported/13a98669-ffcf-577d-81b1-81250200dee0.jpg",
+    "failed": false,
+    "decision": "301",
+    "target": "/media/imported/13a98669-ffcf-577d-81b1-81250200dee0.jpg",
+    "reason": "SHA-256 file pengguna cocok. Tujuan CMS ada dalam delta.",
+    "before": "404"
+  },
+  {
+    "source": "/wp-content/uploads/2026/02/ChatGPT-Image-Feb-18-2026-02_33_55-PM.png",
+    "previous": "/media/imported/b22e736c-ac59-5204-869d-3fd5d6caf8d4.png",
+    "failed": false,
+    "decision": "301",
+    "target": "/media/imported/b22e736c-ac59-5204-869d-3fd5d6caf8d4.png",
+    "reason": "SHA-256 file pengguna cocok. Tujuan CMS ada dalam delta.",
+    "before": "404"
+  },
+  {
+    "source": "/?attachment_id=55469",
+    "previous": "/media/imported/b22e736c-ac59-5204-869d-3fd5d6caf8d4.png",
+    "failed": false,
+    "decision": "301",
+    "target": "/media/imported/b22e736c-ac59-5204-869d-3fd5d6caf8d4.png",
+    "reason": "SHA-256 file pengguna cocok. Tujuan CMS ada dalam delta.",
+    "before": "404"
+  },
+  {
+    "source": "/wp-content/uploads/2026/03/Untitled-1.jpg",
+    "previous": "/media/imported/c6452902-8f6f-5a00-8a8f-8c02f5e79fb8.jpg",
+    "failed": false,
+    "decision": "301",
+    "target": "/media/imported/c6452902-8f6f-5a00-8a8f-8c02f5e79fb8.jpg",
+    "reason": "SHA-256 file pengguna cocok. Tujuan CMS ada dalam delta.",
+    "before": "404"
+  },
+  {
+    "source": "/?attachment_id=55475",
+    "previous": "/media/imported/c6452902-8f6f-5a00-8a8f-8c02f5e79fb8.jpg",
+    "failed": false,
+    "decision": "301",
+    "target": "/media/imported/c6452902-8f6f-5a00-8a8f-8c02f5e79fb8.jpg",
+    "reason": "SHA-256 file pengguna cocok. Tujuan CMS ada dalam delta.",
+    "before": "404"
+  },
+  {
+    "source": "/wp-content/uploads/2026/05/Enscape_2026-04-10-17-17-16.webp",
+    "previous": "/media/imported/ff9e0f92-6d90-55de-8b48-accb8a4b00ae.webp",
+    "failed": false,
+    "decision": "301",
+    "target": "/media/imported/ff9e0f92-6d90-55de-8b48-accb8a4b00ae.webp",
+    "reason": "SHA-256 file pengguna cocok. Tujuan CMS ada dalam delta.",
+    "before": "404"
+  },
+  {
+    "source": "/?attachment_id=55519",
+    "previous": "/media/imported/ff9e0f92-6d90-55de-8b48-accb8a4b00ae.webp",
+    "failed": false,
+    "decision": "301",
+    "target": "/media/imported/ff9e0f92-6d90-55de-8b48-accb8a4b00ae.webp",
+    "reason": "SHA-256 file pengguna cocok. Tujuan CMS ada dalam delta.",
+    "before": "404"
+  }
+]

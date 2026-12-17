@@ -1,0 +1,4942 @@
+[
+  {
+    "source": "/about/",
+    "target": "/en/about/",
+    "status": 301,
+    "evidence": "WordPress About Visi Tiga Media and staging About Visitiga both describe the company and its solutions.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/services/",
+    "target": "/en/services/",
+    "status": 301,
+    "evidence": "Both pages present the company service offering.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/news/",
+    "target": "/en/news/",
+    "status": 301,
+    "evidence": "Both pages serve as the company article index.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/contact/",
+    "target": "/en/contact/",
+    "status": 301,
+    "evidence": "Both pages provide company contact information and inquiries.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/projects/",
+    "target": "/en/portfolio/",
+    "status": 301,
+    "evidence": "Both pages showcase Visitiga project installations.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/project/",
+    "target": "/en/portfolio/",
+    "status": 301,
+    "evidence": "The WordPress Portfolio Archive and staging Portfolio both list Visitiga projects.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/?p=5",
+    "target": "/en/about/",
+    "status": 301,
+    "evidence": "Public WordPress GET redirects to /about/, which identifies page ID 5.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/?page_id=5",
+    "target": "/en/about/",
+    "status": 301,
+    "evidence": "Public WordPress GET redirects to /about/, which identifies page ID 5.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/index.php?p=5",
+    "target": "/en/about/",
+    "status": 301,
+    "evidence": "Public WordPress GET redirects to /about/, which identifies page ID 5.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/?p=7",
+    "target": "/en/services/",
+    "status": 301,
+    "evidence": "Public WordPress GET redirects to /services/, which identifies page ID 7.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/?p=13",
+    "target": "/en/contact/",
+    "status": 301,
+    "evidence": "Public WordPress GET redirects to /contact/, which identifies page ID 13.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/?p=1594",
+    "target": "/en/news/",
+    "status": 301,
+    "evidence": "Public WordPress GET redirects to /news/, which identifies page ID 1594.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/?p=1995",
+    "target": "/en/portfolio/",
+    "status": 301,
+    "evidence": "Public WordPress GET redirects to /projects/, which identifies page ID 1995.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/project/bandara-soekarno-hatta-terminal-2/",
+    "target": "/id/portfolio/bandara-soekarno-hatta-terminal-2/",
+    "status": 301,
+    "evidence": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/?p=54934",
+    "target": "/id/portfolio/bandara-soekarno-hatta-terminal-2/",
+    "status": 301,
+    "evidence": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/project/bank-bpd-diy/",
+    "target": "/id/portfolio/bank-bpd-diy/",
+    "status": 301,
+    "evidence": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/?p=54929",
+    "target": "/id/portfolio/bank-bpd-diy/",
+    "status": 301,
+    "evidence": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/project/bank-bpd-diy-2/",
+    "target": "/id/portfolio/bank-bpd-diy-2/",
+    "status": 301,
+    "evidence": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/?p=54945",
+    "target": "/id/portfolio/bank-bpd-diy-2/",
+    "status": 301,
+    "evidence": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/project/bank-bpd-diy-senopati/",
+    "target": "/id/portfolio/bank-bpd-diy-senopati/",
+    "status": 301,
+    "evidence": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/?p=54976",
+    "target": "/id/portfolio/bank-bpd-diy-senopati/",
+    "status": 301,
+    "evidence": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/project/display-booth/",
+    "target": "/id/portfolio/display-booth/",
+    "status": 301,
+    "evidence": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/?p=54950",
+    "target": "/id/portfolio/display-booth/",
+    "status": 301,
+    "evidence": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/project/event-dynamix/",
+    "target": "/id/portfolio/event-dynamix/",
+    "status": 301,
+    "evidence": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/?p=54924",
+    "target": "/id/portfolio/event-dynamix/",
+    "status": 301,
+    "evidence": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/project/event-motogp-internasional-2025-sirkuit-mandalika/",
+    "target": "/id/portfolio/event-motogp-internasional-2025-sirkuit-mandalika/",
+    "status": 301,
+    "evidence": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/?p=55419",
+    "target": "/id/portfolio/event-motogp-internasional-2025-sirkuit-mandalika/",
+    "status": 301,
+    "evidence": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/project/event-pupuk-kujang/",
+    "target": "/id/portfolio/event-pupuk-kujang/",
+    "status": 301,
+    "evidence": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/?p=55320",
+    "target": "/id/portfolio/event-pupuk-kujang/",
+    "status": 301,
+    "evidence": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/project/gedung-dpr-mpr/",
+    "target": "/id/portfolio/gedung-dpr-mpr/",
+    "status": 301,
+    "evidence": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/?p=54940",
+    "target": "/id/portfolio/gedung-dpr-mpr/",
+    "status": 301,
+    "evidence": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/project/indonesia-international-motor-show-surabaya/",
+    "target": "/id/portfolio/indonesia-international-motor-show-surabaya/",
+    "status": 301,
+    "evidence": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/?p=55334",
+    "target": "/id/portfolio/indonesia-international-motor-show-surabaya/",
+    "status": 301,
+    "evidence": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/project/jci-national-convention-padma-hotel/",
+    "target": "/id/portfolio/jci-national-convention-padma-hotel/",
+    "status": 301,
+    "evidence": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/?p=55426",
+    "target": "/id/portfolio/jci-national-convention-padma-hotel/",
+    "status": 301,
+    "evidence": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/project/led-videotron-indoor-2-5-gedung-graha-dirgantara/",
+    "target": "/id/portfolio/led-videotron-indoor-2-5-gedung-graha-dirgantara/",
+    "status": 301,
+    "evidence": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/?p=55508",
+    "target": "/id/portfolio/led-videotron-indoor-2-5-gedung-graha-dirgantara/",
+    "status": 301,
+    "evidence": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/project/led-videotron-indoor-2-5-jambore/",
+    "target": "/id/portfolio/led-videotron-indoor-2-5-jambore/",
+    "status": 301,
+    "evidence": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/?p=55461",
+    "target": "/id/portfolio/led-videotron-indoor-2-5-jambore/",
+    "status": 301,
+    "evidence": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/project/led-videotron-p3-9-outdoor-lombok-mandalika/",
+    "target": "/id/portfolio/led-videotron-p3-9-outdoor-lombok-mandalika/",
+    "status": 301,
+    "evidence": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/?p=55413",
+    "target": "/id/portfolio/led-videotron-p3-9-outdoor-lombok-mandalika/",
+    "status": 301,
+    "evidence": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/project/led-videotron-p3-9-outdoor-lombok-mandalika-2/",
+    "target": "/id/portfolio/led-videotron-p3-9-outdoor-lombok-mandalika-2/",
+    "status": 301,
+    "evidence": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/?p=55416",
+    "target": "/id/portfolio/led-videotron-p3-9-outdoor-lombok-mandalika-2/",
+    "status": 301,
+    "evidence": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/project/led-videotron-p6-outdoor-lombok-mandalika/",
+    "target": "/id/portfolio/led-videotron-p6-outdoor-lombok-mandalika/",
+    "status": 301,
+    "evidence": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/?p=55409",
+    "target": "/id/portfolio/led-videotron-p6-outdoor-lombok-mandalika/",
+    "status": 301,
+    "evidence": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/project/led-videotron-p8-outdoor-sanur-bali/",
+    "target": "/id/portfolio/led-videotron-p8-outdoor-sanur-bali/",
+    "status": 301,
+    "evidence": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/?p=55423",
+    "target": "/id/portfolio/led-videotron-p8-outdoor-sanur-bali/",
+    "status": 301,
+    "evidence": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/project/led-videotron-p8-simpang-lima-semarang/",
+    "target": "/id/portfolio/led-videotron-p8-simpang-lima-semarang/",
+    "status": 301,
+    "evidence": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/?p=55369",
+    "target": "/id/portfolio/led-videotron-p8-simpang-lima-semarang/",
+    "status": 301,
+    "evidence": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/project/letter-sign-kuta-mandalika/",
+    "target": "/id/portfolio/letter-sign-kuta-mandalika/",
+    "status": 301,
+    "evidence": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/?p=55272",
+    "target": "/id/portfolio/letter-sign-kuta-mandalika/",
+    "status": 301,
+    "evidence": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/project/lightbox-outdoor/",
+    "target": "/id/portfolio/lightbox-outdoor/",
+    "status": 301,
+    "evidence": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/?p=54955",
+    "target": "/id/portfolio/lightbox-outdoor/",
+    "status": 301,
+    "evidence": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/project/main-gate-bandara-halim-perdana-kusuma/",
+    "target": "/id/portfolio/main-gate-bandara-halim-perdana-kusuma/",
+    "status": 301,
+    "evidence": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/?p=54695",
+    "target": "/id/portfolio/main-gate-bandara-halim-perdana-kusuma/",
+    "status": 301,
+    "evidence": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/project/mall-pesona-square/",
+    "target": "/id/portfolio/mall-pesona-square/",
+    "status": 301,
+    "evidence": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/?p=54716",
+    "target": "/id/portfolio/mall-pesona-square/",
+    "status": 301,
+    "evidence": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/project/matahari-mall/",
+    "target": "/id/portfolio/matahari-mall/",
+    "status": 301,
+    "evidence": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/?p=54721",
+    "target": "/id/portfolio/matahari-mall/",
+    "status": 301,
+    "evidence": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/project/meeting-room-sarinah/",
+    "target": "/en/portfolio/meeting-room-sarinah/",
+    "status": 301,
+    "evidence": "Original WordPress record 55450 migrated into Qwords. Historical evidence: Published project 55450 has the same slug and normalized title in both CMS exports. GET on WordPress and staging returned 200. Staging identified this target as canonical.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/?p=55450",
+    "target": "/en/portfolio/meeting-room-sarinah/",
+    "status": 301,
+    "evidence": "Original WordPress record 55450 migrated into Qwords. Historical evidence: WordPress redirected this query to /project/meeting-room-sarinah/. Published project 55450 has the same slug and normalized title in both CMS exports. GET on WordPress and staging returned 200. Staging identified this target as canonical.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/project/menara-t-tower/",
+    "target": "/id/portfolio/menara-t-tower/",
+    "status": 301,
+    "evidence": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/?p=54702",
+    "target": "/id/portfolio/menara-t-tower/",
+    "status": 301,
+    "evidence": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/project/metro-tanah-abang/",
+    "target": "/id/portfolio/metro-tanah-abang/",
+    "status": 301,
+    "evidence": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/?p=54691",
+    "target": "/id/portfolio/metro-tanah-abang/",
+    "status": 301,
+    "evidence": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/project/moehi-sma-muhamadiyah-1-yogyakarta/",
+    "target": "/id/portfolio/moehi-sma-muhamadiyah-1-yogyakarta/",
+    "status": 301,
+    "evidence": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/?p=55392",
+    "target": "/id/portfolio/moehi-sma-muhamadiyah-1-yogyakarta/",
+    "status": 301,
+    "evidence": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/project/pemerintahan-kabupaten-bojonegoro/",
+    "target": "/id/portfolio/pemerintahan-kabupaten-bojonegoro/",
+    "status": 301,
+    "evidence": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/?p=54707",
+    "target": "/id/portfolio/pemerintahan-kabupaten-bojonegoro/",
+    "status": 301,
+    "evidence": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/project/plaza-indonesia/",
+    "target": "/id/portfolio/plaza-indonesia/",
+    "status": 301,
+    "evidence": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/?p=54973",
+    "target": "/id/portfolio/plaza-indonesia/",
+    "status": 301,
+    "evidence": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/project/rs-emc-alam-sutera/",
+    "target": "/id/portfolio/rs-emc-alam-sutera/",
+    "status": 301,
+    "evidence": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/?p=54995",
+    "target": "/id/portfolio/rs-emc-alam-sutera/",
+    "status": 301,
+    "evidence": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/project/rs-emc-pekayon/",
+    "target": "/id/portfolio/rs-emc-pekayon/",
+    "status": 301,
+    "evidence": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/?p=54990",
+    "target": "/id/portfolio/rs-emc-pekayon/",
+    "status": 301,
+    "evidence": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/project/signature-park-pierre-tendean/",
+    "target": "/id/portfolio/signature-park-pierre-tendean/",
+    "status": 301,
+    "evidence": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/?p=54961",
+    "target": "/id/portfolio/signature-park-pierre-tendean/",
+    "status": 301,
+    "evidence": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/project/simpang-lima-semarang/",
+    "target": "/id/portfolio/simpang-lima-semarang/",
+    "status": 301,
+    "evidence": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/?p=54982",
+    "target": "/id/portfolio/simpang-lima-semarang/",
+    "status": 301,
+    "evidence": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/project/stasiun-railink-sudirman/",
+    "target": "/id/portfolio/stasiun-railink-sudirman/",
+    "status": 301,
+    "evidence": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/?p=54732",
+    "target": "/id/portfolio/stasiun-railink-sudirman/",
+    "status": 301,
+    "evidence": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/project/toko-taurus-braga/",
+    "target": "/id/portfolio/toko-taurus-braga/",
+    "status": 301,
+    "evidence": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/?p=54738",
+    "target": "/id/portfolio/toko-taurus-braga/",
+    "status": 301,
+    "evidence": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/project/wisuda-ugm/",
+    "target": "/id/portfolio/wisuda-ugm/",
+    "status": 301,
+    "evidence": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/?p=55331",
+    "target": "/id/portfolio/wisuda-ugm/",
+    "status": 301,
+    "evidence": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/project/totem-minitron-sampoerna/",
+    "target": "/en/portfolio/totem-minitron-sampoerna-palembang/",
+    "status": 301,
+    "evidence": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/?p=54710",
+    "target": "/en/portfolio/totem-minitron-sampoerna-palembang/",
+    "status": 301,
+    "evidence": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/project/paramount-petals/",
+    "target": "/en/portfolio/billboard-paramount-petals/",
+    "status": 301,
+    "evidence": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/?p=54967",
+    "target": "/en/portfolio/billboard-paramount-petals/",
+    "status": 301,
+    "evidence": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/project/55267/",
+    "target": "/id/portfolio/jpo-depan-plaza-lawu-madiun/",
+    "status": 301,
+    "evidence": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/?p=55267",
+    "target": "/id/portfolio/jpo-depan-plaza-lawu-madiun/",
+    "status": 301,
+    "evidence": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/project/event-nobar-videotron-madiun/",
+    "target": "/en/portfolio/rental-led-nobar-madiun/",
+    "status": 301,
+    "evidence": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/?p=55304",
+    "target": "/en/portfolio/rental-led-nobar-madiun/",
+    "status": 301,
+    "evidence": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/project/event-ynot-games-vol2/",
+    "target": "/id/portfolio/event-ynot-games-vol-2/",
+    "status": 301,
+    "evidence": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/?p=55306",
+    "target": "/id/portfolio/event-ynot-games-vol-2/",
+    "status": 301,
+    "evidence": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/project/led-videotron-p2-5-al-azhar/",
+    "target": "/en/portfolio/videotron-indoor-universitas-al-azhar/",
+    "status": 301,
+    "evidence": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/?p=55365",
+    "target": "/en/portfolio/videotron-indoor-universitas-al-azhar/",
+    "status": 301,
+    "evidence": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/project/55405/",
+    "target": "/en/portfolio/videotron-outdoor-mandalika/",
+    "status": 301,
+    "evidence": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/?p=55405",
+    "target": "/en/portfolio/videotron-outdoor-mandalika/",
+    "status": 301,
+    "evidence": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/project/budhi-hartono-sanjajas-birthday/",
+    "target": "/id/portfolio/budhi-hartono-sanjaja-s-birthday/",
+    "status": 301,
+    "evidence": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/?p=55429",
+    "target": "/id/portfolio/budhi-hartono-sanjaja-s-birthday/",
+    "status": 301,
+    "evidence": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/project/marcell-reres-wedding/",
+    "target": "/id/portfolio/marcell-rere-s-wedding/",
+    "status": 301,
+    "evidence": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/?p=55432",
+    "target": "/id/portfolio/marcell-rere-s-wedding/",
+    "status": 301,
+    "evidence": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/project/55443/",
+    "target": "/id/portfolio/indonesia-sport-summit-2025-gbk/",
+    "status": 301,
+    "evidence": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/?p=55443",
+    "target": "/id/portfolio/indonesia-sport-summit-2025-gbk/",
+    "status": 301,
+    "evidence": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/project/led-videotron-indoor-p1-8-golomori-labuan-bajo-ntt/",
+    "target": "/id/portfolio/golo-convention-golomori-labuan-bajo-ntt/",
+    "status": 301,
+    "evidence": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/?p=55478",
+    "target": "/id/portfolio/golo-convention-golomori-labuan-bajo-ntt/",
+    "status": 301,
+    "evidence": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/digital-signage-bukan-sekedar-layar/",
+    "target": "/id/news/digital-signage-bukan-sekadar-layar/",
+    "status": 301,
+    "evidence": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/?p=55529",
+    "target": "/id/news/digital-signage-bukan-sekadar-layar/",
+    "status": 301,
+    "evidence": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/kenapa-iklan-digital-jauh-lebih-efektif-untuk-komersial/",
+    "target": "/id/news/kenapa-iklan-digital-jauh-lebih-efektif-untuk-brand-anda/",
+    "status": 301,
+    "evidence": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/?p=55527",
+    "target": "/id/news/kenapa-iklan-digital-jauh-lebih-efektif-untuk-brand-anda/",
+    "status": 301,
+    "evidence": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/led-outdoor-dan-led-indoor-manakah-yang-tepat-untuk-anda/",
+    "target": "/id/news/led-indoor-vs-led-outdoor-kenapa-tidak-bisa-disamakan/",
+    "status": 301,
+    "evidence": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/?p=55505",
+    "target": "/id/news/led-indoor-vs-led-outdoor-kenapa-tidak-bisa-disamakan/",
+    "status": 301,
+    "evidence": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/1-portfolio-grid-classic/",
+    "target": "/en/portfolio/",
+    "status": 301,
+    "evidence": "The legacy portfolio grid and the current portfolio index list the same Visitiga projects, including Golo Convention and Graha Dirgantara. Both public pages returned 200 and staging confirmed the target canonical.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/?page_id=15794",
+    "target": "/en/portfolio/",
+    "status": 301,
+    "evidence": "WordPress query redirects to /1-portfolio-grid-classic/. The legacy portfolio grid and the current portfolio index list the same Visitiga projects, including Golo Convention and Graha Dirgantara. Both public pages returned 200 and staging confirmed the target canonical.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/wp-content/uploads/2022/06/Billboard-Paramount-Petals.jpeg",
+    "target": "/media/imported/a1799307-cde4-5d7b-874a-e8c16989251a.jpeg",
+    "status": 301,
+    "evidence": "SHA-256 arsip WordPress identik dengan media CMS.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/wp-content/uploads/2022/06/Display-Booth.jpeg",
+    "target": "/media/imported/a812e0f4-926b-5d7f-84f0-414a455bfaea.jpeg",
+    "status": 301,
+    "evidence": "SHA-256 arsip WordPress identik dengan media CMS.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/wp-content/uploads/2022/06/Lightbox-Indoor-Railink-Sudirman.jpeg",
+    "target": "/media/imported/04a71ddf-5c4a-5533-80df-8aafd32a5dda.jpeg",
+    "status": 301,
+    "evidence": "SHA-256 arsip WordPress identik dengan media CMS.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/wp-content/uploads/2022/06/Lightbox-Outdoor.jpeg",
+    "target": "/media/imported/ec346437-ed39-5b1c-8e19-bcac66977284.jpeg",
+    "status": 301,
+    "evidence": "SHA-256 arsip WordPress identik dengan media CMS.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/wp-content/uploads/2022/06/Shopsign-Toko-Taurus-Braga-Bandung.jpeg",
+    "target": "/media/imported/f07b328c-813a-5c71-8c9d-51b4c2167b6c.jpeg",
+    "status": 301,
+    "evidence": "SHA-256 arsip WordPress identik dengan media CMS.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/wp-content/uploads/2025/04/Gambar-WhatsApp-2025-04-08-pukul-10.30.44_fca1b51d.jpg",
+    "target": "/media/imported/9869a5a4-f7e3-539c-8725-0e295cdb35c4.jpg",
+    "status": 301,
+    "evidence": "SHA-256 arsip WordPress identik dengan media CMS.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/beta/about/",
+    "target": "/en/about/",
+    "status": 301,
+    "evidence": "The existing public WordPress URL redirects directly to /about/. The destination matches the existing verified About mapping and survives archive of the beta app.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/p10-outdoor-led-screen-videotron/",
+    "target": "/en/news/p10-outdoor-led-screen-videotron/",
+    "status": 301,
+    "evidence": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/digital-signage-and-programmatic-advertising/",
+    "target": "/en/news/digital-signage-and-programmatic-advertising/",
+    "status": 301,
+    "evidence": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/virtual-event-hanan-attaki-meteora/",
+    "target": "/id/news/virtual-event-hanan-attaki-meteora/",
+    "status": 301,
+    "evidence": "Published record 2257 from the authorized WordPress database. Destination contains the migrated original.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/rutinitas-perawatan-videotron-dengan-melakukan-pencucian/",
+    "target": "/id/news/rutinitas-perawatan-videotron-dengan-melakukan-pencucian/",
+    "status": 301,
+    "evidence": "Published record 2273 from the authorized WordPress database. Destination contains the migrated original.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/pentingnya-kalibrasi-ulang-pada-videotron/",
+    "target": "/id/news/pentingnya-kalibrasi-ulang-pada-videotron/",
+    "status": 301,
+    "evidence": "Published record 2282 from the authorized WordPress database. Destination contains the migrated original.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/pentingnya-monitoring-pada-media-publikasi-indoor-dan-outdoor/",
+    "target": "/id/news/pentingnya-monitoring-pada-media-publikasi-indoor-dan-outdoor/",
+    "status": 301,
+    "evidence": "Published record 2300 from the authorized WordPress database. Destination contains the migrated original.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/cms-dalam-dooh-dan-digital-signage/",
+    "target": "/id/news/cms-dalam-dooh-dan-digital-signage/",
+    "status": 301,
+    "evidence": "Published record 2312 from the authorized WordPress database. Destination contains the migrated original.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/event-menkominfo-2021-di-hotel-hilton-bandung/",
+    "target": "/id/news/event-menkominfo-2021-di-hotel-hilton-bandung/",
+    "status": 301,
+    "evidence": "Published record 2323 from the authorized WordPress database. Destination contains the migrated original.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/acara-rakernas-bank-rakyat-indonesia-tahun-2021/",
+    "target": "/id/news/acara-rakernas-bank-rakyat-indonesia-tahun-2021/",
+    "status": 301,
+    "evidence": "Published record 2345 from the authorized WordPress database. Destination contains the migrated original.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/perlu-diketahui-tentang-digital-signage-dengan-fitur-pendeteksi-wajah/",
+    "target": "/id/news/perlu-diketahui-tentang-digital-signage-dengan-fitur-pendeteksi-wajah/",
+    "status": 301,
+    "evidence": "Published record 2375 from the authorized WordPress database. Destination contains the migrated original.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/peran-videotron-dalam-meningkatkan-pengalaman-publik-di-ruang-kota/",
+    "target": "/id/news/peran-videotron-dalam-meningkatkan-pengalaman-publik-di-ruang-kota/",
+    "status": 301,
+    "evidence": "Published record 55092 from the authorized WordPress database. Destination contains the migrated original.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/led-videotron-yang-memukau-dan-interactive-displays-yang-mengundang-keterlibatan-inovasi-teknologi-untuk-masa-depan/",
+    "target": "/id/news/led-videotron-yang-memukau-dan-interactive-displays-yang-mengundang-keterlibatan-inovasi-teknologi-untuk-masa-depan/",
+    "status": 301,
+    "evidence": "Published record 55125 from the authorized WordPress database. Destination contains the migrated original.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/peran-videotron-dalam-memperkaya-pengalaman-masyarakat-di-ruang-kota/",
+    "target": "/id/news/peran-videotron-dalam-meningkatkan-pengalaman-publik-di-ruang-kota/",
+    "status": 301,
+    "evidence": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/transformasi-iklan-out-of-home-digital-dooh-di-2025/",
+    "target": "/id/news/transformasi-iklan-out-of-home-digital-dooh-di-2025/",
+    "status": 301,
+    "evidence": "Published record 55172 from the authorized WordPress database. Destination contains the migrated original.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/era-digital-saatnya-pindah-media-outdoor-konvensional-ke-videotron/",
+    "target": "/id/news/era-digital-saatnya-pindah-media-outdoor-konvensional-ke-videotron/",
+    "status": 301,
+    "evidence": "Published record 55192 from the authorized WordPress database. Destination contains the migrated original.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/videotron-outdoor-tren-terbaru-dalam-periklanan-luar-ruangan/",
+    "target": "/id/news/videotron-outdoor-tren-terbaru-dalam-periklanan-luar-ruangan/",
+    "status": 301,
+    "evidence": "Published record 55205 from the authorized WordPress database. Destination contains the migrated original.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/solusi-led-videotron-dalam-ruangan-indoor/",
+    "target": "/id/news/solusi-led-videotron-dalam-ruangan-indoor/",
+    "status": 301,
+    "evidence": "Published record 55212 from the authorized WordPress database. Destination contains the migrated original.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/implementasi-letter-sign-dalam-berbagai-aspek-perusahaan/",
+    "target": "/id/news/implementasi-letter-sign-dalam-berbagai-aspek-perusahaan/",
+    "status": 301,
+    "evidence": "Published record 55218 from the authorized WordPress database. Destination contains the migrated original.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/spesifikasi-dan-rekomendasi-teknis-untuk-videotron-indoor-dan-outdoor/",
+    "target": "/id/news/spesifikasi-dan-rekomendasi-teknis-untuk-videotron-indoor-dan-outdoor/",
+    "status": 301,
+    "evidence": "Published record 55225 from the authorized WordPress database. Destination contains the migrated original.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/strategi-pengendalian-videotron-menentukan-jarak-kontrol-dan-pilihan-transmisi-sinyal/",
+    "target": "/id/news/strategi-pengendalian-videotron-menentukan-jarak-kontrol-dan-pilihan-transmisi-sinyal/",
+    "status": 301,
+    "evidence": "Published record 55249 from the authorized WordPress database. Destination contains the migrated original.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/mengenal-tipe-tipe-led-videotron-smd-dip-cob-transparent-dip/",
+    "target": "/id/news/mengenal-tipe-tipe-led-videotron-smd-dip-cob-transparent-dip/",
+    "status": 301,
+    "evidence": "Published record 55259 from the authorized WordPress database. Destination contains the migrated original.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/mengenal-manfaat-dan-fungsi-dari-panel-listrik/",
+    "target": "/id/news/mengenal-manfaat-dan-fungsi-dari-panel-listrik/",
+    "status": 301,
+    "evidence": "Published record 55276 from the authorized WordPress database. Destination contains the migrated original.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/fungsi-dan-cara-kerja-power-supply-jantung-dari-sistem-videotron/",
+    "target": "/id/news/fungsi-dan-cara-kerja-power-supply-jantung-dari-sistem-videotron/",
+    "status": 301,
+    "evidence": "Published record 55290 from the authorized WordPress database. Destination contains the migrated original.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/memaksimalkan-efesiensi-energi-dan-keamanan-dengan-panel-kontrol-videotron/",
+    "target": "/id/news/memaksimalkan-efesiensi-energi-dan-keamanan-dengan-panel-kontrol-videotron/",
+    "status": 301,
+    "evidence": "Published record 55293 from the authorized WordPress database. Destination contains the migrated original.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/berapa-konsumsi-listrik-videotron-ini-yang-harus-kamu-ketahui/",
+    "target": "/id/news/berapa-konsumsi-listrik-videotron-ini-yang-harus-kamu-ketahui/",
+    "status": 301,
+    "evidence": "Published record 55310 from the authorized WordPress database. Destination contains the migrated original.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/apa-yang-terjadi-jika-videotron-terkena-air-atau-panas-berlebih/",
+    "target": "/id/news/apa-yang-terjadi-jika-videotron-terkena-air-atau-panas-berlebih/",
+    "status": 301,
+    "evidence": "Published record 55325 from the authorized WordPress database. Destination contains the migrated original.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/apa-yang-menyebabkan-layar-videotron-berkedip-flicker/",
+    "target": "/id/news/apa-yang-menyebabkan-layar-videotron-berkedip-flicker/",
+    "status": 301,
+    "evidence": "Published record 55343 from the authorized WordPress database. Destination contains the migrated original.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/apa-itu-refresh-rate-dalam-videotron-dan-kenapa-penting/",
+    "target": "/id/news/apa-itu-refresh-rate-dalam-videotron-dan-kenapa-penting/",
+    "status": 301,
+    "evidence": "Published record 55347 from the authorized WordPress database. Destination contains the migrated original.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/pasang-videotron-di-permukaan-tidak-rata-ini-tips-supaya-rata-dan-aman/",
+    "target": "/id/news/pasang-videotron-di-permukaan-tidak-rata-ini-tips-supaya-rata-dan-aman/",
+    "status": 301,
+    "evidence": "Published record 55351 from the authorized WordPress database. Destination contains the migrated original.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/ghosting-di-videotron-bikin-risih-begini-cara-mengatasinya/",
+    "target": "/id/news/ghosting-di-videotron-bikin-risih-begini-cara-mengatasinya/",
+    "status": 301,
+    "evidence": "Published record 55358 from the authorized WordPress database. Destination contains the migrated original.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/fan-dalam-kabinet-videotron-agar-tidak-overheat-ini-cara-kerjanya/",
+    "target": "/id/news/fan-dalam-kabinet-videotron-agar-tidak-overheat-ini-cara-kerjanya/",
+    "status": 301,
+    "evidence": "Published record 55362 from the authorized WordPress database. Destination contains the migrated original.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/konten-sudah-dikirim-tapi-layar-tetap-hitam-ini-kemungkinan-penyebabnya/",
+    "target": "/id/news/konten-sudah-dikirim-tapi-layar-tetap-hitam-ini-kemungkinan-penyebabnya/",
+    "status": 301,
+    "evidence": "Published record 55375 from the authorized WordPress database. Destination contains the migrated original.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/konten-sudah-nyala-tapi-tidak-ada-suara-kenapa/",
+    "target": "/id/news/konten-sudah-nyala-tapi-tidak-ada-suara-kenapa/",
+    "status": 301,
+    "evidence": "Published record 55379 from the authorized WordPress database. Destination contains the migrated original.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/tampilan-videotron-delay-saat-live-event-ini-3-faktor-utamanya/",
+    "target": "/id/news/tampilan-videotron-delay-saat-live-event-ini-3-faktor-utamanya/",
+    "status": 301,
+    "evidence": "Published record 55383 from the authorized WordPress database. Destination contains the migrated original.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/kenapa-videotron-terlihat-redup-saat-siang-hari/",
+    "target": "/id/news/kenapa-videotron-terlihat-redup-saat-siang-hari/",
+    "status": 301,
+    "evidence": "Published record 55386 from the authorized WordPress database. Destination contains the migrated original.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/modul-videotron-blank-sebagian-kenali-penyebab-dan-cara-mengatasinya/",
+    "target": "/id/news/modul-videotron-blank-sebagian-kenali-penyebab-dan-cara-mengatasinya/",
+    "status": 301,
+    "evidence": "Published record 55389 from the authorized WordPress database. Destination contains the migrated original.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/pasang-videotron-outdoor-waspadai-posisi-matahari-dan-arah-pantulan-cahaya-2/",
+    "target": "/id/news/pasang-videotron-outdoor-waspadai-posisi-matahari-dan-arah-pantulan-cahaya-2/",
+    "status": 301,
+    "evidence": "Published record 55440 from the authorized WordPress database. Destination contains the migrated original.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/faktor-yang-menentukan-kualitas-gambar-videotron-bukan-hanya-resolusi/",
+    "target": "/id/news/faktor-yang-menentukan-kualitas-gambar-videotron-bukan-hanya-resolusi/",
+    "status": 301,
+    "evidence": "Published record 55471 from the authorized WordPress database. Destination contains the migrated original.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/apa-itu-tampilan-led-display-immersive/",
+    "target": "/id/news/apa-itu-tampilan-led-display-immersive/",
+    "status": 301,
+    "evidence": "Published record 55474 from the authorized WordPress database. Destination contains the migrated original.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/mengapa-led-menjadi-senjata-rahasia-pemasaran-produk-di-era-digital/",
+    "target": "/id/news/mengapa-led-menjadi-senjata-rahasia-pemasaran-produk-di-era-digital/",
+    "status": 301,
+    "evidence": "Published record 55489 from the authorized WordPress database. Destination contains the migrated original.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/transformasi-ruang-kelas-dari-konvensional-ke-smartroom-berbasis-ipad/",
+    "target": "/id/news/transformasi-ruang-kelas-dari-konvensional-ke-smartroom-berbasis-ipad/",
+    "status": 301,
+    "evidence": "Published record 55517 from the authorized WordPress database. Destination contains the migrated original.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/?p=2216",
+    "target": "/en/news/p10-outdoor-led-screen-videotron/",
+    "status": 301,
+    "evidence": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/?p=2219",
+    "target": "/en/news/digital-signage-and-programmatic-advertising/",
+    "status": 301,
+    "evidence": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/?p=2257",
+    "target": "/id/news/virtual-event-hanan-attaki-meteora/",
+    "status": 301,
+    "evidence": "WordPress post ID 2257 belongs to the migrated original.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/?p=2273",
+    "target": "/id/news/rutinitas-perawatan-videotron-dengan-melakukan-pencucian/",
+    "status": 301,
+    "evidence": "WordPress post ID 2273 belongs to the migrated original.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/?p=2282",
+    "target": "/id/news/pentingnya-kalibrasi-ulang-pada-videotron/",
+    "status": 301,
+    "evidence": "WordPress post ID 2282 belongs to the migrated original.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/?p=2300",
+    "target": "/id/news/pentingnya-monitoring-pada-media-publikasi-indoor-dan-outdoor/",
+    "status": 301,
+    "evidence": "WordPress post ID 2300 belongs to the migrated original.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/?p=2312",
+    "target": "/id/news/cms-dalam-dooh-dan-digital-signage/",
+    "status": 301,
+    "evidence": "WordPress post ID 2312 belongs to the migrated original.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/?p=2323",
+    "target": "/id/news/event-menkominfo-2021-di-hotel-hilton-bandung/",
+    "status": 301,
+    "evidence": "WordPress post ID 2323 belongs to the migrated original.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/?p=2345",
+    "target": "/id/news/acara-rakernas-bank-rakyat-indonesia-tahun-2021/",
+    "status": 301,
+    "evidence": "WordPress post ID 2345 belongs to the migrated original.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/?p=2375",
+    "target": "/id/news/perlu-diketahui-tentang-digital-signage-dengan-fitur-pendeteksi-wajah/",
+    "status": 301,
+    "evidence": "WordPress post ID 2375 belongs to the migrated original.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/?p=55092",
+    "target": "/id/news/peran-videotron-dalam-meningkatkan-pengalaman-publik-di-ruang-kota/",
+    "status": 301,
+    "evidence": "WordPress post ID 55092 belongs to the migrated original.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/?p=55125",
+    "target": "/id/news/led-videotron-yang-memukau-dan-interactive-displays-yang-mengundang-keterlibatan-inovasi-teknologi-untuk-masa-depan/",
+    "status": 301,
+    "evidence": "WordPress post ID 55125 belongs to the migrated original.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/?p=55149",
+    "target": "/id/news/peran-videotron-dalam-meningkatkan-pengalaman-publik-di-ruang-kota/",
+    "status": 301,
+    "evidence": "Tujuan langsung berdasarkan rekonsiliasi CMS 17 Desember dan bahasa sumber.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/?p=55172",
+    "target": "/id/news/transformasi-iklan-out-of-home-digital-dooh-di-2025/",
+    "status": 301,
+    "evidence": "WordPress post ID 55172 belongs to the migrated original.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/?p=55192",
+    "target": "/id/news/era-digital-saatnya-pindah-media-outdoor-konvensional-ke-videotron/",
+    "status": 301,
+    "evidence": "WordPress post ID 55192 belongs to the migrated original.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/?p=55205",
+    "target": "/id/news/videotron-outdoor-tren-terbaru-dalam-periklanan-luar-ruangan/",
+    "status": 301,
+    "evidence": "WordPress post ID 55205 belongs to the migrated original.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/?p=55212",
+    "target": "/id/news/solusi-led-videotron-dalam-ruangan-indoor/",
+    "status": 301,
+    "evidence": "WordPress post ID 55212 belongs to the migrated original.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/?p=55218",
+    "target": "/id/news/implementasi-letter-sign-dalam-berbagai-aspek-perusahaan/",
+    "status": 301,
+    "evidence": "WordPress post ID 55218 belongs to the migrated original.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/?p=55225",
+    "target": "/id/news/spesifikasi-dan-rekomendasi-teknis-untuk-videotron-indoor-dan-outdoor/",
+    "status": 301,
+    "evidence": "WordPress post ID 55225 belongs to the migrated original.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/?p=55249",
+    "target": "/id/news/strategi-pengendalian-videotron-menentukan-jarak-kontrol-dan-pilihan-transmisi-sinyal/",
+    "status": 301,
+    "evidence": "WordPress post ID 55249 belongs to the migrated original.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/?p=55259",
+    "target": "/id/news/mengenal-tipe-tipe-led-videotron-smd-dip-cob-transparent-dip/",
+    "status": 301,
+    "evidence": "WordPress post ID 55259 belongs to the migrated original.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/?p=55276",
+    "target": "/id/news/mengenal-manfaat-dan-fungsi-dari-panel-listrik/",
+    "status": 301,
+    "evidence": "WordPress post ID 55276 belongs to the migrated original.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/?p=55290",
+    "target": "/id/news/fungsi-dan-cara-kerja-power-supply-jantung-dari-sistem-videotron/",
+    "status": 301,
+    "evidence": "WordPress post ID 55290 belongs to the migrated original.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/?p=55293",
+    "target": "/id/news/memaksimalkan-efesiensi-energi-dan-keamanan-dengan-panel-kontrol-videotron/",
+    "status": 301,
+    "evidence": "WordPress post ID 55293 belongs to the migrated original.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/?p=55310",
+    "target": "/id/news/berapa-konsumsi-listrik-videotron-ini-yang-harus-kamu-ketahui/",
+    "status": 301,
+    "evidence": "WordPress post ID 55310 belongs to the migrated original.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/?p=55325",
+    "target": "/id/news/apa-yang-terjadi-jika-videotron-terkena-air-atau-panas-berlebih/",
+    "status": 301,
+    "evidence": "WordPress post ID 55325 belongs to the migrated original.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/?p=55343",
+    "target": "/id/news/apa-yang-menyebabkan-layar-videotron-berkedip-flicker/",
+    "status": 301,
+    "evidence": "WordPress post ID 55343 belongs to the migrated original.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/?p=55347",
+    "target": "/id/news/apa-itu-refresh-rate-dalam-videotron-dan-kenapa-penting/",
+    "status": 301,
+    "evidence": "WordPress post ID 55347 belongs to the migrated original.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/?p=55351",
+    "target": "/id/news/pasang-videotron-di-permukaan-tidak-rata-ini-tips-supaya-rata-dan-aman/",
+    "status": 301,
+    "evidence": "WordPress post ID 55351 belongs to the migrated original.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/?p=55358",
+    "target": "/id/news/ghosting-di-videotron-bikin-risih-begini-cara-mengatasinya/",
+    "status": 301,
+    "evidence": "WordPress post ID 55358 belongs to the migrated original.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/?p=55362",
+    "target": "/id/news/fan-dalam-kabinet-videotron-agar-tidak-overheat-ini-cara-kerjanya/",
+    "status": 301,
+    "evidence": "WordPress post ID 55362 belongs to the migrated original.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/?p=55375",
+    "target": "/id/news/konten-sudah-dikirim-tapi-layar-tetap-hitam-ini-kemungkinan-penyebabnya/",
+    "status": 301,
+    "evidence": "WordPress post ID 55375 belongs to the migrated original.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/?p=55379",
+    "target": "/id/news/konten-sudah-nyala-tapi-tidak-ada-suara-kenapa/",
+    "status": 301,
+    "evidence": "WordPress post ID 55379 belongs to the migrated original.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/?p=55383",
+    "target": "/id/news/tampilan-videotron-delay-saat-live-event-ini-3-faktor-utamanya/",
+    "status": 301,
+    "evidence": "WordPress post ID 55383 belongs to the migrated original.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/?p=55386",
+    "target": "/id/news/kenapa-videotron-terlihat-redup-saat-siang-hari/",
+    "status": 301,
+    "evidence": "WordPress post ID 55386 belongs to the migrated original.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/?p=55389",
+    "target": "/id/news/modul-videotron-blank-sebagian-kenali-penyebab-dan-cara-mengatasinya/",
+    "status": 301,
+    "evidence": "WordPress post ID 55389 belongs to the migrated original.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/?p=55440",
+    "target": "/id/news/pasang-videotron-outdoor-waspadai-posisi-matahari-dan-arah-pantulan-cahaya-2/",
+    "status": 301,
+    "evidence": "WordPress post ID 55440 belongs to the migrated original.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/?p=55471",
+    "target": "/id/news/faktor-yang-menentukan-kualitas-gambar-videotron-bukan-hanya-resolusi/",
+    "status": 301,
+    "evidence": "WordPress post ID 55471 belongs to the migrated original.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/?p=55474",
+    "target": "/id/news/apa-itu-tampilan-led-display-immersive/",
+    "status": 301,
+    "evidence": "WordPress post ID 55474 belongs to the migrated original.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/?p=55489",
+    "target": "/id/news/mengapa-led-menjadi-senjata-rahasia-pemasaran-produk-di-era-digital/",
+    "status": 301,
+    "evidence": "WordPress post ID 55489 belongs to the migrated original.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/?p=55517",
+    "target": "/id/news/transformasi-ruang-kelas-dari-konvensional-ke-smartroom-berbasis-ipad/",
+    "status": 301,
+    "evidence": "WordPress post ID 55517 belongs to the migrated original.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/wp-content/uploads/2020/10/1500x1000-4.jpg",
+    "target": "/media/imported/a7beadb6-3e0c-51e4-8592-4720557c68ca.jpg",
+    "status": 301,
+    "evidence": "Public attachment copied byte-for-byte from the authorized uploads backup.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/?attachment_id=1816",
+    "target": "/media/imported/a7beadb6-3e0c-51e4-8592-4720557c68ca.jpg",
+    "status": 301,
+    "evidence": "Attachment ID resolves to the same byte-identical migrated media.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/wp-content/uploads/2021/02/VHf7mmGFE9AcyphmtzvqJD-650-80.png",
+    "target": "/media/imported/adf1991e-542b-5a24-8850-b8de8ea1bc57.png",
+    "status": 301,
+    "evidence": "Public attachment copied byte-for-byte from the authorized uploads backup.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/?attachment_id=2170",
+    "target": "/media/imported/adf1991e-542b-5a24-8850-b8de8ea1bc57.png",
+    "status": 301,
+    "evidence": "Attachment ID resolves to the same byte-identical migrated media.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/wp-content/uploads/2021/02/489336-625x417-1.jpg",
+    "target": "/media/imported/33e3cd37-3d10-5f8f-88d1-81b6888a47cd.jpg",
+    "status": 301,
+    "evidence": "Public attachment copied byte-for-byte from the authorized uploads backup.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/?attachment_id=2185",
+    "target": "/media/imported/33e3cd37-3d10-5f8f-88d1-81b6888a47cd.jpg",
+    "status": 301,
+    "evidence": "Attachment ID resolves to the same byte-identical migrated media.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/wp-content/uploads/2021/02/JCD-B2B-audience-Jupiter-Asset-Management-1024x682-1.jpg",
+    "target": "/media/imported/b2eff4be-238f-59ab-80c7-99599e01a99a.jpg",
+    "status": 301,
+    "evidence": "Public attachment copied byte-for-byte from the authorized uploads backup.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/?attachment_id=2188",
+    "target": "/media/imported/b2eff4be-238f-59ab-80c7-99599e01a99a.jpg",
+    "status": 301,
+    "evidence": "Attachment ID resolves to the same byte-identical migrated media.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/wp-content/uploads/2021/02/Picture1_microled.jpg",
+    "target": "/media/imported/3de5ca2b-52d7-5db5-8279-953ba699db78.jpg",
+    "status": 301,
+    "evidence": "Public attachment copied byte-for-byte from the authorized uploads backup.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/?attachment_id=2197",
+    "target": "/media/imported/3de5ca2b-52d7-5db5-8279-953ba699db78.jpg",
+    "status": 301,
+    "evidence": "Attachment ID resolves to the same byte-identical migrated media.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/wp-content/uploads/2021/02/mvix-digital-signage-corporate-01-1-e1560964261342.png",
+    "target": "/media/imported/0b9e17ba-a72f-5019-8b48-13f5acd47334.png",
+    "status": 301,
+    "evidence": "Public attachment copied byte-for-byte from the authorized uploads backup.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/?attachment_id=2214",
+    "target": "/media/imported/0b9e17ba-a72f-5019-8b48-13f5acd47334.png",
+    "status": 301,
+    "evidence": "Attachment ID resolves to the same byte-identical migrated media.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/wp-content/uploads/2021/02/digital-signage-display-screen-768x429-1.jpg",
+    "target": "/media/imported/83d79aea-7f74-5ae2-8ec3-0bb471a4bd7e.jpg",
+    "status": 301,
+    "evidence": "Public attachment copied byte-for-byte from the authorized uploads backup.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/?attachment_id=2220",
+    "target": "/media/imported/83d79aea-7f74-5ae2-8ec3-0bb471a4bd7e.jpg",
+    "status": 301,
+    "evidence": "Attachment ID resolves to the same byte-identical migrated media.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/wp-content/uploads/2021/07/Led-Videotron-Ilusi-Anamorphic.jpg",
+    "target": "/media/imported/076c85eb-b12e-510a-802e-fc43f7bffb31.jpg",
+    "status": 301,
+    "evidence": "Public attachment copied byte-for-byte from the authorized uploads backup.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/?attachment_id=2247",
+    "target": "/media/imported/076c85eb-b12e-510a-802e-fc43f7bffb31.jpg",
+    "status": 301,
+    "evidence": "Attachment ID resolves to the same byte-identical migrated media.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/wp-content/uploads/2021/07/Led-Videotron-Ilusi-Anamorphic-1.jpg",
+    "target": "/media/imported/2d33c49a-ea71-534a-8a8b-2666ad218613.jpg",
+    "status": 301,
+    "evidence": "Public attachment copied byte-for-byte from the authorized uploads backup.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/?attachment_id=2252",
+    "target": "/media/imported/2d33c49a-ea71-534a-8a8b-2666ad218613.jpg",
+    "status": 301,
+    "evidence": "Attachment ID resolves to the same byte-identical migrated media.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/wp-content/uploads/2021/08/hanan-attaki-meteora-1.jpg",
+    "target": "/media/imported/7d2b3589-abe9-5e4d-8eba-7bd5dffabc53.jpg",
+    "status": 301,
+    "evidence": "Public attachment copied byte-for-byte from the authorized uploads backup.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/?attachment_id=2261",
+    "target": "/media/imported/7d2b3589-abe9-5e4d-8eba-7bd5dffabc53.jpg",
+    "status": 301,
+    "evidence": "Attachment ID resolves to the same byte-identical migrated media.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/wp-content/uploads/2021/08/hanan-attaki-meteora-2.jpg",
+    "target": "/media/imported/dab1c1b5-6e3b-5b80-8713-52ab0bc5ce85.jpg",
+    "status": 301,
+    "evidence": "Public attachment copied byte-for-byte from the authorized uploads backup.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/?attachment_id=2262",
+    "target": "/media/imported/dab1c1b5-6e3b-5b80-8713-52ab0bc5ce85.jpg",
+    "status": 301,
+    "evidence": "Attachment ID resolves to the same byte-identical migrated media.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/wp-content/uploads/2021/08/hanan-attaki-meteora-3.jpg",
+    "target": "/media/imported/188b07b4-39f2-5843-8b3a-87bddb16d1cb.jpg",
+    "status": 301,
+    "evidence": "Public attachment copied byte-for-byte from the authorized uploads backup.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/?attachment_id=2264",
+    "target": "/media/imported/188b07b4-39f2-5843-8b3a-87bddb16d1cb.jpg",
+    "status": 301,
+    "evidence": "Attachment ID resolves to the same byte-identical migrated media.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/wp-content/uploads/2021/08/hanan-attaki-meteora-4.jpg",
+    "target": "/media/imported/3b5f17fb-b864-570b-869f-98bac4474d3d.jpg",
+    "status": 301,
+    "evidence": "Public attachment copied byte-for-byte from the authorized uploads backup.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/?attachment_id=2265",
+    "target": "/media/imported/3b5f17fb-b864-570b-869f-98bac4474d3d.jpg",
+    "status": 301,
+    "evidence": "Attachment ID resolves to the same byte-identical migrated media.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/wp-content/uploads/2021/09/sebelum-pencucian-led.jpeg",
+    "target": "/media/imported/88e05d6b-714d-5c1d-8ca4-10d5aa483be9.jpeg",
+    "status": 301,
+    "evidence": "Public attachment copied byte-for-byte from the authorized uploads backup.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/?attachment_id=2276",
+    "target": "/media/imported/88e05d6b-714d-5c1d-8ca4-10d5aa483be9.jpeg",
+    "status": 301,
+    "evidence": "Attachment ID resolves to the same byte-identical migrated media.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/wp-content/uploads/2021/09/proses-pencucian-led.jpeg",
+    "target": "/media/imported/40519d22-bda0-5ee2-8775-d80020b711c8.jpeg",
+    "status": 301,
+    "evidence": "Public attachment copied byte-for-byte from the authorized uploads backup.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/?attachment_id=2277",
+    "target": "/media/imported/40519d22-bda0-5ee2-8775-d80020b711c8.jpeg",
+    "status": 301,
+    "evidence": "Attachment ID resolves to the same byte-identical migrated media.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/wp-content/uploads/2021/09/sesudah-pencucian-led.jpeg",
+    "target": "/media/imported/ae97a6e6-b982-575c-8ca2-790157d85cf7.jpeg",
+    "status": 301,
+    "evidence": "Public attachment copied byte-for-byte from the authorized uploads backup.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/?attachment_id=2278",
+    "target": "/media/imported/ae97a6e6-b982-575c-8ca2-790157d85cf7.jpeg",
+    "status": 301,
+    "evidence": "Attachment ID resolves to the same byte-identical migrated media.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/wp-content/uploads/2021/09/Monitoring-1.jpg",
+    "target": "/media/imported/5ca1db1d-e98c-5447-8140-7ae29e279b71.jpg",
+    "status": 301,
+    "evidence": "Public attachment copied byte-for-byte from the authorized uploads backup.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/?attachment_id=2305",
+    "target": "/media/imported/5ca1db1d-e98c-5447-8140-7ae29e279b71.jpg",
+    "status": 301,
+    "evidence": "Attachment ID resolves to the same byte-identical migrated media.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/wp-content/uploads/2021/09/Monitoring-3.jpg",
+    "target": "/media/imported/f9fb0401-fd7a-5a88-8530-e16133aa7b5c.jpg",
+    "status": 301,
+    "evidence": "Public attachment copied byte-for-byte from the authorized uploads backup.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/?attachment_id=2307",
+    "target": "/media/imported/f9fb0401-fd7a-5a88-8530-e16133aa7b5c.jpg",
+    "status": 301,
+    "evidence": "Attachment ID resolves to the same byte-identical migrated media.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/wp-content/uploads/2021/09/brochure-icon-play-2-1-1.jpg",
+    "target": "/media/imported/79d5b66f-ff98-5cd0-8015-b52e8832c360.jpg",
+    "status": 301,
+    "evidence": "Public attachment copied byte-for-byte from the authorized uploads backup.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/?attachment_id=2318",
+    "target": "/media/imported/79d5b66f-ff98-5cd0-8015-b52e8832c360.jpg",
+    "status": 301,
+    "evidence": "Attachment ID resolves to the same byte-identical migrated media.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/wp-content/uploads/2021/09/Menkominfo-2021.jpg",
+    "target": "/media/imported/ce6e38ff-c254-5b6f-8af3-245e0b22de34.jpg",
+    "status": 301,
+    "evidence": "Public attachment copied byte-for-byte from the authorized uploads backup.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/?attachment_id=2329",
+    "target": "/media/imported/ce6e38ff-c254-5b6f-8af3-245e0b22de34.jpg",
+    "status": 301,
+    "evidence": "Attachment ID resolves to the same byte-identical migrated media.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/wp-content/uploads/2021/09/Menkominfo-2021.mp4",
+    "target": "/media/imported/1212059e-537f-5eec-82d3-cde8d8bc0019.mp4",
+    "status": 301,
+    "evidence": "Public attachment copied byte-for-byte from the authorized uploads backup.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/?attachment_id=2330",
+    "target": "/media/imported/1212059e-537f-5eec-82d3-cde8d8bc0019.mp4",
+    "status": 301,
+    "evidence": "Attachment ID resolves to the same byte-identical migrated media.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/wp-content/uploads/2021/10/Rakernas-BRI-2021-1.jpg",
+    "target": "/media/imported/8436e8f4-4ee2-5d03-8228-0909b1d7372b.jpg",
+    "status": 301,
+    "evidence": "Public attachment copied byte-for-byte from the authorized uploads backup.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/?attachment_id=2349",
+    "target": "/media/imported/8436e8f4-4ee2-5d03-8228-0909b1d7372b.jpg",
+    "status": 301,
+    "evidence": "Attachment ID resolves to the same byte-identical migrated media.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/wp-content/uploads/2021/10/Rakernas-BRI-2021-2.jpg",
+    "target": "/media/imported/4d22a1f0-b15e-5a9d-84f3-836d4ce0aa1e.jpg",
+    "status": 301,
+    "evidence": "Public attachment copied byte-for-byte from the authorized uploads backup.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/?attachment_id=2350",
+    "target": "/media/imported/4d22a1f0-b15e-5a9d-84f3-836d4ce0aa1e.jpg",
+    "status": 301,
+    "evidence": "Attachment ID resolves to the same byte-identical migrated media.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/wp-content/uploads/2021/10/Rakernas-BRI-2021-3.jpg",
+    "target": "/media/imported/14e61c62-fbd7-5909-81f7-0ec4b67de3e5.jpg",
+    "status": 301,
+    "evidence": "Public attachment copied byte-for-byte from the authorized uploads backup.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/?attachment_id=2351",
+    "target": "/media/imported/14e61c62-fbd7-5909-81f7-0ec4b67de3e5.jpg",
+    "status": 301,
+    "evidence": "Attachment ID resolves to the same byte-identical migrated media.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/wp-content/uploads/2021/10/Weave-Connect-1.jpg",
+    "target": "/media/imported/a16726bf-c84d-529d-8362-83e46d66c4d9.jpg",
+    "status": 301,
+    "evidence": "Public attachment copied byte-for-byte from the authorized uploads backup.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/?attachment_id=2359",
+    "target": "/media/imported/a16726bf-c84d-529d-8362-83e46d66c4d9.jpg",
+    "status": 301,
+    "evidence": "Attachment ID resolves to the same byte-identical migrated media.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/wp-content/uploads/2021/10/Weave-Connect-2.jpg",
+    "target": "/media/imported/36c7b299-7b62-5bde-8f80-613d27ebeb29.jpg",
+    "status": 301,
+    "evidence": "Public attachment copied byte-for-byte from the authorized uploads backup.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/?attachment_id=2360",
+    "target": "/media/imported/36c7b299-7b62-5bde-8f80-613d27ebeb29.jpg",
+    "status": 301,
+    "evidence": "Attachment ID resolves to the same byte-identical migrated media.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/wp-content/uploads/2021/10/Weave-Connect-3.jpg",
+    "target": "/media/imported/92e46722-95e3-5bf9-8162-e97685243412.jpg",
+    "status": 301,
+    "evidence": "Public attachment copied byte-for-byte from the authorized uploads backup.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/?attachment_id=2361",
+    "target": "/media/imported/92e46722-95e3-5bf9-8162-e97685243412.jpg",
+    "status": 301,
+    "evidence": "Attachment ID resolves to the same byte-identical migrated media.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/wp-content/uploads/2022/06/Main-Gate-Bandara-Halim-Perdana-Kusuma.jpeg",
+    "target": "/media/imported/4b90bc8b-2800-5229-8d0f-b81b4baf80bc.jpeg",
+    "status": 301,
+    "evidence": "Public attachment copied byte-for-byte from the authorized uploads backup.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/?attachment_id=54698",
+    "target": "/media/imported/4b90bc8b-2800-5229-8d0f-b81b4baf80bc.jpeg",
+    "status": 301,
+    "evidence": "Attachment ID resolves to the same byte-identical migrated media.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/wp-content/uploads/2022/06/T-Tower.jpeg",
+    "target": "/media/imported/142c54e6-349a-5d91-8f28-02a6740a3d33.jpeg",
+    "status": 301,
+    "evidence": "Public attachment copied byte-for-byte from the authorized uploads backup.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/?attachment_id=54704",
+    "target": "/media/imported/142c54e6-349a-5d91-8f28-02a6740a3d33.jpeg",
+    "status": 301,
+    "evidence": "Attachment ID resolves to the same byte-identical migrated media.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/wp-content/uploads/2022/06/Pemkab-Bojonegoro.jpeg",
+    "target": "/media/imported/8471fdd4-2a32-543e-83e4-ca83b871a9ec.jpeg",
+    "status": 301,
+    "evidence": "Public attachment copied byte-for-byte from the authorized uploads backup.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/?attachment_id=54708",
+    "target": "/media/imported/8471fdd4-2a32-543e-83e4-ca83b871a9ec.jpeg",
+    "status": 301,
+    "evidence": "Attachment ID resolves to the same byte-identical migrated media.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/wp-content/uploads/2022/06/Totem-Minitron-Palembang.jpg",
+    "target": "/media/imported/4cede198-62d1-5498-8736-45aa6a6449ae.jpg",
+    "status": 301,
+    "evidence": "Public attachment copied byte-for-byte from the authorized uploads backup.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/?attachment_id=54714",
+    "target": "/media/imported/4cede198-62d1-5498-8736-45aa6a6449ae.jpg",
+    "status": 301,
+    "evidence": "Attachment ID resolves to the same byte-identical migrated media.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/wp-content/uploads/2022/06/LED-P3.9-Pesona-Square-Mall.jpeg",
+    "target": "/media/imported/2dba363e-116c-59d0-8d10-0c9f1f03f813.jpeg",
+    "status": 301,
+    "evidence": "Public attachment copied byte-for-byte from the authorized uploads backup.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/?attachment_id=54719",
+    "target": "/media/imported/2dba363e-116c-59d0-8d10-0c9f1f03f813.jpeg",
+    "status": 301,
+    "evidence": "Attachment ID resolves to the same byte-identical migrated media.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/wp-content/uploads/2022/06/MATAHARI-DEPT-STORE-KARAWACI.jpeg",
+    "target": "/media/imported/338c0ab1-16d3-59cb-88b0-d814eb7bfaf5.jpeg",
+    "status": 301,
+    "evidence": "Public attachment copied byte-for-byte from the authorized uploads backup.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/?attachment_id=54724",
+    "target": "/media/imported/338c0ab1-16d3-59cb-88b0-d814eb7bfaf5.jpeg",
+    "status": 301,
+    "evidence": "Attachment ID resolves to the same byte-identical migrated media.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/wp-content/uploads/2022/06/LED-Videotron-Rental-Paskal-23-Bandung.jpeg",
+    "target": "/media/imported/a54342f6-80f3-5058-8c2c-6532fc03bf80.jpeg",
+    "status": 301,
+    "evidence": "Public attachment copied byte-for-byte from the authorized uploads backup.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/?attachment_id=54729",
+    "target": "/media/imported/a54342f6-80f3-5058-8c2c-6532fc03bf80.jpeg",
+    "status": 301,
+    "evidence": "Attachment ID resolves to the same byte-identical migrated media.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/?attachment_id=54735",
+    "target": "/media/imported/04a71ddf-5c4a-5533-80df-8aafd32a5dda.jpeg",
+    "status": 301,
+    "evidence": "Attachment ID resolves to the same byte-identical migrated media.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/?attachment_id=54740",
+    "target": "/media/imported/f07b328c-813a-5c71-8c9d-51b4c2167b6c.jpeg",
+    "status": 301,
+    "evidence": "Attachment ID resolves to the same byte-identical migrated media.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/wp-content/uploads/2022/06/LED-Rental-P3.9-event-dynamix-tasikmalaya.jpg",
+    "target": "/media/imported/b135a1a3-4794-58d8-8654-74dddb37a7af.jpg",
+    "status": 301,
+    "evidence": "Public attachment copied byte-for-byte from the authorized uploads backup.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/?attachment_id=54927",
+    "target": "/media/imported/b135a1a3-4794-58d8-8654-74dddb37a7af.jpg",
+    "status": 301,
+    "evidence": "Attachment ID resolves to the same byte-identical migrated media.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/wp-content/uploads/2022/06/Bank-BPD-DIY-LED-Indoor-P2.5.jpg",
+    "target": "/media/imported/46611fcd-a7d7-5281-87f1-b96f2c2c5fc6.jpg",
+    "status": 301,
+    "evidence": "Public attachment copied byte-for-byte from the authorized uploads backup.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/?attachment_id=54932",
+    "target": "/media/imported/46611fcd-a7d7-5281-87f1-b96f2c2c5fc6.jpg",
+    "status": 301,
+    "evidence": "Attachment ID resolves to the same byte-identical migrated media.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/wp-content/uploads/2022/06/Indoor-LED-P3.9-Bandara-soekarno-Hatta-T2.jpeg",
+    "target": "/media/imported/f80e0ae1-b352-536f-8975-9feb58f47f37.jpeg",
+    "status": 301,
+    "evidence": "Public attachment copied byte-for-byte from the authorized uploads backup.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/?attachment_id=54938",
+    "target": "/media/imported/f80e0ae1-b352-536f-8975-9feb58f47f37.jpeg",
+    "status": 301,
+    "evidence": "Attachment ID resolves to the same byte-identical migrated media.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/wp-content/uploads/2022/06/Gedung-DPR-MPR-LED-Indoor.jpeg",
+    "target": "/media/imported/a1d3c556-1e65-5b31-84f4-7dc26d412606.jpeg",
+    "status": 301,
+    "evidence": "Public attachment copied byte-for-byte from the authorized uploads backup.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/?attachment_id=54943",
+    "target": "/media/imported/a1d3c556-1e65-5b31-84f4-7dc26d412606.jpeg",
+    "status": 301,
+    "evidence": "Attachment ID resolves to the same byte-identical migrated media.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/wp-content/uploads/2022/06/Bank-BPD-DIY.jpeg",
+    "target": "/media/imported/3db3e3e3-9d36-5545-8b71-fb5263f6104c.jpeg",
+    "status": 301,
+    "evidence": "Public attachment copied byte-for-byte from the authorized uploads backup.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/?attachment_id=54948",
+    "target": "/media/imported/3db3e3e3-9d36-5545-8b71-fb5263f6104c.jpeg",
+    "status": 301,
+    "evidence": "Attachment ID resolves to the same byte-identical migrated media.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/?attachment_id=54953",
+    "target": "/media/imported/a812e0f4-926b-5d7f-84f0-414a455bfaea.jpeg",
+    "status": 301,
+    "evidence": "Attachment ID resolves to the same byte-identical migrated media.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/?attachment_id=54958",
+    "target": "/media/imported/ec346437-ed39-5b1c-8e19-bcac66977284.jpeg",
+    "status": 301,
+    "evidence": "Attachment ID resolves to the same byte-identical migrated media.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/wp-content/uploads/2022/06/Videotron-Signature-Park-Pierre-Tendean.jpg",
+    "target": "/media/imported/5b2c0e2a-8044-5b80-8808-bb59b6e58d84.jpg",
+    "status": 301,
+    "evidence": "Public attachment copied byte-for-byte from the authorized uploads backup.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/?attachment_id=54965",
+    "target": "/media/imported/5b2c0e2a-8044-5b80-8808-bb59b6e58d84.jpg",
+    "status": 301,
+    "evidence": "Attachment ID resolves to the same byte-identical migrated media.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/?attachment_id=54970",
+    "target": "/media/imported/a1799307-cde4-5d7b-874a-e8c16989251a.jpeg",
+    "status": 301,
+    "evidence": "Attachment ID resolves to the same byte-identical migrated media.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/wp-content/uploads/2022/08/LCD-IQOS-Plaza-Indonesia.jpg",
+    "target": "/media/imported/4a5ff917-6ea8-523a-8774-dfae836fe786.jpg",
+    "status": 301,
+    "evidence": "Public attachment copied byte-for-byte from the authorized uploads backup.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/?attachment_id=54974",
+    "target": "/media/imported/4a5ff917-6ea8-523a-8774-dfae836fe786.jpg",
+    "status": 301,
+    "evidence": "Attachment ID resolves to the same byte-identical migrated media.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/wp-content/uploads/2022/08/10-JUNI-LED-BPD-DIY-SENOPATI-2.jpeg",
+    "target": "/media/imported/9a2c3c7b-6e3d-5cf3-8abe-ae8c466a87ee.jpeg",
+    "status": 301,
+    "evidence": "Public attachment copied byte-for-byte from the authorized uploads backup.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/?attachment_id=54979",
+    "target": "/media/imported/9a2c3c7b-6e3d-5cf3-8abe-ae8c466a87ee.jpeg",
+    "status": 301,
+    "evidence": "Attachment ID resolves to the same byte-identical migrated media.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/wp-content/uploads/2022/08/Simpang-Lima-Semarang.jpg",
+    "target": "/media/imported/c5fb0201-4b9a-5fa2-849f-d747947ba0f0.jpg",
+    "status": 301,
+    "evidence": "Public attachment copied byte-for-byte from the authorized uploads backup.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/?attachment_id=54985",
+    "target": "/media/imported/c5fb0201-4b9a-5fa2-849f-d747947ba0f0.jpg",
+    "status": 301,
+    "evidence": "Attachment ID resolves to the same byte-identical migrated media.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/wp-content/uploads/2022/08/RS-EMC-Pekayon.jpg",
+    "target": "/media/imported/09f91a60-4b23-57f0-8a74-f538d5540827.jpg",
+    "status": 301,
+    "evidence": "Public attachment copied byte-for-byte from the authorized uploads backup.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/?attachment_id=54993",
+    "target": "/media/imported/09f91a60-4b23-57f0-8a74-f538d5540827.jpg",
+    "status": 301,
+    "evidence": "Attachment ID resolves to the same byte-identical migrated media.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/wp-content/uploads/2022/08/RS-EMC-Alam-Sutera.jpg",
+    "target": "/media/imported/b956c461-0efa-5deb-8a08-1fb785e238e8.jpg",
+    "status": 301,
+    "evidence": "Public attachment copied byte-for-byte from the authorized uploads backup.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/?attachment_id=54998",
+    "target": "/media/imported/b956c461-0efa-5deb-8a08-1fb785e238e8.jpg",
+    "status": 301,
+    "evidence": "Attachment ID resolves to the same byte-identical migrated media.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/wp-content/uploads/2022/10/digital-signage-1.jpg",
+    "target": "/media/imported/da7b4c07-84ce-507d-8caa-ba222b1e2f90.jpg",
+    "status": 301,
+    "evidence": "Public attachment copied byte-for-byte from the authorized uploads backup.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/?attachment_id=55015",
+    "target": "/media/imported/da7b4c07-84ce-507d-8caa-ba222b1e2f90.jpg",
+    "status": 301,
+    "evidence": "Attachment ID resolves to the same byte-identical migrated media.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/wp-content/uploads/2022/01/cover_image_1639147303.jpg.760x400_q85_crop_upscale.jpg",
+    "target": "/media/imported/b591a2c7-defe-5ec4-8e74-324c941daf22.jpg",
+    "status": 301,
+    "evidence": "Public attachment copied byte-for-byte from the authorized uploads backup.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/?attachment_id=55032",
+    "target": "/media/imported/b591a2c7-defe-5ec4-8e74-324c941daf22.jpg",
+    "status": 301,
+    "evidence": "Attachment ID resolves to the same byte-identical migrated media.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/wp-content/uploads/2022/11/times-square-ga7ed8aab3_1280.jpg",
+    "target": "/media/imported/90f4ce07-cb8f-5c19-89a5-0ecb80165487.jpg",
+    "status": 301,
+    "evidence": "Public attachment copied byte-for-byte from the authorized uploads backup.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/?attachment_id=55049",
+    "target": "/media/imported/90f4ce07-cb8f-5c19-89a5-0ecb80165487.jpg",
+    "status": 301,
+    "evidence": "Attachment ID resolves to the same byte-identical migrated media.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/wp-content/uploads/2022/11/cover_image_1667311224.jpg.760x400_q85_crop_upscale.jpg",
+    "target": "/media/imported/2da52193-20d1-56bf-8297-e3997abd7f98.jpg",
+    "status": 301,
+    "evidence": "Public attachment copied byte-for-byte from the authorized uploads backup.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/?attachment_id=55063",
+    "target": "/media/imported/2da52193-20d1-56bf-8297-e3997abd7f98.jpg",
+    "status": 301,
+    "evidence": "Attachment ID resolves to the same byte-identical migrated media.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/wp-content/uploads/2025/02/img-DNFj1dSGIdIghrLEQViU6.jpg",
+    "target": "/media/imported/89c38d1c-32c1-552a-801f-34353ee26ebf.jpg",
+    "status": 301,
+    "evidence": "Public attachment copied byte-for-byte from the authorized uploads backup.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/?attachment_id=55107",
+    "target": "/media/imported/89c38d1c-32c1-552a-801f-34353ee26ebf.jpg",
+    "status": 301,
+    "evidence": "Attachment ID resolves to the same byte-identical migrated media.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/wp-content/uploads/2025/02/015e3431-1e40-47dd-ba47-86a0800e092d.png",
+    "target": "/media/imported/f0ed56b0-a7b8-5064-8b59-0baecb3d6454.png",
+    "status": 301,
+    "evidence": "Public attachment copied byte-for-byte from the authorized uploads backup.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/?attachment_id=55112",
+    "target": "/media/imported/f0ed56b0-a7b8-5064-8b59-0baecb3d6454.png",
+    "status": 301,
+    "evidence": "Attachment ID resolves to the same byte-identical migrated media.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/wp-content/uploads/2025/02/img-N3C9ao5ZNhzzW7YkMFALv.jpg",
+    "target": "/media/imported/9d9c0ab7-6092-5ecc-8c79-214b59d01af6.jpg",
+    "status": 301,
+    "evidence": "Public attachment copied byte-for-byte from the authorized uploads backup.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/?attachment_id=55128",
+    "target": "/media/imported/9d9c0ab7-6092-5ecc-8c79-214b59d01af6.jpg",
+    "status": 301,
+    "evidence": "Attachment ID resolves to the same byte-identical migrated media.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/wp-content/uploads/2025/02/image.png",
+    "target": "/media/imported/43875731-ae94-50c4-8cf9-5f0b4e33ea75.png",
+    "status": 301,
+    "evidence": "Public attachment copied byte-for-byte from the authorized uploads backup.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/?attachment_id=55141",
+    "target": "/media/imported/43875731-ae94-50c4-8cf9-5f0b4e33ea75.png",
+    "status": 301,
+    "evidence": "Attachment ID resolves to the same byte-identical migrated media.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/wp-content/uploads/2025/02/WhatsApp-Image-2025-02-21-at-15.38.59.jpeg",
+    "target": "/media/imported/d286eda2-c3aa-5af9-8d02-f8f2328629d3.jpeg",
+    "status": 301,
+    "evidence": "Public attachment copied byte-for-byte from the authorized uploads backup.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/?attachment_id=55165",
+    "target": "/media/imported/d286eda2-c3aa-5af9-8d02-f8f2328629d3.jpeg",
+    "status": 301,
+    "evidence": "Attachment ID resolves to the same byte-identical migrated media.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/wp-content/uploads/2025/02/ooh-1.jpg",
+    "target": "/media/imported/529682d3-1cb0-5d67-8164-52b60abd1c15.jpg",
+    "status": 301,
+    "evidence": "Public attachment copied byte-for-byte from the authorized uploads backup.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/?attachment_id=55175",
+    "target": "/media/imported/529682d3-1cb0-5d67-8164-52b60abd1c15.jpg",
+    "status": 301,
+    "evidence": "Attachment ID resolves to the same byte-identical migrated media.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/wp-content/uploads/2025/02/image-1.png",
+    "target": "/media/imported/7244e625-6c1c-515e-821a-1b4ae6a0085f.png",
+    "status": 301,
+    "evidence": "Public attachment copied byte-for-byte from the authorized uploads backup.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/?attachment_id=55181",
+    "target": "/media/imported/7244e625-6c1c-515e-821a-1b4ae6a0085f.png",
+    "status": 301,
+    "evidence": "Attachment ID resolves to the same byte-identical migrated media.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/wp-content/uploads/2025/02/WhatsApp-Image-2025-02-22-at-04.48.10.jpeg",
+    "target": "/media/imported/fc30599d-f361-58b8-8677-7533cb467457.jpeg",
+    "status": 301,
+    "evidence": "Public attachment copied byte-for-byte from the authorized uploads backup.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/?attachment_id=55194",
+    "target": "/media/imported/fc30599d-f361-58b8-8677-7533cb467457.jpeg",
+    "status": 301,
+    "evidence": "Attachment ID resolves to the same byte-identical migrated media.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/wp-content/uploads/2025/02/WhatsApp-Image-2025-02-22-at-04.48.09-2.jpeg",
+    "target": "/media/imported/5a61ae46-416c-57c4-8572-8dd11c59ee75.jpeg",
+    "status": 301,
+    "evidence": "Public attachment copied byte-for-byte from the authorized uploads backup.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/?attachment_id=55206",
+    "target": "/media/imported/5a61ae46-416c-57c4-8572-8dd11c59ee75.jpeg",
+    "status": 301,
+    "evidence": "Attachment ID resolves to the same byte-identical migrated media.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/wp-content/uploads/2025/03/Gambar-WhatsApp-2025-02-12-pukul-11.44.40_7ff54917.jpg",
+    "target": "/media/imported/2293a7b7-4bb6-5eab-850f-4fd184218518.jpg",
+    "status": 301,
+    "evidence": "Public attachment copied byte-for-byte from the authorized uploads backup.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/?attachment_id=55214",
+    "target": "/media/imported/2293a7b7-4bb6-5eab-850f-4fd184218518.jpg",
+    "status": 301,
+    "evidence": "Attachment ID resolves to the same byte-identical migrated media.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/wp-content/uploads/2025/03/WhatsApp-Image-2025-02-22-at-04.48.09-1.jpeg",
+    "target": "/media/imported/197092bd-9188-51df-8c32-950cc31b5811.jpeg",
+    "status": 301,
+    "evidence": "Public attachment copied byte-for-byte from the authorized uploads backup.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/?attachment_id=55219",
+    "target": "/media/imported/197092bd-9188-51df-8c32-950cc31b5811.jpeg",
+    "status": 301,
+    "evidence": "Attachment ID resolves to the same byte-identical migrated media.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/wp-content/uploads/2025/03/Picture1.png",
+    "target": "/media/imported/a8fb5fce-dc75-537a-892c-8fa64c5bd518.png",
+    "status": 301,
+    "evidence": "Public attachment copied byte-for-byte from the authorized uploads backup.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/?attachment_id=55228",
+    "target": "/media/imported/a8fb5fce-dc75-537a-892c-8fa64c5bd518.png",
+    "status": 301,
+    "evidence": "Attachment ID resolves to the same byte-identical migrated media.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/wp-content/uploads/2025/03/image-1.jpeg",
+    "target": "/media/imported/75db8023-6461-52d2-89b7-eaadfd27fb79.jpeg",
+    "status": 301,
+    "evidence": "Public attachment copied byte-for-byte from the authorized uploads backup.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/?attachment_id=55250",
+    "target": "/media/imported/75db8023-6461-52d2-89b7-eaadfd27fb79.jpeg",
+    "status": 301,
+    "evidence": "Attachment ID resolves to the same byte-identical migrated media.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/wp-content/uploads/2025/04/IMG-20250425-WA0108-e1745892039904.jpg",
+    "target": "/media/imported/43a7d26c-83c2-5dca-8c47-2ac4cc07a4c0.jpg",
+    "status": 301,
+    "evidence": "Public attachment copied byte-for-byte from the authorized uploads backup.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/?attachment_id=55268",
+    "target": "/media/imported/43a7d26c-83c2-5dca-8c47-2ac4cc07a4c0.jpg",
+    "status": 301,
+    "evidence": "Attachment ID resolves to the same byte-identical migrated media.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/?attachment_id=55273",
+    "target": "/media/imported/9869a5a4-f7e3-539c-8725-0e295cdb35c4.jpg",
+    "status": 301,
+    "evidence": "Attachment ID resolves to the same byte-identical migrated media.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/wp-content/uploads/2025/04/pANEL-2.png",
+    "target": "/media/imported/58c44f97-3e3f-5628-861f-e2735573c20c.png",
+    "status": 301,
+    "evidence": "Public attachment copied byte-for-byte from the authorized uploads backup.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/?attachment_id=55283",
+    "target": "/media/imported/58c44f97-3e3f-5628-861f-e2735573c20c.png",
+    "status": 301,
+    "evidence": "Attachment ID resolves to the same byte-identical migrated media.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/wp-content/uploads/2025/04/Panel-Listrik.jpg",
+    "target": "/media/imported/cce547d3-29ec-5550-8b7e-6bf48efae39d.jpg",
+    "status": 301,
+    "evidence": "Public attachment copied byte-for-byte from the authorized uploads backup.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/?attachment_id=55284",
+    "target": "/media/imported/cce547d3-29ec-5550-8b7e-6bf48efae39d.jpg",
+    "status": 301,
+    "evidence": "Attachment ID resolves to the same byte-identical migrated media.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/wp-content/uploads/2025/05/Power-Supply-V2.jpg",
+    "target": "/media/imported/433881e5-7457-5be7-87dc-2cd3f84a4078.jpg",
+    "status": 301,
+    "evidence": "Public attachment copied byte-for-byte from the authorized uploads backup.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/?attachment_id=55291",
+    "target": "/media/imported/433881e5-7457-5be7-87dc-2cd3f84a4078.jpg",
+    "status": 301,
+    "evidence": "Attachment ID resolves to the same byte-identical migrated media.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/wp-content/uploads/2025/05/Panel-Listrik.jpg",
+    "target": "/media/imported/89cb36e6-1e3d-55b0-835e-bf3597620d60.jpg",
+    "status": 301,
+    "evidence": "Public attachment copied byte-for-byte from the authorized uploads backup.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/?attachment_id=55294",
+    "target": "/media/imported/89cb36e6-1e3d-55b0-835e-bf3597620d60.jpg",
+    "status": 301,
+    "evidence": "Attachment ID resolves to the same byte-identical migrated media.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/wp-content/uploads/2025/05/Konsumsi-Listrik.png",
+    "target": "/media/imported/5ede062d-1d8e-5dbd-8a84-f47f6ea8f6da.png",
+    "status": 301,
+    "evidence": "Public attachment copied byte-for-byte from the authorized uploads backup.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/?attachment_id=55308",
+    "target": "/media/imported/5ede062d-1d8e-5dbd-8a84-f47f6ea8f6da.png",
+    "status": 301,
+    "evidence": "Attachment ID resolves to the same byte-identical migrated media.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/wp-content/uploads/2025/06/Panas-dan-air-Videotron.png",
+    "target": "/media/imported/45b4c3de-4328-561f-8d46-02d6e9a56007.png",
+    "status": 301,
+    "evidence": "Public attachment copied byte-for-byte from the authorized uploads backup.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/?attachment_id=55326",
+    "target": "/media/imported/45b4c3de-4328-561f-8d46-02d6e9a56007.png",
+    "status": 301,
+    "evidence": "Attachment ID resolves to the same byte-identical migrated media.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/wp-content/uploads/2025/06/ac0271fe-ad4f-48b1-a58d-24a969e7b4b2.jpg",
+    "target": "/media/imported/0dc16d10-4d3c-50a3-8524-8b6b2b8f4d54.jpg",
+    "status": 301,
+    "evidence": "Public attachment copied byte-for-byte from the authorized uploads backup.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/?attachment_id=55332",
+    "target": "/media/imported/0dc16d10-4d3c-50a3-8524-8b6b2b8f4d54.jpg",
+    "status": 301,
+    "evidence": "Attachment ID resolves to the same byte-identical migrated media.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/wp-content/uploads/2025/07/Refresh-Rate.png",
+    "target": "/media/imported/ebd4d2be-7628-571d-890a-1cfb36e832af.png",
+    "status": 301,
+    "evidence": "Public attachment copied byte-for-byte from the authorized uploads backup.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/?attachment_id=55348",
+    "target": "/media/imported/ebd4d2be-7628-571d-890a-1cfb36e832af.png",
+    "status": 301,
+    "evidence": "Attachment ID resolves to the same byte-identical migrated media.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/wp-content/uploads/2025/07/Artc-Ghosting.png",
+    "target": "/media/imported/60249ed7-37b3-5d6a-870e-414546507b79.png",
+    "status": 301,
+    "evidence": "Public attachment copied byte-for-byte from the authorized uploads backup.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/?attachment_id=55359",
+    "target": "/media/imported/60249ed7-37b3-5d6a-870e-414546507b79.png",
+    "status": 301,
+    "evidence": "Attachment ID resolves to the same byte-identical migrated media.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/wp-content/uploads/2025/07/Artc-Fan.png",
+    "target": "/media/imported/7b5f206b-1a2b-5fc6-847f-9b06d307424f.png",
+    "status": 301,
+    "evidence": "Public attachment copied byte-for-byte from the authorized uploads backup.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/?attachment_id=55363",
+    "target": "/media/imported/7b5f206b-1a2b-5fc6-847f-9b06d307424f.png",
+    "status": 301,
+    "evidence": "Attachment ID resolves to the same byte-identical migrated media.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/wp-content/uploads/2025/07/UAI.jpg",
+    "target": "/media/imported/d14d614b-ea1e-5a72-8447-08ac3539af9c.jpg",
+    "status": 301,
+    "evidence": "Public attachment copied byte-for-byte from the authorized uploads backup.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/?attachment_id=55366",
+    "target": "/media/imported/d14d614b-ea1e-5a72-8447-08ac3539af9c.jpg",
+    "status": 301,
+    "evidence": "Attachment ID resolves to the same byte-identical migrated media.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/wp-content/uploads/2025/08/simpang-5.jpg",
+    "target": "/media/imported/36616b20-987b-5214-815b-e22a046f7952.jpg",
+    "status": 301,
+    "evidence": "Public attachment copied byte-for-byte from the authorized uploads backup.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/?attachment_id=55370",
+    "target": "/media/imported/36616b20-987b-5214-815b-e22a046f7952.jpg",
+    "status": 301,
+    "evidence": "Attachment ID resolves to the same byte-identical migrated media.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/wp-content/uploads/2025/08/Artc-Konten-Tidak-Tampil.png",
+    "target": "/media/imported/8c28c437-788e-56e5-8a3f-5bed73ee5852.png",
+    "status": 301,
+    "evidence": "Public attachment copied byte-for-byte from the authorized uploads backup.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/?attachment_id=55376",
+    "target": "/media/imported/8c28c437-788e-56e5-8a3f-5bed73ee5852.png",
+    "status": 301,
+    "evidence": "Attachment ID resolves to the same byte-identical migrated media.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/wp-content/uploads/2025/08/Artc-Muted-LED.png",
+    "target": "/media/imported/f42ee0dc-3ab7-5957-879b-9b4472281d49.png",
+    "status": 301,
+    "evidence": "Public attachment copied byte-for-byte from the authorized uploads backup.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/?attachment_id=55380",
+    "target": "/media/imported/f42ee0dc-3ab7-5957-879b-9b4472281d49.png",
+    "status": 301,
+    "evidence": "Attachment ID resolves to the same byte-identical migrated media.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/wp-content/uploads/2025/08/Artc-Delay-Vdtrn.png",
+    "target": "/media/imported/336cd5d7-9122-5c54-81cd-864f70760a20.png",
+    "status": 301,
+    "evidence": "Public attachment copied byte-for-byte from the authorized uploads backup.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/?attachment_id=55384",
+    "target": "/media/imported/336cd5d7-9122-5c54-81cd-864f70760a20.png",
+    "status": 301,
+    "evidence": "Attachment ID resolves to the same byte-identical migrated media.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/wp-content/uploads/2025/09/Artc-Redup-Vdtrn.png",
+    "target": "/media/imported/0b678875-b074-563e-8840-bc20c737a7b4.png",
+    "status": 301,
+    "evidence": "Public attachment copied byte-for-byte from the authorized uploads backup.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/?attachment_id=55387",
+    "target": "/media/imported/0b678875-b074-563e-8840-bc20c737a7b4.png",
+    "status": 301,
+    "evidence": "Attachment ID resolves to the same byte-identical migrated media.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/wp-content/uploads/2025/09/we-e1756873434878.jpg",
+    "target": "/media/imported/feed5cd9-9777-5089-87e4-4fd011235192.jpg",
+    "status": 301,
+    "evidence": "Public attachment copied byte-for-byte from the authorized uploads backup.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/?attachment_id=55396",
+    "target": "/media/imported/feed5cd9-9777-5089-87e4-4fd011235192.jpg",
+    "status": 301,
+    "evidence": "Attachment ID resolves to the same byte-identical migrated media.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/wp-content/uploads/2025/09/Artc-Posisi-Matahari.png",
+    "target": "/media/imported/d0333c06-4f5a-59b9-83e5-efa733684287.png",
+    "status": 301,
+    "evidence": "Public attachment copied byte-for-byte from the authorized uploads backup.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/?attachment_id=55401",
+    "target": "/media/imported/d0333c06-4f5a-59b9-83e5-efa733684287.png",
+    "status": 301,
+    "evidence": "Attachment ID resolves to the same byte-identical migrated media.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/wp-content/uploads/2025/11/frame-1-2.jpg",
+    "target": "/media/imported/13a98669-ffcf-577d-81b1-81250200dee0.jpg",
+    "status": 301,
+    "evidence": "Public attachment copied byte-for-byte from the authorized uploads backup.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/?attachment_id=55420",
+    "target": "/media/imported/13a98669-ffcf-577d-81b1-81250200dee0.jpg",
+    "status": 301,
+    "evidence": "Attachment ID resolves to the same byte-identical migrated media.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/wp-content/uploads/2026/02/ChatGPT-Image-Feb-18-2026-02_33_55-PM.png",
+    "target": "/media/imported/b22e736c-ac59-5204-869d-3fd5d6caf8d4.png",
+    "status": 301,
+    "evidence": "Public attachment copied byte-for-byte from the authorized uploads backup.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/?attachment_id=55469",
+    "target": "/media/imported/b22e736c-ac59-5204-869d-3fd5d6caf8d4.png",
+    "status": 301,
+    "evidence": "Attachment ID resolves to the same byte-identical migrated media.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/wp-content/uploads/2026/03/Untitled-1.jpg",
+    "target": "/media/imported/c6452902-8f6f-5a00-8a8f-8c02f5e79fb8.jpg",
+    "status": 301,
+    "evidence": "Public attachment copied byte-for-byte from the authorized uploads backup.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/?attachment_id=55475",
+    "target": "/media/imported/c6452902-8f6f-5a00-8a8f-8c02f5e79fb8.jpg",
+    "status": 301,
+    "evidence": "Attachment ID resolves to the same byte-identical migrated media.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/wp-content/uploads/2026/05/Enscape_2026-04-10-17-17-16.webp",
+    "target": "/media/imported/ff9e0f92-6d90-55de-8b48-accb8a4b00ae.webp",
+    "status": 301,
+    "evidence": "Public attachment copied byte-for-byte from the authorized uploads backup.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  },
+  {
+    "source": "/?attachment_id=55519",
+    "target": "/media/imported/ff9e0f92-6d90-55de-8b48-accb8a4b00ae.webp",
+    "status": 301,
+    "evidence": "Attachment ID resolves to the same byte-identical migrated media.",
+    "preserve_query": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content"
+    ]
+  }
+]

@@ -1,0 +1,224 @@
+{
+  "date": "2026-12-17",
+  "git": "05e5beb",
+  "scope": "Simulasi lokal. Tidak ada tindakan hosting.",
+  "database": "MariaDB 10.11.19 terisolasi dengan struktur 003",
+  "interface": "phpMyAdmin 5.2.3 lokal, autentikasi cookie, partial import dinonaktifkan dan pemeriksaan FK aktif",
+  "checks": [
+    {
+      "label": "ESLint",
+      "pass": 1,
+      "fail": 0,
+      "skip": 0
+    },
+    {
+      "label": "Typecheck",
+      "pass": 1,
+      "fail": 0,
+      "skip": 0
+    },
+    {
+      "label": "Vitest · 25 file",
+      "pass": 88,
+      "fail": 0,
+      "skip": 0
+    },
+    {
+      "label": "npm run test:qwords",
+      "pass": 69,
+      "fail": 0,
+      "skip": 1
+    },
+    {
+      "label": "Integrasi HTTP MariaDB CRUD News dan Portfolio pada fixture terpisah tanpa pengulangan migration",
+      "pass": 1,
+      "fail": 0,
+      "skip": 0
+    },
+    {
+      "label": "Importer CLI privat",
+      "pass": 11,
+      "fail": 0,
+      "skip": 0
+    },
+    {
+      "label": "Parser, preflight, konflik, rollback, media dan bahasa",
+      "pass": 17,
+      "fail": 0,
+      "skip": 0
+    },
+    {
+      "label": "Pascaimpor, termasuk empat pemeriksaan parser berulang",
+      "pass": 43,
+      "fail": 0,
+      "skip": 0
+    },
+    {
+      "label": "phpMyAdmin lokal melalui formulir, preflight, fault dengan rollback, apply, replay dan verify",
+      "pass": 5,
+      "fail": 0,
+      "skip": 0
+    },
+    {
+      "label": "Build statis lokal",
+      "pass": 1,
+      "fail": 0,
+      "skip": 0
+    },
+    {
+      "label": "Prerender halaman",
+      "pass": 34,
+      "fail": 0,
+      "skip": 0
+    },
+    {
+      "label": "Rute detail canonical dan fallback noindex",
+      "pass": 188,
+      "fail": 0,
+      "skip": 0
+    },
+    {
+      "label": "Kesetaraan URL sitemap",
+      "pass": 134,
+      "fail": 0,
+      "skip": 0
+    },
+    {
+      "label": "Validasi file CMS termasuk 22 cadangan",
+      "pass": 127,
+      "fail": 0,
+      "skip": 0
+    },
+    {
+      "label": "Validasi file statis legacy",
+      "pass": 104,
+      "fail": 0,
+      "skip": 0
+    },
+    {
+      "label": "Media lama aktif dengan checksum identik",
+      "pass": 170,
+      "fail": 0,
+      "skip": 0
+    },
+    {
+      "label": "Arsip dibuka ulang dan isinya diperiksa per entri, termasuk satu .htaccess",
+      "pass": 210,
+      "fail": 0,
+      "skip": 0
+    },
+    {
+      "label": "Media via Apache, setiap URL diuji dengan GET dan HEAD",
+      "pass": 263,
+      "fail": 0,
+      "skip": 0
+    },
+    {
+      "label": "Proteksi legacy, 21 path kali dua metode dan satu POST",
+      "pass": 43,
+      "fail": 0,
+      "skip": 0
+    },
+    {
+      "label": "Kesesuaian keputusan 426 mapping GET dan HEAD, termasuk 44 respons 404 yang diharapkan",
+      "pass": 426,
+      "fail": 0,
+      "skip": 0
+    },
+    {
+      "label": "Kesesuaian keputusan tambahan GET dan HEAD, termasuk 53 respons 404 yang diharapkan",
+      "pass": 202,
+      "fail": 0,
+      "skip": 0
+    },
+    {
+      "label": "Chromium pada 1440 dan 390 piksel, 134 halaman per lebar",
+      "pass": 268,
+      "fail": 0,
+      "skip": 0
+    },
+    {
+      "label": "Tabel workbook dibaca ulang dan dibandingkan per sel, ditambah satu sheet Panduan",
+      "pass": 13,
+      "fail": 0,
+      "skip": 0
+    }
+  ],
+  "unit": "Jumlah untuk tiap baris sesuai label, dengan cakupan beririsan. Jangan menjumlahkan sebagai tes independen.",
+  "content": {
+    "news": 45,
+    "originalNews": 5,
+    "inserted": 40,
+    "mergedNews": 3,
+    "heldNews": 21,
+    "portfolios": 49,
+    "mergedPortfolio": 47,
+    "heldPortfolio": 2,
+    "links": 10,
+    "featured": 3,
+    "newsAliases": 3,
+    "portfolioAliases": 11,
+    "translationEnabled": false
+  },
+  "fingerprints": {
+    "baseline": "8045187abf4f67f4b213de9919c627d489bbf3e8cc48f1050e37cf572729206d",
+    "applied": "736475f744044d0090cafd27cb5b9052582b79d1e597ee2fafc2a1153cc462f9"
+  },
+  "media": {
+    "permissionConfirmed": 127,
+    "reserve": 22,
+    "existingPublicRecords": 7,
+    "cmsAdded": 105,
+    "totalPublicRecords": 112,
+    "content": 58,
+    "redirectTargets": 91,
+    "overlap": 44,
+    "legacy": 104,
+    "activePaths": 170,
+    "activeDirect": 77,
+    "activeRedirect": 93,
+    "checkedCovers": 54,
+    "duplicateBinaryAcrossPackages": 0
+  },
+  "http": {
+    "previous": {
+      "redirect": 206,
+      "direct": 0,
+      "notFound": 220
+    },
+    "current": {
+      "redirect": 380,
+      "direct": 2,
+      "notFound": 44
+    },
+    "additional": {
+      "redirect": 75,
+      "direct": 74,
+      "notFound": 53
+    },
+    "mediaFailuresResolved": {
+      "file": 85,
+      "query": 91
+    },
+    "chains": 0,
+    "loops": 0,
+    "unexpectedStatus": 0,
+    "temporary404": 97
+  },
+  "notes": [
+    "Uji standar melewati integrasi DB tanpa variabel MySQL. Uji HTTP CRUD dijalankan terpisah pada fixture 003 tanpa mengulang migration.",
+    "Pembanding memakai ekstrak publik lokal. Data sensitif diuji dengan fixture sintetis. 19 tabel dan 7 metadata lama tetap identik.",
+    "phpMyAdmin sempat menampilkan diagnostik SQL debug. State dan replay diverifikasi terpisah. Fault #1644 disengaja dan seluruh tabel kembali ke baseline.",
+    "Percobaan awal Apache memblokir beberapa path media. Aturan diperbaiki dan seluruh inventaris diuji ulang.",
+    "Chromium menggunakan build dan API snapshot lokal. Verifikasi PHP, Apache dan MariaDB dilakukan terpisah. Hreflang diuji pada regresi runtime.",
+    "Deteksi MP4 meliputi struktur, tipe, ukuran, SHA-256 dan akses HTTP. Tidak mencakup peninjauan audiovisual."
+  ],
+  "blockers": [
+    "Ekspor staging terakhir belum dikonfirmasi.",
+    "Perlu persetujuan atas 97 respons 404 sementara atau padanan yang telah diuji.",
+    "Perlu penyesuaian dan verifikasi hosting, termasuk tujuh berkas lama, aturan Apache, fingerprint, backup terbaru dan kapasitas impor, paling awal 18 Desember 2026 pukul 13.00 WIB.",
+    "Persetujuan import dan cutover terpisah belum ada."
+  ],
+  "local": "GO",
+  "production": "NO-GO"
+}

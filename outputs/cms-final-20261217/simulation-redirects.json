@@ -1,0 +1,7670 @@
+[
+  {
+    "source": "/about/",
+    "decision": "301",
+    "target": "/en/about/",
+    "checks": {
+      "GET": [
+        301,
+        "/en/about/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/en/about/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/services/",
+    "decision": "301",
+    "target": "/en/services/",
+    "checks": {
+      "GET": [
+        301,
+        "/en/services/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/en/services/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/news/",
+    "decision": "301",
+    "target": "/en/news/",
+    "checks": {
+      "GET": [
+        301,
+        "/en/news/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/en/news/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/contact/",
+    "decision": "301",
+    "target": "/en/contact/",
+    "checks": {
+      "GET": [
+        301,
+        "/en/contact/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/en/contact/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/projects/",
+    "decision": "301",
+    "target": "/en/portfolio/",
+    "checks": {
+      "GET": [
+        301,
+        "/en/portfolio/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/en/portfolio/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/project/",
+    "decision": "301",
+    "target": "/en/portfolio/",
+    "checks": {
+      "GET": [
+        301,
+        "/en/portfolio/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/en/portfolio/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?p=5",
+    "decision": "301",
+    "target": "/en/about/",
+    "checks": {
+      "GET": [
+        301,
+        "/en/about/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/en/about/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?page_id=5",
+    "decision": "301",
+    "target": "/en/about/",
+    "checks": {
+      "GET": [
+        301,
+        "/en/about/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/en/about/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/index.php?p=5",
+    "decision": "301",
+    "target": "/en/about/",
+    "checks": {
+      "GET": [
+        301,
+        "/en/about/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/en/about/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?p=7",
+    "decision": "301",
+    "target": "/en/services/",
+    "checks": {
+      "GET": [
+        301,
+        "/en/services/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/en/services/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?p=13",
+    "decision": "301",
+    "target": "/en/contact/",
+    "checks": {
+      "GET": [
+        301,
+        "/en/contact/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/en/contact/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?p=1594",
+    "decision": "301",
+    "target": "/en/news/",
+    "checks": {
+      "GET": [
+        301,
+        "/en/news/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/en/news/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?p=1995",
+    "decision": "301",
+    "target": "/en/portfolio/",
+    "checks": {
+      "GET": [
+        301,
+        "/en/portfolio/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/en/portfolio/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/project/bandara-soekarno-hatta-terminal-2/",
+    "decision": "301",
+    "target": "/id/portfolio/bandara-soekarno-hatta-terminal-2/",
+    "checks": {
+      "GET": [
+        301,
+        "/id/portfolio/bandara-soekarno-hatta-terminal-2/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/portfolio/bandara-soekarno-hatta-terminal-2/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?p=54934",
+    "decision": "301",
+    "target": "/id/portfolio/bandara-soekarno-hatta-terminal-2/",
+    "checks": {
+      "GET": [
+        301,
+        "/id/portfolio/bandara-soekarno-hatta-terminal-2/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/portfolio/bandara-soekarno-hatta-terminal-2/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/project/bank-bpd-diy/",
+    "decision": "301",
+    "target": "/id/portfolio/bank-bpd-diy/",
+    "checks": {
+      "GET": [
+        301,
+        "/id/portfolio/bank-bpd-diy/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/portfolio/bank-bpd-diy/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?p=54929",
+    "decision": "301",
+    "target": "/id/portfolio/bank-bpd-diy/",
+    "checks": {
+      "GET": [
+        301,
+        "/id/portfolio/bank-bpd-diy/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/portfolio/bank-bpd-diy/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/project/bank-bpd-diy-2/",
+    "decision": "301",
+    "target": "/id/portfolio/bank-bpd-diy-2/",
+    "checks": {
+      "GET": [
+        301,
+        "/id/portfolio/bank-bpd-diy-2/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/portfolio/bank-bpd-diy-2/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?p=54945",
+    "decision": "301",
+    "target": "/id/portfolio/bank-bpd-diy-2/",
+    "checks": {
+      "GET": [
+        301,
+        "/id/portfolio/bank-bpd-diy-2/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/portfolio/bank-bpd-diy-2/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/project/bank-bpd-diy-senopati/",
+    "decision": "301",
+    "target": "/id/portfolio/bank-bpd-diy-senopati/",
+    "checks": {
+      "GET": [
+        301,
+        "/id/portfolio/bank-bpd-diy-senopati/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/portfolio/bank-bpd-diy-senopati/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?p=54976",
+    "decision": "301",
+    "target": "/id/portfolio/bank-bpd-diy-senopati/",
+    "checks": {
+      "GET": [
+        301,
+        "/id/portfolio/bank-bpd-diy-senopati/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/portfolio/bank-bpd-diy-senopati/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/project/display-booth/",
+    "decision": "301",
+    "target": "/id/portfolio/display-booth/",
+    "checks": {
+      "GET": [
+        301,
+        "/id/portfolio/display-booth/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/portfolio/display-booth/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?p=54950",
+    "decision": "301",
+    "target": "/id/portfolio/display-booth/",
+    "checks": {
+      "GET": [
+        301,
+        "/id/portfolio/display-booth/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/portfolio/display-booth/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/project/event-dynamix/",
+    "decision": "301",
+    "target": "/id/portfolio/event-dynamix/",
+    "checks": {
+      "GET": [
+        301,
+        "/id/portfolio/event-dynamix/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/portfolio/event-dynamix/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?p=54924",
+    "decision": "301",
+    "target": "/id/portfolio/event-dynamix/",
+    "checks": {
+      "GET": [
+        301,
+        "/id/portfolio/event-dynamix/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/portfolio/event-dynamix/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/project/event-motogp-internasional-2025-sirkuit-mandalika/",
+    "decision": "301",
+    "target": "/id/portfolio/event-motogp-internasional-2025-sirkuit-mandalika/",
+    "checks": {
+      "GET": [
+        301,
+        "/id/portfolio/event-motogp-internasional-2025-sirkuit-mandalika/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/portfolio/event-motogp-internasional-2025-sirkuit-mandalika/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?p=55419",
+    "decision": "301",
+    "target": "/id/portfolio/event-motogp-internasional-2025-sirkuit-mandalika/",
+    "checks": {
+      "GET": [
+        301,
+        "/id/portfolio/event-motogp-internasional-2025-sirkuit-mandalika/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/portfolio/event-motogp-internasional-2025-sirkuit-mandalika/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/project/event-pupuk-kujang/",
+    "decision": "301",
+    "target": "/id/portfolio/event-pupuk-kujang/",
+    "checks": {
+      "GET": [
+        301,
+        "/id/portfolio/event-pupuk-kujang/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/portfolio/event-pupuk-kujang/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?p=55320",
+    "decision": "301",
+    "target": "/id/portfolio/event-pupuk-kujang/",
+    "checks": {
+      "GET": [
+        301,
+        "/id/portfolio/event-pupuk-kujang/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/portfolio/event-pupuk-kujang/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/project/gedung-dpr-mpr/",
+    "decision": "301",
+    "target": "/id/portfolio/gedung-dpr-mpr/",
+    "checks": {
+      "GET": [
+        301,
+        "/id/portfolio/gedung-dpr-mpr/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/portfolio/gedung-dpr-mpr/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?p=54940",
+    "decision": "301",
+    "target": "/id/portfolio/gedung-dpr-mpr/",
+    "checks": {
+      "GET": [
+        301,
+        "/id/portfolio/gedung-dpr-mpr/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/portfolio/gedung-dpr-mpr/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/project/indonesia-international-motor-show-surabaya/",
+    "decision": "301",
+    "target": "/id/portfolio/indonesia-international-motor-show-surabaya/",
+    "checks": {
+      "GET": [
+        301,
+        "/id/portfolio/indonesia-international-motor-show-surabaya/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/portfolio/indonesia-international-motor-show-surabaya/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?p=55334",
+    "decision": "301",
+    "target": "/id/portfolio/indonesia-international-motor-show-surabaya/",
+    "checks": {
+      "GET": [
+        301,
+        "/id/portfolio/indonesia-international-motor-show-surabaya/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/portfolio/indonesia-international-motor-show-surabaya/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/project/jci-national-convention-padma-hotel/",
+    "decision": "301",
+    "target": "/id/portfolio/jci-national-convention-padma-hotel/",
+    "checks": {
+      "GET": [
+        301,
+        "/id/portfolio/jci-national-convention-padma-hotel/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/portfolio/jci-national-convention-padma-hotel/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?p=55426",
+    "decision": "301",
+    "target": "/id/portfolio/jci-national-convention-padma-hotel/",
+    "checks": {
+      "GET": [
+        301,
+        "/id/portfolio/jci-national-convention-padma-hotel/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/portfolio/jci-national-convention-padma-hotel/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/project/led-videotron-indoor-2-5-gedung-graha-dirgantara/",
+    "decision": "301",
+    "target": "/id/portfolio/led-videotron-indoor-2-5-gedung-graha-dirgantara/",
+    "checks": {
+      "GET": [
+        301,
+        "/id/portfolio/led-videotron-indoor-2-5-gedung-graha-dirgantara/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/portfolio/led-videotron-indoor-2-5-gedung-graha-dirgantara/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?p=55508",
+    "decision": "301",
+    "target": "/id/portfolio/led-videotron-indoor-2-5-gedung-graha-dirgantara/",
+    "checks": {
+      "GET": [
+        301,
+        "/id/portfolio/led-videotron-indoor-2-5-gedung-graha-dirgantara/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/portfolio/led-videotron-indoor-2-5-gedung-graha-dirgantara/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/project/led-videotron-indoor-2-5-jambore/",
+    "decision": "301",
+    "target": "/id/portfolio/led-videotron-indoor-2-5-jambore/",
+    "checks": {
+      "GET": [
+        301,
+        "/id/portfolio/led-videotron-indoor-2-5-jambore/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/portfolio/led-videotron-indoor-2-5-jambore/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?p=55461",
+    "decision": "301",
+    "target": "/id/portfolio/led-videotron-indoor-2-5-jambore/",
+    "checks": {
+      "GET": [
+        301,
+        "/id/portfolio/led-videotron-indoor-2-5-jambore/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/portfolio/led-videotron-indoor-2-5-jambore/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/project/led-videotron-p3-9-outdoor-lombok-mandalika/",
+    "decision": "301",
+    "target": "/id/portfolio/led-videotron-p3-9-outdoor-lombok-mandalika/",
+    "checks": {
+      "GET": [
+        301,
+        "/id/portfolio/led-videotron-p3-9-outdoor-lombok-mandalika/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/portfolio/led-videotron-p3-9-outdoor-lombok-mandalika/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?p=55413",
+    "decision": "301",
+    "target": "/id/portfolio/led-videotron-p3-9-outdoor-lombok-mandalika/",
+    "checks": {
+      "GET": [
+        301,
+        "/id/portfolio/led-videotron-p3-9-outdoor-lombok-mandalika/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/portfolio/led-videotron-p3-9-outdoor-lombok-mandalika/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/project/led-videotron-p3-9-outdoor-lombok-mandalika-2/",
+    "decision": "301",
+    "target": "/id/portfolio/led-videotron-p3-9-outdoor-lombok-mandalika-2/",
+    "checks": {
+      "GET": [
+        301,
+        "/id/portfolio/led-videotron-p3-9-outdoor-lombok-mandalika-2/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/portfolio/led-videotron-p3-9-outdoor-lombok-mandalika-2/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?p=55416",
+    "decision": "301",
+    "target": "/id/portfolio/led-videotron-p3-9-outdoor-lombok-mandalika-2/",
+    "checks": {
+      "GET": [
+        301,
+        "/id/portfolio/led-videotron-p3-9-outdoor-lombok-mandalika-2/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/portfolio/led-videotron-p3-9-outdoor-lombok-mandalika-2/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/project/led-videotron-p6-outdoor-lombok-mandalika/",
+    "decision": "301",
+    "target": "/id/portfolio/led-videotron-p6-outdoor-lombok-mandalika/",
+    "checks": {
+      "GET": [
+        301,
+        "/id/portfolio/led-videotron-p6-outdoor-lombok-mandalika/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/portfolio/led-videotron-p6-outdoor-lombok-mandalika/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?p=55409",
+    "decision": "301",
+    "target": "/id/portfolio/led-videotron-p6-outdoor-lombok-mandalika/",
+    "checks": {
+      "GET": [
+        301,
+        "/id/portfolio/led-videotron-p6-outdoor-lombok-mandalika/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/portfolio/led-videotron-p6-outdoor-lombok-mandalika/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/project/led-videotron-p8-outdoor-sanur-bali/",
+    "decision": "301",
+    "target": "/id/portfolio/led-videotron-p8-outdoor-sanur-bali/",
+    "checks": {
+      "GET": [
+        301,
+        "/id/portfolio/led-videotron-p8-outdoor-sanur-bali/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/portfolio/led-videotron-p8-outdoor-sanur-bali/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?p=55423",
+    "decision": "301",
+    "target": "/id/portfolio/led-videotron-p8-outdoor-sanur-bali/",
+    "checks": {
+      "GET": [
+        301,
+        "/id/portfolio/led-videotron-p8-outdoor-sanur-bali/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/portfolio/led-videotron-p8-outdoor-sanur-bali/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/project/led-videotron-p8-simpang-lima-semarang/",
+    "decision": "301",
+    "target": "/id/portfolio/led-videotron-p8-simpang-lima-semarang/",
+    "checks": {
+      "GET": [
+        301,
+        "/id/portfolio/led-videotron-p8-simpang-lima-semarang/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/portfolio/led-videotron-p8-simpang-lima-semarang/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?p=55369",
+    "decision": "301",
+    "target": "/id/portfolio/led-videotron-p8-simpang-lima-semarang/",
+    "checks": {
+      "GET": [
+        301,
+        "/id/portfolio/led-videotron-p8-simpang-lima-semarang/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/portfolio/led-videotron-p8-simpang-lima-semarang/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/project/letter-sign-kuta-mandalika/",
+    "decision": "301",
+    "target": "/id/portfolio/letter-sign-kuta-mandalika/",
+    "checks": {
+      "GET": [
+        301,
+        "/id/portfolio/letter-sign-kuta-mandalika/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/portfolio/letter-sign-kuta-mandalika/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?p=55272",
+    "decision": "301",
+    "target": "/id/portfolio/letter-sign-kuta-mandalika/",
+    "checks": {
+      "GET": [
+        301,
+        "/id/portfolio/letter-sign-kuta-mandalika/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/portfolio/letter-sign-kuta-mandalika/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/project/lightbox-outdoor/",
+    "decision": "301",
+    "target": "/id/portfolio/lightbox-outdoor/",
+    "checks": {
+      "GET": [
+        301,
+        "/id/portfolio/lightbox-outdoor/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/portfolio/lightbox-outdoor/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?p=54955",
+    "decision": "301",
+    "target": "/id/portfolio/lightbox-outdoor/",
+    "checks": {
+      "GET": [
+        301,
+        "/id/portfolio/lightbox-outdoor/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/portfolio/lightbox-outdoor/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/project/main-gate-bandara-halim-perdana-kusuma/",
+    "decision": "301",
+    "target": "/id/portfolio/main-gate-bandara-halim-perdana-kusuma/",
+    "checks": {
+      "GET": [
+        301,
+        "/id/portfolio/main-gate-bandara-halim-perdana-kusuma/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/portfolio/main-gate-bandara-halim-perdana-kusuma/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?p=54695",
+    "decision": "301",
+    "target": "/id/portfolio/main-gate-bandara-halim-perdana-kusuma/",
+    "checks": {
+      "GET": [
+        301,
+        "/id/portfolio/main-gate-bandara-halim-perdana-kusuma/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/portfolio/main-gate-bandara-halim-perdana-kusuma/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/project/mall-pesona-square/",
+    "decision": "301",
+    "target": "/id/portfolio/mall-pesona-square/",
+    "checks": {
+      "GET": [
+        301,
+        "/id/portfolio/mall-pesona-square/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/portfolio/mall-pesona-square/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?p=54716",
+    "decision": "301",
+    "target": "/id/portfolio/mall-pesona-square/",
+    "checks": {
+      "GET": [
+        301,
+        "/id/portfolio/mall-pesona-square/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/portfolio/mall-pesona-square/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/project/matahari-mall/",
+    "decision": "301",
+    "target": "/id/portfolio/matahari-mall/",
+    "checks": {
+      "GET": [
+        301,
+        "/id/portfolio/matahari-mall/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/portfolio/matahari-mall/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?p=54721",
+    "decision": "301",
+    "target": "/id/portfolio/matahari-mall/",
+    "checks": {
+      "GET": [
+        301,
+        "/id/portfolio/matahari-mall/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/portfolio/matahari-mall/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/project/meeting-room-sarinah/",
+    "decision": "301",
+    "target": "/en/portfolio/meeting-room-sarinah/",
+    "checks": {
+      "GET": [
+        301,
+        "/en/portfolio/meeting-room-sarinah/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/en/portfolio/meeting-room-sarinah/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?p=55450",
+    "decision": "301",
+    "target": "/en/portfolio/meeting-room-sarinah/",
+    "checks": {
+      "GET": [
+        301,
+        "/en/portfolio/meeting-room-sarinah/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/en/portfolio/meeting-room-sarinah/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/project/menara-t-tower/",
+    "decision": "301",
+    "target": "/id/portfolio/menara-t-tower/",
+    "checks": {
+      "GET": [
+        301,
+        "/id/portfolio/menara-t-tower/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/portfolio/menara-t-tower/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?p=54702",
+    "decision": "301",
+    "target": "/id/portfolio/menara-t-tower/",
+    "checks": {
+      "GET": [
+        301,
+        "/id/portfolio/menara-t-tower/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/portfolio/menara-t-tower/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/project/metro-tanah-abang/",
+    "decision": "301",
+    "target": "/id/portfolio/metro-tanah-abang/",
+    "checks": {
+      "GET": [
+        301,
+        "/id/portfolio/metro-tanah-abang/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/portfolio/metro-tanah-abang/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?p=54691",
+    "decision": "301",
+    "target": "/id/portfolio/metro-tanah-abang/",
+    "checks": {
+      "GET": [
+        301,
+        "/id/portfolio/metro-tanah-abang/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/portfolio/metro-tanah-abang/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/project/moehi-sma-muhamadiyah-1-yogyakarta/",
+    "decision": "301",
+    "target": "/id/portfolio/moehi-sma-muhamadiyah-1-yogyakarta/",
+    "checks": {
+      "GET": [
+        301,
+        "/id/portfolio/moehi-sma-muhamadiyah-1-yogyakarta/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/portfolio/moehi-sma-muhamadiyah-1-yogyakarta/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?p=55392",
+    "decision": "301",
+    "target": "/id/portfolio/moehi-sma-muhamadiyah-1-yogyakarta/",
+    "checks": {
+      "GET": [
+        301,
+        "/id/portfolio/moehi-sma-muhamadiyah-1-yogyakarta/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/portfolio/moehi-sma-muhamadiyah-1-yogyakarta/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/project/pemerintahan-kabupaten-bojonegoro/",
+    "decision": "301",
+    "target": "/id/portfolio/pemerintahan-kabupaten-bojonegoro/",
+    "checks": {
+      "GET": [
+        301,
+        "/id/portfolio/pemerintahan-kabupaten-bojonegoro/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/portfolio/pemerintahan-kabupaten-bojonegoro/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?p=54707",
+    "decision": "301",
+    "target": "/id/portfolio/pemerintahan-kabupaten-bojonegoro/",
+    "checks": {
+      "GET": [
+        301,
+        "/id/portfolio/pemerintahan-kabupaten-bojonegoro/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/portfolio/pemerintahan-kabupaten-bojonegoro/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/project/plaza-indonesia/",
+    "decision": "301",
+    "target": "/id/portfolio/plaza-indonesia/",
+    "checks": {
+      "GET": [
+        301,
+        "/id/portfolio/plaza-indonesia/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/portfolio/plaza-indonesia/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?p=54973",
+    "decision": "301",
+    "target": "/id/portfolio/plaza-indonesia/",
+    "checks": {
+      "GET": [
+        301,
+        "/id/portfolio/plaza-indonesia/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/portfolio/plaza-indonesia/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/project/rs-emc-alam-sutera/",
+    "decision": "301",
+    "target": "/id/portfolio/rs-emc-alam-sutera/",
+    "checks": {
+      "GET": [
+        301,
+        "/id/portfolio/rs-emc-alam-sutera/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/portfolio/rs-emc-alam-sutera/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?p=54995",
+    "decision": "301",
+    "target": "/id/portfolio/rs-emc-alam-sutera/",
+    "checks": {
+      "GET": [
+        301,
+        "/id/portfolio/rs-emc-alam-sutera/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/portfolio/rs-emc-alam-sutera/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/project/rs-emc-pekayon/",
+    "decision": "301",
+    "target": "/id/portfolio/rs-emc-pekayon/",
+    "checks": {
+      "GET": [
+        301,
+        "/id/portfolio/rs-emc-pekayon/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/portfolio/rs-emc-pekayon/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?p=54990",
+    "decision": "301",
+    "target": "/id/portfolio/rs-emc-pekayon/",
+    "checks": {
+      "GET": [
+        301,
+        "/id/portfolio/rs-emc-pekayon/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/portfolio/rs-emc-pekayon/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/project/signature-park-pierre-tendean/",
+    "decision": "301",
+    "target": "/id/portfolio/signature-park-pierre-tendean/",
+    "checks": {
+      "GET": [
+        301,
+        "/id/portfolio/signature-park-pierre-tendean/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/portfolio/signature-park-pierre-tendean/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?p=54961",
+    "decision": "301",
+    "target": "/id/portfolio/signature-park-pierre-tendean/",
+    "checks": {
+      "GET": [
+        301,
+        "/id/portfolio/signature-park-pierre-tendean/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/portfolio/signature-park-pierre-tendean/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/project/simpang-lima-semarang/",
+    "decision": "301",
+    "target": "/id/portfolio/simpang-lima-semarang/",
+    "checks": {
+      "GET": [
+        301,
+        "/id/portfolio/simpang-lima-semarang/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/portfolio/simpang-lima-semarang/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?p=54982",
+    "decision": "301",
+    "target": "/id/portfolio/simpang-lima-semarang/",
+    "checks": {
+      "GET": [
+        301,
+        "/id/portfolio/simpang-lima-semarang/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/portfolio/simpang-lima-semarang/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/project/stasiun-railink-sudirman/",
+    "decision": "301",
+    "target": "/id/portfolio/stasiun-railink-sudirman/",
+    "checks": {
+      "GET": [
+        301,
+        "/id/portfolio/stasiun-railink-sudirman/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/portfolio/stasiun-railink-sudirman/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?p=54732",
+    "decision": "301",
+    "target": "/id/portfolio/stasiun-railink-sudirman/",
+    "checks": {
+      "GET": [
+        301,
+        "/id/portfolio/stasiun-railink-sudirman/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/portfolio/stasiun-railink-sudirman/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/project/toko-taurus-braga/",
+    "decision": "301",
+    "target": "/id/portfolio/toko-taurus-braga/",
+    "checks": {
+      "GET": [
+        301,
+        "/id/portfolio/toko-taurus-braga/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/portfolio/toko-taurus-braga/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?p=54738",
+    "decision": "301",
+    "target": "/id/portfolio/toko-taurus-braga/",
+    "checks": {
+      "GET": [
+        301,
+        "/id/portfolio/toko-taurus-braga/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/portfolio/toko-taurus-braga/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/project/wisuda-ugm/",
+    "decision": "301",
+    "target": "/id/portfolio/wisuda-ugm/",
+    "checks": {
+      "GET": [
+        301,
+        "/id/portfolio/wisuda-ugm/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/portfolio/wisuda-ugm/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?p=55331",
+    "decision": "301",
+    "target": "/id/portfolio/wisuda-ugm/",
+    "checks": {
+      "GET": [
+        301,
+        "/id/portfolio/wisuda-ugm/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/portfolio/wisuda-ugm/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/project/totem-minitron-sampoerna/",
+    "decision": "301",
+    "target": "/en/portfolio/totem-minitron-sampoerna-palembang/",
+    "checks": {
+      "GET": [
+        301,
+        "/en/portfolio/totem-minitron-sampoerna-palembang/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/en/portfolio/totem-minitron-sampoerna-palembang/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?p=54710",
+    "decision": "301",
+    "target": "/en/portfolio/totem-minitron-sampoerna-palembang/",
+    "checks": {
+      "GET": [
+        301,
+        "/en/portfolio/totem-minitron-sampoerna-palembang/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/en/portfolio/totem-minitron-sampoerna-palembang/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/project/paramount-petals/",
+    "decision": "301",
+    "target": "/en/portfolio/billboard-paramount-petals/",
+    "checks": {
+      "GET": [
+        301,
+        "/en/portfolio/billboard-paramount-petals/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/en/portfolio/billboard-paramount-petals/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?p=54967",
+    "decision": "301",
+    "target": "/en/portfolio/billboard-paramount-petals/",
+    "checks": {
+      "GET": [
+        301,
+        "/en/portfolio/billboard-paramount-petals/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/en/portfolio/billboard-paramount-petals/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/project/55267/",
+    "decision": "301",
+    "target": "/id/portfolio/jpo-depan-plaza-lawu-madiun/",
+    "checks": {
+      "GET": [
+        301,
+        "/id/portfolio/jpo-depan-plaza-lawu-madiun/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/portfolio/jpo-depan-plaza-lawu-madiun/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?p=55267",
+    "decision": "301",
+    "target": "/id/portfolio/jpo-depan-plaza-lawu-madiun/",
+    "checks": {
+      "GET": [
+        301,
+        "/id/portfolio/jpo-depan-plaza-lawu-madiun/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/portfolio/jpo-depan-plaza-lawu-madiun/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/project/event-nobar-videotron-madiun/",
+    "decision": "301",
+    "target": "/en/portfolio/rental-led-nobar-madiun/",
+    "checks": {
+      "GET": [
+        301,
+        "/en/portfolio/rental-led-nobar-madiun/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/en/portfolio/rental-led-nobar-madiun/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?p=55304",
+    "decision": "301",
+    "target": "/en/portfolio/rental-led-nobar-madiun/",
+    "checks": {
+      "GET": [
+        301,
+        "/en/portfolio/rental-led-nobar-madiun/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/en/portfolio/rental-led-nobar-madiun/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/project/event-ynot-games-vol2/",
+    "decision": "301",
+    "target": "/id/portfolio/event-ynot-games-vol-2/",
+    "checks": {
+      "GET": [
+        301,
+        "/id/portfolio/event-ynot-games-vol-2/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/portfolio/event-ynot-games-vol-2/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?p=55306",
+    "decision": "301",
+    "target": "/id/portfolio/event-ynot-games-vol-2/",
+    "checks": {
+      "GET": [
+        301,
+        "/id/portfolio/event-ynot-games-vol-2/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/portfolio/event-ynot-games-vol-2/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/project/led-videotron-p2-5-al-azhar/",
+    "decision": "301",
+    "target": "/en/portfolio/videotron-indoor-universitas-al-azhar/",
+    "checks": {
+      "GET": [
+        301,
+        "/en/portfolio/videotron-indoor-universitas-al-azhar/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/en/portfolio/videotron-indoor-universitas-al-azhar/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?p=55365",
+    "decision": "301",
+    "target": "/en/portfolio/videotron-indoor-universitas-al-azhar/",
+    "checks": {
+      "GET": [
+        301,
+        "/en/portfolio/videotron-indoor-universitas-al-azhar/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/en/portfolio/videotron-indoor-universitas-al-azhar/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/project/55405/",
+    "decision": "301",
+    "target": "/en/portfolio/videotron-outdoor-mandalika/",
+    "checks": {
+      "GET": [
+        301,
+        "/en/portfolio/videotron-outdoor-mandalika/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/en/portfolio/videotron-outdoor-mandalika/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?p=55405",
+    "decision": "301",
+    "target": "/en/portfolio/videotron-outdoor-mandalika/",
+    "checks": {
+      "GET": [
+        301,
+        "/en/portfolio/videotron-outdoor-mandalika/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/en/portfolio/videotron-outdoor-mandalika/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/project/budhi-hartono-sanjajas-birthday/",
+    "decision": "301",
+    "target": "/id/portfolio/budhi-hartono-sanjaja-s-birthday/",
+    "checks": {
+      "GET": [
+        301,
+        "/id/portfolio/budhi-hartono-sanjaja-s-birthday/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/portfolio/budhi-hartono-sanjaja-s-birthday/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?p=55429",
+    "decision": "301",
+    "target": "/id/portfolio/budhi-hartono-sanjaja-s-birthday/",
+    "checks": {
+      "GET": [
+        301,
+        "/id/portfolio/budhi-hartono-sanjaja-s-birthday/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/portfolio/budhi-hartono-sanjaja-s-birthday/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/project/marcell-reres-wedding/",
+    "decision": "301",
+    "target": "/id/portfolio/marcell-rere-s-wedding/",
+    "checks": {
+      "GET": [
+        301,
+        "/id/portfolio/marcell-rere-s-wedding/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/portfolio/marcell-rere-s-wedding/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?p=55432",
+    "decision": "301",
+    "target": "/id/portfolio/marcell-rere-s-wedding/",
+    "checks": {
+      "GET": [
+        301,
+        "/id/portfolio/marcell-rere-s-wedding/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/portfolio/marcell-rere-s-wedding/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/project/55443/",
+    "decision": "301",
+    "target": "/id/portfolio/indonesia-sport-summit-2025-gbk/",
+    "checks": {
+      "GET": [
+        301,
+        "/id/portfolio/indonesia-sport-summit-2025-gbk/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/portfolio/indonesia-sport-summit-2025-gbk/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?p=55443",
+    "decision": "301",
+    "target": "/id/portfolio/indonesia-sport-summit-2025-gbk/",
+    "checks": {
+      "GET": [
+        301,
+        "/id/portfolio/indonesia-sport-summit-2025-gbk/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/portfolio/indonesia-sport-summit-2025-gbk/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/project/led-videotron-indoor-p1-8-golomori-labuan-bajo-ntt/",
+    "decision": "301",
+    "target": "/id/portfolio/golo-convention-golomori-labuan-bajo-ntt/",
+    "checks": {
+      "GET": [
+        301,
+        "/id/portfolio/golo-convention-golomori-labuan-bajo-ntt/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/portfolio/golo-convention-golomori-labuan-bajo-ntt/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?p=55478",
+    "decision": "301",
+    "target": "/id/portfolio/golo-convention-golomori-labuan-bajo-ntt/",
+    "checks": {
+      "GET": [
+        301,
+        "/id/portfolio/golo-convention-golomori-labuan-bajo-ntt/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/portfolio/golo-convention-golomori-labuan-bajo-ntt/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/digital-signage-bukan-sekedar-layar/",
+    "decision": "301",
+    "target": "/id/news/digital-signage-bukan-sekadar-layar/",
+    "checks": {
+      "GET": [
+        301,
+        "/id/news/digital-signage-bukan-sekadar-layar/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/news/digital-signage-bukan-sekadar-layar/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?p=55529",
+    "decision": "301",
+    "target": "/id/news/digital-signage-bukan-sekadar-layar/",
+    "checks": {
+      "GET": [
+        301,
+        "/id/news/digital-signage-bukan-sekadar-layar/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/news/digital-signage-bukan-sekadar-layar/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/kenapa-iklan-digital-jauh-lebih-efektif-untuk-komersial/",
+    "decision": "301",
+    "target": "/id/news/kenapa-iklan-digital-jauh-lebih-efektif-untuk-brand-anda/",
+    "checks": {
+      "GET": [
+        301,
+        "/id/news/kenapa-iklan-digital-jauh-lebih-efektif-untuk-brand-anda/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/news/kenapa-iklan-digital-jauh-lebih-efektif-untuk-brand-anda/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?p=55527",
+    "decision": "301",
+    "target": "/id/news/kenapa-iklan-digital-jauh-lebih-efektif-untuk-brand-anda/",
+    "checks": {
+      "GET": [
+        301,
+        "/id/news/kenapa-iklan-digital-jauh-lebih-efektif-untuk-brand-anda/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/news/kenapa-iklan-digital-jauh-lebih-efektif-untuk-brand-anda/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/led-outdoor-dan-led-indoor-manakah-yang-tepat-untuk-anda/",
+    "decision": "301",
+    "target": "/id/news/led-indoor-vs-led-outdoor-kenapa-tidak-bisa-disamakan/",
+    "checks": {
+      "GET": [
+        301,
+        "/id/news/led-indoor-vs-led-outdoor-kenapa-tidak-bisa-disamakan/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/news/led-indoor-vs-led-outdoor-kenapa-tidak-bisa-disamakan/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?p=55505",
+    "decision": "301",
+    "target": "/id/news/led-indoor-vs-led-outdoor-kenapa-tidak-bisa-disamakan/",
+    "checks": {
+      "GET": [
+        301,
+        "/id/news/led-indoor-vs-led-outdoor-kenapa-tidak-bisa-disamakan/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/news/led-indoor-vs-led-outdoor-kenapa-tidak-bisa-disamakan/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/1-portfolio-grid-classic/",
+    "decision": "301",
+    "target": "/en/portfolio/",
+    "checks": {
+      "GET": [
+        301,
+        "/en/portfolio/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/en/portfolio/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?page_id=15794",
+    "decision": "301",
+    "target": "/en/portfolio/",
+    "checks": {
+      "GET": [
+        301,
+        "/en/portfolio/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/en/portfolio/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/wp-content/uploads/2022/06/Billboard-Paramount-Petals.jpeg",
+    "decision": "301",
+    "target": "/media/imported/a1799307-cde4-5d7b-874a-e8c16989251a.jpeg",
+    "checks": {
+      "GET": [
+        301,
+        "/media/imported/a1799307-cde4-5d7b-874a-e8c16989251a.jpeg",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/media/imported/a1799307-cde4-5d7b-874a-e8c16989251a.jpeg",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/wp-content/uploads/2022/06/Display-Booth.jpeg",
+    "decision": "301",
+    "target": "/media/imported/a812e0f4-926b-5d7f-84f0-414a455bfaea.jpeg",
+    "checks": {
+      "GET": [
+        301,
+        "/media/imported/a812e0f4-926b-5d7f-84f0-414a455bfaea.jpeg",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/media/imported/a812e0f4-926b-5d7f-84f0-414a455bfaea.jpeg",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/wp-content/uploads/2022/06/Lightbox-Indoor-Railink-Sudirman.jpeg",
+    "decision": "301",
+    "target": "/media/imported/04a71ddf-5c4a-5533-80df-8aafd32a5dda.jpeg",
+    "checks": {
+      "GET": [
+        301,
+        "/media/imported/04a71ddf-5c4a-5533-80df-8aafd32a5dda.jpeg",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/media/imported/04a71ddf-5c4a-5533-80df-8aafd32a5dda.jpeg",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/wp-content/uploads/2022/06/Lightbox-Outdoor.jpeg",
+    "decision": "301",
+    "target": "/media/imported/ec346437-ed39-5b1c-8e19-bcac66977284.jpeg",
+    "checks": {
+      "GET": [
+        301,
+        "/media/imported/ec346437-ed39-5b1c-8e19-bcac66977284.jpeg",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/media/imported/ec346437-ed39-5b1c-8e19-bcac66977284.jpeg",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/wp-content/uploads/2022/06/Shopsign-Toko-Taurus-Braga-Bandung.jpeg",
+    "decision": "301",
+    "target": "/media/imported/f07b328c-813a-5c71-8c9d-51b4c2167b6c.jpeg",
+    "checks": {
+      "GET": [
+        301,
+        "/media/imported/f07b328c-813a-5c71-8c9d-51b4c2167b6c.jpeg",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/media/imported/f07b328c-813a-5c71-8c9d-51b4c2167b6c.jpeg",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/wp-content/uploads/2025/04/Gambar-WhatsApp-2025-04-08-pukul-10.30.44_fca1b51d.jpg",
+    "decision": "301",
+    "target": "/media/imported/9869a5a4-f7e3-539c-8725-0e295cdb35c4.jpg",
+    "checks": {
+      "GET": [
+        301,
+        "/media/imported/9869a5a4-f7e3-539c-8725-0e295cdb35c4.jpg",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/media/imported/9869a5a4-f7e3-539c-8725-0e295cdb35c4.jpg",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/wp-content/uploads/2026/02/IMG_9584-scaled.jpg",
+    "decision": "200",
+    "target": "/wp-content/uploads/2026/02/IMG_9584-scaled.jpg",
+    "checks": {
+      "GET": [
+        200,
+        "",
+        0
+      ],
+      "HEAD": [
+        200,
+        "",
+        0
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/wp-content/uploads/2026/03/IMG_6406-scaled.jpg",
+    "decision": "200",
+    "target": "/wp-content/uploads/2026/03/IMG_6406-scaled.jpg",
+    "checks": {
+      "GET": [
+        200,
+        "",
+        0
+      ],
+      "HEAD": [
+        200,
+        "",
+        0
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/beta/about/",
+    "decision": "301",
+    "target": "/en/about/",
+    "checks": {
+      "GET": [
+        301,
+        "/en/about/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/en/about/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/av-systems-integrators-have-a-natural-advantage-when-it-comes-to-digital-signage-systems-for-hospitals/",
+    "decision": "404",
+    "target": null,
+    "checks": {
+      "GET": [
+        404,
+        "",
+        0
+      ],
+      "HEAD": [
+        404,
+        "",
+        0
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/the-future-of-digital-out-of-home-marketing/",
+    "decision": "404",
+    "target": null,
+    "checks": {
+      "GET": [
+        404,
+        "",
+        0
+      ],
+      "HEAD": [
+        404,
+        "",
+        0
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/jcdecaux-research-highlights-effectiveness-of-b2b-airport-advertising-for-reaching-decision-makers/",
+    "decision": "404",
+    "target": null,
+    "checks": {
+      "GET": [
+        404,
+        "",
+        0
+      ],
+      "HEAD": [
+        404,
+        "",
+        0
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/microled-emerging-as-a-next-generation-display-technology/",
+    "decision": "404",
+    "target": null,
+    "checks": {
+      "GET": [
+        404,
+        "",
+        0
+      ],
+      "HEAD": [
+        404,
+        "",
+        0
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/why-google-netflix-and-microsoft-believe-in-billboards/",
+    "decision": "404",
+    "target": null,
+    "checks": {
+      "GET": [
+        404,
+        "",
+        0
+      ],
+      "HEAD": [
+        404,
+        "",
+        0
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/how-will-5g-change-the-future-of-advertising-look-to-ooh-for-answers/",
+    "decision": "404",
+    "target": null,
+    "checks": {
+      "GET": [
+        404,
+        "",
+        0
+      ],
+      "HEAD": [
+        404,
+        "",
+        0
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/how-location-data-can-predict-interests-better-than-online-data-and-what-this-means-for-out-of-home/",
+    "decision": "404",
+    "target": null,
+    "checks": {
+      "GET": [
+        404,
+        "",
+        0
+      ],
+      "HEAD": [
+        404,
+        "",
+        0
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/what-is-dynamic-digital-signage-content/",
+    "decision": "404",
+    "target": null,
+    "checks": {
+      "GET": [
+        404,
+        "",
+        0
+      ],
+      "HEAD": [
+        404,
+        "",
+        0
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/digital-signage-and-smart-content-a-match-made-in-heaven/",
+    "decision": "404",
+    "target": null,
+    "checks": {
+      "GET": [
+        404,
+        "",
+        0
+      ],
+      "HEAD": [
+        404,
+        "",
+        0
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/p10-outdoor-led-screen-videotron/",
+    "decision": "301",
+    "target": "/en/news/p10-outdoor-led-screen-videotron/",
+    "checks": {
+      "GET": [
+        301,
+        "/en/news/p10-outdoor-led-screen-videotron/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/en/news/p10-outdoor-led-screen-videotron/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/digital-signage-and-programmatic-advertising/",
+    "decision": "301",
+    "target": "/en/news/digital-signage-and-programmatic-advertising/",
+    "checks": {
+      "GET": [
+        301,
+        "/en/news/digital-signage-and-programmatic-advertising/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/en/news/digital-signage-and-programmatic-advertising/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/ilusi-3d-anamorphic-pada-led-display-videotron/",
+    "decision": "404",
+    "target": null,
+    "checks": {
+      "GET": [
+        404,
+        "",
+        0
+      ],
+      "HEAD": [
+        404,
+        "",
+        0
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/virtual-event-hanan-attaki-meteora/",
+    "decision": "301",
+    "target": "/id/news/virtual-event-hanan-attaki-meteora/",
+    "checks": {
+      "GET": [
+        301,
+        "/id/news/virtual-event-hanan-attaki-meteora/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/news/virtual-event-hanan-attaki-meteora/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/rutinitas-perawatan-videotron-dengan-melakukan-pencucian/",
+    "decision": "301",
+    "target": "/id/news/rutinitas-perawatan-videotron-dengan-melakukan-pencucian/",
+    "checks": {
+      "GET": [
+        301,
+        "/id/news/rutinitas-perawatan-videotron-dengan-melakukan-pencucian/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/news/rutinitas-perawatan-videotron-dengan-melakukan-pencucian/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/pentingnya-kalibrasi-ulang-pada-videotron/",
+    "decision": "301",
+    "target": "/id/news/pentingnya-kalibrasi-ulang-pada-videotron/",
+    "checks": {
+      "GET": [
+        301,
+        "/id/news/pentingnya-kalibrasi-ulang-pada-videotron/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/news/pentingnya-kalibrasi-ulang-pada-videotron/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/pentingnya-monitoring-pada-media-publikasi-indoor-dan-outdoor/",
+    "decision": "301",
+    "target": "/id/news/pentingnya-monitoring-pada-media-publikasi-indoor-dan-outdoor/",
+    "checks": {
+      "GET": [
+        301,
+        "/id/news/pentingnya-monitoring-pada-media-publikasi-indoor-dan-outdoor/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/news/pentingnya-monitoring-pada-media-publikasi-indoor-dan-outdoor/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/cms-dalam-dooh-dan-digital-signage/",
+    "decision": "301",
+    "target": "/id/news/cms-dalam-dooh-dan-digital-signage/",
+    "checks": {
+      "GET": [
+        301,
+        "/id/news/cms-dalam-dooh-dan-digital-signage/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/news/cms-dalam-dooh-dan-digital-signage/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/event-menkominfo-2021-di-hotel-hilton-bandung/",
+    "decision": "301",
+    "target": "/id/news/event-menkominfo-2021-di-hotel-hilton-bandung/",
+    "checks": {
+      "GET": [
+        301,
+        "/id/news/event-menkominfo-2021-di-hotel-hilton-bandung/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/news/event-menkominfo-2021-di-hotel-hilton-bandung/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/acara-rakernas-bank-rakyat-indonesia-tahun-2021/",
+    "decision": "301",
+    "target": "/id/news/acara-rakernas-bank-rakyat-indonesia-tahun-2021/",
+    "checks": {
+      "GET": [
+        301,
+        "/id/news/acara-rakernas-bank-rakyat-indonesia-tahun-2021/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/news/acara-rakernas-bank-rakyat-indonesia-tahun-2021/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/perdana-peluncuran-provider-weave-connect/",
+    "decision": "404",
+    "target": null,
+    "checks": {
+      "GET": [
+        404,
+        "",
+        0
+      ],
+      "HEAD": [
+        404,
+        "",
+        0
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/perlu-diketahui-tentang-digital-signage-dengan-fitur-pendeteksi-wajah/",
+    "decision": "301",
+    "target": "/id/news/perlu-diketahui-tentang-digital-signage-dengan-fitur-pendeteksi-wajah/",
+    "checks": {
+      "GET": [
+        301,
+        "/id/news/perlu-diketahui-tentang-digital-signage-dengan-fitur-pendeteksi-wajah/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/news/perlu-diketahui-tentang-digital-signage-dengan-fitur-pendeteksi-wajah/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/project/paskal-23/",
+    "decision": "404",
+    "target": null,
+    "checks": {
+      "GET": [
+        404,
+        "",
+        0
+      ],
+      "HEAD": [
+        404,
+        "",
+        0
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/mengenal-videotron-atau-layar-led-luar-ruang/",
+    "decision": "404",
+    "target": null,
+    "checks": {
+      "GET": [
+        404,
+        "",
+        0
+      ],
+      "HEAD": [
+        404,
+        "",
+        0
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/apa-itu-digital-signage-bagaimana-dapat-membantu-bisnis-anda/",
+    "decision": "404",
+    "target": null,
+    "checks": {
+      "GET": [
+        404,
+        "",
+        0
+      ],
+      "HEAD": [
+        404,
+        "",
+        0
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/mengenal-media-interaktif/",
+    "decision": "404",
+    "target": null,
+    "checks": {
+      "GET": [
+        404,
+        "",
+        0
+      ],
+      "HEAD": [
+        404,
+        "",
+        0
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/sebuah-event-dan-led-rental/",
+    "decision": "404",
+    "target": null,
+    "checks": {
+      "GET": [
+        404,
+        "",
+        0
+      ],
+      "HEAD": [
+        404,
+        "",
+        0
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/refleksi-ke-mana-arah-industri-ooh-di-tahun-2023/",
+    "decision": "404",
+    "target": null,
+    "checks": {
+      "GET": [
+        404,
+        "",
+        0
+      ],
+      "HEAD": [
+        404,
+        "",
+        0
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/mendukung-teknologi-berkelanjutan-pada-smart-cities-dengan-teknologi-kertas-digital/",
+    "decision": "404",
+    "target": null,
+    "checks": {
+      "GET": [
+        404,
+        "",
+        0
+      ],
+      "HEAD": [
+        404,
+        "",
+        0
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/digital-signage-terhubunganya-kota-dan-warganya-dalam-era-smart-city/",
+    "decision": "404",
+    "target": null,
+    "checks": {
+      "GET": [
+        404,
+        "",
+        0
+      ],
+      "HEAD": [
+        404,
+        "",
+        0
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/peran-videotron-dalam-meningkatkan-pengalaman-publik-di-ruang-kota/",
+    "decision": "301",
+    "target": "/id/news/peran-videotron-dalam-meningkatkan-pengalaman-publik-di-ruang-kota/",
+    "checks": {
+      "GET": [
+        301,
+        "/id/news/peran-videotron-dalam-meningkatkan-pengalaman-publik-di-ruang-kota/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/news/peran-videotron-dalam-meningkatkan-pengalaman-publik-di-ruang-kota/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/led-videotron-yang-memukau-dan-interactive-displays-yang-mengundang-keterlibatan-inovasi-teknologi-untuk-masa-depan/",
+    "decision": "301",
+    "target": "/id/news/led-videotron-yang-memukau-dan-interactive-displays-yang-mengundang-keterlibatan-inovasi-teknologi-untuk-masa-depan/",
+    "checks": {
+      "GET": [
+        301,
+        "/id/news/led-videotron-yang-memukau-dan-interactive-displays-yang-mengundang-keterlibatan-inovasi-teknologi-untuk-masa-depan/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/news/led-videotron-yang-memukau-dan-interactive-displays-yang-mengundang-keterlibatan-inovasi-teknologi-untuk-masa-depan/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/professional-lighting-untuk-nuansa-sempurna-rahasia-menciptakan-atmosfer-yang-menakjubkan/",
+    "decision": "404",
+    "target": null,
+    "checks": {
+      "GET": [
+        404,
+        "",
+        0
+      ],
+      "HEAD": [
+        404,
+        "",
+        0
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/peran-videotron-dalam-memperkaya-pengalaman-masyarakat-di-ruang-kota/",
+    "decision": "301",
+    "target": "/id/news/peran-videotron-dalam-meningkatkan-pengalaman-publik-di-ruang-kota/",
+    "checks": {
+      "GET": [
+        301,
+        "/id/news/peran-videotron-dalam-meningkatkan-pengalaman-publik-di-ruang-kota/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/news/peran-videotron-dalam-meningkatkan-pengalaman-publik-di-ruang-kota/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/transformasi-iklan-out-of-home-digital-dooh-di-2025/",
+    "decision": "301",
+    "target": "/id/news/transformasi-iklan-out-of-home-digital-dooh-di-2025/",
+    "checks": {
+      "GET": [
+        301,
+        "/id/news/transformasi-iklan-out-of-home-digital-dooh-di-2025/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/news/transformasi-iklan-out-of-home-digital-dooh-di-2025/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/the-future-of-digital-out-of-home-marketing-2/",
+    "decision": "404",
+    "target": null,
+    "checks": {
+      "GET": [
+        404,
+        "",
+        0
+      ],
+      "HEAD": [
+        404,
+        "",
+        0
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/era-digital-saatnya-pindah-media-outdoor-konvensional-ke-videotron/",
+    "decision": "301",
+    "target": "/id/news/era-digital-saatnya-pindah-media-outdoor-konvensional-ke-videotron/",
+    "checks": {
+      "GET": [
+        301,
+        "/id/news/era-digital-saatnya-pindah-media-outdoor-konvensional-ke-videotron/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/news/era-digital-saatnya-pindah-media-outdoor-konvensional-ke-videotron/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/videotron-outdoor-tren-terbaru-dalam-periklanan-luar-ruangan/",
+    "decision": "301",
+    "target": "/id/news/videotron-outdoor-tren-terbaru-dalam-periklanan-luar-ruangan/",
+    "checks": {
+      "GET": [
+        301,
+        "/id/news/videotron-outdoor-tren-terbaru-dalam-periklanan-luar-ruangan/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/news/videotron-outdoor-tren-terbaru-dalam-periklanan-luar-ruangan/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/solusi-led-videotron-dalam-ruangan-indoor/",
+    "decision": "301",
+    "target": "/id/news/solusi-led-videotron-dalam-ruangan-indoor/",
+    "checks": {
+      "GET": [
+        301,
+        "/id/news/solusi-led-videotron-dalam-ruangan-indoor/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/news/solusi-led-videotron-dalam-ruangan-indoor/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/implementasi-letter-sign-dalam-berbagai-aspek-perusahaan/",
+    "decision": "301",
+    "target": "/id/news/implementasi-letter-sign-dalam-berbagai-aspek-perusahaan/",
+    "checks": {
+      "GET": [
+        301,
+        "/id/news/implementasi-letter-sign-dalam-berbagai-aspek-perusahaan/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/news/implementasi-letter-sign-dalam-berbagai-aspek-perusahaan/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/spesifikasi-dan-rekomendasi-teknis-untuk-videotron-indoor-dan-outdoor/",
+    "decision": "301",
+    "target": "/id/news/spesifikasi-dan-rekomendasi-teknis-untuk-videotron-indoor-dan-outdoor/",
+    "checks": {
+      "GET": [
+        301,
+        "/id/news/spesifikasi-dan-rekomendasi-teknis-untuk-videotron-indoor-dan-outdoor/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/news/spesifikasi-dan-rekomendasi-teknis-untuk-videotron-indoor-dan-outdoor/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/strategi-pengendalian-videotron-menentukan-jarak-kontrol-dan-pilihan-transmisi-sinyal/",
+    "decision": "301",
+    "target": "/id/news/strategi-pengendalian-videotron-menentukan-jarak-kontrol-dan-pilihan-transmisi-sinyal/",
+    "checks": {
+      "GET": [
+        301,
+        "/id/news/strategi-pengendalian-videotron-menentukan-jarak-kontrol-dan-pilihan-transmisi-sinyal/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/news/strategi-pengendalian-videotron-menentukan-jarak-kontrol-dan-pilihan-transmisi-sinyal/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/mengenal-tipe-tipe-led-videotron-smd-dip-cob-transparent-dip/",
+    "decision": "301",
+    "target": "/id/news/mengenal-tipe-tipe-led-videotron-smd-dip-cob-transparent-dip/",
+    "checks": {
+      "GET": [
+        301,
+        "/id/news/mengenal-tipe-tipe-led-videotron-smd-dip-cob-transparent-dip/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/news/mengenal-tipe-tipe-led-videotron-smd-dip-cob-transparent-dip/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/mengenal-manfaat-dan-fungsi-dari-panel-listrik/",
+    "decision": "301",
+    "target": "/id/news/mengenal-manfaat-dan-fungsi-dari-panel-listrik/",
+    "checks": {
+      "GET": [
+        301,
+        "/id/news/mengenal-manfaat-dan-fungsi-dari-panel-listrik/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/news/mengenal-manfaat-dan-fungsi-dari-panel-listrik/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/fungsi-dan-cara-kerja-power-supply-jantung-dari-sistem-videotron/",
+    "decision": "301",
+    "target": "/id/news/fungsi-dan-cara-kerja-power-supply-jantung-dari-sistem-videotron/",
+    "checks": {
+      "GET": [
+        301,
+        "/id/news/fungsi-dan-cara-kerja-power-supply-jantung-dari-sistem-videotron/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/news/fungsi-dan-cara-kerja-power-supply-jantung-dari-sistem-videotron/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/memaksimalkan-efesiensi-energi-dan-keamanan-dengan-panel-kontrol-videotron/",
+    "decision": "301",
+    "target": "/id/news/memaksimalkan-efesiensi-energi-dan-keamanan-dengan-panel-kontrol-videotron/",
+    "checks": {
+      "GET": [
+        301,
+        "/id/news/memaksimalkan-efesiensi-energi-dan-keamanan-dengan-panel-kontrol-videotron/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/news/memaksimalkan-efesiensi-energi-dan-keamanan-dengan-panel-kontrol-videotron/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/berapa-konsumsi-listrik-videotron-ini-yang-harus-kamu-ketahui/",
+    "decision": "301",
+    "target": "/id/news/berapa-konsumsi-listrik-videotron-ini-yang-harus-kamu-ketahui/",
+    "checks": {
+      "GET": [
+        301,
+        "/id/news/berapa-konsumsi-listrik-videotron-ini-yang-harus-kamu-ketahui/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/news/berapa-konsumsi-listrik-videotron-ini-yang-harus-kamu-ketahui/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/apa-yang-terjadi-jika-videotron-terkena-air-atau-panas-berlebih/",
+    "decision": "301",
+    "target": "/id/news/apa-yang-terjadi-jika-videotron-terkena-air-atau-panas-berlebih/",
+    "checks": {
+      "GET": [
+        301,
+        "/id/news/apa-yang-terjadi-jika-videotron-terkena-air-atau-panas-berlebih/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/news/apa-yang-terjadi-jika-videotron-terkena-air-atau-panas-berlebih/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/project/chelseas-birthday-party/",
+    "decision": "404",
+    "target": null,
+    "checks": {
+      "GET": [
+        404,
+        "",
+        0
+      ],
+      "HEAD": [
+        404,
+        "",
+        0
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/apa-yang-menyebabkan-layar-videotron-berkedip-flicker/",
+    "decision": "301",
+    "target": "/id/news/apa-yang-menyebabkan-layar-videotron-berkedip-flicker/",
+    "checks": {
+      "GET": [
+        301,
+        "/id/news/apa-yang-menyebabkan-layar-videotron-berkedip-flicker/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/news/apa-yang-menyebabkan-layar-videotron-berkedip-flicker/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/apa-itu-refresh-rate-dalam-videotron-dan-kenapa-penting/",
+    "decision": "301",
+    "target": "/id/news/apa-itu-refresh-rate-dalam-videotron-dan-kenapa-penting/",
+    "checks": {
+      "GET": [
+        301,
+        "/id/news/apa-itu-refresh-rate-dalam-videotron-dan-kenapa-penting/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/news/apa-itu-refresh-rate-dalam-videotron-dan-kenapa-penting/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/pasang-videotron-di-permukaan-tidak-rata-ini-tips-supaya-rata-dan-aman/",
+    "decision": "301",
+    "target": "/id/news/pasang-videotron-di-permukaan-tidak-rata-ini-tips-supaya-rata-dan-aman/",
+    "checks": {
+      "GET": [
+        301,
+        "/id/news/pasang-videotron-di-permukaan-tidak-rata-ini-tips-supaya-rata-dan-aman/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/news/pasang-videotron-di-permukaan-tidak-rata-ini-tips-supaya-rata-dan-aman/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/ghosting-di-videotron-bikin-risih-begini-cara-mengatasinya/",
+    "decision": "301",
+    "target": "/id/news/ghosting-di-videotron-bikin-risih-begini-cara-mengatasinya/",
+    "checks": {
+      "GET": [
+        301,
+        "/id/news/ghosting-di-videotron-bikin-risih-begini-cara-mengatasinya/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/news/ghosting-di-videotron-bikin-risih-begini-cara-mengatasinya/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/fan-dalam-kabinet-videotron-agar-tidak-overheat-ini-cara-kerjanya/",
+    "decision": "301",
+    "target": "/id/news/fan-dalam-kabinet-videotron-agar-tidak-overheat-ini-cara-kerjanya/",
+    "checks": {
+      "GET": [
+        301,
+        "/id/news/fan-dalam-kabinet-videotron-agar-tidak-overheat-ini-cara-kerjanya/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/news/fan-dalam-kabinet-videotron-agar-tidak-overheat-ini-cara-kerjanya/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/konten-sudah-dikirim-tapi-layar-tetap-hitam-ini-kemungkinan-penyebabnya/",
+    "decision": "301",
+    "target": "/id/news/konten-sudah-dikirim-tapi-layar-tetap-hitam-ini-kemungkinan-penyebabnya/",
+    "checks": {
+      "GET": [
+        301,
+        "/id/news/konten-sudah-dikirim-tapi-layar-tetap-hitam-ini-kemungkinan-penyebabnya/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/news/konten-sudah-dikirim-tapi-layar-tetap-hitam-ini-kemungkinan-penyebabnya/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/konten-sudah-nyala-tapi-tidak-ada-suara-kenapa/",
+    "decision": "301",
+    "target": "/id/news/konten-sudah-nyala-tapi-tidak-ada-suara-kenapa/",
+    "checks": {
+      "GET": [
+        301,
+        "/id/news/konten-sudah-nyala-tapi-tidak-ada-suara-kenapa/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/news/konten-sudah-nyala-tapi-tidak-ada-suara-kenapa/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/tampilan-videotron-delay-saat-live-event-ini-3-faktor-utamanya/",
+    "decision": "301",
+    "target": "/id/news/tampilan-videotron-delay-saat-live-event-ini-3-faktor-utamanya/",
+    "checks": {
+      "GET": [
+        301,
+        "/id/news/tampilan-videotron-delay-saat-live-event-ini-3-faktor-utamanya/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/news/tampilan-videotron-delay-saat-live-event-ini-3-faktor-utamanya/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/kenapa-videotron-terlihat-redup-saat-siang-hari/",
+    "decision": "301",
+    "target": "/id/news/kenapa-videotron-terlihat-redup-saat-siang-hari/",
+    "checks": {
+      "GET": [
+        301,
+        "/id/news/kenapa-videotron-terlihat-redup-saat-siang-hari/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/news/kenapa-videotron-terlihat-redup-saat-siang-hari/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/modul-videotron-blank-sebagian-kenali-penyebab-dan-cara-mengatasinya/",
+    "decision": "301",
+    "target": "/id/news/modul-videotron-blank-sebagian-kenali-penyebab-dan-cara-mengatasinya/",
+    "checks": {
+      "GET": [
+        301,
+        "/id/news/modul-videotron-blank-sebagian-kenali-penyebab-dan-cara-mengatasinya/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/news/modul-videotron-blank-sebagian-kenali-penyebab-dan-cara-mengatasinya/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/pasang-videotron-outdoor-waspadai-posisi-matahari-dan-arah-pantulan-cahaya-2/",
+    "decision": "301",
+    "target": "/id/news/pasang-videotron-outdoor-waspadai-posisi-matahari-dan-arah-pantulan-cahaya-2/",
+    "checks": {
+      "GET": [
+        301,
+        "/id/news/pasang-videotron-outdoor-waspadai-posisi-matahari-dan-arah-pantulan-cahaya-2/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/news/pasang-videotron-outdoor-waspadai-posisi-matahari-dan-arah-pantulan-cahaya-2/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/faktor-yang-menentukan-kualitas-gambar-videotron-bukan-hanya-resolusi/",
+    "decision": "301",
+    "target": "/id/news/faktor-yang-menentukan-kualitas-gambar-videotron-bukan-hanya-resolusi/",
+    "checks": {
+      "GET": [
+        301,
+        "/id/news/faktor-yang-menentukan-kualitas-gambar-videotron-bukan-hanya-resolusi/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/news/faktor-yang-menentukan-kualitas-gambar-videotron-bukan-hanya-resolusi/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/apa-itu-tampilan-led-display-immersive/",
+    "decision": "301",
+    "target": "/id/news/apa-itu-tampilan-led-display-immersive/",
+    "checks": {
+      "GET": [
+        301,
+        "/id/news/apa-itu-tampilan-led-display-immersive/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/news/apa-itu-tampilan-led-display-immersive/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/mengapa-led-menjadi-senjata-rahasia-pemasaran-produk-di-era-digital/",
+    "decision": "301",
+    "target": "/id/news/mengapa-led-menjadi-senjata-rahasia-pemasaran-produk-di-era-digital/",
+    "checks": {
+      "GET": [
+        301,
+        "/id/news/mengapa-led-menjadi-senjata-rahasia-pemasaran-produk-di-era-digital/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/news/mengapa-led-menjadi-senjata-rahasia-pemasaran-produk-di-era-digital/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/transformasi-ruang-kelas-dari-konvensional-ke-smartroom-berbasis-ipad/",
+    "decision": "301",
+    "target": "/id/news/transformasi-ruang-kelas-dari-konvensional-ke-smartroom-berbasis-ipad/",
+    "checks": {
+      "GET": [
+        301,
+        "/id/news/transformasi-ruang-kelas-dari-konvensional-ke-smartroom-berbasis-ipad/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/news/transformasi-ruang-kelas-dari-konvensional-ke-smartroom-berbasis-ipad/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?p=2169",
+    "decision": "404",
+    "target": null,
+    "checks": {
+      "GET": [
+        404,
+        "",
+        0
+      ],
+      "HEAD": [
+        404,
+        "",
+        0
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?p=2184",
+    "decision": "404",
+    "target": null,
+    "checks": {
+      "GET": [
+        404,
+        "",
+        0
+      ],
+      "HEAD": [
+        404,
+        "",
+        0
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?p=2187",
+    "decision": "404",
+    "target": null,
+    "checks": {
+      "GET": [
+        404,
+        "",
+        0
+      ],
+      "HEAD": [
+        404,
+        "",
+        0
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?p=2196",
+    "decision": "404",
+    "target": null,
+    "checks": {
+      "GET": [
+        404,
+        "",
+        0
+      ],
+      "HEAD": [
+        404,
+        "",
+        0
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?p=2200",
+    "decision": "404",
+    "target": null,
+    "checks": {
+      "GET": [
+        404,
+        "",
+        0
+      ],
+      "HEAD": [
+        404,
+        "",
+        0
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?p=2202",
+    "decision": "404",
+    "target": null,
+    "checks": {
+      "GET": [
+        404,
+        "",
+        0
+      ],
+      "HEAD": [
+        404,
+        "",
+        0
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?p=2206",
+    "decision": "404",
+    "target": null,
+    "checks": {
+      "GET": [
+        404,
+        "",
+        0
+      ],
+      "HEAD": [
+        404,
+        "",
+        0
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?p=2209",
+    "decision": "404",
+    "target": null,
+    "checks": {
+      "GET": [
+        404,
+        "",
+        0
+      ],
+      "HEAD": [
+        404,
+        "",
+        0
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?p=2213",
+    "decision": "404",
+    "target": null,
+    "checks": {
+      "GET": [
+        404,
+        "",
+        0
+      ],
+      "HEAD": [
+        404,
+        "",
+        0
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?p=2216",
+    "decision": "301",
+    "target": "/en/news/p10-outdoor-led-screen-videotron/",
+    "checks": {
+      "GET": [
+        301,
+        "/en/news/p10-outdoor-led-screen-videotron/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/en/news/p10-outdoor-led-screen-videotron/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?p=2219",
+    "decision": "301",
+    "target": "/en/news/digital-signage-and-programmatic-advertising/",
+    "checks": {
+      "GET": [
+        301,
+        "/en/news/digital-signage-and-programmatic-advertising/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/en/news/digital-signage-and-programmatic-advertising/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?p=2244",
+    "decision": "404",
+    "target": null,
+    "checks": {
+      "GET": [
+        404,
+        "",
+        0
+      ],
+      "HEAD": [
+        404,
+        "",
+        0
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?p=2257",
+    "decision": "301",
+    "target": "/id/news/virtual-event-hanan-attaki-meteora/",
+    "checks": {
+      "GET": [
+        301,
+        "/id/news/virtual-event-hanan-attaki-meteora/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/news/virtual-event-hanan-attaki-meteora/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?p=2273",
+    "decision": "301",
+    "target": "/id/news/rutinitas-perawatan-videotron-dengan-melakukan-pencucian/",
+    "checks": {
+      "GET": [
+        301,
+        "/id/news/rutinitas-perawatan-videotron-dengan-melakukan-pencucian/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/news/rutinitas-perawatan-videotron-dengan-melakukan-pencucian/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?p=2282",
+    "decision": "301",
+    "target": "/id/news/pentingnya-kalibrasi-ulang-pada-videotron/",
+    "checks": {
+      "GET": [
+        301,
+        "/id/news/pentingnya-kalibrasi-ulang-pada-videotron/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/news/pentingnya-kalibrasi-ulang-pada-videotron/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?p=2300",
+    "decision": "301",
+    "target": "/id/news/pentingnya-monitoring-pada-media-publikasi-indoor-dan-outdoor/",
+    "checks": {
+      "GET": [
+        301,
+        "/id/news/pentingnya-monitoring-pada-media-publikasi-indoor-dan-outdoor/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/news/pentingnya-monitoring-pada-media-publikasi-indoor-dan-outdoor/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?p=2312",
+    "decision": "301",
+    "target": "/id/news/cms-dalam-dooh-dan-digital-signage/",
+    "checks": {
+      "GET": [
+        301,
+        "/id/news/cms-dalam-dooh-dan-digital-signage/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/news/cms-dalam-dooh-dan-digital-signage/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?p=2323",
+    "decision": "301",
+    "target": "/id/news/event-menkominfo-2021-di-hotel-hilton-bandung/",
+    "checks": {
+      "GET": [
+        301,
+        "/id/news/event-menkominfo-2021-di-hotel-hilton-bandung/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/news/event-menkominfo-2021-di-hotel-hilton-bandung/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?p=2345",
+    "decision": "301",
+    "target": "/id/news/acara-rakernas-bank-rakyat-indonesia-tahun-2021/",
+    "checks": {
+      "GET": [
+        301,
+        "/id/news/acara-rakernas-bank-rakyat-indonesia-tahun-2021/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/news/acara-rakernas-bank-rakyat-indonesia-tahun-2021/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?p=2355",
+    "decision": "404",
+    "target": null,
+    "checks": {
+      "GET": [
+        404,
+        "",
+        0
+      ],
+      "HEAD": [
+        404,
+        "",
+        0
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?p=2375",
+    "decision": "301",
+    "target": "/id/news/perlu-diketahui-tentang-digital-signage-dengan-fitur-pendeteksi-wajah/",
+    "checks": {
+      "GET": [
+        301,
+        "/id/news/perlu-diketahui-tentang-digital-signage-dengan-fitur-pendeteksi-wajah/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/news/perlu-diketahui-tentang-digital-signage-dengan-fitur-pendeteksi-wajah/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?p=54727",
+    "decision": "404",
+    "target": null,
+    "checks": {
+      "GET": [
+        404,
+        "",
+        0
+      ],
+      "HEAD": [
+        404,
+        "",
+        0
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?p=55003",
+    "decision": "404",
+    "target": null,
+    "checks": {
+      "GET": [
+        404,
+        "",
+        0
+      ],
+      "HEAD": [
+        404,
+        "",
+        0
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?p=55011",
+    "decision": "404",
+    "target": null,
+    "checks": {
+      "GET": [
+        404,
+        "",
+        0
+      ],
+      "HEAD": [
+        404,
+        "",
+        0
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?p=55018",
+    "decision": "404",
+    "target": null,
+    "checks": {
+      "GET": [
+        404,
+        "",
+        0
+      ],
+      "HEAD": [
+        404,
+        "",
+        0
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?p=55027",
+    "decision": "404",
+    "target": null,
+    "checks": {
+      "GET": [
+        404,
+        "",
+        0
+      ],
+      "HEAD": [
+        404,
+        "",
+        0
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?p=55046",
+    "decision": "404",
+    "target": null,
+    "checks": {
+      "GET": [
+        404,
+        "",
+        0
+      ],
+      "HEAD": [
+        404,
+        "",
+        0
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?p=55052",
+    "decision": "404",
+    "target": null,
+    "checks": {
+      "GET": [
+        404,
+        "",
+        0
+      ],
+      "HEAD": [
+        404,
+        "",
+        0
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?p=55077",
+    "decision": "404",
+    "target": null,
+    "checks": {
+      "GET": [
+        404,
+        "",
+        0
+      ],
+      "HEAD": [
+        404,
+        "",
+        0
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?p=55092",
+    "decision": "301",
+    "target": "/id/news/peran-videotron-dalam-meningkatkan-pengalaman-publik-di-ruang-kota/",
+    "checks": {
+      "GET": [
+        301,
+        "/id/news/peran-videotron-dalam-meningkatkan-pengalaman-publik-di-ruang-kota/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/news/peran-videotron-dalam-meningkatkan-pengalaman-publik-di-ruang-kota/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?p=55125",
+    "decision": "301",
+    "target": "/id/news/led-videotron-yang-memukau-dan-interactive-displays-yang-mengundang-keterlibatan-inovasi-teknologi-untuk-masa-depan/",
+    "checks": {
+      "GET": [
+        301,
+        "/id/news/led-videotron-yang-memukau-dan-interactive-displays-yang-mengundang-keterlibatan-inovasi-teknologi-untuk-masa-depan/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/news/led-videotron-yang-memukau-dan-interactive-displays-yang-mengundang-keterlibatan-inovasi-teknologi-untuk-masa-depan/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?p=55138",
+    "decision": "404",
+    "target": null,
+    "checks": {
+      "GET": [
+        404,
+        "",
+        0
+      ],
+      "HEAD": [
+        404,
+        "",
+        0
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?p=55149",
+    "decision": "301",
+    "target": "/id/news/peran-videotron-dalam-meningkatkan-pengalaman-publik-di-ruang-kota/",
+    "checks": {
+      "GET": [
+        301,
+        "/id/news/peran-videotron-dalam-meningkatkan-pengalaman-publik-di-ruang-kota/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/news/peran-videotron-dalam-meningkatkan-pengalaman-publik-di-ruang-kota/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?p=55172",
+    "decision": "301",
+    "target": "/id/news/transformasi-iklan-out-of-home-digital-dooh-di-2025/",
+    "checks": {
+      "GET": [
+        301,
+        "/id/news/transformasi-iklan-out-of-home-digital-dooh-di-2025/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/news/transformasi-iklan-out-of-home-digital-dooh-di-2025/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?p=55179",
+    "decision": "404",
+    "target": null,
+    "checks": {
+      "GET": [
+        404,
+        "",
+        0
+      ],
+      "HEAD": [
+        404,
+        "",
+        0
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?p=55192",
+    "decision": "301",
+    "target": "/id/news/era-digital-saatnya-pindah-media-outdoor-konvensional-ke-videotron/",
+    "checks": {
+      "GET": [
+        301,
+        "/id/news/era-digital-saatnya-pindah-media-outdoor-konvensional-ke-videotron/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/news/era-digital-saatnya-pindah-media-outdoor-konvensional-ke-videotron/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?p=55205",
+    "decision": "301",
+    "target": "/id/news/videotron-outdoor-tren-terbaru-dalam-periklanan-luar-ruangan/",
+    "checks": {
+      "GET": [
+        301,
+        "/id/news/videotron-outdoor-tren-terbaru-dalam-periklanan-luar-ruangan/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/news/videotron-outdoor-tren-terbaru-dalam-periklanan-luar-ruangan/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?p=55212",
+    "decision": "301",
+    "target": "/id/news/solusi-led-videotron-dalam-ruangan-indoor/",
+    "checks": {
+      "GET": [
+        301,
+        "/id/news/solusi-led-videotron-dalam-ruangan-indoor/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/news/solusi-led-videotron-dalam-ruangan-indoor/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?p=55218",
+    "decision": "301",
+    "target": "/id/news/implementasi-letter-sign-dalam-berbagai-aspek-perusahaan/",
+    "checks": {
+      "GET": [
+        301,
+        "/id/news/implementasi-letter-sign-dalam-berbagai-aspek-perusahaan/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/news/implementasi-letter-sign-dalam-berbagai-aspek-perusahaan/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?p=55225",
+    "decision": "301",
+    "target": "/id/news/spesifikasi-dan-rekomendasi-teknis-untuk-videotron-indoor-dan-outdoor/",
+    "checks": {
+      "GET": [
+        301,
+        "/id/news/spesifikasi-dan-rekomendasi-teknis-untuk-videotron-indoor-dan-outdoor/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/news/spesifikasi-dan-rekomendasi-teknis-untuk-videotron-indoor-dan-outdoor/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?p=55249",
+    "decision": "301",
+    "target": "/id/news/strategi-pengendalian-videotron-menentukan-jarak-kontrol-dan-pilihan-transmisi-sinyal/",
+    "checks": {
+      "GET": [
+        301,
+        "/id/news/strategi-pengendalian-videotron-menentukan-jarak-kontrol-dan-pilihan-transmisi-sinyal/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/news/strategi-pengendalian-videotron-menentukan-jarak-kontrol-dan-pilihan-transmisi-sinyal/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?p=55259",
+    "decision": "301",
+    "target": "/id/news/mengenal-tipe-tipe-led-videotron-smd-dip-cob-transparent-dip/",
+    "checks": {
+      "GET": [
+        301,
+        "/id/news/mengenal-tipe-tipe-led-videotron-smd-dip-cob-transparent-dip/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/news/mengenal-tipe-tipe-led-videotron-smd-dip-cob-transparent-dip/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?p=55276",
+    "decision": "301",
+    "target": "/id/news/mengenal-manfaat-dan-fungsi-dari-panel-listrik/",
+    "checks": {
+      "GET": [
+        301,
+        "/id/news/mengenal-manfaat-dan-fungsi-dari-panel-listrik/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/news/mengenal-manfaat-dan-fungsi-dari-panel-listrik/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?p=55290",
+    "decision": "301",
+    "target": "/id/news/fungsi-dan-cara-kerja-power-supply-jantung-dari-sistem-videotron/",
+    "checks": {
+      "GET": [
+        301,
+        "/id/news/fungsi-dan-cara-kerja-power-supply-jantung-dari-sistem-videotron/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/news/fungsi-dan-cara-kerja-power-supply-jantung-dari-sistem-videotron/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?p=55293",
+    "decision": "301",
+    "target": "/id/news/memaksimalkan-efesiensi-energi-dan-keamanan-dengan-panel-kontrol-videotron/",
+    "checks": {
+      "GET": [
+        301,
+        "/id/news/memaksimalkan-efesiensi-energi-dan-keamanan-dengan-panel-kontrol-videotron/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/news/memaksimalkan-efesiensi-energi-dan-keamanan-dengan-panel-kontrol-videotron/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?p=55310",
+    "decision": "301",
+    "target": "/id/news/berapa-konsumsi-listrik-videotron-ini-yang-harus-kamu-ketahui/",
+    "checks": {
+      "GET": [
+        301,
+        "/id/news/berapa-konsumsi-listrik-videotron-ini-yang-harus-kamu-ketahui/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/news/berapa-konsumsi-listrik-videotron-ini-yang-harus-kamu-ketahui/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?p=55325",
+    "decision": "301",
+    "target": "/id/news/apa-yang-terjadi-jika-videotron-terkena-air-atau-panas-berlebih/",
+    "checks": {
+      "GET": [
+        301,
+        "/id/news/apa-yang-terjadi-jika-videotron-terkena-air-atau-panas-berlebih/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/news/apa-yang-terjadi-jika-videotron-terkena-air-atau-panas-berlebih/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?p=55338",
+    "decision": "404",
+    "target": null,
+    "checks": {
+      "GET": [
+        404,
+        "",
+        0
+      ],
+      "HEAD": [
+        404,
+        "",
+        0
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?p=55343",
+    "decision": "301",
+    "target": "/id/news/apa-yang-menyebabkan-layar-videotron-berkedip-flicker/",
+    "checks": {
+      "GET": [
+        301,
+        "/id/news/apa-yang-menyebabkan-layar-videotron-berkedip-flicker/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/news/apa-yang-menyebabkan-layar-videotron-berkedip-flicker/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?p=55347",
+    "decision": "301",
+    "target": "/id/news/apa-itu-refresh-rate-dalam-videotron-dan-kenapa-penting/",
+    "checks": {
+      "GET": [
+        301,
+        "/id/news/apa-itu-refresh-rate-dalam-videotron-dan-kenapa-penting/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/news/apa-itu-refresh-rate-dalam-videotron-dan-kenapa-penting/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?p=55351",
+    "decision": "301",
+    "target": "/id/news/pasang-videotron-di-permukaan-tidak-rata-ini-tips-supaya-rata-dan-aman/",
+    "checks": {
+      "GET": [
+        301,
+        "/id/news/pasang-videotron-di-permukaan-tidak-rata-ini-tips-supaya-rata-dan-aman/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/news/pasang-videotron-di-permukaan-tidak-rata-ini-tips-supaya-rata-dan-aman/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?p=55358",
+    "decision": "301",
+    "target": "/id/news/ghosting-di-videotron-bikin-risih-begini-cara-mengatasinya/",
+    "checks": {
+      "GET": [
+        301,
+        "/id/news/ghosting-di-videotron-bikin-risih-begini-cara-mengatasinya/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/news/ghosting-di-videotron-bikin-risih-begini-cara-mengatasinya/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?p=55362",
+    "decision": "301",
+    "target": "/id/news/fan-dalam-kabinet-videotron-agar-tidak-overheat-ini-cara-kerjanya/",
+    "checks": {
+      "GET": [
+        301,
+        "/id/news/fan-dalam-kabinet-videotron-agar-tidak-overheat-ini-cara-kerjanya/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/news/fan-dalam-kabinet-videotron-agar-tidak-overheat-ini-cara-kerjanya/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?p=55375",
+    "decision": "301",
+    "target": "/id/news/konten-sudah-dikirim-tapi-layar-tetap-hitam-ini-kemungkinan-penyebabnya/",
+    "checks": {
+      "GET": [
+        301,
+        "/id/news/konten-sudah-dikirim-tapi-layar-tetap-hitam-ini-kemungkinan-penyebabnya/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/news/konten-sudah-dikirim-tapi-layar-tetap-hitam-ini-kemungkinan-penyebabnya/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?p=55379",
+    "decision": "301",
+    "target": "/id/news/konten-sudah-nyala-tapi-tidak-ada-suara-kenapa/",
+    "checks": {
+      "GET": [
+        301,
+        "/id/news/konten-sudah-nyala-tapi-tidak-ada-suara-kenapa/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/news/konten-sudah-nyala-tapi-tidak-ada-suara-kenapa/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?p=55383",
+    "decision": "301",
+    "target": "/id/news/tampilan-videotron-delay-saat-live-event-ini-3-faktor-utamanya/",
+    "checks": {
+      "GET": [
+        301,
+        "/id/news/tampilan-videotron-delay-saat-live-event-ini-3-faktor-utamanya/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/news/tampilan-videotron-delay-saat-live-event-ini-3-faktor-utamanya/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?p=55386",
+    "decision": "301",
+    "target": "/id/news/kenapa-videotron-terlihat-redup-saat-siang-hari/",
+    "checks": {
+      "GET": [
+        301,
+        "/id/news/kenapa-videotron-terlihat-redup-saat-siang-hari/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/news/kenapa-videotron-terlihat-redup-saat-siang-hari/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?p=55389",
+    "decision": "301",
+    "target": "/id/news/modul-videotron-blank-sebagian-kenali-penyebab-dan-cara-mengatasinya/",
+    "checks": {
+      "GET": [
+        301,
+        "/id/news/modul-videotron-blank-sebagian-kenali-penyebab-dan-cara-mengatasinya/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/news/modul-videotron-blank-sebagian-kenali-penyebab-dan-cara-mengatasinya/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?p=55440",
+    "decision": "301",
+    "target": "/id/news/pasang-videotron-outdoor-waspadai-posisi-matahari-dan-arah-pantulan-cahaya-2/",
+    "checks": {
+      "GET": [
+        301,
+        "/id/news/pasang-videotron-outdoor-waspadai-posisi-matahari-dan-arah-pantulan-cahaya-2/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/news/pasang-videotron-outdoor-waspadai-posisi-matahari-dan-arah-pantulan-cahaya-2/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?p=55471",
+    "decision": "301",
+    "target": "/id/news/faktor-yang-menentukan-kualitas-gambar-videotron-bukan-hanya-resolusi/",
+    "checks": {
+      "GET": [
+        301,
+        "/id/news/faktor-yang-menentukan-kualitas-gambar-videotron-bukan-hanya-resolusi/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/news/faktor-yang-menentukan-kualitas-gambar-videotron-bukan-hanya-resolusi/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?p=55474",
+    "decision": "301",
+    "target": "/id/news/apa-itu-tampilan-led-display-immersive/",
+    "checks": {
+      "GET": [
+        301,
+        "/id/news/apa-itu-tampilan-led-display-immersive/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/news/apa-itu-tampilan-led-display-immersive/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?p=55489",
+    "decision": "301",
+    "target": "/id/news/mengapa-led-menjadi-senjata-rahasia-pemasaran-produk-di-era-digital/",
+    "checks": {
+      "GET": [
+        301,
+        "/id/news/mengapa-led-menjadi-senjata-rahasia-pemasaran-produk-di-era-digital/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/news/mengapa-led-menjadi-senjata-rahasia-pemasaran-produk-di-era-digital/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?p=55517",
+    "decision": "301",
+    "target": "/id/news/transformasi-ruang-kelas-dari-konvensional-ke-smartroom-berbasis-ipad/",
+    "checks": {
+      "GET": [
+        301,
+        "/id/news/transformasi-ruang-kelas-dari-konvensional-ke-smartroom-berbasis-ipad/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/news/transformasi-ruang-kelas-dari-konvensional-ke-smartroom-berbasis-ipad/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/wp-content/uploads/2020/10/1500x1000-4.jpg",
+    "decision": "301",
+    "target": "/media/imported/a7beadb6-3e0c-51e4-8592-4720557c68ca.jpg",
+    "checks": {
+      "GET": [
+        301,
+        "/media/imported/a7beadb6-3e0c-51e4-8592-4720557c68ca.jpg",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/media/imported/a7beadb6-3e0c-51e4-8592-4720557c68ca.jpg",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?attachment_id=1816",
+    "decision": "301",
+    "target": "/media/imported/a7beadb6-3e0c-51e4-8592-4720557c68ca.jpg",
+    "checks": {
+      "GET": [
+        301,
+        "/media/imported/a7beadb6-3e0c-51e4-8592-4720557c68ca.jpg",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/media/imported/a7beadb6-3e0c-51e4-8592-4720557c68ca.jpg",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/wp-content/uploads/2021/02/VHf7mmGFE9AcyphmtzvqJD-650-80.png",
+    "decision": "301",
+    "target": "/media/imported/adf1991e-542b-5a24-8850-b8de8ea1bc57.png",
+    "checks": {
+      "GET": [
+        301,
+        "/media/imported/adf1991e-542b-5a24-8850-b8de8ea1bc57.png",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/media/imported/adf1991e-542b-5a24-8850-b8de8ea1bc57.png",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?attachment_id=2170",
+    "decision": "301",
+    "target": "/media/imported/adf1991e-542b-5a24-8850-b8de8ea1bc57.png",
+    "checks": {
+      "GET": [
+        301,
+        "/media/imported/adf1991e-542b-5a24-8850-b8de8ea1bc57.png",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/media/imported/adf1991e-542b-5a24-8850-b8de8ea1bc57.png",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/wp-content/uploads/2021/02/489336-625x417-1.jpg",
+    "decision": "301",
+    "target": "/media/imported/33e3cd37-3d10-5f8f-88d1-81b6888a47cd.jpg",
+    "checks": {
+      "GET": [
+        301,
+        "/media/imported/33e3cd37-3d10-5f8f-88d1-81b6888a47cd.jpg",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/media/imported/33e3cd37-3d10-5f8f-88d1-81b6888a47cd.jpg",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?attachment_id=2185",
+    "decision": "301",
+    "target": "/media/imported/33e3cd37-3d10-5f8f-88d1-81b6888a47cd.jpg",
+    "checks": {
+      "GET": [
+        301,
+        "/media/imported/33e3cd37-3d10-5f8f-88d1-81b6888a47cd.jpg",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/media/imported/33e3cd37-3d10-5f8f-88d1-81b6888a47cd.jpg",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/wp-content/uploads/2021/02/JCD-B2B-audience-Jupiter-Asset-Management-1024x682-1.jpg",
+    "decision": "301",
+    "target": "/media/imported/b2eff4be-238f-59ab-80c7-99599e01a99a.jpg",
+    "checks": {
+      "GET": [
+        301,
+        "/media/imported/b2eff4be-238f-59ab-80c7-99599e01a99a.jpg",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/media/imported/b2eff4be-238f-59ab-80c7-99599e01a99a.jpg",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?attachment_id=2188",
+    "decision": "301",
+    "target": "/media/imported/b2eff4be-238f-59ab-80c7-99599e01a99a.jpg",
+    "checks": {
+      "GET": [
+        301,
+        "/media/imported/b2eff4be-238f-59ab-80c7-99599e01a99a.jpg",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/media/imported/b2eff4be-238f-59ab-80c7-99599e01a99a.jpg",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/wp-content/uploads/2021/02/Picture1_microled.jpg",
+    "decision": "301",
+    "target": "/media/imported/3de5ca2b-52d7-5db5-8279-953ba699db78.jpg",
+    "checks": {
+      "GET": [
+        301,
+        "/media/imported/3de5ca2b-52d7-5db5-8279-953ba699db78.jpg",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/media/imported/3de5ca2b-52d7-5db5-8279-953ba699db78.jpg",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?attachment_id=2197",
+    "decision": "301",
+    "target": "/media/imported/3de5ca2b-52d7-5db5-8279-953ba699db78.jpg",
+    "checks": {
+      "GET": [
+        301,
+        "/media/imported/3de5ca2b-52d7-5db5-8279-953ba699db78.jpg",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/media/imported/3de5ca2b-52d7-5db5-8279-953ba699db78.jpg",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/wp-content/uploads/2021/02/mvix-digital-signage-corporate-01-1-e1560964261342.png",
+    "decision": "301",
+    "target": "/media/imported/0b9e17ba-a72f-5019-8b48-13f5acd47334.png",
+    "checks": {
+      "GET": [
+        301,
+        "/media/imported/0b9e17ba-a72f-5019-8b48-13f5acd47334.png",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/media/imported/0b9e17ba-a72f-5019-8b48-13f5acd47334.png",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?attachment_id=2214",
+    "decision": "301",
+    "target": "/media/imported/0b9e17ba-a72f-5019-8b48-13f5acd47334.png",
+    "checks": {
+      "GET": [
+        301,
+        "/media/imported/0b9e17ba-a72f-5019-8b48-13f5acd47334.png",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/media/imported/0b9e17ba-a72f-5019-8b48-13f5acd47334.png",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/wp-content/uploads/2021/02/digital-signage-display-screen-768x429-1.jpg",
+    "decision": "301",
+    "target": "/media/imported/83d79aea-7f74-5ae2-8ec3-0bb471a4bd7e.jpg",
+    "checks": {
+      "GET": [
+        301,
+        "/media/imported/83d79aea-7f74-5ae2-8ec3-0bb471a4bd7e.jpg",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/media/imported/83d79aea-7f74-5ae2-8ec3-0bb471a4bd7e.jpg",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?attachment_id=2220",
+    "decision": "301",
+    "target": "/media/imported/83d79aea-7f74-5ae2-8ec3-0bb471a4bd7e.jpg",
+    "checks": {
+      "GET": [
+        301,
+        "/media/imported/83d79aea-7f74-5ae2-8ec3-0bb471a4bd7e.jpg",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/media/imported/83d79aea-7f74-5ae2-8ec3-0bb471a4bd7e.jpg",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/wp-content/uploads/2021/07/Led-Videotron-Ilusi-Anamorphic.jpg",
+    "decision": "301",
+    "target": "/media/imported/076c85eb-b12e-510a-802e-fc43f7bffb31.jpg",
+    "checks": {
+      "GET": [
+        301,
+        "/media/imported/076c85eb-b12e-510a-802e-fc43f7bffb31.jpg",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/media/imported/076c85eb-b12e-510a-802e-fc43f7bffb31.jpg",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?attachment_id=2247",
+    "decision": "301",
+    "target": "/media/imported/076c85eb-b12e-510a-802e-fc43f7bffb31.jpg",
+    "checks": {
+      "GET": [
+        301,
+        "/media/imported/076c85eb-b12e-510a-802e-fc43f7bffb31.jpg",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/media/imported/076c85eb-b12e-510a-802e-fc43f7bffb31.jpg",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/wp-content/uploads/2021/07/Led-Videotron-Ilusi-Anamorphic-1.jpg",
+    "decision": "301",
+    "target": "/media/imported/2d33c49a-ea71-534a-8a8b-2666ad218613.jpg",
+    "checks": {
+      "GET": [
+        301,
+        "/media/imported/2d33c49a-ea71-534a-8a8b-2666ad218613.jpg",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/media/imported/2d33c49a-ea71-534a-8a8b-2666ad218613.jpg",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?attachment_id=2252",
+    "decision": "301",
+    "target": "/media/imported/2d33c49a-ea71-534a-8a8b-2666ad218613.jpg",
+    "checks": {
+      "GET": [
+        301,
+        "/media/imported/2d33c49a-ea71-534a-8a8b-2666ad218613.jpg",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/media/imported/2d33c49a-ea71-534a-8a8b-2666ad218613.jpg",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/wp-content/uploads/2021/08/hanan-attaki-meteora-1.jpg",
+    "decision": "301",
+    "target": "/media/imported/7d2b3589-abe9-5e4d-8eba-7bd5dffabc53.jpg",
+    "checks": {
+      "GET": [
+        301,
+        "/media/imported/7d2b3589-abe9-5e4d-8eba-7bd5dffabc53.jpg",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/media/imported/7d2b3589-abe9-5e4d-8eba-7bd5dffabc53.jpg",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?attachment_id=2261",
+    "decision": "301",
+    "target": "/media/imported/7d2b3589-abe9-5e4d-8eba-7bd5dffabc53.jpg",
+    "checks": {
+      "GET": [
+        301,
+        "/media/imported/7d2b3589-abe9-5e4d-8eba-7bd5dffabc53.jpg",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/media/imported/7d2b3589-abe9-5e4d-8eba-7bd5dffabc53.jpg",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/wp-content/uploads/2021/08/hanan-attaki-meteora-2.jpg",
+    "decision": "301",
+    "target": "/media/imported/dab1c1b5-6e3b-5b80-8713-52ab0bc5ce85.jpg",
+    "checks": {
+      "GET": [
+        301,
+        "/media/imported/dab1c1b5-6e3b-5b80-8713-52ab0bc5ce85.jpg",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/media/imported/dab1c1b5-6e3b-5b80-8713-52ab0bc5ce85.jpg",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?attachment_id=2262",
+    "decision": "301",
+    "target": "/media/imported/dab1c1b5-6e3b-5b80-8713-52ab0bc5ce85.jpg",
+    "checks": {
+      "GET": [
+        301,
+        "/media/imported/dab1c1b5-6e3b-5b80-8713-52ab0bc5ce85.jpg",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/media/imported/dab1c1b5-6e3b-5b80-8713-52ab0bc5ce85.jpg",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/wp-content/uploads/2021/08/hanan-attaki-meteora-3.jpg",
+    "decision": "301",
+    "target": "/media/imported/188b07b4-39f2-5843-8b3a-87bddb16d1cb.jpg",
+    "checks": {
+      "GET": [
+        301,
+        "/media/imported/188b07b4-39f2-5843-8b3a-87bddb16d1cb.jpg",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/media/imported/188b07b4-39f2-5843-8b3a-87bddb16d1cb.jpg",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?attachment_id=2264",
+    "decision": "301",
+    "target": "/media/imported/188b07b4-39f2-5843-8b3a-87bddb16d1cb.jpg",
+    "checks": {
+      "GET": [
+        301,
+        "/media/imported/188b07b4-39f2-5843-8b3a-87bddb16d1cb.jpg",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/media/imported/188b07b4-39f2-5843-8b3a-87bddb16d1cb.jpg",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/wp-content/uploads/2021/08/hanan-attaki-meteora-4.jpg",
+    "decision": "301",
+    "target": "/media/imported/3b5f17fb-b864-570b-869f-98bac4474d3d.jpg",
+    "checks": {
+      "GET": [
+        301,
+        "/media/imported/3b5f17fb-b864-570b-869f-98bac4474d3d.jpg",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/media/imported/3b5f17fb-b864-570b-869f-98bac4474d3d.jpg",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?attachment_id=2265",
+    "decision": "301",
+    "target": "/media/imported/3b5f17fb-b864-570b-869f-98bac4474d3d.jpg",
+    "checks": {
+      "GET": [
+        301,
+        "/media/imported/3b5f17fb-b864-570b-869f-98bac4474d3d.jpg",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/media/imported/3b5f17fb-b864-570b-869f-98bac4474d3d.jpg",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/wp-content/uploads/2021/09/sebelum-pencucian-led.jpeg",
+    "decision": "301",
+    "target": "/media/imported/88e05d6b-714d-5c1d-8ca4-10d5aa483be9.jpeg",
+    "checks": {
+      "GET": [
+        301,
+        "/media/imported/88e05d6b-714d-5c1d-8ca4-10d5aa483be9.jpeg",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/media/imported/88e05d6b-714d-5c1d-8ca4-10d5aa483be9.jpeg",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?attachment_id=2276",
+    "decision": "301",
+    "target": "/media/imported/88e05d6b-714d-5c1d-8ca4-10d5aa483be9.jpeg",
+    "checks": {
+      "GET": [
+        301,
+        "/media/imported/88e05d6b-714d-5c1d-8ca4-10d5aa483be9.jpeg",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/media/imported/88e05d6b-714d-5c1d-8ca4-10d5aa483be9.jpeg",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/wp-content/uploads/2021/09/proses-pencucian-led.jpeg",
+    "decision": "301",
+    "target": "/media/imported/40519d22-bda0-5ee2-8775-d80020b711c8.jpeg",
+    "checks": {
+      "GET": [
+        301,
+        "/media/imported/40519d22-bda0-5ee2-8775-d80020b711c8.jpeg",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/media/imported/40519d22-bda0-5ee2-8775-d80020b711c8.jpeg",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?attachment_id=2277",
+    "decision": "301",
+    "target": "/media/imported/40519d22-bda0-5ee2-8775-d80020b711c8.jpeg",
+    "checks": {
+      "GET": [
+        301,
+        "/media/imported/40519d22-bda0-5ee2-8775-d80020b711c8.jpeg",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/media/imported/40519d22-bda0-5ee2-8775-d80020b711c8.jpeg",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/wp-content/uploads/2021/09/sesudah-pencucian-led.jpeg",
+    "decision": "301",
+    "target": "/media/imported/ae97a6e6-b982-575c-8ca2-790157d85cf7.jpeg",
+    "checks": {
+      "GET": [
+        301,
+        "/media/imported/ae97a6e6-b982-575c-8ca2-790157d85cf7.jpeg",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/media/imported/ae97a6e6-b982-575c-8ca2-790157d85cf7.jpeg",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?attachment_id=2278",
+    "decision": "301",
+    "target": "/media/imported/ae97a6e6-b982-575c-8ca2-790157d85cf7.jpeg",
+    "checks": {
+      "GET": [
+        301,
+        "/media/imported/ae97a6e6-b982-575c-8ca2-790157d85cf7.jpeg",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/media/imported/ae97a6e6-b982-575c-8ca2-790157d85cf7.jpeg",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/wp-content/uploads/2021/09/Monitoring-1.jpg",
+    "decision": "301",
+    "target": "/media/imported/5ca1db1d-e98c-5447-8140-7ae29e279b71.jpg",
+    "checks": {
+      "GET": [
+        301,
+        "/media/imported/5ca1db1d-e98c-5447-8140-7ae29e279b71.jpg",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/media/imported/5ca1db1d-e98c-5447-8140-7ae29e279b71.jpg",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?attachment_id=2305",
+    "decision": "301",
+    "target": "/media/imported/5ca1db1d-e98c-5447-8140-7ae29e279b71.jpg",
+    "checks": {
+      "GET": [
+        301,
+        "/media/imported/5ca1db1d-e98c-5447-8140-7ae29e279b71.jpg",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/media/imported/5ca1db1d-e98c-5447-8140-7ae29e279b71.jpg",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/wp-content/uploads/2021/09/Monitoring-3.jpg",
+    "decision": "301",
+    "target": "/media/imported/f9fb0401-fd7a-5a88-8530-e16133aa7b5c.jpg",
+    "checks": {
+      "GET": [
+        301,
+        "/media/imported/f9fb0401-fd7a-5a88-8530-e16133aa7b5c.jpg",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/media/imported/f9fb0401-fd7a-5a88-8530-e16133aa7b5c.jpg",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?attachment_id=2307",
+    "decision": "301",
+    "target": "/media/imported/f9fb0401-fd7a-5a88-8530-e16133aa7b5c.jpg",
+    "checks": {
+      "GET": [
+        301,
+        "/media/imported/f9fb0401-fd7a-5a88-8530-e16133aa7b5c.jpg",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/media/imported/f9fb0401-fd7a-5a88-8530-e16133aa7b5c.jpg",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/wp-content/uploads/2021/09/brochure-icon-play-2-1-1.jpg",
+    "decision": "301",
+    "target": "/media/imported/79d5b66f-ff98-5cd0-8015-b52e8832c360.jpg",
+    "checks": {
+      "GET": [
+        301,
+        "/media/imported/79d5b66f-ff98-5cd0-8015-b52e8832c360.jpg",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/media/imported/79d5b66f-ff98-5cd0-8015-b52e8832c360.jpg",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?attachment_id=2318",
+    "decision": "301",
+    "target": "/media/imported/79d5b66f-ff98-5cd0-8015-b52e8832c360.jpg",
+    "checks": {
+      "GET": [
+        301,
+        "/media/imported/79d5b66f-ff98-5cd0-8015-b52e8832c360.jpg",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/media/imported/79d5b66f-ff98-5cd0-8015-b52e8832c360.jpg",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/wp-content/uploads/2021/09/Menkominfo-2021.jpg",
+    "decision": "301",
+    "target": "/media/imported/ce6e38ff-c254-5b6f-8af3-245e0b22de34.jpg",
+    "checks": {
+      "GET": [
+        301,
+        "/media/imported/ce6e38ff-c254-5b6f-8af3-245e0b22de34.jpg",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/media/imported/ce6e38ff-c254-5b6f-8af3-245e0b22de34.jpg",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?attachment_id=2329",
+    "decision": "301",
+    "target": "/media/imported/ce6e38ff-c254-5b6f-8af3-245e0b22de34.jpg",
+    "checks": {
+      "GET": [
+        301,
+        "/media/imported/ce6e38ff-c254-5b6f-8af3-245e0b22de34.jpg",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/media/imported/ce6e38ff-c254-5b6f-8af3-245e0b22de34.jpg",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/wp-content/uploads/2021/09/Menkominfo-2021.mp4",
+    "decision": "301",
+    "target": "/media/imported/1212059e-537f-5eec-82d3-cde8d8bc0019.mp4",
+    "checks": {
+      "GET": [
+        301,
+        "/media/imported/1212059e-537f-5eec-82d3-cde8d8bc0019.mp4",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/media/imported/1212059e-537f-5eec-82d3-cde8d8bc0019.mp4",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?attachment_id=2330",
+    "decision": "301",
+    "target": "/media/imported/1212059e-537f-5eec-82d3-cde8d8bc0019.mp4",
+    "checks": {
+      "GET": [
+        301,
+        "/media/imported/1212059e-537f-5eec-82d3-cde8d8bc0019.mp4",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/media/imported/1212059e-537f-5eec-82d3-cde8d8bc0019.mp4",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/wp-content/uploads/2021/10/Rakernas-BRI-2021-1.jpg",
+    "decision": "301",
+    "target": "/media/imported/8436e8f4-4ee2-5d03-8228-0909b1d7372b.jpg",
+    "checks": {
+      "GET": [
+        301,
+        "/media/imported/8436e8f4-4ee2-5d03-8228-0909b1d7372b.jpg",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/media/imported/8436e8f4-4ee2-5d03-8228-0909b1d7372b.jpg",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?attachment_id=2349",
+    "decision": "301",
+    "target": "/media/imported/8436e8f4-4ee2-5d03-8228-0909b1d7372b.jpg",
+    "checks": {
+      "GET": [
+        301,
+        "/media/imported/8436e8f4-4ee2-5d03-8228-0909b1d7372b.jpg",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/media/imported/8436e8f4-4ee2-5d03-8228-0909b1d7372b.jpg",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/wp-content/uploads/2021/10/Rakernas-BRI-2021-2.jpg",
+    "decision": "301",
+    "target": "/media/imported/4d22a1f0-b15e-5a9d-84f3-836d4ce0aa1e.jpg",
+    "checks": {
+      "GET": [
+        301,
+        "/media/imported/4d22a1f0-b15e-5a9d-84f3-836d4ce0aa1e.jpg",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/media/imported/4d22a1f0-b15e-5a9d-84f3-836d4ce0aa1e.jpg",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?attachment_id=2350",
+    "decision": "301",
+    "target": "/media/imported/4d22a1f0-b15e-5a9d-84f3-836d4ce0aa1e.jpg",
+    "checks": {
+      "GET": [
+        301,
+        "/media/imported/4d22a1f0-b15e-5a9d-84f3-836d4ce0aa1e.jpg",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/media/imported/4d22a1f0-b15e-5a9d-84f3-836d4ce0aa1e.jpg",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/wp-content/uploads/2021/10/Rakernas-BRI-2021-3.jpg",
+    "decision": "301",
+    "target": "/media/imported/14e61c62-fbd7-5909-81f7-0ec4b67de3e5.jpg",
+    "checks": {
+      "GET": [
+        301,
+        "/media/imported/14e61c62-fbd7-5909-81f7-0ec4b67de3e5.jpg",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/media/imported/14e61c62-fbd7-5909-81f7-0ec4b67de3e5.jpg",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?attachment_id=2351",
+    "decision": "301",
+    "target": "/media/imported/14e61c62-fbd7-5909-81f7-0ec4b67de3e5.jpg",
+    "checks": {
+      "GET": [
+        301,
+        "/media/imported/14e61c62-fbd7-5909-81f7-0ec4b67de3e5.jpg",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/media/imported/14e61c62-fbd7-5909-81f7-0ec4b67de3e5.jpg",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/wp-content/uploads/2021/10/Weave-Connect-1.jpg",
+    "decision": "301",
+    "target": "/media/imported/a16726bf-c84d-529d-8362-83e46d66c4d9.jpg",
+    "checks": {
+      "GET": [
+        301,
+        "/media/imported/a16726bf-c84d-529d-8362-83e46d66c4d9.jpg",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/media/imported/a16726bf-c84d-529d-8362-83e46d66c4d9.jpg",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?attachment_id=2359",
+    "decision": "301",
+    "target": "/media/imported/a16726bf-c84d-529d-8362-83e46d66c4d9.jpg",
+    "checks": {
+      "GET": [
+        301,
+        "/media/imported/a16726bf-c84d-529d-8362-83e46d66c4d9.jpg",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/media/imported/a16726bf-c84d-529d-8362-83e46d66c4d9.jpg",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/wp-content/uploads/2021/10/Weave-Connect-2.jpg",
+    "decision": "301",
+    "target": "/media/imported/36c7b299-7b62-5bde-8f80-613d27ebeb29.jpg",
+    "checks": {
+      "GET": [
+        301,
+        "/media/imported/36c7b299-7b62-5bde-8f80-613d27ebeb29.jpg",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/media/imported/36c7b299-7b62-5bde-8f80-613d27ebeb29.jpg",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?attachment_id=2360",
+    "decision": "301",
+    "target": "/media/imported/36c7b299-7b62-5bde-8f80-613d27ebeb29.jpg",
+    "checks": {
+      "GET": [
+        301,
+        "/media/imported/36c7b299-7b62-5bde-8f80-613d27ebeb29.jpg",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/media/imported/36c7b299-7b62-5bde-8f80-613d27ebeb29.jpg",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/wp-content/uploads/2021/10/Weave-Connect-3.jpg",
+    "decision": "301",
+    "target": "/media/imported/92e46722-95e3-5bf9-8162-e97685243412.jpg",
+    "checks": {
+      "GET": [
+        301,
+        "/media/imported/92e46722-95e3-5bf9-8162-e97685243412.jpg",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/media/imported/92e46722-95e3-5bf9-8162-e97685243412.jpg",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?attachment_id=2361",
+    "decision": "301",
+    "target": "/media/imported/92e46722-95e3-5bf9-8162-e97685243412.jpg",
+    "checks": {
+      "GET": [
+        301,
+        "/media/imported/92e46722-95e3-5bf9-8162-e97685243412.jpg",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/media/imported/92e46722-95e3-5bf9-8162-e97685243412.jpg",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/wp-content/uploads/2022/06/Main-Gate-Bandara-Halim-Perdana-Kusuma.jpeg",
+    "decision": "301",
+    "target": "/media/imported/4b90bc8b-2800-5229-8d0f-b81b4baf80bc.jpeg",
+    "checks": {
+      "GET": [
+        301,
+        "/media/imported/4b90bc8b-2800-5229-8d0f-b81b4baf80bc.jpeg",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/media/imported/4b90bc8b-2800-5229-8d0f-b81b4baf80bc.jpeg",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?attachment_id=54698",
+    "decision": "301",
+    "target": "/media/imported/4b90bc8b-2800-5229-8d0f-b81b4baf80bc.jpeg",
+    "checks": {
+      "GET": [
+        301,
+        "/media/imported/4b90bc8b-2800-5229-8d0f-b81b4baf80bc.jpeg",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/media/imported/4b90bc8b-2800-5229-8d0f-b81b4baf80bc.jpeg",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/wp-content/uploads/2022/06/T-Tower.jpeg",
+    "decision": "301",
+    "target": "/media/imported/142c54e6-349a-5d91-8f28-02a6740a3d33.jpeg",
+    "checks": {
+      "GET": [
+        301,
+        "/media/imported/142c54e6-349a-5d91-8f28-02a6740a3d33.jpeg",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/media/imported/142c54e6-349a-5d91-8f28-02a6740a3d33.jpeg",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?attachment_id=54704",
+    "decision": "301",
+    "target": "/media/imported/142c54e6-349a-5d91-8f28-02a6740a3d33.jpeg",
+    "checks": {
+      "GET": [
+        301,
+        "/media/imported/142c54e6-349a-5d91-8f28-02a6740a3d33.jpeg",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/media/imported/142c54e6-349a-5d91-8f28-02a6740a3d33.jpeg",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/wp-content/uploads/2022/06/Pemkab-Bojonegoro.jpeg",
+    "decision": "301",
+    "target": "/media/imported/8471fdd4-2a32-543e-83e4-ca83b871a9ec.jpeg",
+    "checks": {
+      "GET": [
+        301,
+        "/media/imported/8471fdd4-2a32-543e-83e4-ca83b871a9ec.jpeg",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/media/imported/8471fdd4-2a32-543e-83e4-ca83b871a9ec.jpeg",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?attachment_id=54708",
+    "decision": "301",
+    "target": "/media/imported/8471fdd4-2a32-543e-83e4-ca83b871a9ec.jpeg",
+    "checks": {
+      "GET": [
+        301,
+        "/media/imported/8471fdd4-2a32-543e-83e4-ca83b871a9ec.jpeg",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/media/imported/8471fdd4-2a32-543e-83e4-ca83b871a9ec.jpeg",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/wp-content/uploads/2022/06/Totem-Minitron-Palembang.jpg",
+    "decision": "301",
+    "target": "/media/imported/4cede198-62d1-5498-8736-45aa6a6449ae.jpg",
+    "checks": {
+      "GET": [
+        301,
+        "/media/imported/4cede198-62d1-5498-8736-45aa6a6449ae.jpg",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/media/imported/4cede198-62d1-5498-8736-45aa6a6449ae.jpg",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?attachment_id=54714",
+    "decision": "301",
+    "target": "/media/imported/4cede198-62d1-5498-8736-45aa6a6449ae.jpg",
+    "checks": {
+      "GET": [
+        301,
+        "/media/imported/4cede198-62d1-5498-8736-45aa6a6449ae.jpg",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/media/imported/4cede198-62d1-5498-8736-45aa6a6449ae.jpg",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/wp-content/uploads/2022/06/LED-P3.9-Pesona-Square-Mall.jpeg",
+    "decision": "301",
+    "target": "/media/imported/2dba363e-116c-59d0-8d10-0c9f1f03f813.jpeg",
+    "checks": {
+      "GET": [
+        301,
+        "/media/imported/2dba363e-116c-59d0-8d10-0c9f1f03f813.jpeg",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/media/imported/2dba363e-116c-59d0-8d10-0c9f1f03f813.jpeg",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?attachment_id=54719",
+    "decision": "301",
+    "target": "/media/imported/2dba363e-116c-59d0-8d10-0c9f1f03f813.jpeg",
+    "checks": {
+      "GET": [
+        301,
+        "/media/imported/2dba363e-116c-59d0-8d10-0c9f1f03f813.jpeg",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/media/imported/2dba363e-116c-59d0-8d10-0c9f1f03f813.jpeg",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/wp-content/uploads/2022/06/MATAHARI-DEPT-STORE-KARAWACI.jpeg",
+    "decision": "301",
+    "target": "/media/imported/338c0ab1-16d3-59cb-88b0-d814eb7bfaf5.jpeg",
+    "checks": {
+      "GET": [
+        301,
+        "/media/imported/338c0ab1-16d3-59cb-88b0-d814eb7bfaf5.jpeg",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/media/imported/338c0ab1-16d3-59cb-88b0-d814eb7bfaf5.jpeg",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?attachment_id=54724",
+    "decision": "301",
+    "target": "/media/imported/338c0ab1-16d3-59cb-88b0-d814eb7bfaf5.jpeg",
+    "checks": {
+      "GET": [
+        301,
+        "/media/imported/338c0ab1-16d3-59cb-88b0-d814eb7bfaf5.jpeg",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/media/imported/338c0ab1-16d3-59cb-88b0-d814eb7bfaf5.jpeg",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/wp-content/uploads/2022/06/LED-Videotron-Rental-Paskal-23-Bandung.jpeg",
+    "decision": "301",
+    "target": "/media/imported/a54342f6-80f3-5058-8c2c-6532fc03bf80.jpeg",
+    "checks": {
+      "GET": [
+        301,
+        "/media/imported/a54342f6-80f3-5058-8c2c-6532fc03bf80.jpeg",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/media/imported/a54342f6-80f3-5058-8c2c-6532fc03bf80.jpeg",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?attachment_id=54729",
+    "decision": "301",
+    "target": "/media/imported/a54342f6-80f3-5058-8c2c-6532fc03bf80.jpeg",
+    "checks": {
+      "GET": [
+        301,
+        "/media/imported/a54342f6-80f3-5058-8c2c-6532fc03bf80.jpeg",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/media/imported/a54342f6-80f3-5058-8c2c-6532fc03bf80.jpeg",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?attachment_id=54735",
+    "decision": "301",
+    "target": "/media/imported/04a71ddf-5c4a-5533-80df-8aafd32a5dda.jpeg",
+    "checks": {
+      "GET": [
+        301,
+        "/media/imported/04a71ddf-5c4a-5533-80df-8aafd32a5dda.jpeg",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/media/imported/04a71ddf-5c4a-5533-80df-8aafd32a5dda.jpeg",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?attachment_id=54740",
+    "decision": "301",
+    "target": "/media/imported/f07b328c-813a-5c71-8c9d-51b4c2167b6c.jpeg",
+    "checks": {
+      "GET": [
+        301,
+        "/media/imported/f07b328c-813a-5c71-8c9d-51b4c2167b6c.jpeg",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/media/imported/f07b328c-813a-5c71-8c9d-51b4c2167b6c.jpeg",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/wp-content/uploads/2022/06/LED-Rental-P3.9-event-dynamix-tasikmalaya.jpg",
+    "decision": "301",
+    "target": "/media/imported/b135a1a3-4794-58d8-8654-74dddb37a7af.jpg",
+    "checks": {
+      "GET": [
+        301,
+        "/media/imported/b135a1a3-4794-58d8-8654-74dddb37a7af.jpg",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/media/imported/b135a1a3-4794-58d8-8654-74dddb37a7af.jpg",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?attachment_id=54927",
+    "decision": "301",
+    "target": "/media/imported/b135a1a3-4794-58d8-8654-74dddb37a7af.jpg",
+    "checks": {
+      "GET": [
+        301,
+        "/media/imported/b135a1a3-4794-58d8-8654-74dddb37a7af.jpg",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/media/imported/b135a1a3-4794-58d8-8654-74dddb37a7af.jpg",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/wp-content/uploads/2022/06/Bank-BPD-DIY-LED-Indoor-P2.5.jpg",
+    "decision": "301",
+    "target": "/media/imported/46611fcd-a7d7-5281-87f1-b96f2c2c5fc6.jpg",
+    "checks": {
+      "GET": [
+        301,
+        "/media/imported/46611fcd-a7d7-5281-87f1-b96f2c2c5fc6.jpg",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/media/imported/46611fcd-a7d7-5281-87f1-b96f2c2c5fc6.jpg",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?attachment_id=54932",
+    "decision": "301",
+    "target": "/media/imported/46611fcd-a7d7-5281-87f1-b96f2c2c5fc6.jpg",
+    "checks": {
+      "GET": [
+        301,
+        "/media/imported/46611fcd-a7d7-5281-87f1-b96f2c2c5fc6.jpg",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/media/imported/46611fcd-a7d7-5281-87f1-b96f2c2c5fc6.jpg",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/wp-content/uploads/2022/06/Indoor-LED-P3.9-Bandara-soekarno-Hatta-T2.jpeg",
+    "decision": "301",
+    "target": "/media/imported/f80e0ae1-b352-536f-8975-9feb58f47f37.jpeg",
+    "checks": {
+      "GET": [
+        301,
+        "/media/imported/f80e0ae1-b352-536f-8975-9feb58f47f37.jpeg",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/media/imported/f80e0ae1-b352-536f-8975-9feb58f47f37.jpeg",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?attachment_id=54938",
+    "decision": "301",
+    "target": "/media/imported/f80e0ae1-b352-536f-8975-9feb58f47f37.jpeg",
+    "checks": {
+      "GET": [
+        301,
+        "/media/imported/f80e0ae1-b352-536f-8975-9feb58f47f37.jpeg",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/media/imported/f80e0ae1-b352-536f-8975-9feb58f47f37.jpeg",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/wp-content/uploads/2022/06/Gedung-DPR-MPR-LED-Indoor.jpeg",
+    "decision": "301",
+    "target": "/media/imported/a1d3c556-1e65-5b31-84f4-7dc26d412606.jpeg",
+    "checks": {
+      "GET": [
+        301,
+        "/media/imported/a1d3c556-1e65-5b31-84f4-7dc26d412606.jpeg",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/media/imported/a1d3c556-1e65-5b31-84f4-7dc26d412606.jpeg",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?attachment_id=54943",
+    "decision": "301",
+    "target": "/media/imported/a1d3c556-1e65-5b31-84f4-7dc26d412606.jpeg",
+    "checks": {
+      "GET": [
+        301,
+        "/media/imported/a1d3c556-1e65-5b31-84f4-7dc26d412606.jpeg",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/media/imported/a1d3c556-1e65-5b31-84f4-7dc26d412606.jpeg",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/wp-content/uploads/2022/06/Bank-BPD-DIY.jpeg",
+    "decision": "301",
+    "target": "/media/imported/3db3e3e3-9d36-5545-8b71-fb5263f6104c.jpeg",
+    "checks": {
+      "GET": [
+        301,
+        "/media/imported/3db3e3e3-9d36-5545-8b71-fb5263f6104c.jpeg",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/media/imported/3db3e3e3-9d36-5545-8b71-fb5263f6104c.jpeg",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?attachment_id=54948",
+    "decision": "301",
+    "target": "/media/imported/3db3e3e3-9d36-5545-8b71-fb5263f6104c.jpeg",
+    "checks": {
+      "GET": [
+        301,
+        "/media/imported/3db3e3e3-9d36-5545-8b71-fb5263f6104c.jpeg",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/media/imported/3db3e3e3-9d36-5545-8b71-fb5263f6104c.jpeg",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?attachment_id=54953",
+    "decision": "301",
+    "target": "/media/imported/a812e0f4-926b-5d7f-84f0-414a455bfaea.jpeg",
+    "checks": {
+      "GET": [
+        301,
+        "/media/imported/a812e0f4-926b-5d7f-84f0-414a455bfaea.jpeg",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/media/imported/a812e0f4-926b-5d7f-84f0-414a455bfaea.jpeg",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?attachment_id=54958",
+    "decision": "301",
+    "target": "/media/imported/ec346437-ed39-5b1c-8e19-bcac66977284.jpeg",
+    "checks": {
+      "GET": [
+        301,
+        "/media/imported/ec346437-ed39-5b1c-8e19-bcac66977284.jpeg",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/media/imported/ec346437-ed39-5b1c-8e19-bcac66977284.jpeg",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/wp-content/uploads/2022/06/Videotron-Signature-Park-Pierre-Tendean.jpg",
+    "decision": "301",
+    "target": "/media/imported/5b2c0e2a-8044-5b80-8808-bb59b6e58d84.jpg",
+    "checks": {
+      "GET": [
+        301,
+        "/media/imported/5b2c0e2a-8044-5b80-8808-bb59b6e58d84.jpg",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/media/imported/5b2c0e2a-8044-5b80-8808-bb59b6e58d84.jpg",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?attachment_id=54965",
+    "decision": "301",
+    "target": "/media/imported/5b2c0e2a-8044-5b80-8808-bb59b6e58d84.jpg",
+    "checks": {
+      "GET": [
+        301,
+        "/media/imported/5b2c0e2a-8044-5b80-8808-bb59b6e58d84.jpg",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/media/imported/5b2c0e2a-8044-5b80-8808-bb59b6e58d84.jpg",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?attachment_id=54970",
+    "decision": "301",
+    "target": "/media/imported/a1799307-cde4-5d7b-874a-e8c16989251a.jpeg",
+    "checks": {
+      "GET": [
+        301,
+        "/media/imported/a1799307-cde4-5d7b-874a-e8c16989251a.jpeg",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/media/imported/a1799307-cde4-5d7b-874a-e8c16989251a.jpeg",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/wp-content/uploads/2022/08/LCD-IQOS-Plaza-Indonesia.jpg",
+    "decision": "301",
+    "target": "/media/imported/4a5ff917-6ea8-523a-8774-dfae836fe786.jpg",
+    "checks": {
+      "GET": [
+        301,
+        "/media/imported/4a5ff917-6ea8-523a-8774-dfae836fe786.jpg",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/media/imported/4a5ff917-6ea8-523a-8774-dfae836fe786.jpg",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?attachment_id=54974",
+    "decision": "301",
+    "target": "/media/imported/4a5ff917-6ea8-523a-8774-dfae836fe786.jpg",
+    "checks": {
+      "GET": [
+        301,
+        "/media/imported/4a5ff917-6ea8-523a-8774-dfae836fe786.jpg",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/media/imported/4a5ff917-6ea8-523a-8774-dfae836fe786.jpg",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/wp-content/uploads/2022/08/10-JUNI-LED-BPD-DIY-SENOPATI-2.jpeg",
+    "decision": "301",
+    "target": "/media/imported/9a2c3c7b-6e3d-5cf3-8abe-ae8c466a87ee.jpeg",
+    "checks": {
+      "GET": [
+        301,
+        "/media/imported/9a2c3c7b-6e3d-5cf3-8abe-ae8c466a87ee.jpeg",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/media/imported/9a2c3c7b-6e3d-5cf3-8abe-ae8c466a87ee.jpeg",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?attachment_id=54979",
+    "decision": "301",
+    "target": "/media/imported/9a2c3c7b-6e3d-5cf3-8abe-ae8c466a87ee.jpeg",
+    "checks": {
+      "GET": [
+        301,
+        "/media/imported/9a2c3c7b-6e3d-5cf3-8abe-ae8c466a87ee.jpeg",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/media/imported/9a2c3c7b-6e3d-5cf3-8abe-ae8c466a87ee.jpeg",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/wp-content/uploads/2022/08/Simpang-Lima-Semarang.jpg",
+    "decision": "301",
+    "target": "/media/imported/c5fb0201-4b9a-5fa2-849f-d747947ba0f0.jpg",
+    "checks": {
+      "GET": [
+        301,
+        "/media/imported/c5fb0201-4b9a-5fa2-849f-d747947ba0f0.jpg",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/media/imported/c5fb0201-4b9a-5fa2-849f-d747947ba0f0.jpg",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?attachment_id=54985",
+    "decision": "301",
+    "target": "/media/imported/c5fb0201-4b9a-5fa2-849f-d747947ba0f0.jpg",
+    "checks": {
+      "GET": [
+        301,
+        "/media/imported/c5fb0201-4b9a-5fa2-849f-d747947ba0f0.jpg",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/media/imported/c5fb0201-4b9a-5fa2-849f-d747947ba0f0.jpg",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/wp-content/uploads/2022/08/RS-EMC-Pekayon.jpg",
+    "decision": "301",
+    "target": "/media/imported/09f91a60-4b23-57f0-8a74-f538d5540827.jpg",
+    "checks": {
+      "GET": [
+        301,
+        "/media/imported/09f91a60-4b23-57f0-8a74-f538d5540827.jpg",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/media/imported/09f91a60-4b23-57f0-8a74-f538d5540827.jpg",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?attachment_id=54993",
+    "decision": "301",
+    "target": "/media/imported/09f91a60-4b23-57f0-8a74-f538d5540827.jpg",
+    "checks": {
+      "GET": [
+        301,
+        "/media/imported/09f91a60-4b23-57f0-8a74-f538d5540827.jpg",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/media/imported/09f91a60-4b23-57f0-8a74-f538d5540827.jpg",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/wp-content/uploads/2022/08/RS-EMC-Alam-Sutera.jpg",
+    "decision": "301",
+    "target": "/media/imported/b956c461-0efa-5deb-8a08-1fb785e238e8.jpg",
+    "checks": {
+      "GET": [
+        301,
+        "/media/imported/b956c461-0efa-5deb-8a08-1fb785e238e8.jpg",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/media/imported/b956c461-0efa-5deb-8a08-1fb785e238e8.jpg",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?attachment_id=54998",
+    "decision": "301",
+    "target": "/media/imported/b956c461-0efa-5deb-8a08-1fb785e238e8.jpg",
+    "checks": {
+      "GET": [
+        301,
+        "/media/imported/b956c461-0efa-5deb-8a08-1fb785e238e8.jpg",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/media/imported/b956c461-0efa-5deb-8a08-1fb785e238e8.jpg",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/wp-content/uploads/2022/10/digital-signage-1.jpg",
+    "decision": "301",
+    "target": "/media/imported/da7b4c07-84ce-507d-8caa-ba222b1e2f90.jpg",
+    "checks": {
+      "GET": [
+        301,
+        "/media/imported/da7b4c07-84ce-507d-8caa-ba222b1e2f90.jpg",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/media/imported/da7b4c07-84ce-507d-8caa-ba222b1e2f90.jpg",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?attachment_id=55015",
+    "decision": "301",
+    "target": "/media/imported/da7b4c07-84ce-507d-8caa-ba222b1e2f90.jpg",
+    "checks": {
+      "GET": [
+        301,
+        "/media/imported/da7b4c07-84ce-507d-8caa-ba222b1e2f90.jpg",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/media/imported/da7b4c07-84ce-507d-8caa-ba222b1e2f90.jpg",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/wp-content/uploads/2022/01/cover_image_1639147303.jpg.760x400_q85_crop_upscale.jpg",
+    "decision": "301",
+    "target": "/media/imported/b591a2c7-defe-5ec4-8e74-324c941daf22.jpg",
+    "checks": {
+      "GET": [
+        301,
+        "/media/imported/b591a2c7-defe-5ec4-8e74-324c941daf22.jpg",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/media/imported/b591a2c7-defe-5ec4-8e74-324c941daf22.jpg",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?attachment_id=55032",
+    "decision": "301",
+    "target": "/media/imported/b591a2c7-defe-5ec4-8e74-324c941daf22.jpg",
+    "checks": {
+      "GET": [
+        301,
+        "/media/imported/b591a2c7-defe-5ec4-8e74-324c941daf22.jpg",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/media/imported/b591a2c7-defe-5ec4-8e74-324c941daf22.jpg",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/wp-content/uploads/2022/11/times-square-ga7ed8aab3_1280.jpg",
+    "decision": "301",
+    "target": "/media/imported/90f4ce07-cb8f-5c19-89a5-0ecb80165487.jpg",
+    "checks": {
+      "GET": [
+        301,
+        "/media/imported/90f4ce07-cb8f-5c19-89a5-0ecb80165487.jpg",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/media/imported/90f4ce07-cb8f-5c19-89a5-0ecb80165487.jpg",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?attachment_id=55049",
+    "decision": "301",
+    "target": "/media/imported/90f4ce07-cb8f-5c19-89a5-0ecb80165487.jpg",
+    "checks": {
+      "GET": [
+        301,
+        "/media/imported/90f4ce07-cb8f-5c19-89a5-0ecb80165487.jpg",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/media/imported/90f4ce07-cb8f-5c19-89a5-0ecb80165487.jpg",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/wp-content/uploads/2022/11/cover_image_1667311224.jpg.760x400_q85_crop_upscale.jpg",
+    "decision": "301",
+    "target": "/media/imported/2da52193-20d1-56bf-8297-e3997abd7f98.jpg",
+    "checks": {
+      "GET": [
+        301,
+        "/media/imported/2da52193-20d1-56bf-8297-e3997abd7f98.jpg",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/media/imported/2da52193-20d1-56bf-8297-e3997abd7f98.jpg",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?attachment_id=55063",
+    "decision": "301",
+    "target": "/media/imported/2da52193-20d1-56bf-8297-e3997abd7f98.jpg",
+    "checks": {
+      "GET": [
+        301,
+        "/media/imported/2da52193-20d1-56bf-8297-e3997abd7f98.jpg",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/media/imported/2da52193-20d1-56bf-8297-e3997abd7f98.jpg",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/wp-content/uploads/2025/02/img-DNFj1dSGIdIghrLEQViU6.jpg",
+    "decision": "301",
+    "target": "/media/imported/89c38d1c-32c1-552a-801f-34353ee26ebf.jpg",
+    "checks": {
+      "GET": [
+        301,
+        "/media/imported/89c38d1c-32c1-552a-801f-34353ee26ebf.jpg",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/media/imported/89c38d1c-32c1-552a-801f-34353ee26ebf.jpg",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?attachment_id=55107",
+    "decision": "301",
+    "target": "/media/imported/89c38d1c-32c1-552a-801f-34353ee26ebf.jpg",
+    "checks": {
+      "GET": [
+        301,
+        "/media/imported/89c38d1c-32c1-552a-801f-34353ee26ebf.jpg",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/media/imported/89c38d1c-32c1-552a-801f-34353ee26ebf.jpg",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/wp-content/uploads/2025/02/015e3431-1e40-47dd-ba47-86a0800e092d.png",
+    "decision": "301",
+    "target": "/media/imported/f0ed56b0-a7b8-5064-8b59-0baecb3d6454.png",
+    "checks": {
+      "GET": [
+        301,
+        "/media/imported/f0ed56b0-a7b8-5064-8b59-0baecb3d6454.png",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/media/imported/f0ed56b0-a7b8-5064-8b59-0baecb3d6454.png",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?attachment_id=55112",
+    "decision": "301",
+    "target": "/media/imported/f0ed56b0-a7b8-5064-8b59-0baecb3d6454.png",
+    "checks": {
+      "GET": [
+        301,
+        "/media/imported/f0ed56b0-a7b8-5064-8b59-0baecb3d6454.png",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/media/imported/f0ed56b0-a7b8-5064-8b59-0baecb3d6454.png",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/wp-content/uploads/2025/02/img-N3C9ao5ZNhzzW7YkMFALv.jpg",
+    "decision": "301",
+    "target": "/media/imported/9d9c0ab7-6092-5ecc-8c79-214b59d01af6.jpg",
+    "checks": {
+      "GET": [
+        301,
+        "/media/imported/9d9c0ab7-6092-5ecc-8c79-214b59d01af6.jpg",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/media/imported/9d9c0ab7-6092-5ecc-8c79-214b59d01af6.jpg",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?attachment_id=55128",
+    "decision": "301",
+    "target": "/media/imported/9d9c0ab7-6092-5ecc-8c79-214b59d01af6.jpg",
+    "checks": {
+      "GET": [
+        301,
+        "/media/imported/9d9c0ab7-6092-5ecc-8c79-214b59d01af6.jpg",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/media/imported/9d9c0ab7-6092-5ecc-8c79-214b59d01af6.jpg",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/wp-content/uploads/2025/02/image.png",
+    "decision": "301",
+    "target": "/media/imported/43875731-ae94-50c4-8cf9-5f0b4e33ea75.png",
+    "checks": {
+      "GET": [
+        301,
+        "/media/imported/43875731-ae94-50c4-8cf9-5f0b4e33ea75.png",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/media/imported/43875731-ae94-50c4-8cf9-5f0b4e33ea75.png",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?attachment_id=55141",
+    "decision": "301",
+    "target": "/media/imported/43875731-ae94-50c4-8cf9-5f0b4e33ea75.png",
+    "checks": {
+      "GET": [
+        301,
+        "/media/imported/43875731-ae94-50c4-8cf9-5f0b4e33ea75.png",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/media/imported/43875731-ae94-50c4-8cf9-5f0b4e33ea75.png",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/wp-content/uploads/2025/02/WhatsApp-Image-2025-02-21-at-15.38.59.jpeg",
+    "decision": "301",
+    "target": "/media/imported/d286eda2-c3aa-5af9-8d02-f8f2328629d3.jpeg",
+    "checks": {
+      "GET": [
+        301,
+        "/media/imported/d286eda2-c3aa-5af9-8d02-f8f2328629d3.jpeg",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/media/imported/d286eda2-c3aa-5af9-8d02-f8f2328629d3.jpeg",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?attachment_id=55165",
+    "decision": "301",
+    "target": "/media/imported/d286eda2-c3aa-5af9-8d02-f8f2328629d3.jpeg",
+    "checks": {
+      "GET": [
+        301,
+        "/media/imported/d286eda2-c3aa-5af9-8d02-f8f2328629d3.jpeg",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/media/imported/d286eda2-c3aa-5af9-8d02-f8f2328629d3.jpeg",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/wp-content/uploads/2025/02/ooh-1.jpg",
+    "decision": "301",
+    "target": "/media/imported/529682d3-1cb0-5d67-8164-52b60abd1c15.jpg",
+    "checks": {
+      "GET": [
+        301,
+        "/media/imported/529682d3-1cb0-5d67-8164-52b60abd1c15.jpg",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/media/imported/529682d3-1cb0-5d67-8164-52b60abd1c15.jpg",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?attachment_id=55175",
+    "decision": "301",
+    "target": "/media/imported/529682d3-1cb0-5d67-8164-52b60abd1c15.jpg",
+    "checks": {
+      "GET": [
+        301,
+        "/media/imported/529682d3-1cb0-5d67-8164-52b60abd1c15.jpg",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/media/imported/529682d3-1cb0-5d67-8164-52b60abd1c15.jpg",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/wp-content/uploads/2025/02/image-1.png",
+    "decision": "301",
+    "target": "/media/imported/7244e625-6c1c-515e-821a-1b4ae6a0085f.png",
+    "checks": {
+      "GET": [
+        301,
+        "/media/imported/7244e625-6c1c-515e-821a-1b4ae6a0085f.png",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/media/imported/7244e625-6c1c-515e-821a-1b4ae6a0085f.png",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?attachment_id=55181",
+    "decision": "301",
+    "target": "/media/imported/7244e625-6c1c-515e-821a-1b4ae6a0085f.png",
+    "checks": {
+      "GET": [
+        301,
+        "/media/imported/7244e625-6c1c-515e-821a-1b4ae6a0085f.png",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/media/imported/7244e625-6c1c-515e-821a-1b4ae6a0085f.png",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/wp-content/uploads/2025/02/WhatsApp-Image-2025-02-22-at-04.48.10.jpeg",
+    "decision": "301",
+    "target": "/media/imported/fc30599d-f361-58b8-8677-7533cb467457.jpeg",
+    "checks": {
+      "GET": [
+        301,
+        "/media/imported/fc30599d-f361-58b8-8677-7533cb467457.jpeg",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/media/imported/fc30599d-f361-58b8-8677-7533cb467457.jpeg",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?attachment_id=55194",
+    "decision": "301",
+    "target": "/media/imported/fc30599d-f361-58b8-8677-7533cb467457.jpeg",
+    "checks": {
+      "GET": [
+        301,
+        "/media/imported/fc30599d-f361-58b8-8677-7533cb467457.jpeg",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/media/imported/fc30599d-f361-58b8-8677-7533cb467457.jpeg",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/wp-content/uploads/2025/02/WhatsApp-Image-2025-02-22-at-04.48.09-2.jpeg",
+    "decision": "301",
+    "target": "/media/imported/5a61ae46-416c-57c4-8572-8dd11c59ee75.jpeg",
+    "checks": {
+      "GET": [
+        301,
+        "/media/imported/5a61ae46-416c-57c4-8572-8dd11c59ee75.jpeg",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/media/imported/5a61ae46-416c-57c4-8572-8dd11c59ee75.jpeg",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?attachment_id=55206",
+    "decision": "301",
+    "target": "/media/imported/5a61ae46-416c-57c4-8572-8dd11c59ee75.jpeg",
+    "checks": {
+      "GET": [
+        301,
+        "/media/imported/5a61ae46-416c-57c4-8572-8dd11c59ee75.jpeg",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/media/imported/5a61ae46-416c-57c4-8572-8dd11c59ee75.jpeg",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/wp-content/uploads/2025/03/Gambar-WhatsApp-2025-02-12-pukul-11.44.40_7ff54917.jpg",
+    "decision": "301",
+    "target": "/media/imported/2293a7b7-4bb6-5eab-850f-4fd184218518.jpg",
+    "checks": {
+      "GET": [
+        301,
+        "/media/imported/2293a7b7-4bb6-5eab-850f-4fd184218518.jpg",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/media/imported/2293a7b7-4bb6-5eab-850f-4fd184218518.jpg",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?attachment_id=55214",
+    "decision": "301",
+    "target": "/media/imported/2293a7b7-4bb6-5eab-850f-4fd184218518.jpg",
+    "checks": {
+      "GET": [
+        301,
+        "/media/imported/2293a7b7-4bb6-5eab-850f-4fd184218518.jpg",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/media/imported/2293a7b7-4bb6-5eab-850f-4fd184218518.jpg",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/wp-content/uploads/2025/03/WhatsApp-Image-2025-02-22-at-04.48.09-1.jpeg",
+    "decision": "301",
+    "target": "/media/imported/197092bd-9188-51df-8c32-950cc31b5811.jpeg",
+    "checks": {
+      "GET": [
+        301,
+        "/media/imported/197092bd-9188-51df-8c32-950cc31b5811.jpeg",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/media/imported/197092bd-9188-51df-8c32-950cc31b5811.jpeg",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?attachment_id=55219",
+    "decision": "301",
+    "target": "/media/imported/197092bd-9188-51df-8c32-950cc31b5811.jpeg",
+    "checks": {
+      "GET": [
+        301,
+        "/media/imported/197092bd-9188-51df-8c32-950cc31b5811.jpeg",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/media/imported/197092bd-9188-51df-8c32-950cc31b5811.jpeg",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/wp-content/uploads/2025/03/Picture1.png",
+    "decision": "301",
+    "target": "/media/imported/a8fb5fce-dc75-537a-892c-8fa64c5bd518.png",
+    "checks": {
+      "GET": [
+        301,
+        "/media/imported/a8fb5fce-dc75-537a-892c-8fa64c5bd518.png",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/media/imported/a8fb5fce-dc75-537a-892c-8fa64c5bd518.png",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?attachment_id=55228",
+    "decision": "301",
+    "target": "/media/imported/a8fb5fce-dc75-537a-892c-8fa64c5bd518.png",
+    "checks": {
+      "GET": [
+        301,
+        "/media/imported/a8fb5fce-dc75-537a-892c-8fa64c5bd518.png",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/media/imported/a8fb5fce-dc75-537a-892c-8fa64c5bd518.png",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/wp-content/uploads/2025/03/image-1.jpeg",
+    "decision": "301",
+    "target": "/media/imported/75db8023-6461-52d2-89b7-eaadfd27fb79.jpeg",
+    "checks": {
+      "GET": [
+        301,
+        "/media/imported/75db8023-6461-52d2-89b7-eaadfd27fb79.jpeg",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/media/imported/75db8023-6461-52d2-89b7-eaadfd27fb79.jpeg",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?attachment_id=55250",
+    "decision": "301",
+    "target": "/media/imported/75db8023-6461-52d2-89b7-eaadfd27fb79.jpeg",
+    "checks": {
+      "GET": [
+        301,
+        "/media/imported/75db8023-6461-52d2-89b7-eaadfd27fb79.jpeg",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/media/imported/75db8023-6461-52d2-89b7-eaadfd27fb79.jpeg",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/wp-content/uploads/2025/04/IMG-20250425-WA0108-e1745892039904.jpg",
+    "decision": "301",
+    "target": "/media/imported/43a7d26c-83c2-5dca-8c47-2ac4cc07a4c0.jpg",
+    "checks": {
+      "GET": [
+        301,
+        "/media/imported/43a7d26c-83c2-5dca-8c47-2ac4cc07a4c0.jpg",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/media/imported/43a7d26c-83c2-5dca-8c47-2ac4cc07a4c0.jpg",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?attachment_id=55268",
+    "decision": "301",
+    "target": "/media/imported/43a7d26c-83c2-5dca-8c47-2ac4cc07a4c0.jpg",
+    "checks": {
+      "GET": [
+        301,
+        "/media/imported/43a7d26c-83c2-5dca-8c47-2ac4cc07a4c0.jpg",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/media/imported/43a7d26c-83c2-5dca-8c47-2ac4cc07a4c0.jpg",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?attachment_id=55273",
+    "decision": "301",
+    "target": "/media/imported/9869a5a4-f7e3-539c-8725-0e295cdb35c4.jpg",
+    "checks": {
+      "GET": [
+        301,
+        "/media/imported/9869a5a4-f7e3-539c-8725-0e295cdb35c4.jpg",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/media/imported/9869a5a4-f7e3-539c-8725-0e295cdb35c4.jpg",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/wp-content/uploads/2025/04/pANEL-2.png",
+    "decision": "301",
+    "target": "/media/imported/58c44f97-3e3f-5628-861f-e2735573c20c.png",
+    "checks": {
+      "GET": [
+        301,
+        "/media/imported/58c44f97-3e3f-5628-861f-e2735573c20c.png",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/media/imported/58c44f97-3e3f-5628-861f-e2735573c20c.png",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?attachment_id=55283",
+    "decision": "301",
+    "target": "/media/imported/58c44f97-3e3f-5628-861f-e2735573c20c.png",
+    "checks": {
+      "GET": [
+        301,
+        "/media/imported/58c44f97-3e3f-5628-861f-e2735573c20c.png",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/media/imported/58c44f97-3e3f-5628-861f-e2735573c20c.png",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/wp-content/uploads/2025/04/Panel-Listrik.jpg",
+    "decision": "301",
+    "target": "/media/imported/cce547d3-29ec-5550-8b7e-6bf48efae39d.jpg",
+    "checks": {
+      "GET": [
+        301,
+        "/media/imported/cce547d3-29ec-5550-8b7e-6bf48efae39d.jpg",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/media/imported/cce547d3-29ec-5550-8b7e-6bf48efae39d.jpg",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?attachment_id=55284",
+    "decision": "301",
+    "target": "/media/imported/cce547d3-29ec-5550-8b7e-6bf48efae39d.jpg",
+    "checks": {
+      "GET": [
+        301,
+        "/media/imported/cce547d3-29ec-5550-8b7e-6bf48efae39d.jpg",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/media/imported/cce547d3-29ec-5550-8b7e-6bf48efae39d.jpg",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/wp-content/uploads/2025/05/Power-Supply-V2.jpg",
+    "decision": "301",
+    "target": "/media/imported/433881e5-7457-5be7-87dc-2cd3f84a4078.jpg",
+    "checks": {
+      "GET": [
+        301,
+        "/media/imported/433881e5-7457-5be7-87dc-2cd3f84a4078.jpg",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/media/imported/433881e5-7457-5be7-87dc-2cd3f84a4078.jpg",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?attachment_id=55291",
+    "decision": "301",
+    "target": "/media/imported/433881e5-7457-5be7-87dc-2cd3f84a4078.jpg",
+    "checks": {
+      "GET": [
+        301,
+        "/media/imported/433881e5-7457-5be7-87dc-2cd3f84a4078.jpg",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/media/imported/433881e5-7457-5be7-87dc-2cd3f84a4078.jpg",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/wp-content/uploads/2025/05/Panel-Listrik.jpg",
+    "decision": "301",
+    "target": "/media/imported/89cb36e6-1e3d-55b0-835e-bf3597620d60.jpg",
+    "checks": {
+      "GET": [
+        301,
+        "/media/imported/89cb36e6-1e3d-55b0-835e-bf3597620d60.jpg",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/media/imported/89cb36e6-1e3d-55b0-835e-bf3597620d60.jpg",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?attachment_id=55294",
+    "decision": "301",
+    "target": "/media/imported/89cb36e6-1e3d-55b0-835e-bf3597620d60.jpg",
+    "checks": {
+      "GET": [
+        301,
+        "/media/imported/89cb36e6-1e3d-55b0-835e-bf3597620d60.jpg",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/media/imported/89cb36e6-1e3d-55b0-835e-bf3597620d60.jpg",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/wp-content/uploads/2025/05/Konsumsi-Listrik.png",
+    "decision": "301",
+    "target": "/media/imported/5ede062d-1d8e-5dbd-8a84-f47f6ea8f6da.png",
+    "checks": {
+      "GET": [
+        301,
+        "/media/imported/5ede062d-1d8e-5dbd-8a84-f47f6ea8f6da.png",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/media/imported/5ede062d-1d8e-5dbd-8a84-f47f6ea8f6da.png",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?attachment_id=55308",
+    "decision": "301",
+    "target": "/media/imported/5ede062d-1d8e-5dbd-8a84-f47f6ea8f6da.png",
+    "checks": {
+      "GET": [
+        301,
+        "/media/imported/5ede062d-1d8e-5dbd-8a84-f47f6ea8f6da.png",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/media/imported/5ede062d-1d8e-5dbd-8a84-f47f6ea8f6da.png",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/wp-content/uploads/2025/06/Panas-dan-air-Videotron.png",
+    "decision": "301",
+    "target": "/media/imported/45b4c3de-4328-561f-8d46-02d6e9a56007.png",
+    "checks": {
+      "GET": [
+        301,
+        "/media/imported/45b4c3de-4328-561f-8d46-02d6e9a56007.png",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/media/imported/45b4c3de-4328-561f-8d46-02d6e9a56007.png",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?attachment_id=55326",
+    "decision": "301",
+    "target": "/media/imported/45b4c3de-4328-561f-8d46-02d6e9a56007.png",
+    "checks": {
+      "GET": [
+        301,
+        "/media/imported/45b4c3de-4328-561f-8d46-02d6e9a56007.png",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/media/imported/45b4c3de-4328-561f-8d46-02d6e9a56007.png",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/wp-content/uploads/2025/06/ac0271fe-ad4f-48b1-a58d-24a969e7b4b2.jpg",
+    "decision": "301",
+    "target": "/media/imported/0dc16d10-4d3c-50a3-8524-8b6b2b8f4d54.jpg",
+    "checks": {
+      "GET": [
+        301,
+        "/media/imported/0dc16d10-4d3c-50a3-8524-8b6b2b8f4d54.jpg",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/media/imported/0dc16d10-4d3c-50a3-8524-8b6b2b8f4d54.jpg",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?attachment_id=55332",
+    "decision": "301",
+    "target": "/media/imported/0dc16d10-4d3c-50a3-8524-8b6b2b8f4d54.jpg",
+    "checks": {
+      "GET": [
+        301,
+        "/media/imported/0dc16d10-4d3c-50a3-8524-8b6b2b8f4d54.jpg",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/media/imported/0dc16d10-4d3c-50a3-8524-8b6b2b8f4d54.jpg",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/wp-content/uploads/2025/07/Refresh-Rate.png",
+    "decision": "301",
+    "target": "/media/imported/ebd4d2be-7628-571d-890a-1cfb36e832af.png",
+    "checks": {
+      "GET": [
+        301,
+        "/media/imported/ebd4d2be-7628-571d-890a-1cfb36e832af.png",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/media/imported/ebd4d2be-7628-571d-890a-1cfb36e832af.png",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?attachment_id=55348",
+    "decision": "301",
+    "target": "/media/imported/ebd4d2be-7628-571d-890a-1cfb36e832af.png",
+    "checks": {
+      "GET": [
+        301,
+        "/media/imported/ebd4d2be-7628-571d-890a-1cfb36e832af.png",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/media/imported/ebd4d2be-7628-571d-890a-1cfb36e832af.png",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/wp-content/uploads/2025/07/Artc-Ghosting.png",
+    "decision": "301",
+    "target": "/media/imported/60249ed7-37b3-5d6a-870e-414546507b79.png",
+    "checks": {
+      "GET": [
+        301,
+        "/media/imported/60249ed7-37b3-5d6a-870e-414546507b79.png",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/media/imported/60249ed7-37b3-5d6a-870e-414546507b79.png",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?attachment_id=55359",
+    "decision": "301",
+    "target": "/media/imported/60249ed7-37b3-5d6a-870e-414546507b79.png",
+    "checks": {
+      "GET": [
+        301,
+        "/media/imported/60249ed7-37b3-5d6a-870e-414546507b79.png",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/media/imported/60249ed7-37b3-5d6a-870e-414546507b79.png",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/wp-content/uploads/2025/07/Artc-Fan.png",
+    "decision": "301",
+    "target": "/media/imported/7b5f206b-1a2b-5fc6-847f-9b06d307424f.png",
+    "checks": {
+      "GET": [
+        301,
+        "/media/imported/7b5f206b-1a2b-5fc6-847f-9b06d307424f.png",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/media/imported/7b5f206b-1a2b-5fc6-847f-9b06d307424f.png",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?attachment_id=55363",
+    "decision": "301",
+    "target": "/media/imported/7b5f206b-1a2b-5fc6-847f-9b06d307424f.png",
+    "checks": {
+      "GET": [
+        301,
+        "/media/imported/7b5f206b-1a2b-5fc6-847f-9b06d307424f.png",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/media/imported/7b5f206b-1a2b-5fc6-847f-9b06d307424f.png",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/wp-content/uploads/2025/07/UAI.jpg",
+    "decision": "301",
+    "target": "/media/imported/d14d614b-ea1e-5a72-8447-08ac3539af9c.jpg",
+    "checks": {
+      "GET": [
+        301,
+        "/media/imported/d14d614b-ea1e-5a72-8447-08ac3539af9c.jpg",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/media/imported/d14d614b-ea1e-5a72-8447-08ac3539af9c.jpg",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?attachment_id=55366",
+    "decision": "301",
+    "target": "/media/imported/d14d614b-ea1e-5a72-8447-08ac3539af9c.jpg",
+    "checks": {
+      "GET": [
+        301,
+        "/media/imported/d14d614b-ea1e-5a72-8447-08ac3539af9c.jpg",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/media/imported/d14d614b-ea1e-5a72-8447-08ac3539af9c.jpg",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/wp-content/uploads/2025/08/simpang-5.jpg",
+    "decision": "301",
+    "target": "/media/imported/36616b20-987b-5214-815b-e22a046f7952.jpg",
+    "checks": {
+      "GET": [
+        301,
+        "/media/imported/36616b20-987b-5214-815b-e22a046f7952.jpg",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/media/imported/36616b20-987b-5214-815b-e22a046f7952.jpg",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?attachment_id=55370",
+    "decision": "301",
+    "target": "/media/imported/36616b20-987b-5214-815b-e22a046f7952.jpg",
+    "checks": {
+      "GET": [
+        301,
+        "/media/imported/36616b20-987b-5214-815b-e22a046f7952.jpg",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/media/imported/36616b20-987b-5214-815b-e22a046f7952.jpg",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/wp-content/uploads/2025/08/Artc-Konten-Tidak-Tampil.png",
+    "decision": "301",
+    "target": "/media/imported/8c28c437-788e-56e5-8a3f-5bed73ee5852.png",
+    "checks": {
+      "GET": [
+        301,
+        "/media/imported/8c28c437-788e-56e5-8a3f-5bed73ee5852.png",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/media/imported/8c28c437-788e-56e5-8a3f-5bed73ee5852.png",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?attachment_id=55376",
+    "decision": "301",
+    "target": "/media/imported/8c28c437-788e-56e5-8a3f-5bed73ee5852.png",
+    "checks": {
+      "GET": [
+        301,
+        "/media/imported/8c28c437-788e-56e5-8a3f-5bed73ee5852.png",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/media/imported/8c28c437-788e-56e5-8a3f-5bed73ee5852.png",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/wp-content/uploads/2025/08/Artc-Muted-LED.png",
+    "decision": "301",
+    "target": "/media/imported/f42ee0dc-3ab7-5957-879b-9b4472281d49.png",
+    "checks": {
+      "GET": [
+        301,
+        "/media/imported/f42ee0dc-3ab7-5957-879b-9b4472281d49.png",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/media/imported/f42ee0dc-3ab7-5957-879b-9b4472281d49.png",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?attachment_id=55380",
+    "decision": "301",
+    "target": "/media/imported/f42ee0dc-3ab7-5957-879b-9b4472281d49.png",
+    "checks": {
+      "GET": [
+        301,
+        "/media/imported/f42ee0dc-3ab7-5957-879b-9b4472281d49.png",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/media/imported/f42ee0dc-3ab7-5957-879b-9b4472281d49.png",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/wp-content/uploads/2025/08/Artc-Delay-Vdtrn.png",
+    "decision": "301",
+    "target": "/media/imported/336cd5d7-9122-5c54-81cd-864f70760a20.png",
+    "checks": {
+      "GET": [
+        301,
+        "/media/imported/336cd5d7-9122-5c54-81cd-864f70760a20.png",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/media/imported/336cd5d7-9122-5c54-81cd-864f70760a20.png",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?attachment_id=55384",
+    "decision": "301",
+    "target": "/media/imported/336cd5d7-9122-5c54-81cd-864f70760a20.png",
+    "checks": {
+      "GET": [
+        301,
+        "/media/imported/336cd5d7-9122-5c54-81cd-864f70760a20.png",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/media/imported/336cd5d7-9122-5c54-81cd-864f70760a20.png",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/wp-content/uploads/2025/09/Artc-Redup-Vdtrn.png",
+    "decision": "301",
+    "target": "/media/imported/0b678875-b074-563e-8840-bc20c737a7b4.png",
+    "checks": {
+      "GET": [
+        301,
+        "/media/imported/0b678875-b074-563e-8840-bc20c737a7b4.png",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/media/imported/0b678875-b074-563e-8840-bc20c737a7b4.png",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?attachment_id=55387",
+    "decision": "301",
+    "target": "/media/imported/0b678875-b074-563e-8840-bc20c737a7b4.png",
+    "checks": {
+      "GET": [
+        301,
+        "/media/imported/0b678875-b074-563e-8840-bc20c737a7b4.png",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/media/imported/0b678875-b074-563e-8840-bc20c737a7b4.png",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/wp-content/uploads/2025/09/we-e1756873434878.jpg",
+    "decision": "301",
+    "target": "/media/imported/feed5cd9-9777-5089-87e4-4fd011235192.jpg",
+    "checks": {
+      "GET": [
+        301,
+        "/media/imported/feed5cd9-9777-5089-87e4-4fd011235192.jpg",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/media/imported/feed5cd9-9777-5089-87e4-4fd011235192.jpg",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?attachment_id=55396",
+    "decision": "301",
+    "target": "/media/imported/feed5cd9-9777-5089-87e4-4fd011235192.jpg",
+    "checks": {
+      "GET": [
+        301,
+        "/media/imported/feed5cd9-9777-5089-87e4-4fd011235192.jpg",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/media/imported/feed5cd9-9777-5089-87e4-4fd011235192.jpg",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/wp-content/uploads/2025/09/Artc-Posisi-Matahari.png",
+    "decision": "301",
+    "target": "/media/imported/d0333c06-4f5a-59b9-83e5-efa733684287.png",
+    "checks": {
+      "GET": [
+        301,
+        "/media/imported/d0333c06-4f5a-59b9-83e5-efa733684287.png",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/media/imported/d0333c06-4f5a-59b9-83e5-efa733684287.png",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?attachment_id=55401",
+    "decision": "301",
+    "target": "/media/imported/d0333c06-4f5a-59b9-83e5-efa733684287.png",
+    "checks": {
+      "GET": [
+        301,
+        "/media/imported/d0333c06-4f5a-59b9-83e5-efa733684287.png",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/media/imported/d0333c06-4f5a-59b9-83e5-efa733684287.png",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/wp-content/uploads/2025/11/frame-1-2.jpg",
+    "decision": "301",
+    "target": "/media/imported/13a98669-ffcf-577d-81b1-81250200dee0.jpg",
+    "checks": {
+      "GET": [
+        301,
+        "/media/imported/13a98669-ffcf-577d-81b1-81250200dee0.jpg",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/media/imported/13a98669-ffcf-577d-81b1-81250200dee0.jpg",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?attachment_id=55420",
+    "decision": "301",
+    "target": "/media/imported/13a98669-ffcf-577d-81b1-81250200dee0.jpg",
+    "checks": {
+      "GET": [
+        301,
+        "/media/imported/13a98669-ffcf-577d-81b1-81250200dee0.jpg",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/media/imported/13a98669-ffcf-577d-81b1-81250200dee0.jpg",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/wp-content/uploads/2026/02/ChatGPT-Image-Feb-18-2026-02_33_55-PM.png",
+    "decision": "301",
+    "target": "/media/imported/b22e736c-ac59-5204-869d-3fd5d6caf8d4.png",
+    "checks": {
+      "GET": [
+        301,
+        "/media/imported/b22e736c-ac59-5204-869d-3fd5d6caf8d4.png",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/media/imported/b22e736c-ac59-5204-869d-3fd5d6caf8d4.png",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?attachment_id=55469",
+    "decision": "301",
+    "target": "/media/imported/b22e736c-ac59-5204-869d-3fd5d6caf8d4.png",
+    "checks": {
+      "GET": [
+        301,
+        "/media/imported/b22e736c-ac59-5204-869d-3fd5d6caf8d4.png",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/media/imported/b22e736c-ac59-5204-869d-3fd5d6caf8d4.png",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/wp-content/uploads/2026/03/Untitled-1.jpg",
+    "decision": "301",
+    "target": "/media/imported/c6452902-8f6f-5a00-8a8f-8c02f5e79fb8.jpg",
+    "checks": {
+      "GET": [
+        301,
+        "/media/imported/c6452902-8f6f-5a00-8a8f-8c02f5e79fb8.jpg",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/media/imported/c6452902-8f6f-5a00-8a8f-8c02f5e79fb8.jpg",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?attachment_id=55475",
+    "decision": "301",
+    "target": "/media/imported/c6452902-8f6f-5a00-8a8f-8c02f5e79fb8.jpg",
+    "checks": {
+      "GET": [
+        301,
+        "/media/imported/c6452902-8f6f-5a00-8a8f-8c02f5e79fb8.jpg",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/media/imported/c6452902-8f6f-5a00-8a8f-8c02f5e79fb8.jpg",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/wp-content/uploads/2026/05/Enscape_2026-04-10-17-17-16.webp",
+    "decision": "301",
+    "target": "/media/imported/ff9e0f92-6d90-55de-8b48-accb8a4b00ae.webp",
+    "checks": {
+      "GET": [
+        301,
+        "/media/imported/ff9e0f92-6d90-55de-8b48-accb8a4b00ae.webp",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/media/imported/ff9e0f92-6d90-55de-8b48-accb8a4b00ae.webp",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?attachment_id=55519",
+    "decision": "301",
+    "target": "/media/imported/ff9e0f92-6d90-55de-8b48-accb8a4b00ae.webp",
+    "checks": {
+      "GET": [
+        301,
+        "/media/imported/ff9e0f92-6d90-55de-8b48-accb8a4b00ae.webp",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/media/imported/ff9e0f92-6d90-55de-8b48-accb8a4b00ae.webp",
+        200
+      ]
+    },
+    "ok": true
+  }
+]

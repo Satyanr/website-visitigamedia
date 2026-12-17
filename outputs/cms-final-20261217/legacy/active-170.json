@@ -1,0 +1,1022 @@
+[
+  {
+    "source": "/wp-content/uploads/2021/09/Proses-kalibrasi-Videotron.mp4",
+    "target": "/wp-content/uploads/2021/09/Proses-kalibrasi-Videotron.mp4",
+    "sha256": "5384a417d8baf1b738f14d7884fca16160d09d4f300d049acff9a8aee0432b15",
+    "decision": "200"
+  },
+  {
+    "source": "/wp-content/uploads/2020/10/1500x1000-4.jpg",
+    "target": "/media/imported/a7beadb6-3e0c-51e4-8592-4720557c68ca.jpg",
+    "sha256": "309bc227f7363fa897f3e8a159a0e7258c3f83ac7b4b20cc23997f73f1e34507",
+    "decision": "301"
+  },
+  {
+    "source": "/wp-content/uploads/2020/10/Bank-BPD-DIY-LED-Indoor-P2.5-1.jpg",
+    "target": "/wp-content/uploads/2020/10/Bank-BPD-DIY-LED-Indoor-P2.5-1.jpg",
+    "sha256": "117251b1759a12af82c63a6274657ec4b88bad8864752314c84f0d8af742d532",
+    "decision": "200"
+  },
+  {
+    "source": "/wp-content/uploads/2020/10/Billboard-Paramount-Petals-1.jpg",
+    "target": "/wp-content/uploads/2020/10/Billboard-Paramount-Petals.jpg",
+    "sha256": "b2a168e19cbb2511c721aa609aa02aa6f9ee0deac3668cad0584c7d1a1c97db2",
+    "decision": "301"
+  },
+  {
+    "source": "/wp-content/uploads/2020/10/Billboard-Paramount-Petals.jpg",
+    "target": "/wp-content/uploads/2020/10/Billboard-Paramount-Petals.jpg",
+    "sha256": "b2a168e19cbb2511c721aa609aa02aa6f9ee0deac3668cad0584c7d1a1c97db2",
+    "decision": "200"
+  },
+  {
+    "source": "/wp-content/uploads/2020/10/display-booth-esse-bekasi.jpg",
+    "target": "/wp-content/uploads/2020/10/display-booth-esse-bekasi.jpg",
+    "sha256": "19caed3196c755d501d7fa4ac056c22a7063e6ad96cf14ea1f3bdf9e61b078fa",
+    "decision": "200"
+  },
+  {
+    "source": "/wp-content/uploads/2020/10/Gedung-DPR-MPR-LED-Indoor.jpg",
+    "target": "/wp-content/uploads/2020/10/Gedung-DPR-MPR-LED-Indoor.jpg",
+    "sha256": "6c3fee391a55316f75e21c346ab592178e71853ea6c4fe65a484238998657b1b",
+    "decision": "200"
+  },
+  {
+    "source": "/wp-content/uploads/2020/10/Indoor-LED-P3.9-Bandara-soekarno-Hatta-T2.jpg",
+    "target": "/wp-content/uploads/2020/10/Indoor-LED-P3.9-Bandara-soekarno-Hatta-T2.jpg",
+    "sha256": "26f5d11e8ec2299e9d19b81a08cf861c309e153479e2fcd8c3b154b054d06bb7",
+    "decision": "200"
+  },
+  {
+    "source": "/wp-content/uploads/2020/10/LCD-Shelter-Wallmount-Malang-55inch.jpg",
+    "target": "/wp-content/uploads/2020/10/LCD-Shelter-Wallmount-Malang-55inch.jpg",
+    "sha256": "8e30e526279cc1c52f14e1231de95d75cdb35d1fdc9d0310a3d2447fa3b6b200",
+    "decision": "200"
+  },
+  {
+    "source": "/wp-content/uploads/2020/10/LED-Indoor-P3.9-mall-pesona-depok-jawa-barat-1.jpg",
+    "target": "/wp-content/uploads/2020/10/LED-Indoor-P3.9-mall-pesona-depok-jawa-barat-1.jpg",
+    "sha256": "4d74e28a939486fd88dd9712df8938bc0625ac68bcf37784f8d315da73dc9b26",
+    "decision": "200"
+  },
+  {
+    "source": "/wp-content/uploads/2020/10/LED-P8-Totem-Sampoerna-Malang.jpg",
+    "target": "/wp-content/uploads/2020/10/LED-P8-Totem-Sampoerna-Malang.jpg",
+    "sha256": "646d667f3de615c138a03ac4f867a4b2097322c53dc8e458ea51ef3d28a321c6",
+    "decision": "200"
+  },
+  {
+    "source": "/wp-content/uploads/2020/10/LED-Rental-P3.9-event-dynamix-tasikmalaya-1.jpg",
+    "target": "/wp-content/uploads/2020/10/LED-Rental-P3.9-event-dynamix-tasikmalaya-1.jpg",
+    "sha256": "9774e2a1a09e65138030a4cf2eea824cf153cefe53de005b6a515134221ebd41",
+    "decision": "200"
+  },
+  {
+    "source": "/wp-content/uploads/2020/10/LED-Rental-P3.9-paskal-23-bandung-1.jpg",
+    "target": "/wp-content/uploads/2020/10/LED-Rental-P3.9-paskal-23-bandung-1.jpg",
+    "sha256": "36a90a344e650014454bbe7d857bd44f76d5b76821a38da2b620be4a6a04dbe2",
+    "decision": "200"
+  },
+  {
+    "source": "/wp-content/uploads/2020/10/LED-screen-indoor-P3.9-matahari-mall-jakarta.jpg",
+    "target": "/wp-content/uploads/2020/10/LED-screen-indoor-P3.9-matahari-mall-jakarta.jpg",
+    "sha256": "ef25b538796e630837bb1055b83e1da0b706561d2539a5e5f16dab6b303b949f",
+    "decision": "200"
+  },
+  {
+    "source": "/wp-content/uploads/2020/10/LED-videotron-outdoor-P10-bojonegoro.jpg",
+    "target": "/wp-content/uploads/2020/10/LED-videotron-outdoor-P10-bojonegoro.jpg",
+    "sha256": "3c1f28b02c4de7aca8931ab1f12cfdb9a5ddf54809c4d7831a924e394e668b0a",
+    "decision": "200"
+  },
+  {
+    "source": "/wp-content/uploads/2020/10/LED-videotron-outdoor-P10-t-tower-jakarta.jpg",
+    "target": "/wp-content/uploads/2020/10/LED-videotron-outdoor-P10-t-tower-jakarta.jpg",
+    "sha256": "20971221452087e4673745bff6a02484afa76b7b3f1c45907ae1e930321ea507",
+    "decision": "200"
+  },
+  {
+    "source": "/wp-content/uploads/2020/10/LED-videotron-P10-bandara-halim-perdana-kusuma.jpg",
+    "target": "/wp-content/uploads/2020/10/LED-videotron-P10-bandara-halim-perdana-kusuma.jpg",
+    "sha256": "cc77cd6021793cb38fc43ac590f75650b81e0ed13a9e429e31b2c93683f9134e",
+    "decision": "200"
+  },
+  {
+    "source": "/wp-content/uploads/2020/10/LED-videotron-P10-metro-tanah-abang-jakarta-selatan.jpg",
+    "target": "/wp-content/uploads/2020/10/LED-videotron-P10-metro-tanah-abang-jakarta-selatan.jpg",
+    "sha256": "256d73781ef48773c5b9a5283c463948ff0c4b8a74a987f3ba2a40c629fb7947",
+    "decision": "200"
+  },
+  {
+    "source": "/wp-content/uploads/2020/10/Lightbox-0.7m-x-2m-stasiun-railink-sudirman-jakarta.jpg",
+    "target": "/wp-content/uploads/2020/10/Lightbox-0.7m-x-2m-stasiun-railink-sudirman-jakarta.jpg",
+    "sha256": "12bac9e4f7bd2bb08c2d390ffbba30eb8d6ba3c0b4d007a6d147c29c147b3c2c",
+    "decision": "200"
+  },
+  {
+    "source": "/wp-content/uploads/2020/10/Lightbox-1.2m-x-2m-stasiun-railink-sudirman-jakarta.jpg",
+    "target": "/wp-content/uploads/2020/10/Lightbox-1.2m-x-2m-stasiun-railink-sudirman-jakarta.jpg",
+    "sha256": "d899db677909410a81235fe81b253a27f2460b75cec30f2441c70e1de629d687",
+    "decision": "200"
+  },
+  {
+    "source": "/wp-content/uploads/2020/10/Lightbox-Sampoerna-Surabaya.jpg",
+    "target": "/wp-content/uploads/2020/10/Lightbox-Sampoerna-Surabaya.jpg",
+    "sha256": "1e239d1a5f48b9c8f622b07326d82c7058ddef749d930e54e7a56a4b2e373bbc",
+    "decision": "200"
+  },
+  {
+    "source": "/wp-content/uploads/2020/10/Pierre-Tendean-Semarang.jpg",
+    "target": "/wp-content/uploads/2020/10/Pierre-Tendean-Semarang.jpg",
+    "sha256": "deda11d6d83051ab688d7a76cc0596a904b86edff8128654ac94308e9300bfc1",
+    "decision": "200"
+  },
+  {
+    "source": "/wp-content/uploads/2020/10/shopsign-esse-backlight-bekasi.jpg",
+    "target": "/wp-content/uploads/2020/10/shopsign-esse-backlight-bekasi.jpg",
+    "sha256": "640c0a63f6692322421fc2a65fc1c57767c0679a1d74c9c29168fb343486e3ec",
+    "decision": "200"
+  },
+  {
+    "source": "/wp-content/uploads/2021/02/489336-625x417-1.jpg",
+    "target": "/media/imported/33e3cd37-3d10-5f8f-88d1-81b6888a47cd.jpg",
+    "sha256": "4365093c11c6a19c242dc337abf7e127a52de643aeca7e3b2cab114f2062baa1",
+    "decision": "301"
+  },
+  {
+    "source": "/wp-content/uploads/2021/02/bfD3UP6BQpwCH9FNS4uHoB-650-80.png",
+    "target": "/wp-content/uploads/2021/02/bfD3UP6BQpwCH9FNS4uHoB-650-80.png",
+    "sha256": "291a6dd9e9538e98e696617216a583d7807711802fbfe4d980c86f57d74e82da",
+    "decision": "200"
+  },
+  {
+    "source": "/wp-content/uploads/2021/02/Deloitte-JCD-1024x682-1.jpg",
+    "target": "/wp-content/uploads/2021/02/Deloitte-JCD-1024x682-1.jpg",
+    "sha256": "af8eb502d071de94e0f6334a6cca62cb4c67fa9a94767b9f42e81aae72f3d1fc",
+    "decision": "200"
+  },
+  {
+    "source": "/wp-content/uploads/2021/02/digital-signage-display-screen-768x429-1.jpg",
+    "target": "/media/imported/83d79aea-7f74-5ae2-8ec3-0bb471a4bd7e.jpg",
+    "sha256": "d4ff1bc738da6c3e0d46a5e6260aaf343089f8ba54d1a9551ed5dbfc7e234fc8",
+    "decision": "301"
+  },
+  {
+    "source": "/wp-content/uploads/2021/02/JCD-B2B-audience-Jupiter-Asset-Management-1024x682-1.jpg",
+    "target": "/media/imported/b2eff4be-238f-59ab-80c7-99599e01a99a.jpg",
+    "sha256": "46a0cb890b4e3988e41aa203713f0e9ec753877891148869497f9542b01b2e29",
+    "decision": "301"
+  },
+  {
+    "source": "/wp-content/uploads/2021/02/mvix-digital-signage-corporate-01-1-e1560964261342.png",
+    "target": "/media/imported/0b9e17ba-a72f-5019-8b48-13f5acd47334.png",
+    "sha256": "811edf02242fa60b897fa55f981196d6211d25557547ac9e9ef74cb768d45b7b",
+    "decision": "301"
+  },
+  {
+    "source": "/wp-content/uploads/2021/02/Picture1_microled.jpg",
+    "target": "/media/imported/3de5ca2b-52d7-5db5-8279-953ba699db78.jpg",
+    "sha256": "330c4117c6fb85079772150c779303fe1a1d55d3344474e330bd534b06e57628",
+    "decision": "301"
+  },
+  {
+    "source": "/wp-content/uploads/2021/02/VHf7mmGFE9AcyphmtzvqJD-650-80.png",
+    "target": "/media/imported/adf1991e-542b-5a24-8850-b8de8ea1bc57.png",
+    "sha256": "984264e6bd1494b102ccd0ec5a07a1fb2a14c6c9d8cd48ecae21a3124bde7b03",
+    "decision": "301"
+  },
+  {
+    "source": "/wp-content/uploads/2021/04/Direktur-Visi-Tiga-Media.jpg",
+    "target": "/wp-content/uploads/2021/04/Direktur-Visi-Tiga-Media.jpg",
+    "sha256": "6dec9cdf40e7490a1e9cf7ae748b449990d751eea0d066ed44808f69a4ac8591",
+    "decision": "200"
+  },
+  {
+    "source": "/wp-content/uploads/2021/04/Screen-Shot-2021-04-14-at-15.29.56-e1618389412347.png",
+    "target": "/wp-content/uploads/2021/04/Screen-Shot-2021-04-14-at-15.29.56-e1618389412347.png",
+    "sha256": "be1eb6d1dd53d0b1bedb8b5858a3b2ec28d8b7663199fa55a97e20dddb5614d7",
+    "decision": "200"
+  },
+  {
+    "source": "/wp-content/uploads/2021/07/Led-Videotron-Ilusi-Anamorphic-1.jpg",
+    "target": "/media/imported/2d33c49a-ea71-534a-8a8b-2666ad218613.jpg",
+    "sha256": "e12d060707e76cd3accceb0ef0aabca264730eba0fc735cea3b4fa6b53b7c3f6",
+    "decision": "301"
+  },
+  {
+    "source": "/wp-content/uploads/2021/07/Led-Videotron-Ilusi-Anamorphic.jpg",
+    "target": "/media/imported/076c85eb-b12e-510a-802e-fc43f7bffb31.jpg",
+    "sha256": "7ab847b825e7b4d8820ca2af6a6eee4fc887802fd1f38121e90cf75ce7518a7f",
+    "decision": "301"
+  },
+  {
+    "source": "/wp-content/uploads/2021/08/hanan-attaki-meteora-1.jpg",
+    "target": "/media/imported/7d2b3589-abe9-5e4d-8eba-7bd5dffabc53.jpg",
+    "sha256": "3fcecf179492c803c9593a47807fe3dfe9e73c43fef60b99ffe0ccf9468d844f",
+    "decision": "301"
+  },
+  {
+    "source": "/wp-content/uploads/2021/08/hanan-attaki-meteora-2.jpg",
+    "target": "/media/imported/dab1c1b5-6e3b-5b80-8713-52ab0bc5ce85.jpg",
+    "sha256": "803f2a7a0234179ce77a0a4ea7fc90be685062195ff0435f13ea0e7f8899718a",
+    "decision": "301"
+  },
+  {
+    "source": "/wp-content/uploads/2021/08/hanan-attaki-meteora-3.jpg",
+    "target": "/media/imported/188b07b4-39f2-5843-8b3a-87bddb16d1cb.jpg",
+    "sha256": "20d3a161062c0401588c30b66877a16f23746335c2e94fede67a34e37b14c33e",
+    "decision": "301"
+  },
+  {
+    "source": "/wp-content/uploads/2021/08/hanan-attaki-meteora-4.jpg",
+    "target": "/media/imported/3b5f17fb-b864-570b-869f-98bac4474d3d.jpg",
+    "sha256": "cc3a3371e2829ad17b789e3d1074308556a76c289c1229bd3bffe17a31a96388",
+    "decision": "301"
+  },
+  {
+    "source": "/wp-content/uploads/2021/09/brochure-icon-play-2-1-1.jpg",
+    "target": "/media/imported/79d5b66f-ff98-5cd0-8015-b52e8832c360.jpg",
+    "sha256": "0139b17ff40b01eb53166799ee63641286770ef03497332920a730899b168858",
+    "decision": "301"
+  },
+  {
+    "source": "/wp-content/uploads/2021/09/Menkominfo-2021.jpg",
+    "target": "/media/imported/ce6e38ff-c254-5b6f-8af3-245e0b22de34.jpg",
+    "sha256": "43002263581e6297ae29feb108c82a1222e4159d51c3ad6fbaa639d19660f16f",
+    "decision": "301"
+  },
+  {
+    "source": "/wp-content/uploads/2021/09/Menkominfo-2021.mp4",
+    "target": "/media/imported/1212059e-537f-5eec-82d3-cde8d8bc0019.mp4",
+    "sha256": "d7ae929a972bf5373e40bb39c41dcc9c034c92c16a1c40befcb7d9c375f23453",
+    "decision": "301"
+  },
+  {
+    "source": "/wp-content/uploads/2021/09/Monitoring-1.jpg",
+    "target": "/media/imported/5ca1db1d-e98c-5447-8140-7ae29e279b71.jpg",
+    "sha256": "b80910f04d3f9a7c246a1b72e5df43c08c81910ceef8e821431b2568a7f557c9",
+    "decision": "301"
+  },
+  {
+    "source": "/wp-content/uploads/2021/09/Monitoring-2.jpg",
+    "target": "/wp-content/uploads/2021/09/Monitoring-2.jpg",
+    "sha256": "48ba5f242bb139f07d613a2df2bd4fa0d9cd3e0d33da75417b9411812b284f79",
+    "decision": "200"
+  },
+  {
+    "source": "/wp-content/uploads/2021/09/Monitoring-3.jpg",
+    "target": "/media/imported/f9fb0401-fd7a-5a88-8530-e16133aa7b5c.jpg",
+    "sha256": "156b66e954087698a1264344613280812fa8efc816b639a5df040dc859af2378",
+    "decision": "301"
+  },
+  {
+    "source": "/wp-content/uploads/2021/09/proses-pencucian-led.jpeg",
+    "target": "/media/imported/40519d22-bda0-5ee2-8775-d80020b711c8.jpeg",
+    "sha256": "79f55847bb81309a742660302b6e0e141104decd93f76d9f77e7ca9d13263238",
+    "decision": "301"
+  },
+  {
+    "source": "/wp-content/uploads/2021/09/sebelum-pencucian-led.jpeg",
+    "target": "/media/imported/88e05d6b-714d-5c1d-8ca4-10d5aa483be9.jpeg",
+    "sha256": "1f3019c48c7dbaa5b88235a85fa2469e2d992ee30fadcec58cc0f7095a7e693d",
+    "decision": "301"
+  },
+  {
+    "source": "/wp-content/uploads/2021/09/sesudah-pencucian-led.jpeg",
+    "target": "/media/imported/ae97a6e6-b982-575c-8ca2-790157d85cf7.jpeg",
+    "sha256": "091a44656618a0b50a076f8e70adf2f30d1f95904157acf1b87ca4e2328f6dbb",
+    "decision": "301"
+  },
+  {
+    "source": "/wp-content/uploads/2021/10/Rakernas-BRI-2021-1.jpg",
+    "target": "/media/imported/8436e8f4-4ee2-5d03-8228-0909b1d7372b.jpg",
+    "sha256": "f9a08d313e6b5062b3c1ed182d5ef436cee54d09c71c4f54b546b7c068685fce",
+    "decision": "301"
+  },
+  {
+    "source": "/wp-content/uploads/2021/10/Rakernas-BRI-2021-2.jpg",
+    "target": "/media/imported/4d22a1f0-b15e-5a9d-84f3-836d4ce0aa1e.jpg",
+    "sha256": "c790787e56d604795f5e5b4c949272927f5074cbd016ac2be9387d682a390259",
+    "decision": "301"
+  },
+  {
+    "source": "/wp-content/uploads/2021/10/Rakernas-BRI-2021-3.jpg",
+    "target": "/media/imported/14e61c62-fbd7-5909-81f7-0ec4b67de3e5.jpg",
+    "sha256": "f765409370cb2efc87ab053928f162b02fdfdbddf7b06904d477627a7ae6f76d",
+    "decision": "301"
+  },
+  {
+    "source": "/wp-content/uploads/2021/10/Weave-Connect-1.jpg",
+    "target": "/media/imported/a16726bf-c84d-529d-8362-83e46d66c4d9.jpg",
+    "sha256": "d52b9fa4488fc990806edf63e554954872ceee779cfdf117239d9f063d3f3cca",
+    "decision": "301"
+  },
+  {
+    "source": "/wp-content/uploads/2021/10/Weave-Connect-2.jpg",
+    "target": "/media/imported/36c7b299-7b62-5bde-8f80-613d27ebeb29.jpg",
+    "sha256": "0d39842823e33a3da71f63e8bfb7962946854a7266c74554f344e3e41babb90c",
+    "decision": "301"
+  },
+  {
+    "source": "/wp-content/uploads/2021/10/Weave-Connect-3.jpg",
+    "target": "/media/imported/92e46722-95e3-5bf9-8162-e97685243412.jpg",
+    "sha256": "420660a7aea60fabb88fcd622367427d296019761d2c0c433b4d0278d02bb542",
+    "decision": "301"
+  },
+  {
+    "source": "/wp-content/uploads/2022/01/cover_image_1639147303.jpg.760x400_q85_crop_upscale.jpg",
+    "target": "/media/imported/b591a2c7-defe-5ec4-8e74-324c941daf22.jpg",
+    "sha256": "af9b0dcc9b46141a543157bb381799a78d0ff252ac99c38c1279b8e1976527d8",
+    "decision": "301"
+  },
+  {
+    "source": "/wp-content/uploads/2022/06/Bank-BPD-DIY-LED-Indoor-P2.5.jpg",
+    "target": "/media/imported/46611fcd-a7d7-5281-87f1-b96f2c2c5fc6.jpg",
+    "sha256": "5b113ca319f48912d14bf1ff680e72deb35d940d25a3f6d3c6efebe698cf8cf9",
+    "decision": "301"
+  },
+  {
+    "source": "/wp-content/uploads/2022/06/Bank-BPD-DIY.jpeg",
+    "target": "/media/imported/3db3e3e3-9d36-5545-8b71-fb5263f6104c.jpeg",
+    "sha256": "276c983cd8965744d3e9b7a0a93ef22304b2d8016ded1f81adec5325ed4681e1",
+    "decision": "301"
+  },
+  {
+    "source": "/wp-content/uploads/2022/06/Billboard-Paramount-Petals.jpeg",
+    "target": "/media/imported/a1799307-cde4-5d7b-874a-e8c16989251a.jpeg",
+    "sha256": "a36abf6525ce0ae67e3d6cc8d8826436a156f45b64545f274cf8a2d10049c99a",
+    "decision": "301"
+  },
+  {
+    "source": "/wp-content/uploads/2022/06/Display-Booth.jpeg",
+    "target": "/media/imported/a812e0f4-926b-5d7f-84f0-414a455bfaea.jpeg",
+    "sha256": "faaf6d3d15a23b981cd24a49c3b66f698d7a4129a08fa3ea1f96c069f1c5b256",
+    "decision": "301"
+  },
+  {
+    "source": "/wp-content/uploads/2022/06/Gedung-DPR-MPR-LED-Indoor.jpeg",
+    "target": "/media/imported/a1d3c556-1e65-5b31-84f4-7dc26d412606.jpeg",
+    "sha256": "632c883abe4993ba9a60bf77d966f7c4b780973f7ca54fe487d475962ed1520c",
+    "decision": "301"
+  },
+  {
+    "source": "/wp-content/uploads/2022/06/Indoor-LED-P3.9-Bandara-soekarno-Hatta-T2.jpeg",
+    "target": "/media/imported/f80e0ae1-b352-536f-8975-9feb58f47f37.jpeg",
+    "sha256": "53ed7cec5ae1bd87734d66a2296d23e0d7190d89657e1946e9283d716b5f0ab0",
+    "decision": "301"
+  },
+  {
+    "source": "/wp-content/uploads/2022/06/Indoor-LED-P3.9-Bandara-soekarno-Hatta-T2.jpg",
+    "target": "/wp-content/uploads/2020/10/Indoor-LED-P3.9-Bandara-soekarno-Hatta-T2.jpg",
+    "sha256": "26f5d11e8ec2299e9d19b81a08cf861c309e153479e2fcd8c3b154b054d06bb7",
+    "decision": "301"
+  },
+  {
+    "source": "/wp-content/uploads/2022/06/LED-P3.9-Pesona-Square-Mall.jpeg",
+    "target": "/media/imported/2dba363e-116c-59d0-8d10-0c9f1f03f813.jpeg",
+    "sha256": "3b6c7665e5f507ca2acb7ef60c20a4c1c131d62e3099b90ed64d054edf5582a7",
+    "decision": "301"
+  },
+  {
+    "source": "/wp-content/uploads/2022/06/LED-Rental-P3.9-event-dynamix-tasikmalaya.jpg",
+    "target": "/media/imported/b135a1a3-4794-58d8-8654-74dddb37a7af.jpg",
+    "sha256": "71b37411fab115ed9a5101fe63a6a1cb96e9e2e5c7a7eb39454035fabe5fbd21",
+    "decision": "301"
+  },
+  {
+    "source": "/wp-content/uploads/2022/06/LED-Videotron-Rental-Paskal-23-Bandung.jpeg",
+    "target": "/media/imported/a54342f6-80f3-5058-8c2c-6532fc03bf80.jpeg",
+    "sha256": "52da1d406d7a8b654a652e5c3ae187f8650aa56f0bc350f6bde88376ecf409f8",
+    "decision": "301"
+  },
+  {
+    "source": "/wp-content/uploads/2022/06/Lightbox-Indoor-Railink-Sudirman.jpeg",
+    "target": "/media/imported/04a71ddf-5c4a-5533-80df-8aafd32a5dda.jpeg",
+    "sha256": "7105b11f03ff0f9902c61b0894f51426a453a8ad4b92753bf10986eaa960d82e",
+    "decision": "301"
+  },
+  {
+    "source": "/wp-content/uploads/2022/06/Lightbox-Outdoor.jpeg",
+    "target": "/media/imported/ec346437-ed39-5b1c-8e19-bcac66977284.jpeg",
+    "sha256": "477ada0aa26e354fe58c825217116566cc9be3db998ec65184e4e0ef3d34f731",
+    "decision": "301"
+  },
+  {
+    "source": "/wp-content/uploads/2022/06/Main-Gate-Bandara-Halim-Perdana-Kusuma.jpeg",
+    "target": "/media/imported/4b90bc8b-2800-5229-8d0f-b81b4baf80bc.jpeg",
+    "sha256": "a38e8c5c094c3cdd526e3287e05c64c45f7b42ee6d2d6343a8cb03860c11aec9",
+    "decision": "301"
+  },
+  {
+    "source": "/wp-content/uploads/2022/06/MATAHARI-DEPT-STORE-KARAWACI.jpeg",
+    "target": "/media/imported/338c0ab1-16d3-59cb-88b0-d814eb7bfaf5.jpeg",
+    "sha256": "b6b604ccd5845c6ad3439d3cff40c162906e7bd732bfa568d2b2a918f130413f",
+    "decision": "301"
+  },
+  {
+    "source": "/wp-content/uploads/2022/06/Pemkab-Bojonegoro.jpeg",
+    "target": "/media/imported/8471fdd4-2a32-543e-83e4-ca83b871a9ec.jpeg",
+    "sha256": "f993144084d5c06201ce846d72a15ee7b83bcd685fb5e3ec36067a82dbb17727",
+    "decision": "301"
+  },
+  {
+    "source": "/wp-content/uploads/2022/06/Shopsign-Toko-Taurus-Braga-Bandung.jpeg",
+    "target": "/media/imported/f07b328c-813a-5c71-8c9d-51b4c2167b6c.jpeg",
+    "sha256": "e9a75b10159dd414eae20a174bf860a221c45f6b074e0705ee5f01499e87dcee",
+    "decision": "301"
+  },
+  {
+    "source": "/wp-content/uploads/2022/06/T-Tower.jpeg",
+    "target": "/media/imported/142c54e6-349a-5d91-8f28-02a6740a3d33.jpeg",
+    "sha256": "81e610f4783b1740ea3263a2cb9fee3fc8b77b07de704a6c298e698132f2b69b",
+    "decision": "301"
+  },
+  {
+    "source": "/wp-content/uploads/2022/06/Totem-Minitron-Palembang.jpg",
+    "target": "/media/imported/4cede198-62d1-5498-8736-45aa6a6449ae.jpg",
+    "sha256": "680a9ee89246d56df46c2949970267d7ab5c6344a0b787a0af9c44c8c2afe97b",
+    "decision": "301"
+  },
+  {
+    "source": "/wp-content/uploads/2022/06/Videotron-Signature-Park-Pierre-Tendean.jpg",
+    "target": "/media/imported/5b2c0e2a-8044-5b80-8808-bb59b6e58d84.jpg",
+    "sha256": "4c792b29b50974d2d55fe22004b289541bdcb7d1db0d5ce705b7f3cec9007dfd",
+    "decision": "301"
+  },
+  {
+    "source": "/wp-content/uploads/2022/08/10-JUNI-LED-BPD-DIY-SENOPATI-2.jpeg",
+    "target": "/media/imported/9a2c3c7b-6e3d-5cf3-8abe-ae8c466a87ee.jpeg",
+    "sha256": "0038b7602ccaf81d1e5f28a43114c8d971350cc963bdaec933b72f95a0f8926d",
+    "decision": "301"
+  },
+  {
+    "source": "/wp-content/uploads/2022/08/4.jpg",
+    "target": "/wp-content/uploads/2022/08/4.jpg",
+    "sha256": "4098a7e87dd853f0395104eb6dd55c086ea6157de38c911247d47a9e7e42c3fc",
+    "decision": "200"
+  },
+  {
+    "source": "/wp-content/uploads/2022/08/LCD-IQOS-Plaza-Indonesia.jpg",
+    "target": "/media/imported/4a5ff917-6ea8-523a-8774-dfae836fe786.jpg",
+    "sha256": "29baf691bdad0b84b4eee3b1d081af1a9ce656b7bcd3f6334b7142792a593436",
+    "decision": "301"
+  },
+  {
+    "source": "/wp-content/uploads/2022/08/RS-EMC-Alam-Sutera.jpg",
+    "target": "/media/imported/b956c461-0efa-5deb-8a08-1fb785e238e8.jpg",
+    "sha256": "cd42146eb290a063ec15c0618c71a478f30f66af9edb272a1136b7083a812d60",
+    "decision": "301"
+  },
+  {
+    "source": "/wp-content/uploads/2022/08/RS-EMC-Pekayon.jpg",
+    "target": "/media/imported/09f91a60-4b23-57f0-8a74-f538d5540827.jpg",
+    "sha256": "e7acd93552fd923e4e05d19e21470a6504f507dde6e8e062672bb1d71444017a",
+    "decision": "301"
+  },
+  {
+    "source": "/wp-content/uploads/2022/08/Simpang-Lima-Semarang.jpg",
+    "target": "/media/imported/c5fb0201-4b9a-5fa2-849f-d747947ba0f0.jpg",
+    "sha256": "c6a89762b558a59b205ce435c371fe834b8ed036af22ea6c5f32386e6e2684ef",
+    "decision": "301"
+  },
+  {
+    "source": "/wp-content/uploads/2022/10/digital-signage-1.jpg",
+    "target": "/media/imported/da7b4c07-84ce-507d-8caa-ba222b1e2f90.jpg",
+    "sha256": "3279db7d4e4e20bc9b69e81d8c3f38f40eac3f73a999c12429d66dc759337df1",
+    "decision": "301"
+  },
+  {
+    "source": "/wp-content/uploads/2022/10/skuter-v1.jpg",
+    "target": "/wp-content/uploads/2022/10/skuter-v1.jpg",
+    "sha256": "75ad0fc3870d1d9b571af102db20fb176c8c52e0039ec21819c1d550169a8c5e",
+    "decision": "200"
+  },
+  {
+    "source": "/wp-content/uploads/2022/10/workaholic.jpg",
+    "target": "/wp-content/uploads/2022/10/workaholic.jpg",
+    "sha256": "334d3907d45e52ab449baeef4ebd0745dee96c83e66fda00bb6a448bad24651f",
+    "decision": "200"
+  },
+  {
+    "source": "/wp-content/uploads/2022/11/cover_image_1667311224.jpg.760x400_q85_crop_upscale.jpg",
+    "target": "/media/imported/2da52193-20d1-56bf-8297-e3997abd7f98.jpg",
+    "sha256": "0626e1bb0d61850d7eacae65d0ba09e733ab38cceb61312dc28e429f820fcbfd",
+    "decision": "301"
+  },
+  {
+    "source": "/wp-content/uploads/2022/11/times-square-ga7ed8aab3_1280.jpg",
+    "target": "/media/imported/90f4ce07-cb8f-5c19-89a5-0ecb80165487.jpg",
+    "sha256": "950c2eb10ac2273c65fe15378b52fc361dd1e2caa90544fa33af8c32bf5c75ab",
+    "decision": "301"
+  },
+  {
+    "source": "/wp-content/uploads/2025/02/015e3431-1e40-47dd-ba47-86a0800e092d.png",
+    "target": "/media/imported/f0ed56b0-a7b8-5064-8b59-0baecb3d6454.png",
+    "sha256": "028495c5b30752a733145287f16bcc2ba4bc2cdfe268afca7706eb9e9f308dc2",
+    "decision": "301"
+  },
+  {
+    "source": "/wp-content/uploads/2025/02/1.jpg",
+    "target": "/wp-content/uploads/2025/02/1.jpg",
+    "sha256": "37dcd6fb2aa4f7b2c5436ac211d01497b0a88468d5dfbe8cb770d9d1cc841407",
+    "decision": "200"
+  },
+  {
+    "source": "/wp-content/uploads/2025/02/high-angle-man-reading-digital-magazine.jpg",
+    "target": "/wp-content/uploads/2025/02/high-angle-man-reading-digital-magazine.jpg",
+    "sha256": "9032157eab28c5207e288f2fd6fcf68a588ccb0d0db808b3e751cd834bae092c",
+    "decision": "200"
+  },
+  {
+    "source": "/wp-content/uploads/2025/02/image-1.png",
+    "target": "/media/imported/7244e625-6c1c-515e-821a-1b4ae6a0085f.png",
+    "sha256": "1cb7c0af4f43921380a88dc5c79725cffe04695220940c7cd354ce30f15de149",
+    "decision": "301"
+  },
+  {
+    "source": "/wp-content/uploads/2025/02/image.png",
+    "target": "/media/imported/43875731-ae94-50c4-8cf9-5f0b4e33ea75.png",
+    "sha256": "58cb351fe6c8bf095c749446622926297809c6028ed80929d3c4d725b50a1f70",
+    "decision": "301"
+  },
+  {
+    "source": "/wp-content/uploads/2025/02/img-DNFj1dSGIdIghrLEQViU6.jpg",
+    "target": "/media/imported/89c38d1c-32c1-552a-801f-34353ee26ebf.jpg",
+    "sha256": "a57fa876b90e629b97041480f4b208239cbcfb95d331fc6fbf0d6303a5eaf5a6",
+    "decision": "301"
+  },
+  {
+    "source": "/wp-content/uploads/2025/02/img-N3C9ao5ZNhzzW7YkMFALv.jpg",
+    "target": "/media/imported/9d9c0ab7-6092-5ecc-8c79-214b59d01af6.jpg",
+    "sha256": "0c9caae5326f993ccca2979d7cabbaa05ea413766a6aa27126d28a4249a49b9f",
+    "decision": "301"
+  },
+  {
+    "source": "/wp-content/uploads/2025/02/konten-1.jpg",
+    "target": "/wp-content/uploads/2025/02/konten-1.jpg",
+    "sha256": "ef86fd28045ab5bec94592b8863a0e5685d54c6a824d5315004e5150a897c7a5",
+    "decision": "200"
+  },
+  {
+    "source": "/wp-content/uploads/2025/02/ooh-1.jpg",
+    "target": "/media/imported/529682d3-1cb0-5d67-8164-52b60abd1c15.jpg",
+    "sha256": "4cb0460077967527ded65b5551ade593d0f6990501410cb90eb812d2fd5b60cb",
+    "decision": "301"
+  },
+  {
+    "source": "/wp-content/uploads/2025/02/Revisi-Logo-01.png",
+    "target": "/wp-content/uploads/2025/02/Revisi-Logo-01.png",
+    "sha256": "d000779298fa4a466d0f27c20e89b33600de43a31ecf10b894468d2991c9093c",
+    "decision": "200"
+  },
+  {
+    "source": "/wp-content/uploads/2025/02/WhatsApp-Image-2025-02-21-at-15.38.59.jpeg",
+    "target": "/media/imported/d286eda2-c3aa-5af9-8d02-f8f2328629d3.jpeg",
+    "sha256": "e6f8a2b0201e914fb673f9c0626d4f7487020b90c93240f256bef2094d690503",
+    "decision": "301"
+  },
+  {
+    "source": "/wp-content/uploads/2025/02/WhatsApp-Image-2025-02-22-at-04.48.09-2.jpeg",
+    "target": "/media/imported/5a61ae46-416c-57c4-8572-8dd11c59ee75.jpeg",
+    "sha256": "cb88112baf88b2a1523a168370ad86693b557e648e11d48b54bd9c81ab27a9aa",
+    "decision": "301"
+  },
+  {
+    "source": "/wp-content/uploads/2025/02/WhatsApp-Image-2025-02-22-at-04.48.10.jpeg",
+    "target": "/media/imported/fc30599d-f361-58b8-8677-7533cb467457.jpeg",
+    "sha256": "f2b24b0a9bbe5406130601569396d7c39a2781dadec6d6a114a9bb7c27c0631d",
+    "decision": "301"
+  },
+  {
+    "source": "/wp-content/uploads/2025/03/Gambar-WhatsApp-2025-02-12-pukul-11.44.40_7ff54917.jpg",
+    "target": "/media/imported/2293a7b7-4bb6-5eab-850f-4fd184218518.jpg",
+    "sha256": "0cf409e5492ef169ff54d0f5909063a0072ba3bc7f16cdd1cc26907de2090065",
+    "decision": "301"
+  },
+  {
+    "source": "/wp-content/uploads/2025/03/image-1.jpeg",
+    "target": "/media/imported/75db8023-6461-52d2-89b7-eaadfd27fb79.jpeg",
+    "sha256": "c91630667e25149067b20ab6e9e325dab7561653b77729eb577f65a8173d0e39",
+    "decision": "301"
+  },
+  {
+    "source": "/wp-content/uploads/2025/03/Picture1.png",
+    "target": "/media/imported/a8fb5fce-dc75-537a-892c-8fa64c5bd518.png",
+    "sha256": "0234b92639aeb3ee15c629840ca079ef6bd336008f6e7a8c7ff012d797e89703",
+    "decision": "301"
+  },
+  {
+    "source": "/wp-content/uploads/2025/03/WhatsApp-Image-2025-02-22-at-04.48.09-1.jpeg",
+    "target": "/media/imported/197092bd-9188-51df-8c32-950cc31b5811.jpeg",
+    "sha256": "6759f27720fe2409a030c2e00672708ce6d565bfd2eec2ec27dc8738537c1341",
+    "decision": "301"
+  },
+  {
+    "source": "/wp-content/uploads/2025/04/Banner-Article.jpg",
+    "target": "/wp-content/uploads/2025/04/Banner-Article.jpg",
+    "sha256": "5276a28dec4022fd1dd4c5a316ca4ba7b44afb88451fc042ddde6aa9f6cfe28d",
+    "decision": "200"
+  },
+  {
+    "source": "/wp-content/uploads/2025/04/Gambar-WhatsApp-2025-04-08-pukul-10.30.44_fca1b51d.jpg",
+    "target": "/media/imported/9869a5a4-f7e3-539c-8725-0e295cdb35c4.jpg",
+    "sha256": "8e2bb355e79a61546a100f94602d7dbaff4f416358b9b7b7382d09ce11ed2978",
+    "decision": "301"
+  },
+  {
+    "source": "/wp-content/uploads/2025/04/Gambar-WhatsApp-2025-04-08-pukul-20.40.25_37048729.jpg",
+    "target": "/wp-content/uploads/2025/04/Gambar-WhatsApp-2025-04-08-pukul-20.40.25_37048729.jpg",
+    "sha256": "d6f9605989b674818ea0d477ab651483394c2cefdf820636a0f958e0cec7673f",
+    "decision": "200"
+  },
+  {
+    "source": "/wp-content/uploads/2025/04/IMG-20250425-WA0108-e1745892039904.jpg",
+    "target": "/media/imported/43a7d26c-83c2-5dca-8c47-2ac4cc07a4c0.jpg",
+    "sha256": "31530ebcc8c9cb467811447b9d869dd251f4564755cb3ce30476a105518952dd",
+    "decision": "301"
+  },
+  {
+    "source": "/wp-content/uploads/2025/04/IMG-20250425-WA0108.jpg",
+    "target": "/wp-content/uploads/2025/04/IMG-20250425-WA0108.jpg",
+    "sha256": "12954b593d0813e44b321fa5e52b0a023918f537aeae9846dce0b3d03d5be6a1",
+    "decision": "200"
+  },
+  {
+    "source": "/wp-content/uploads/2025/04/pANEL-2.png",
+    "target": "/media/imported/58c44f97-3e3f-5628-861f-e2735573c20c.png",
+    "sha256": "31c2a9d2a2822cdccbe1ba3ccfdfa86b4a849a7f1432ecdce04f4de44392b41f",
+    "decision": "301"
+  },
+  {
+    "source": "/wp-content/uploads/2025/04/Panel-Listrik.jpg",
+    "target": "/media/imported/cce547d3-29ec-5550-8b7e-6bf48efae39d.jpg",
+    "sha256": "d5f3fa5b08584db3a5a5e9421b89e19b1b8707133745ef34054af4117a6a4717",
+    "decision": "301"
+  },
+  {
+    "source": "/wp-content/uploads/2025/05/Gambar-WhatsApp-2025-05-23-pukul-09.16.08_7f3b905d-scaled.jpg",
+    "target": "/wp-content/uploads/2025/05/Gambar-WhatsApp-2025-05-23-pukul-09.16.08_7f3b905d-scaled.jpg",
+    "sha256": "0bfa44ada8f5616e54a6bd832f3b3412a068504c49a7d6e41da3c6bedd98b6cc",
+    "decision": "200"
+  },
+  {
+    "source": "/wp-content/uploads/2025/05/Gambar-WhatsApp-2025-05-23-pukul-09.16.08_7f3b905d.jpg",
+    "target": "/wp-content/uploads/2025/05/Gambar-WhatsApp-2025-05-23-pukul-09.16.08_7f3b905d.jpg",
+    "sha256": "3007024cdf239109c372030522b84e03c90664e8e9529f660a7495433e28f811",
+    "decision": "200"
+  },
+  {
+    "source": "/wp-content/uploads/2025/05/IMG_1303-1-scaled-e1747195358520.jpg",
+    "target": "/wp-content/uploads/2025/05/IMG_1303-1-scaled-e1747195358520.jpg",
+    "sha256": "887c2103ebc4f7924f5aec12c40a022dfe7c81c77fb54db2626bdb786f8a1407",
+    "decision": "200"
+  },
+  {
+    "source": "/wp-content/uploads/2025/05/IMG_20250511_164906_999.jpg",
+    "target": "/wp-content/uploads/2025/05/IMG_20250511_164906_999.jpg",
+    "sha256": "7867c9e46c835e1b1822a2be6feff49cac4633e69795a7617a4e469fcf8846f6",
+    "decision": "200"
+  },
+  {
+    "source": "/wp-content/uploads/2025/05/Konsumsi-Listrik.png",
+    "target": "/media/imported/5ede062d-1d8e-5dbd-8a84-f47f6ea8f6da.png",
+    "sha256": "0df3e5fa89a60052b7e5f27853a00b0f79760762f086577516cdca15a027467c",
+    "decision": "301"
+  },
+  {
+    "source": "/wp-content/uploads/2025/05/Panel-Listrik.jpg",
+    "target": "/media/imported/89cb36e6-1e3d-55b0-835e-bf3597620d60.jpg",
+    "sha256": "ddeaab7e31e78c94ef125533c2b34c024d7e85761c85d00107643c094288483b",
+    "decision": "301"
+  },
+  {
+    "source": "/wp-content/uploads/2025/05/Power-Supply-V2.jpg",
+    "target": "/media/imported/433881e5-7457-5be7-87dc-2cd3f84a4078.jpg",
+    "sha256": "93b479d0f2deee3b6355d3396b81d78f8d61b9effe120b133e571d74b43a0507",
+    "decision": "301"
+  },
+  {
+    "source": "/wp-content/uploads/2025/06/ac0271fe-ad4f-48b1-a58d-24a969e7b4b2.jpg",
+    "target": "/media/imported/0dc16d10-4d3c-50a3-8524-8b6b2b8f4d54.jpg",
+    "sha256": "ddc1cab4df76b5298524d1bc7037c31ff9409ff4af1ecebe83218a6d726638fb",
+    "decision": "301"
+  },
+  {
+    "source": "/wp-content/uploads/2025/06/bb602dd9-41cd-4244-840d-a7af38c163f3.jpg",
+    "target": "/wp-content/uploads/2025/06/bb602dd9-41cd-4244-840d-a7af38c163f3.jpg",
+    "sha256": "90232e19e0ddeb480440fe27cbaec8384e904009a5fcf13bc9404be2e04c4931",
+    "decision": "200"
+  },
+  {
+    "source": "/wp-content/uploads/2025/06/Flickering.png",
+    "target": "/wp-content/uploads/2025/06/Flickering.png",
+    "sha256": "076076d61912e71f499e59f120cbb015073dfba60ea50f9e7e8138b7afbef926",
+    "decision": "200"
+  },
+  {
+    "source": "/wp-content/uploads/2025/06/IMG_20250528_103156_803.jpg",
+    "target": "/wp-content/uploads/2025/06/IMG_20250528_103156_803.jpg",
+    "sha256": "649272237df67f23634a6660f06b195b12a1428bf76eb31446857ccebde43c7b",
+    "decision": "200"
+  },
+  {
+    "source": "/wp-content/uploads/2025/06/Panas-dan-air-Videotron.png",
+    "target": "/media/imported/45b4c3de-4328-561f-8d46-02d6e9a56007.png",
+    "sha256": "65739eff0b0d2ba5afc661c0cc2487550615e4d7058c24c0ddb012b95514af18",
+    "decision": "301"
+  },
+  {
+    "source": "/wp-content/uploads/2025/07/Artc-Fan.png",
+    "target": "/media/imported/7b5f206b-1a2b-5fc6-847f-9b06d307424f.png",
+    "sha256": "b5a26f3db2cc9c2b46b8540cd65876a70d755cdecc6e438352b734c665b0f249",
+    "decision": "301"
+  },
+  {
+    "source": "/wp-content/uploads/2025/07/Artc-Ghosting.png",
+    "target": "/media/imported/60249ed7-37b3-5d6a-870e-414546507b79.png",
+    "sha256": "4a295789854ad140bba6a88ebec20ec0008fc551eea31ed92a2b03a5f450eef4",
+    "decision": "301"
+  },
+  {
+    "source": "/wp-content/uploads/2025/07/Artc-RataPermukaan.png",
+    "target": "/wp-content/uploads/2025/07/Artc-RataPermukaan.png",
+    "sha256": "d9b29225389b2cb597b03b0edae365e13302d57884760e85f6a337b68d354d53",
+    "decision": "200"
+  },
+  {
+    "source": "/wp-content/uploads/2025/07/Refresh-Rate.png",
+    "target": "/media/imported/ebd4d2be-7628-571d-890a-1cfb36e832af.png",
+    "sha256": "fcdbf8b696999e60b3fbd2dfbe3818c4236b67936e453f0fb05f9f930b2a8633",
+    "decision": "301"
+  },
+  {
+    "source": "/wp-content/uploads/2025/07/UAI.jpg",
+    "target": "/media/imported/d14d614b-ea1e-5a72-8447-08ac3539af9c.jpg",
+    "sha256": "95ea570b4b08f248c0544c44d7075b11a144af1c88a3f947b094875eabd1fc7c",
+    "decision": "301"
+  },
+  {
+    "source": "/wp-content/uploads/2025/08/Artc-Delay-Vdtrn.png",
+    "target": "/media/imported/336cd5d7-9122-5c54-81cd-864f70760a20.png",
+    "sha256": "55fed7896f5a60d6bd60b9ab5aabf2343ef3beb7f222861476960fd417e2fc5c",
+    "decision": "301"
+  },
+  {
+    "source": "/wp-content/uploads/2025/08/Artc-Konten-Tidak-Tampil.png",
+    "target": "/media/imported/8c28c437-788e-56e5-8a3f-5bed73ee5852.png",
+    "sha256": "6f6e06838135acd4547443385c079844928e0aedd3bb6a893aa0a0c20f294b98",
+    "decision": "301"
+  },
+  {
+    "source": "/wp-content/uploads/2025/08/Artc-Muted-LED.png",
+    "target": "/media/imported/f42ee0dc-3ab7-5957-879b-9b4472281d49.png",
+    "sha256": "3fb328414d47a4e32bed509f4571766062d3854d55d9d217462fe7328451d799",
+    "decision": "301"
+  },
+  {
+    "source": "/wp-content/uploads/2025/08/simpang-5.jpg",
+    "target": "/media/imported/36616b20-987b-5214-815b-e22a046f7952.jpg",
+    "sha256": "f87001c0d984c6d01b379ea2d81f1736f4ceac67eb3e2cc23e14532725aab9c6",
+    "decision": "301"
+  },
+  {
+    "source": "/wp-content/uploads/2025/09/Artc-Blank.png",
+    "target": "/wp-content/uploads/2025/09/Artc-Blank.png",
+    "sha256": "762feb25887b0004a76494d08ce07c6b4826a8ac0b97986973cfe1626ddbc780",
+    "decision": "200"
+  },
+  {
+    "source": "/wp-content/uploads/2025/09/Artc-Posisi-Matahari.png",
+    "target": "/media/imported/d0333c06-4f5a-59b9-83e5-efa733684287.png",
+    "sha256": "89502b2bb0a8c70583f3b7f539fb142efe9bf3b2d6669518ab3f56da520ec734",
+    "decision": "301"
+  },
+  {
+    "source": "/wp-content/uploads/2025/09/Artc-Redup-Vdtrn.png",
+    "target": "/media/imported/0b678875-b074-563e-8840-bc20c737a7b4.png",
+    "sha256": "8a3144ead6fec358a1155d7fa422a3659c2a4178436746645a7c91747289b573",
+    "decision": "301"
+  },
+  {
+    "source": "/wp-content/uploads/2025/09/we-e1756873434878.jpg",
+    "target": "/media/imported/feed5cd9-9777-5089-87e4-4fd011235192.jpg",
+    "sha256": "f2e33fc84a4f14d1cd62711689a183d154198c9ec86b8a4139429e6da4dc203a",
+    "decision": "301"
+  },
+  {
+    "source": "/wp-content/uploads/2025/09/we.jpg",
+    "target": "/wp-content/uploads/2025/09/we.jpg",
+    "sha256": "4aefd6421b3c8996f5526435236024a87f7a020299f9b51d709631526648de7d",
+    "decision": "200"
+  },
+  {
+    "source": "/wp-content/uploads/2025/11/BANDO.jpg",
+    "target": "/wp-content/uploads/2025/11/BANDO.jpg",
+    "sha256": "de6b689888d66fec93a6be7fe4556b09e0561c701514bfff6ccf914e1b9b65cf",
+    "decision": "200"
+  },
+  {
+    "source": "/wp-content/uploads/2025/11/BAZZAr.jpg",
+    "target": "/wp-content/uploads/2025/11/BAZZAr.jpg",
+    "sha256": "34ef42f7f3541ad238e51f77c8e5c3a31230d2c065d0cd3f16fac97cc7b9d23a",
+    "decision": "200"
+  },
+  {
+    "source": "/wp-content/uploads/2025/11/frame-1-2.jpg",
+    "target": "/media/imported/13a98669-ffcf-577d-81b1-81250200dee0.jpg",
+    "sha256": "2ae8fd4fd7af8b0522c5f88178a68e8974d4e3259c88da8959c029c8a2f7e2df",
+    "decision": "301"
+  },
+  {
+    "source": "/wp-content/uploads/2025/11/frame-1-3.jpg",
+    "target": "/wp-content/uploads/2025/11/frame-1-3.jpg",
+    "sha256": "97d99a187fc3caf50e00982ecc2a11c9bfd6779d0ac6a18d141ba539db775051",
+    "decision": "200"
+  },
+  {
+    "source": "/wp-content/uploads/2025/11/IMG_20250912_233227_736-scaled.jpg",
+    "target": "/wp-content/uploads/2025/11/IMG_20250912_233227_736-scaled.jpg",
+    "sha256": "8193df3da33c646a233473375ce00c53e4f302dca7324000e7705766ca63a936",
+    "decision": "200"
+  },
+  {
+    "source": "/wp-content/uploads/2025/11/IMG_20250912_233227_736.jpg",
+    "target": "/wp-content/uploads/2025/11/IMG_20250912_233227_736.jpg",
+    "sha256": "abf56d83f16bbf30611962c52bea5cf21579a049b3920ccded7ad484c56a577e",
+    "decision": "200"
+  },
+  {
+    "source": "/wp-content/uploads/2025/11/LED-CURVE-SANNUR.jpg",
+    "target": "/wp-content/uploads/2025/11/LED-CURVE-SANNUR.jpg",
+    "sha256": "b262d926fccf05032fb09f893441ceb30437643fc7a314a768e0daea50c957c8",
+    "decision": "200"
+  },
+  {
+    "source": "/wp-content/uploads/2025/11/MAC-Ballroom-Wedding.jpg",
+    "target": "/wp-content/uploads/2025/11/MAC-Ballroom-Wedding.jpg",
+    "sha256": "f108a83ffd3eecd2f636be6408ddf4528c4714e6afcca680a545b8ae7d77ec22",
+    "decision": "200"
+  },
+  {
+    "source": "/wp-content/uploads/2025/11/Padma-Hotel-JCI-.jpg",
+    "target": "/wp-content/uploads/2025/11/Padma-Hotel-JCI-.jpg",
+    "sha256": "6c45ef1bd1d23543a8486b35cc0d2f2a51eea18f9793f03d8a029ac45a50f0ab",
+    "decision": "200"
+  },
+  {
+    "source": "/wp-content/uploads/2025/11/PLAZA.jpg",
+    "target": "/wp-content/uploads/2025/11/PLAZA.jpg",
+    "sha256": "9b0a3a9bbf9dcbd7bd084d63636270f782d762014a276f488bb18d48d69a297d",
+    "decision": "200"
+  },
+  {
+    "source": "/wp-content/uploads/2025/11/PO-Hotel-Ultah-bung-budi.jpg",
+    "target": "/wp-content/uploads/2025/11/PO-Hotel-Ultah-bung-budi.jpg",
+    "sha256": "d0a69c04fe678b3611340f76d7918e4cc60c5974f02fbeb3ac56e022a91fb558",
+    "decision": "200"
+  },
+  {
+    "source": "/wp-content/uploads/2026/02/ChatGPT-Image-Feb-18-2026-02_33_55-PM.png",
+    "target": "/media/imported/b22e736c-ac59-5204-869d-3fd5d6caf8d4.png",
+    "sha256": "23d0a5ca3c9f63d26fbd22da4f7f340f59808504ceb858e5b69cd9ee79197220",
+    "decision": "301"
+  },
+  {
+    "source": "/wp-content/uploads/2026/02/IMG_0484.jpg",
+    "target": "/wp-content/uploads/2026/02/IMG_0484.jpg",
+    "sha256": "85118251e7aeae7e7ec73b45aef0b1baf38c9d2f1d784d0f2ac5344b760a4242",
+    "decision": "200"
+  },
+  {
+    "source": "/wp-content/uploads/2026/02/IMG_0494.jpg",
+    "target": "/wp-content/uploads/2026/02/IMG_0494.jpg",
+    "sha256": "e074f4344f2d150fd16393041fbf5ebdc07ef96b818e58ea97b73534576ad31b",
+    "decision": "200"
+  },
+  {
+    "source": "/wp-content/uploads/2026/02/IMG_0514-scaled.jpg",
+    "target": "/wp-content/uploads/2026/02/IMG_0514-scaled.jpg",
+    "sha256": "2995d8784092c68827f875906adaa1519a317417afe5374fb16c8258dd4a3b86",
+    "decision": "200"
+  },
+  {
+    "source": "/wp-content/uploads/2026/02/IMG_0514.jpg",
+    "target": "/wp-content/uploads/2026/02/IMG_0514.jpg",
+    "sha256": "e396f6a72012548df88cb161aa0882d781a73ea631dcba0cc596a890bbac5456",
+    "decision": "200"
+  },
+  {
+    "source": "/wp-content/uploads/2026/02/IMG_9543.jpg",
+    "target": "/wp-content/uploads/2026/02/IMG_9543.jpg",
+    "sha256": "7013f761ff8c84cda53cbf3155ff1d78ae61a5f266784e0eddf1af4454fa40c3",
+    "decision": "200"
+  },
+  {
+    "source": "/wp-content/uploads/2026/02/IMG_9553.jpg",
+    "target": "/wp-content/uploads/2026/02/IMG_9553.jpg",
+    "sha256": "a8a0f7b3441fb3e81b3284655e8fedff160d353ff387647cc7079f1b1d86efb8",
+    "decision": "200"
+  },
+  {
+    "source": "/wp-content/uploads/2026/02/IMG_9584-scaled.jpg",
+    "target": "/wp-content/uploads/2026/02/IMG_9584-scaled.jpg",
+    "sha256": "7dc484a6c77df94a28de7bbac16ed6ae73873dfbf4999f26eacdc41a76fe9383",
+    "decision": "200"
+  },
+  {
+    "source": "/wp-content/uploads/2026/02/IMG_9584.jpg",
+    "target": "/wp-content/uploads/2026/02/IMG_9584.jpg",
+    "sha256": "67fcddd220d8d23545a98c33060c071967c016dbe210d915a067c107f4bb4491",
+    "decision": "200"
+  },
+  {
+    "source": "/wp-content/uploads/2026/02/IMG_9958.jpg",
+    "target": "/wp-content/uploads/2026/02/IMG_9958.jpg",
+    "sha256": "ae8801d18f9b11a8c02667ccc8f90820992b82e4bee9b9d1ed246e121198cde5",
+    "decision": "200"
+  },
+  {
+    "source": "/wp-content/uploads/2026/02/IMG_9999.jpg",
+    "target": "/wp-content/uploads/2026/02/IMG_9999.jpg",
+    "sha256": "073acf5c548195d9191bbeabbc53098e0c0e9e140ef7adf7e0c7c75caf71189a",
+    "decision": "200"
+  },
+  {
+    "source": "/wp-content/uploads/2026/02/WhatsApp-Image-2026-02-18-at-9.29.09-AM.jpg",
+    "target": "/wp-content/uploads/2026/02/WhatsApp-Image-2026-02-18-at-9.29.09-AM.jpg",
+    "sha256": "47585fb6a7a2b8daf39bcd8b3fc8e1a05dc0f30fe47073348e3c45e7932d7e9a",
+    "decision": "200"
+  },
+  {
+    "source": "/wp-content/uploads/2026/03/IMG_6406-scaled.jpg",
+    "target": "/wp-content/uploads/2026/03/IMG_6406-scaled.jpg",
+    "sha256": "e58bc682d6e19566c3a3cba02719be4dd6bc278fc86eeec2c125e69df71b0ceb",
+    "decision": "200"
+  },
+  {
+    "source": "/wp-content/uploads/2026/03/IMG_6406.jpg",
+    "target": "/wp-content/uploads/2026/03/IMG_6406.jpg",
+    "sha256": "a93e6d0b5708d7b94e7c45c699722f44fcd4ce039b7fe9d5dd169ada26763c89",
+    "decision": "200"
+  },
+  {
+    "source": "/wp-content/uploads/2026/03/Untitled-1.jpg",
+    "target": "/media/imported/c6452902-8f6f-5a00-8a8f-8c02f5e79fb8.jpg",
+    "sha256": "e110c1a5d8d5738c597efebfa84bce32c72bfafe3663db9fa34136020d358da9",
+    "decision": "301"
+  },
+  {
+    "source": "/wp-content/uploads/2026/04/crowded-city-square-night-with-illuminated-buildings-1-scaled.jpg",
+    "target": "/wp-content/uploads/2026/04/crowded-city-square-night-with-illuminated-buildings-1-scaled.jpg",
+    "sha256": "c7ee35f1b87b162da27095c4796a42317e6b6bc3613fb35da684c63f8dccebe7",
+    "decision": "200"
+  },
+  {
+    "source": "/wp-content/uploads/2026/04/crowded-city-square-night-with-illuminated-buildings-1.jpg",
+    "target": "/wp-content/uploads/2026/04/crowded-city-square-night-with-illuminated-buildings-1.jpg",
+    "sha256": "f253fdfde5bf9c287981350a34d2ff00a31a64d77a833e2b638a4c0ae59a853b",
+    "decision": "200"
+  },
+  {
+    "source": "/wp-content/uploads/2026/05/cover-web-artikel-2-1.png",
+    "target": "/wp-content/uploads/2026/05/cover-web-artikel-2-1.png",
+    "sha256": "16df00e2f85a7ced90fb2e6e5904e90663d8936bb794bb1302db2e21f9021ccb",
+    "decision": "200"
+  },
+  {
+    "source": "/wp-content/uploads/2026/05/Enscape_2026-04-10-17-17-16.webp",
+    "target": "/media/imported/ff9e0f92-6d90-55de-8b48-accb8a4b00ae.webp",
+    "sha256": "7b97cdd3cee4e741f76fdcfa1516c167ff69b5ceaaa726131dd1fd0d78fbe472",
+    "decision": "301"
+  },
+  {
+    "source": "/wp-content/uploads/2026/05/IMG_2584-scaled.jpg",
+    "target": "/wp-content/uploads/2026/05/IMG_2584-scaled.jpg",
+    "sha256": "36cfac31040573aad2a3fe657108dbd435e6f6dc621014c5f7085495e5235ea2",
+    "decision": "200"
+  },
+  {
+    "source": "/wp-content/uploads/2026/05/IMG_2584.jpg",
+    "target": "/wp-content/uploads/2026/05/IMG_2584.jpg",
+    "sha256": "96712a3cb7e088a7d7d55cb9e4243193d86b95fb9033fc1ee6b23e1e77f40593",
+    "decision": "200"
+  },
+  {
+    "source": "/wp-content/uploads/2026/05/Indoo.jpeg",
+    "target": "/wp-content/uploads/2026/05/Indoo.jpeg",
+    "sha256": "312b804b52b95eaa2636a9a707f0c3e0bda6d09c8587fc5140f81d6925ddf96d",
+    "decision": "200"
+  },
+  {
+    "source": "/wp-content/uploads/2026/05/outdoo.jpeg",
+    "target": "/wp-content/uploads/2026/05/outdoo.jpeg",
+    "sha256": "4af91ca660376058c6ecce8af9fd811353fb40093efa57f1c70fc0ff6a7722f8",
+    "decision": "200"
+  },
+  {
+    "source": "/wp-content/uploads/2026/06/Artboard-1.png",
+    "target": "/wp-content/uploads/2026/06/Artboard-1.png",
+    "sha256": "4313ae262dfb7481c332cb212cb93bc58dbe295d84cf8b20d3fc34b7676f31fd",
+    "decision": "200"
+  }
+]
