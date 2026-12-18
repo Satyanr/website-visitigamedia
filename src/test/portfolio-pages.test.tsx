@@ -20,6 +20,14 @@ const projects = [
 vi.mock('@/lib/adminApi', () => ({ listPublicPortfolios: vi.fn(async () => projects) }));
 
 describe('portfolio gallery', () => {
+  it('opens a legacy category link and lets the visitor clear it', async () => {
+    render(<LanguageProvider><MemoryRouter initialEntries={['/en/portfolio/?category=indoor']}><PortfolioSection /></MemoryRouter></LanguageProvider>);
+    expect(await screen.findByRole('link', { name: /Indoor Project/i })).toBeInTheDocument();
+    expect(screen.queryByRole('link', { name: /Outdoor Project/i })).not.toBeInTheDocument();
+    fireEvent.click(screen.getByRole('button', { name: 'All projects' }));
+    expect(screen.getByRole('link', { name: /Outdoor Project/i })).toBeInTheDocument();
+  });
+
   it('shows all 49 projects in the gallery', async () => {
     const legacyProjects = Array.from({ length: 49 }, (_, index) => ({
       ...projects[0], id: `legacy-${index}`, slug: `legacy-${index}`, title: `Legacy ${index}`,

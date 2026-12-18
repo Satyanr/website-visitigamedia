@@ -1,0 +1,294 @@
+{
+  "date": "2026-12-18",
+  "git": "f217119",
+  "scope": "Replika loopback dengan struktur schema 003, isi publik backup dan data admin serta operasional sintetis. Tanpa tindakan hosting.",
+  "database": "MariaDB 10.11.19",
+  "interface": "phpMyAdmin 5.2.3 lokal dengan login cookie, partial import nonaktif, foreign key checks aktif.",
+  "checks": [
+    {
+      "label": "ESLint",
+      "pass": 1,
+      "fail": 0,
+      "skip": 0
+    },
+    {
+      "label": "Typecheck",
+      "pass": 1,
+      "fail": 0,
+      "skip": 0
+    },
+    {
+      "label": "Vitest, 26 file",
+      "pass": 91,
+      "fail": 0,
+      "skip": 0
+    },
+    {
+      "label": "npm run test:qwords",
+      "pass": 69,
+      "fail": 0,
+      "skip": 1
+    },
+    {
+      "label": "CRUD News dan Portfolio, HTTP MariaDB schema 003 terpisah",
+      "pass": 1,
+      "fail": 0,
+      "skip": 0
+    },
+    {
+      "label": "Importer privat CLI",
+      "pass": 11,
+      "fail": 0,
+      "skip": 0
+    },
+    {
+      "label": "Pemeriksaan pra-impor, konflik, parser dan rollback SQL",
+      "pass": 17,
+      "fail": 0,
+      "skip": 0
+    },
+    {
+      "label": "phpMyAdmin, preflight, fault dan rollback, apply, replay, verify",
+      "pass": 5,
+      "fail": 0,
+      "skip": 0
+    },
+    {
+      "label": "Pemeriksaan setelah impor termasuk parser, API, alias, fingerprint dan preservasi",
+      "pass": 43,
+      "fail": 0,
+      "skip": 0
+    },
+    {
+      "label": "Build Vite lokal",
+      "pass": 1,
+      "fail": 0,
+      "skip": 0
+    },
+    {
+      "label": "Prerender, canonical dan hreflang statis",
+      "pass": 34,
+      "fail": 0,
+      "skip": 0
+    },
+    {
+      "label": "Detail dua bahasa dengan canonical, hreflang, robots dan keanggotaan sitemap",
+      "pass": 228,
+      "fail": 0,
+      "skip": 0
+    },
+    {
+      "label": "Kesetaraan URL sitemap runtime dan build",
+      "pass": 154,
+      "fail": 0,
+      "skip": 0
+    },
+    {
+      "label": "Integritas staging, termasuk 19 cadangan",
+      "pass": 127,
+      "fail": 0,
+      "skip": 0
+    },
+    {
+      "label": "Media legacy statis",
+      "pass": 104,
+      "fail": 0,
+      "skip": 0
+    },
+    {
+      "label": "URL media aktif dengan byte identik",
+      "pass": 170,
+      "fail": 0,
+      "skip": 0
+    },
+    {
+      "label": "Anggota ZIP diverifikasi dan diekstrak tanpa menimpa",
+      "pass": 213,
+      "fail": 0,
+      "skip": 0
+    },
+    {
+      "label": "Media Apache GET dan HEAD per file",
+      "pass": 266,
+      "fail": 0,
+      "skip": 0
+    },
+    {
+      "label": "Proteksi legacy pada 21 path dengan GET dan HEAD, ditambah satu POST",
+      "pass": 43,
+      "fail": 0,
+      "skip": 0
+    },
+    {
+      "label": "Mapping utama GET dan HEAD per URL",
+      "pass": 426,
+      "fail": 0,
+      "skip": 0
+    },
+    {
+      "label": "URL tambahan GET dan HEAD, termasuk enam 404 sesuai keputusan",
+      "pass": 202,
+      "fail": 0,
+      "skip": 0
+    },
+    {
+      "label": "Chromium 1440 dan 390 piksel, 154 halaman dan 28 filter per lebar",
+      "pass": 364,
+      "fail": 0,
+      "skip": 0
+    },
+    {
+      "label": "Tabel workbook dibaca ulang, di luar sheet Panduan",
+      "pass": 16,
+      "fail": 0,
+      "skip": 0
+    }
+  ],
+  "unit": "Kelompok beririsan, jangan menjumlahkan baris sebagai tes independen.",
+  "fingerprints": {
+    "baseline": "8045187abf4f67f4b213de9919c627d489bbf3e8cc48f1050e37cf572729206d",
+    "applied": "14214402db0e0eb2b08ab4a814aa24828e6e366f37faa0a573c5f7bbd486eadf"
+  },
+  "content": {
+    "news": 64,
+    "newsInserted": 59,
+    "newsMerged": 3,
+    "newsConsolidated": 2,
+    "previouslyHeldReleased": 19,
+    "portfolios": 50,
+    "portfolioMerged": 48,
+    "portfolioInserted": 1,
+    "newsAliases": 6,
+    "portfolioAliases": 12,
+    "links": 10,
+    "featured": 3,
+    "manualEnglishNews": 12,
+    "translationEnabled": false,
+    "unchangedTables": 19
+  },
+  "media": {
+    "approved": 127,
+    "added": 108,
+    "deltaFromPrevious": [
+      {
+        "wp": [
+          "2187"
+        ],
+        "path": "imported/88bde39a-8406-55e8-8094-5a38daf6884c.jpg",
+        "storage": "7897b6dde2ee8aff8af5854ad87da636a6de9eec7d500ac6b2311d4e8995e760",
+        "sha256": "d67720db5838ef50a5f89dfdc2fdd9308e8ba3a96eff4b4a893303abc9d1efee",
+        "bytes": 15490
+      },
+      {
+        "wp": [
+          "55018"
+        ],
+        "path": "imported/55ff10aa-4c4d-534f-8c7f-53ff6e27fd02.webp",
+        "storage": "940271a7399017e1b2d7e6c5804d88a75f41f8d89d5993bbf9dc77427ca3f120",
+        "sha256": "7167c6ecf03ca72519e7b195368dbb51ebce14f2451b9590472764ef6c73703d",
+        "bytes": 178566
+      },
+      {
+        "wp": [
+          "55338"
+        ],
+        "path": "imported/6eb6b59c-0d69-5c96-828e-f532d6bf58c6.webp",
+        "storage": "92db59cdc1d0fd94a019c184ef85eb92e339d3246c56b2b35ebd316efd48832d",
+        "sha256": "e7370155472eb2439a98d27c2e8ce284a5560922a712de43500519e4f5d76970",
+        "bytes": 484894
+      }
+    ],
+    "reserve": 19,
+    "metadataAfter": 115,
+    "legacy": 104,
+    "existing": "Verifikasi sebelumnya 7+105 dikonfirmasi pemilik. Tujuh file privat tidak tersedia untuk verifikasi fisik ulang. Tujuh metadata lama identik.",
+    "backupSearch": {
+      "folder": {
+        "files": 74022,
+        "size_matches": 0,
+        "verified_records_cumulative": 0
+      },
+      "tar.gz": {
+        "files": 74022,
+        "size_matches": 0,
+        "verified_records_cumulative": 0
+      }
+    }
+  },
+  "http": {
+    "main": {
+      "previous": [
+        380,
+        2,
+        44
+      ],
+      "actual": [
+        424,
+        2,
+        0
+      ]
+    },
+    "additional": {
+      "previous": [
+        75,
+        74,
+        53
+      ],
+      "actual": [
+        122,
+        74,
+        6
+      ]
+    },
+    "order": [
+      "301 to 200",
+      "200 direct",
+      "404"
+    ],
+    "unexpectedStatus": 0,
+    "chains": 0,
+    "loops": 0,
+    "canonicalDetail": 120,
+    "noindexFallback": 108,
+    "remaining404": [
+      {
+        "source": "/tag/c/",
+        "reason": "Tag satu huruf tanpa makna yang jelas. ID anggota tidak membuktikan topik."
+      },
+      {
+        "source": "/?p=184",
+        "reason": "Album Our Gallery berisi 15 foto generik. Sampel foto kantor dan dokumen tidak membuktikan proyek tertentu."
+      },
+      {
+        "source": "/?page_id=54920",
+        "reason": "Halaman uji WordPress 54920 tanpa konten publik pengganti."
+      },
+      {
+        "source": "/author/administrator/",
+        "reason": "Arsip akun administrator tidak memiliki halaman penulis publik yang setara."
+      },
+      {
+        "source": "/dt_gallery/our-gallery/",
+        "reason": "Album Our Gallery berisi 15 foto generik. Sampel foto kantor dan dokumen tidak membuktikan proyek tertentu."
+      },
+      {
+        "source": "/test/",
+        "reason": "Halaman uji WordPress 54920 tanpa konten publik pengganti."
+      }
+    ]
+  },
+  "notes": [
+    "Satu skip bawaan test:qwords. Skenario CRUD HTTP dijalankan terpisah tanpa mengulang migration.",
+    "Timeout pertama saat membuka phpMyAdmin. Setelah uji ulang, apply dan replay sukses masing-masing satu query dengan diagnostik UI SQL debug. Fault #1644 sengaja memicu rollback. Hasil akhir dicek langsung dari replika.",
+    "Chromium memakai build dan respons dari snapshot secara lokal. Apache dan PHP diuji terhadap MariaDB secara terpisah. Tautan eksternal tidak diputar atau diakses dalam simulasi.",
+    "MIME, struktur MP4, checksum dan HTTP diperiksa. Audio dan tiap frame tidak dinilai.",
+    "Keanggotaan filter News berdasarkan relasi WP pada ekspor yang disahkan. Filter bukan URL terpisah dalam sitemap."
+  ],
+  "local": "GO",
+  "production": "NO-GO",
+  "blockers": [
+    "Konfirmasi resmi migrasi Qwords belum diterima.",
+    "Periksa document root cPanel, storage, konfigurasi server, backup baru dan preflight production saat akses disetujui.",
+    "Import dan cutover memerlukan persetujuan terpisah."
+  ]
+}

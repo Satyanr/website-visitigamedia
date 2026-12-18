@@ -1,0 +1,397 @@
+{
+  "labels": {
+    "category-business": "Business",
+    "category-components": "Components",
+    "category-digital-signage": "Digital Signage",
+    "category-electrical": "Electrical",
+    "category-events": "Events",
+    "category-indoor-led": "Indoor LED",
+    "category-international": "International",
+    "category-led-information": "LED Information",
+    "category-ooh-dooh": "OOH/DOOH",
+    "category-outdoor-led": "Outdoor LED",
+    "category-technology": "Technology",
+    "tag-company": "company",
+    "tag-components": "components",
+    "tag-dooh": "DOOH",
+    "tag-electrical": "electrical",
+    "tag-led": "LED",
+    "tag-led-display": "LED Display",
+    "tag-led-type": "LED Type",
+    "tag-modern-city": "modern-city",
+    "tag-ooh": "OOH",
+    "tag-outdoor": "OUTDOOR",
+    "tag-technology": "technology",
+    "tag-videotron": "videotron"
+  },
+  "memberships": {
+    "cda47da5-676c-5891-805a-1b0f67073875": [
+      "category-business"
+    ],
+    "a4b069a4-4514-5316-83a0-aa02cf2aca15": [
+      "category-business",
+      "category-digital-signage",
+      "category-international",
+      "category-ooh-dooh",
+      "category-technology"
+    ],
+    "159f10c5-f2c1-5cf1-8a88-e2b6c17e093d": [
+      "category-business",
+      "category-digital-signage",
+      "category-technology",
+      "tag-led",
+      "tag-technology",
+      "tag-videotron"
+    ],
+    "d4acf51b-af3a-56a9-8a8f-ac3e2add65e1": [
+      "category-business",
+      "category-digital-signage",
+      "category-ooh-dooh",
+      "category-outdoor-led",
+      "category-technology",
+      "tag-dooh",
+      "tag-led",
+      "tag-ooh",
+      "tag-outdoor",
+      "tag-technology",
+      "tag-videotron"
+    ],
+    "02b32ce9-b24b-5d02-88ba-7370e8e548ab": [
+      "category-business",
+      "category-led-information",
+      "category-technology",
+      "tag-company",
+      "tag-dooh",
+      "tag-modern-city",
+      "tag-ooh",
+      "tag-outdoor",
+      "tag-technology"
+    ],
+    "37771fbf-ee0e-55f8-ac2a-a231d48585ec": [
+      "category-business",
+      "category-indoor-led",
+      "category-led-information",
+      "category-outdoor-led",
+      "category-technology",
+      "tag-led",
+      "tag-led-display",
+      "tag-led-type",
+      "tag-modern-city",
+      "tag-technology",
+      "tag-videotron"
+    ],
+    "1e1ee63c-4e00-58b1-8bab-064c9e49528f": [
+      "category-business",
+      "category-components",
+      "category-international",
+      "category-technology",
+      "tag-company",
+      "tag-modern-city",
+      "tag-technology"
+    ],
+    "36a82e83-e5dc-5d74-a410-1a44d70fa6ec": [
+      "category-business",
+      "category-components",
+      "category-digital-signage",
+      "category-led-information",
+      "category-ooh-dooh",
+      "category-outdoor-led",
+      "category-technology",
+      "tag-company",
+      "tag-dooh",
+      "tag-led",
+      "tag-led-display",
+      "tag-modern-city",
+      "tag-ooh",
+      "tag-outdoor",
+      "tag-technology",
+      "tag-videotron"
+    ],
+    "ff5ea9fb-3f5a-5028-a32a-6acf4d505b3e": [
+      "category-business",
+      "category-digital-signage",
+      "category-ooh-dooh",
+      "category-technology",
+      "tag-dooh",
+      "tag-electrical",
+      "tag-ooh",
+      "tag-technology"
+    ],
+    "6e2d9cfc-10ae-54df-816e-47ee1db64139": [
+      "category-components",
+      "category-electrical",
+      "category-technology",
+      "tag-components",
+      "tag-electrical",
+      "tag-technology"
+    ],
+    "eaa4efdb-51c6-518c-8837-11998b84e2a9": [
+      "category-components",
+      "category-digital-signage",
+      "category-electrical",
+      "category-technology",
+      "tag-technology",
+      "tag-videotron"
+    ],
+    "6ee44b02-4243-595d-881d-884b0e797458": [
+      "category-components",
+      "category-electrical",
+      "tag-components",
+      "tag-electrical",
+      "tag-led"
+    ],
+    "33d40302-f8f0-5a7f-8a7c-7360b075f8a4": [
+      "category-components",
+      "category-led-information",
+      "category-outdoor-led",
+      "category-technology",
+      "tag-components",
+      "tag-led",
+      "tag-videotron"
+    ],
+    "a6b18997-670c-5297-81da-1d9885562db4": [
+      "category-components",
+      "category-led-information",
+      "category-technology",
+      "tag-led",
+      "tag-technology"
+    ],
+    "4acc27ce-49c2-523a-8046-078d11579e43": [
+      "category-digital-signage",
+      "category-technology"
+    ],
+    "9d540c69-9392-5bd2-8e6d-3257dc021f80": [
+      "category-digital-signage",
+      "category-indoor-led"
+    ],
+    "cf712b74-ab00-5dc2-8717-ddc4234f6a89": [
+      "category-digital-signage",
+      "category-technology"
+    ],
+    "2a0e6082-04cb-58f3-82b2-5bf201874740": [
+      "category-digital-signage"
+    ],
+    "acb081da-7c7a-5dfb-8148-b61a87c18eea": [
+      "category-digital-signage",
+      "category-technology"
+    ],
+    "feec24a4-93e1-5bae-8640-b1fc64e1b5d4": [
+      "category-digital-signage",
+      "category-technology"
+    ],
+    "6bae1b46-4dea-5b27-872b-795ba29d4c69": [
+      "category-digital-signage",
+      "category-technology"
+    ],
+    "cdcb4278-7ad0-5b46-81a0-9f260e1a1a2c": [
+      "category-digital-signage"
+    ],
+    "eee5590d-e8eb-584c-8a0c-991389a8efa7": [
+      "category-digital-signage",
+      "category-ooh-dooh",
+      "category-outdoor-led",
+      "category-technology",
+      "tag-led",
+      "tag-modern-city",
+      "tag-technology",
+      "tag-videotron"
+    ],
+    "67ec5818-2f33-565a-8a28-f3b25b7e764c": [
+      "category-digital-signage",
+      "category-ooh-dooh",
+      "category-technology",
+      "tag-dooh",
+      "tag-led",
+      "tag-ooh",
+      "tag-videotron"
+    ],
+    "584243f4-0028-5d1b-8ba9-19438668f492": [
+      "category-digital-signage",
+      "category-indoor-led",
+      "category-technology",
+      "tag-led",
+      "tag-technology",
+      "tag-videotron"
+    ],
+    "7f60c44b-2e55-54c9-804b-71d0343bf7e9": [
+      "category-electrical",
+      "category-technology"
+    ],
+    "0672f588-a98c-5477-8e44-953a18196edf": [
+      "category-events"
+    ],
+    "57995955-8a24-5eb6-89ab-d1f5926933b8": [
+      "category-events"
+    ],
+    "7156e668-58f4-5592-8b9b-cdaea2441ce3": [
+      "category-events"
+    ],
+    "b9e77b41-2da7-53c0-847d-d5895b3f856a": [
+      "category-events"
+    ],
+    "83ed0db6-abc3-53be-8868-986f350de9bc": [
+      "category-events"
+    ],
+    "4edcb2ca-8c80-566d-80ae-8d1ba4b2bf6e": [
+      "category-events",
+      "category-led-information",
+      "category-technology",
+      "tag-led",
+      "tag-technology",
+      "tag-videotron"
+    ],
+    "87cb8c30-56da-5209-8f93-7c559aa2d75e": [
+      "category-indoor-led",
+      "category-ooh-dooh",
+      "category-outdoor-led"
+    ],
+    "eaa75551-890b-5dd9-88ae-862bb5330154": [
+      "category-indoor-led",
+      "category-technology"
+    ],
+    "55bb1d08-55b8-58aa-831c-8931e5965f50": [
+      "category-indoor-led",
+      "category-led-information",
+      "category-outdoor-led",
+      "category-technology",
+      "tag-led",
+      "tag-led-type",
+      "tag-technology",
+      "tag-videotron"
+    ],
+    "e55f4627-dd1c-5827-864e-213bcb7c0236": [
+      "category-indoor-led",
+      "category-led-information",
+      "category-ooh-dooh",
+      "category-outdoor-led",
+      "category-technology",
+      "tag-led",
+      "tag-technology",
+      "tag-videotron"
+    ],
+    "17a700d8-9de4-5dae-8480-83f9d30dc719": [
+      "category-led-information",
+      "category-technology"
+    ],
+    "b8f09edb-342b-5c9e-84cc-7910d256a360": [
+      "category-led-information",
+      "category-technology",
+      "tag-led",
+      "tag-technology"
+    ],
+    "69a58bfe-6bf6-5ba7-898b-d7281c3ac3b4": [
+      "category-led-information",
+      "category-technology",
+      "tag-led",
+      "tag-videotron"
+    ],
+    "d1ff73a8-19dc-55b7-803c-9ba89c6dc990": [
+      "category-led-information",
+      "category-technology",
+      "tag-led",
+      "tag-videotron"
+    ],
+    "62400ef3-843f-525b-848e-e62c5af6f98e": [
+      "category-led-information",
+      "category-technology",
+      "tag-led",
+      "tag-modern-city",
+      "tag-technology"
+    ],
+    "50e528bd-c372-5a9a-80c8-f9a1cf016b8d": [
+      "category-led-information",
+      "category-technology",
+      "tag-technology",
+      "tag-videotron"
+    ],
+    "9d97d402-5f09-5180-8cf5-db6e8e26e90c": [
+      "category-led-information",
+      "category-technology",
+      "tag-technology",
+      "tag-videotron"
+    ],
+    "aac43895-2440-5ae1-8744-1ae86ef4d895": [
+      "category-led-information",
+      "category-technology",
+      "tag-dooh",
+      "tag-led",
+      "tag-technology",
+      "tag-videotron"
+    ],
+    "825e7342-03f7-5ca5-8a96-27dd133f0f3b": [
+      "category-led-information",
+      "category-outdoor-led",
+      "category-technology",
+      "tag-components",
+      "tag-led",
+      "tag-technology",
+      "tag-videotron"
+    ],
+    "96de3df7-762c-51be-8380-69cceb80c12d": [
+      "category-led-information",
+      "category-ooh-dooh",
+      "category-outdoor-led",
+      "category-technology",
+      "tag-led",
+      "tag-ooh",
+      "tag-outdoor",
+      "tag-technology",
+      "tag-videotron"
+    ],
+    "68e641ec-1c5c-5f5f-8be6-e4ce4cba7b1e": [
+      "category-led-information",
+      "category-technology",
+      "tag-led-display",
+      "tag-technology"
+    ],
+    "80a191bd-397d-5841-8108-7a3aa153d143": [
+      "category-ooh-dooh"
+    ],
+    "1b2077b3-9676-52d3-89c5-52793e43f4e5": [
+      "category-ooh-dooh"
+    ],
+    "2f429295-7429-59f1-8865-e04866e02396": [
+      "category-ooh-dooh",
+      "category-outdoor-led"
+    ],
+    "023cf6c2-d31d-5a05-8db7-caf1e79ffa81": [
+      "category-ooh-dooh",
+      "category-outdoor-led"
+    ],
+    "28db4de1-c9d7-5697-874a-ea5eaccd1201": [
+      "category-ooh-dooh"
+    ],
+    "9f0ff2f4-2b77-5392-8448-9565cdf73d57": [
+      "category-ooh-dooh",
+      "category-outdoor-led"
+    ],
+    "252e4950-df3e-5385-8a07-2bb3564f88a7": [
+      "category-outdoor-led",
+      "category-technology"
+    ],
+    "ff7bd896-63f8-5c77-83db-527c1b4b4a0e": [
+      "category-technology"
+    ],
+    "4867a475-3872-584f-8ba3-8b60e36b4502": [
+      "category-technology"
+    ],
+    "f8934066-4380-5ed3-847b-2cfca964855e": [
+      "category-technology"
+    ],
+    "5fc756e6-874a-5edd-87f1-1f129c378c3d": [
+      "category-technology"
+    ],
+    "aa81858a-d39d-5738-896a-5eebe2a3f0d7": [
+      "category-technology"
+    ],
+    "50e51340-662e-5f0b-8b2c-fcc44b0d7c01": [
+      "category-technology"
+    ],
+    "406412d2-4bf0-514f-8169-40c96b4cc135": [
+      "category-technology"
+    ],
+    "0837ac11-386a-54e0-8a26-bb413082f88d": [
+      "tag-company"
+    ]
+  }
+}

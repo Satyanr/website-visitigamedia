@@ -1,0 +1,134 @@
+[
+  {
+    "wp": "55179",
+    "id": "a4b069a4-4514-5316-83a0-aa02cf2aca15",
+    "slug": "the-future-of-digital-out-of-home-marketing-2",
+    "language": "en",
+    "field": "content_en.source_language",
+    "canonical": "/en/news/the-future-of-digital-out-of-home-marketing-2/",
+    "fallback": "/id/news/the-future-of-digital-out-of-home-marketing-2/",
+    "robotsFallback": "noindex, follow",
+    "state": "INSERT"
+  },
+  {
+    "wp": "2219",
+    "id": "acb081da-7c7a-5dfb-8148-b61a87c18eea",
+    "slug": "digital-signage-and-programmatic-advertising",
+    "language": "en",
+    "field": "content_en.source_language",
+    "canonical": "/en/news/digital-signage-and-programmatic-advertising/",
+    "fallback": "/id/news/digital-signage-and-programmatic-advertising/",
+    "robotsFallback": "noindex, follow",
+    "state": "INSERT"
+  },
+  {
+    "wp": "2216",
+    "id": "2f429295-7429-59f1-8865-e04866e02396",
+    "slug": "p10-outdoor-led-screen-videotron",
+    "language": "en",
+    "field": "content_en.source_language",
+    "canonical": "/en/news/p10-outdoor-led-screen-videotron/",
+    "fallback": "/id/news/p10-outdoor-led-screen-videotron/",
+    "robotsFallback": "noindex, follow",
+    "state": "INSERT"
+  },
+  {
+    "wp": "2213",
+    "id": "2a0e6082-04cb-58f3-82b2-5bf201874740",
+    "slug": "digital-signage-and-smart-content-a-match-made-in-heaven",
+    "language": "en",
+    "field": "content_en.source_language",
+    "canonical": "/en/news/digital-signage-and-smart-content-a-match-made-in-heaven/",
+    "fallback": "/id/news/digital-signage-and-smart-content-a-match-made-in-heaven/",
+    "robotsFallback": "noindex, follow",
+    "state": "INSERT"
+  },
+  {
+    "wp": "2209",
+    "id": "cf712b74-ab00-5dc2-8717-ddc4234f6a89",
+    "slug": "what-is-dynamic-digital-signage-content",
+    "language": "en",
+    "field": "content_en.source_language",
+    "canonical": "/en/news/what-is-dynamic-digital-signage-content/",
+    "fallback": "/id/news/what-is-dynamic-digital-signage-content/",
+    "robotsFallback": "noindex, follow",
+    "state": "INSERT"
+  },
+  {
+    "wp": "2206",
+    "id": "1b2077b3-9676-52d3-89c5-52793e43f4e5",
+    "slug": "how-location-data-can-predict-interests-better-than-online-data-and-what-this-means-for-out-of-home",
+    "language": "en",
+    "field": "content_en.source_language",
+    "canonical": "/en/news/how-location-data-can-predict-interests-better-than-online-data-and-what-this-means-for-out-of-home/",
+    "fallback": "/id/news/how-location-data-can-predict-interests-better-than-online-data-and-what-this-means-for-out-of-home/",
+    "robotsFallback": "noindex, follow",
+    "state": "INSERT"
+  },
+  {
+    "wp": "2202",
+    "id": "f8934066-4380-5ed3-847b-2cfca964855e",
+    "slug": "how-will-5g-change-the-future-of-advertising-look-to-ooh-for-answers",
+    "language": "en",
+    "field": "content_en.source_language",
+    "canonical": "/en/news/how-will-5g-change-the-future-of-advertising-look-to-ooh-for-answers/",
+    "fallback": "/id/news/how-will-5g-change-the-future-of-advertising-look-to-ooh-for-answers/",
+    "robotsFallback": "noindex, follow",
+    "state": "INSERT"
+  },
+  {
+    "wp": "2200",
+    "id": "80a191bd-397d-5841-8108-7a3aa153d143",
+    "slug": "why-google-netflix-and-microsoft-believe-in-billboards",
+    "language": "en",
+    "field": "content_en.source_language",
+    "canonical": "/en/news/why-google-netflix-and-microsoft-believe-in-billboards/",
+    "fallback": "/id/news/why-google-netflix-and-microsoft-believe-in-billboards/",
+    "robotsFallback": "noindex, follow",
+    "state": "INSERT"
+  },
+  {
+    "wp": "2196",
+    "id": "4867a475-3872-584f-8ba3-8b60e36b4502",
+    "slug": "microled-emerging-as-a-next-generation-display-technology",
+    "language": "en",
+    "field": "content_en.source_language",
+    "canonical": "/en/news/microled-emerging-as-a-next-generation-display-technology/",
+    "fallback": "/id/news/microled-emerging-as-a-next-generation-display-technology/",
+    "robotsFallback": "noindex, follow",
+    "state": "INSERT"
+  },
+  {
+    "wp": "2187",
+    "id": "9d540c69-9392-5bd2-8e6d-3257dc021f80",
+    "slug": "jcdecaux-research-highlights-effectiveness-of-b2b-airport-advertising-for-reaching-decision-makers",
+    "language": "en",
+    "field": "content_en.source_language",
+    "canonical": "/en/news/jcdecaux-research-highlights-effectiveness-of-b2b-airport-advertising-for-reaching-decision-makers/",
+    "fallback": "/id/news/jcdecaux-research-highlights-effectiveness-of-b2b-airport-advertising-for-reaching-decision-makers/",
+    "robotsFallback": "noindex, follow",
+    "state": "INSERT"
+  },
+  {
+    "wp": "2184",
+    "id": "ff7bd896-63f8-5c77-83db-527c1b4b4a0e",
+    "slug": "lg-system-on-chip-displays-for-digital-signage",
+    "language": "en",
+    "field": "content_en.source_language",
+    "canonical": "/en/news/lg-system-on-chip-displays-for-digital-signage/",
+    "fallback": "/id/news/lg-system-on-chip-displays-for-digital-signage/",
+    "robotsFallback": "noindex, follow",
+    "state": "INSERT"
+  },
+  {
+    "wp": "2169",
+    "id": "4acc27ce-49c2-523a-8046-078d11579e43",
+    "slug": "av-systems-integrators-have-a-natural-advantage-when-it-comes-to-digital-signage-systems-for-hospitals",
+    "language": "en",
+    "field": "content_en.source_language",
+    "canonical": "/en/news/av-systems-integrators-have-a-natural-advantage-when-it-comes-to-digital-signage-systems-for-hospitals/",
+    "fallback": "/id/news/av-systems-integrators-have-a-natural-advantage-when-it-comes-to-digital-signage-systems-for-hospitals/",
+    "robotsFallback": "noindex, follow",
+    "state": "INSERT"
+  }
+]

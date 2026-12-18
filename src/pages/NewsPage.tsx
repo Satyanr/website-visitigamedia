@@ -1,5 +1,7 @@
 import { contentSnippet } from '@/lib/seoText';
 import { useEffect, useState } from 'react';
+import { useSearchParams } from 'react-router-dom';
+import archives from '@/lib/wordpressNewsArchives.json';
 import { ArrowRight, LoaderCircle } from 'lucide-react';
 import { LocalizedLink as Link } from '@/components/LocalizedLink';
 import { responsiveImageSources } from '@/lib/imageUrl';
@@ -9,7 +11,14 @@ import LightReveal from '@/components/LightReveal';
 import { getPrerenderData } from '@/lib/prerenderData';
 import { localizedNews } from '@/lib/contentLocale';
 
+// Match the original archive by UUID, including articles whose slug changed.
+const archiveLabels = new Map(Object.entries(archives.labels));
+const memberships = new Map(Object.entries(archives.memberships));
+
 export default function NewsPage() {
+  const [params] = useSearchParams();
+  const archive = params.get('archive') ?? '';
+  const label = archiveLabels.get(archive);
   const { lang } = useTranslation();
   const en = lang === 'en';
   const initialNews = getPrerenderData()?.news;
@@ -26,16 +35,21 @@ export default function NewsPage() {
     return () => { active = false; window.clearTimeout(timer); };
   }, [en, initialNews?.length]);
 
-  const localizedArticles = articles.map((article) => localizedNews(article, lang));
+  const visible = label ? articles.filter(({ id }) => memberships.get(id)?.includes(archive)) : articles;
+  const localizedArticles = visible.map((article) => localizedNews(article, lang));
   return (
     <section className="journal-page public-surface min-h-screen px-4 pb-24 pt-32 sm:px-6 sm:pt-40 lg:px-8">
       <div className="mx-auto max-w-[1344px]">
         <LightReveal>
           <p className="editorial-eyebrow">Visitiga Journal</p>
           <h1 className="mt-3 max-w-3xl text-4xl font-bold tracking-tight sm:text-6xl">
-            {en ? 'Latest ' : 'Berita '}<span className="text-orange-500">{en ? 'news.' : 'terbaru.'}</span>
+            {label || <>{en ? 'Latest ' : 'Berita '}<span className="text-orange-500">{en ? 'news.' : 'terbaru.'}</span></>}
           </h1>
-          <p className="public-muted mt-4 max-w-2xl">{en ? 'The latest articles and updates from Visitiga Media.' : 'Artikel dan kabar terbaru dari Visitiga Media.'}</p>
+          {label ? (
+            <Link className="public-link mt-4 inline-block underline" to="/news/">{en ? 'View all news' : 'Lihat semua berita'}</Link>
+          ) : (
+            <p className="public-muted mt-4 max-w-2xl">{en ? 'The latest articles and updates from Visitiga Media.' : 'Artikel dan kabar terbaru dari Visitiga Media.'}</p>
+          )}
         </LightReveal>
 
         {loading ? (
@@ -44,7 +58,7 @@ export default function NewsPage() {
           </div>
         ) : error ? (
           <p className="mt-16 text-red-600">{error}</p>
-        ) : articles.length === 0 ? (
+        ) : visible.length === 0 ? (
           <p className="mt-16 text-[#735c4d]">{en ? 'No news has been published yet.' : 'Belum ada berita yang dipublikasikan.'}</p>
         ) : (
           <div className="journal-grid mt-12 grid gap-7 md:grid-cols-2 lg:grid-cols-3">

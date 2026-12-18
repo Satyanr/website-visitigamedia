@@ -1,0 +1,3638 @@
+[
+  {
+    "source": "/?attachment_id=1281",
+    "decision": "301",
+    "target": "/wp-content/uploads/2016/01/4-logo-20.png",
+    "checks": {
+      "GET": [
+        301,
+        "/wp-content/uploads/2016/01/4-logo-20.png",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/wp-content/uploads/2016/01/4-logo-20.png",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?attachment_id=1282",
+    "decision": "301",
+    "target": "/wp-content/uploads/2016/01/4-logo-22.png",
+    "checks": {
+      "GET": [
+        301,
+        "/wp-content/uploads/2016/01/4-logo-22.png",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/wp-content/uploads/2016/01/4-logo-22.png",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?attachment_id=1283",
+    "decision": "301",
+    "target": "/wp-content/uploads/2016/01/4-logo-23-2.png",
+    "checks": {
+      "GET": [
+        301,
+        "/wp-content/uploads/2016/01/4-logo-23-2.png",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/wp-content/uploads/2016/01/4-logo-23-2.png",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?attachment_id=1568",
+    "decision": "301",
+    "target": "/wp-content/uploads/2016/01/map-ind.png",
+    "checks": {
+      "GET": [
+        301,
+        "/wp-content/uploads/2016/01/map-ind.png",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/wp-content/uploads/2016/01/map-ind.png",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?attachment_id=1667",
+    "decision": "301",
+    "target": "/wp-content/uploads/2017/03/4-logo-14.png",
+    "checks": {
+      "GET": [
+        301,
+        "/wp-content/uploads/2017/03/4-logo-14.png",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/wp-content/uploads/2017/03/4-logo-14.png",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?attachment_id=1668",
+    "decision": "301",
+    "target": "/wp-content/uploads/2017/03/4-logo-15.png",
+    "checks": {
+      "GET": [
+        301,
+        "/wp-content/uploads/2017/03/4-logo-15.png",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/wp-content/uploads/2017/03/4-logo-15.png",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?attachment_id=1669",
+    "decision": "301",
+    "target": "/wp-content/uploads/2017/03/4-logo-18.png",
+    "checks": {
+      "GET": [
+        301,
+        "/wp-content/uploads/2017/03/4-logo-18.png",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/wp-content/uploads/2017/03/4-logo-18.png",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?attachment_id=1670",
+    "decision": "301",
+    "target": "/wp-content/uploads/2017/03/4-logo-19.png",
+    "checks": {
+      "GET": [
+        301,
+        "/wp-content/uploads/2017/03/4-logo-19.png",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/wp-content/uploads/2017/03/4-logo-19.png",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?attachment_id=1671",
+    "decision": "301",
+    "target": "/wp-content/uploads/2016/01/4-logo-20.png",
+    "checks": {
+      "GET": [
+        301,
+        "/wp-content/uploads/2016/01/4-logo-20.png",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/wp-content/uploads/2016/01/4-logo-20.png",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?attachment_id=1672",
+    "decision": "301",
+    "target": "/wp-content/uploads/2016/01/4-logo-22.png",
+    "checks": {
+      "GET": [
+        301,
+        "/wp-content/uploads/2016/01/4-logo-22.png",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/wp-content/uploads/2016/01/4-logo-22.png",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?attachment_id=1673",
+    "decision": "301",
+    "target": "/wp-content/uploads/2016/01/4-logo-23-2.png",
+    "checks": {
+      "GET": [
+        301,
+        "/wp-content/uploads/2016/01/4-logo-23-2.png",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/wp-content/uploads/2016/01/4-logo-23-2.png",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?attachment_id=1761",
+    "decision": "301",
+    "target": "/wp-content/uploads/2018/07/p04.jpg",
+    "checks": {
+      "GET": [
+        301,
+        "/wp-content/uploads/2018/07/p04.jpg",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/wp-content/uploads/2018/07/p04.jpg",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?attachment_id=1762",
+    "decision": "301",
+    "target": "/wp-content/uploads/2018/07/p06.jpg",
+    "checks": {
+      "GET": [
+        301,
+        "/wp-content/uploads/2018/07/p06.jpg",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/wp-content/uploads/2018/07/p06.jpg",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?attachment_id=1764",
+    "decision": "301",
+    "target": "/wp-content/uploads/2018/07/p16.jpg",
+    "checks": {
+      "GET": [
+        301,
+        "/wp-content/uploads/2018/07/p16.jpg",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/wp-content/uploads/2018/07/p16.jpg",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?attachment_id=1784",
+    "decision": "301",
+    "target": "/wp-content/uploads/2018/07/s000.jpg",
+    "checks": {
+      "GET": [
+        301,
+        "/wp-content/uploads/2018/07/s000.jpg",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/wp-content/uploads/2018/07/s000.jpg",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?attachment_id=1797",
+    "decision": "301",
+    "target": "/wp-content/uploads/2018/07/p020.jpg",
+    "checks": {
+      "GET": [
+        301,
+        "/wp-content/uploads/2018/07/p020.jpg",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/wp-content/uploads/2018/07/p020.jpg",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?attachment_id=1802",
+    "decision": "301",
+    "target": "/wp-content/uploads/2018/07/p14.jpg",
+    "checks": {
+      "GET": [
+        301,
+        "/wp-content/uploads/2018/07/p14.jpg",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/wp-content/uploads/2018/07/p14.jpg",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?attachment_id=1803",
+    "decision": "301",
+    "target": "/wp-content/uploads/2018/07/p12.jpg",
+    "checks": {
+      "GET": [
+        301,
+        "/wp-content/uploads/2018/07/p12.jpg",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/wp-content/uploads/2018/07/p12.jpg",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?attachment_id=1804",
+    "decision": "301",
+    "target": "/wp-content/uploads/2018/07/p11.jpg",
+    "checks": {
+      "GET": [
+        301,
+        "/wp-content/uploads/2018/07/p11.jpg",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/wp-content/uploads/2018/07/p11.jpg",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?attachment_id=1808",
+    "decision": "301",
+    "target": "/wp-content/uploads/2018/07/art001.jpg",
+    "checks": {
+      "GET": [
+        301,
+        "/wp-content/uploads/2018/07/art001.jpg",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/wp-content/uploads/2018/07/art001.jpg",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?attachment_id=1832",
+    "decision": "301",
+    "target": "/wp-content/uploads/2020/10/dooh-about-us-visi-tiga-media.jpg",
+    "checks": {
+      "GET": [
+        301,
+        "/wp-content/uploads/2020/10/dooh-about-us-visi-tiga-media.jpg",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/wp-content/uploads/2020/10/dooh-about-us-visi-tiga-media.jpg",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?attachment_id=1872",
+    "decision": "301",
+    "target": "/wp-content/uploads/2020/10/bg-ss-001.jpg",
+    "checks": {
+      "GET": [
+        301,
+        "/wp-content/uploads/2020/10/bg-ss-001.jpg",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/wp-content/uploads/2020/10/bg-ss-001.jpg",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?attachment_id=2044",
+    "decision": "301",
+    "target": "/wp-content/uploads/2021/01/Direktur-Visi-Tiga-Media.jpg",
+    "checks": {
+      "GET": [
+        301,
+        "/wp-content/uploads/2021/01/Direktur-Visi-Tiga-Media.jpg",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/wp-content/uploads/2021/01/Direktur-Visi-Tiga-Media.jpg",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?attachment_id=2179",
+    "decision": "301",
+    "target": "/wp-content/uploads/2021/02/bfD3UP6BQpwCH9FNS4uHoB-650-80.png",
+    "checks": {
+      "GET": [
+        301,
+        "/wp-content/uploads/2021/02/bfD3UP6BQpwCH9FNS4uHoB-650-80.png",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/wp-content/uploads/2021/02/bfD3UP6BQpwCH9FNS4uHoB-650-80.png",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?attachment_id=2190",
+    "decision": "301",
+    "target": "/wp-content/uploads/2021/02/Deloitte-JCD-1024x682-1.jpg",
+    "checks": {
+      "GET": [
+        301,
+        "/wp-content/uploads/2021/02/Deloitte-JCD-1024x682-1.jpg",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/wp-content/uploads/2021/02/Deloitte-JCD-1024x682-1.jpg",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?attachment_id=2234",
+    "decision": "301",
+    "target": "/wp-content/uploads/2021/04/Direktur-Visi-Tiga-Media.jpg",
+    "checks": {
+      "GET": [
+        301,
+        "/wp-content/uploads/2021/04/Direktur-Visi-Tiga-Media.jpg",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/wp-content/uploads/2021/04/Direktur-Visi-Tiga-Media.jpg",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?attachment_id=2306",
+    "decision": "301",
+    "target": "/wp-content/uploads/2021/09/Monitoring-2.jpg",
+    "checks": {
+      "GET": [
+        301,
+        "/wp-content/uploads/2021/09/Monitoring-2.jpg",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/wp-content/uploads/2021/09/Monitoring-2.jpg",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?attachment_id=2401",
+    "decision": "301",
+    "target": "/wp-content/uploads/2020/10/Billboard-Paramount-Petals.jpg",
+    "checks": {
+      "GET": [
+        301,
+        "/wp-content/uploads/2020/10/Billboard-Paramount-Petals.jpg",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/wp-content/uploads/2020/10/Billboard-Paramount-Petals.jpg",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?attachment_id=2402",
+    "decision": "301",
+    "target": "/wp-content/uploads/2020/10/Pierre-Tendean-Semarang.jpg",
+    "checks": {
+      "GET": [
+        301,
+        "/wp-content/uploads/2020/10/Pierre-Tendean-Semarang.jpg",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/wp-content/uploads/2020/10/Pierre-Tendean-Semarang.jpg",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?attachment_id=2403",
+    "decision": "301",
+    "target": "/wp-content/uploads/2020/10/Billboard-Paramount-Petals.jpg",
+    "checks": {
+      "GET": [
+        301,
+        "/wp-content/uploads/2020/10/Billboard-Paramount-Petals.jpg",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/wp-content/uploads/2020/10/Billboard-Paramount-Petals.jpg",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?attachment_id=54937",
+    "decision": "301",
+    "target": "/wp-content/uploads/2020/10/Indoor-LED-P3.9-Bandara-soekarno-Hatta-T2.jpg",
+    "checks": {
+      "GET": [
+        301,
+        "/wp-content/uploads/2020/10/Indoor-LED-P3.9-Bandara-soekarno-Hatta-T2.jpg",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/wp-content/uploads/2020/10/Indoor-LED-P3.9-Bandara-soekarno-Hatta-T2.jpg",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?attachment_id=55023",
+    "decision": "301",
+    "target": "/wp-content/uploads/2022/10/skuter-v1.jpg",
+    "checks": {
+      "GET": [
+        301,
+        "/wp-content/uploads/2022/10/skuter-v1.jpg",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/wp-content/uploads/2022/10/skuter-v1.jpg",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?attachment_id=55024",
+    "decision": "301",
+    "target": "/wp-content/uploads/2022/10/workaholic.jpg",
+    "checks": {
+      "GET": [
+        301,
+        "/wp-content/uploads/2022/10/workaholic.jpg",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/wp-content/uploads/2022/10/workaholic.jpg",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?attachment_id=55099",
+    "decision": "301",
+    "target": "/wp-content/uploads/2025/02/1.jpg",
+    "checks": {
+      "GET": [
+        301,
+        "/wp-content/uploads/2025/02/1.jpg",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/wp-content/uploads/2025/02/1.jpg",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?attachment_id=55104",
+    "decision": "301",
+    "target": "/wp-content/uploads/2022/08/4.jpg",
+    "checks": {
+      "GET": [
+        301,
+        "/wp-content/uploads/2022/08/4.jpg",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/wp-content/uploads/2022/08/4.jpg",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?attachment_id=55106",
+    "decision": "301",
+    "target": "/wp-content/uploads/2025/02/konten-1.jpg",
+    "checks": {
+      "GET": [
+        301,
+        "/wp-content/uploads/2025/02/konten-1.jpg",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/wp-content/uploads/2025/02/konten-1.jpg",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?attachment_id=55111",
+    "decision": "301",
+    "target": "/wp-content/uploads/2025/02/high-angle-man-reading-digital-magazine-scaled.jpg",
+    "checks": {
+      "GET": [
+        301,
+        "/wp-content/uploads/2025/02/high-angle-man-reading-digital-magazine-scaled.jpg",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/wp-content/uploads/2025/02/high-angle-man-reading-digital-magazine-scaled.jpg",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?attachment_id=55193",
+    "decision": "301",
+    "target": "/wp-content/uploads/2025/02/Revisi-Logo-01.png",
+    "checks": {
+      "GET": [
+        301,
+        "/wp-content/uploads/2025/02/Revisi-Logo-01.png",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/wp-content/uploads/2025/02/Revisi-Logo-01.png",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?attachment_id=55264",
+    "decision": "301",
+    "target": "/wp-content/uploads/2025/04/Banner-Article.jpg",
+    "checks": {
+      "GET": [
+        301,
+        "/wp-content/uploads/2025/04/Banner-Article.jpg",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/wp-content/uploads/2025/04/Banner-Article.jpg",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?attachment_id=55275",
+    "decision": "301",
+    "target": "/wp-content/uploads/2025/04/Gambar-WhatsApp-2025-04-08-pukul-20.40.25_37048729.jpg",
+    "checks": {
+      "GET": [
+        301,
+        "/wp-content/uploads/2025/04/Gambar-WhatsApp-2025-04-08-pukul-20.40.25_37048729.jpg",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/wp-content/uploads/2025/04/Gambar-WhatsApp-2025-04-08-pukul-20.40.25_37048729.jpg",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?attachment_id=55316",
+    "decision": "301",
+    "target": "/wp-content/uploads/2025/05/IMG_20250511_164906_999.jpg",
+    "checks": {
+      "GET": [
+        301,
+        "/wp-content/uploads/2025/05/IMG_20250511_164906_999.jpg",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/wp-content/uploads/2025/05/IMG_20250511_164906_999.jpg",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?attachment_id=55321",
+    "decision": "301",
+    "target": "/wp-content/uploads/2025/05/Gambar-WhatsApp-2025-05-23-pukul-09.16.08_7f3b905d-scaled.jpg",
+    "checks": {
+      "GET": [
+        301,
+        "/wp-content/uploads/2025/05/Gambar-WhatsApp-2025-05-23-pukul-09.16.08_7f3b905d-scaled.jpg",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/wp-content/uploads/2025/05/Gambar-WhatsApp-2025-05-23-pukul-09.16.08_7f3b905d-scaled.jpg",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?attachment_id=55335",
+    "decision": "301",
+    "target": "/wp-content/uploads/2025/06/IMG_20250528_103156_803.jpg",
+    "checks": {
+      "GET": [
+        301,
+        "/wp-content/uploads/2025/06/IMG_20250528_103156_803.jpg",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/wp-content/uploads/2025/06/IMG_20250528_103156_803.jpg",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?attachment_id=55339",
+    "decision": "301",
+    "target": "/wp-content/uploads/2025/06/bb602dd9-41cd-4244-840d-a7af38c163f3.jpg",
+    "checks": {
+      "GET": [
+        301,
+        "/wp-content/uploads/2025/06/bb602dd9-41cd-4244-840d-a7af38c163f3.jpg",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/wp-content/uploads/2025/06/bb602dd9-41cd-4244-840d-a7af38c163f3.jpg",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?attachment_id=55344",
+    "decision": "301",
+    "target": "/wp-content/uploads/2025/06/Flickering.png",
+    "checks": {
+      "GET": [
+        301,
+        "/wp-content/uploads/2025/06/Flickering.png",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/wp-content/uploads/2025/06/Flickering.png",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?attachment_id=55352",
+    "decision": "301",
+    "target": "/wp-content/uploads/2025/07/Artc-RataPermukaan.png",
+    "checks": {
+      "GET": [
+        301,
+        "/wp-content/uploads/2025/07/Artc-RataPermukaan.png",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/wp-content/uploads/2025/07/Artc-RataPermukaan.png",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?attachment_id=55390",
+    "decision": "301",
+    "target": "/wp-content/uploads/2025/09/Artc-Blank.png",
+    "checks": {
+      "GET": [
+        301,
+        "/wp-content/uploads/2025/09/Artc-Blank.png",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/wp-content/uploads/2025/09/Artc-Blank.png",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?attachment_id=55406",
+    "decision": "301",
+    "target": "/wp-content/uploads/2025/11/BANDO.jpg",
+    "checks": {
+      "GET": [
+        301,
+        "/wp-content/uploads/2025/11/BANDO.jpg",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/wp-content/uploads/2025/11/BANDO.jpg",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?attachment_id=55410",
+    "decision": "301",
+    "target": "/wp-content/uploads/2025/11/BAZZAr.jpg",
+    "checks": {
+      "GET": [
+        301,
+        "/wp-content/uploads/2025/11/BAZZAr.jpg",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/wp-content/uploads/2025/11/BAZZAr.jpg",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?attachment_id=55414",
+    "decision": "301",
+    "target": "/wp-content/uploads/2025/11/PLAZA.jpg",
+    "checks": {
+      "GET": [
+        301,
+        "/wp-content/uploads/2025/11/PLAZA.jpg",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/wp-content/uploads/2025/11/PLAZA.jpg",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?attachment_id=55417",
+    "decision": "301",
+    "target": "/wp-content/uploads/2025/11/IMG_20250912_233227_736-scaled.jpg",
+    "checks": {
+      "GET": [
+        301,
+        "/wp-content/uploads/2025/11/IMG_20250912_233227_736-scaled.jpg",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/wp-content/uploads/2025/11/IMG_20250912_233227_736-scaled.jpg",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?attachment_id=55421",
+    "decision": "301",
+    "target": "/wp-content/uploads/2025/11/frame-1-3.jpg",
+    "checks": {
+      "GET": [
+        301,
+        "/wp-content/uploads/2025/11/frame-1-3.jpg",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/wp-content/uploads/2025/11/frame-1-3.jpg",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?attachment_id=55424",
+    "decision": "301",
+    "target": "/wp-content/uploads/2025/11/LED-CURVE-SANNUR.jpg",
+    "checks": {
+      "GET": [
+        301,
+        "/wp-content/uploads/2025/11/LED-CURVE-SANNUR.jpg",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/wp-content/uploads/2025/11/LED-CURVE-SANNUR.jpg",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?attachment_id=55427",
+    "decision": "301",
+    "target": "/wp-content/uploads/2025/11/Padma-Hotel-JCI-.jpg",
+    "checks": {
+      "GET": [
+        301,
+        "/wp-content/uploads/2025/11/Padma-Hotel-JCI-.jpg",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/wp-content/uploads/2025/11/Padma-Hotel-JCI-.jpg",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?attachment_id=55430",
+    "decision": "301",
+    "target": "/wp-content/uploads/2025/11/PO-Hotel-Ultah-bung-budi.jpg",
+    "checks": {
+      "GET": [
+        301,
+        "/wp-content/uploads/2025/11/PO-Hotel-Ultah-bung-budi.jpg",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/wp-content/uploads/2025/11/PO-Hotel-Ultah-bung-budi.jpg",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?attachment_id=55433",
+    "decision": "301",
+    "target": "/wp-content/uploads/2025/11/MAC-Ballroom-Wedding.jpg",
+    "checks": {
+      "GET": [
+        301,
+        "/wp-content/uploads/2025/11/MAC-Ballroom-Wedding.jpg",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/wp-content/uploads/2025/11/MAC-Ballroom-Wedding.jpg",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?attachment_id=55444",
+    "decision": "301",
+    "target": "/wp-content/uploads/2026/02/IMG_0514-scaled.jpg",
+    "checks": {
+      "GET": [
+        301,
+        "/wp-content/uploads/2026/02/IMG_0514-scaled.jpg",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/wp-content/uploads/2026/02/IMG_0514-scaled.jpg",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?attachment_id=55445",
+    "decision": "301",
+    "target": "/wp-content/uploads/2026/02/IMG_0484-scaled.jpg",
+    "checks": {
+      "GET": [
+        301,
+        "/wp-content/uploads/2026/02/IMG_0484-scaled.jpg",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/wp-content/uploads/2026/02/IMG_0484-scaled.jpg",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?attachment_id=55446",
+    "decision": "301",
+    "target": "/wp-content/uploads/2026/02/IMG_0494-scaled.jpg",
+    "checks": {
+      "GET": [
+        301,
+        "/wp-content/uploads/2026/02/IMG_0494-scaled.jpg",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/wp-content/uploads/2026/02/IMG_0494-scaled.jpg",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?attachment_id=55454",
+    "decision": "301",
+    "target": "/wp-content/uploads/2026/02/IMG_9584-scaled.jpg",
+    "checks": {
+      "GET": [
+        301,
+        "/wp-content/uploads/2026/02/IMG_9584-scaled.jpg",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/wp-content/uploads/2026/02/IMG_9584-scaled.jpg",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?attachment_id=55455",
+    "decision": "301",
+    "target": "/wp-content/uploads/2026/02/IMG_9553-scaled.jpg",
+    "checks": {
+      "GET": [
+        301,
+        "/wp-content/uploads/2026/02/IMG_9553-scaled.jpg",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/wp-content/uploads/2026/02/IMG_9553-scaled.jpg",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?attachment_id=55456",
+    "decision": "301",
+    "target": "/wp-content/uploads/2026/02/IMG_9958-scaled.jpg",
+    "checks": {
+      "GET": [
+        301,
+        "/wp-content/uploads/2026/02/IMG_9958-scaled.jpg",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/wp-content/uploads/2026/02/IMG_9958-scaled.jpg",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?attachment_id=55457",
+    "decision": "301",
+    "target": "/wp-content/uploads/2026/02/IMG_9999-scaled.jpg",
+    "checks": {
+      "GET": [
+        301,
+        "/wp-content/uploads/2026/02/IMG_9999-scaled.jpg",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/wp-content/uploads/2026/02/IMG_9999-scaled.jpg",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?attachment_id=55458",
+    "decision": "301",
+    "target": "/wp-content/uploads/2026/02/IMG_9543-scaled.jpg",
+    "checks": {
+      "GET": [
+        301,
+        "/wp-content/uploads/2026/02/IMG_9543-scaled.jpg",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/wp-content/uploads/2026/02/IMG_9543-scaled.jpg",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?attachment_id=55462",
+    "decision": "301",
+    "target": "/wp-content/uploads/2026/02/WhatsApp-Image-2026-02-18-at-9.29.09-AM.jpg",
+    "checks": {
+      "GET": [
+        301,
+        "/wp-content/uploads/2026/02/WhatsApp-Image-2026-02-18-at-9.29.09-AM.jpg",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/wp-content/uploads/2026/02/WhatsApp-Image-2026-02-18-at-9.29.09-AM.jpg",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?attachment_id=55483",
+    "decision": "301",
+    "target": "/wp-content/uploads/2026/03/IMG_6406-scaled.jpg",
+    "checks": {
+      "GET": [
+        301,
+        "/wp-content/uploads/2026/03/IMG_6406-scaled.jpg",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/wp-content/uploads/2026/03/IMG_6406-scaled.jpg",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?attachment_id=55490",
+    "decision": "301",
+    "target": "/wp-content/uploads/2026/04/crowded-city-square-night-with-illuminated-buildings-1-scaled.jpg",
+    "checks": {
+      "GET": [
+        301,
+        "/wp-content/uploads/2026/04/crowded-city-square-night-with-illuminated-buildings-1-scaled.jpg",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/wp-content/uploads/2026/04/crowded-city-square-night-with-illuminated-buildings-1-scaled.jpg",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?attachment_id=55509",
+    "decision": "301",
+    "target": "/wp-content/uploads/2026/05/IMG_2584-scaled.jpg",
+    "checks": {
+      "GET": [
+        301,
+        "/wp-content/uploads/2026/05/IMG_2584-scaled.jpg",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/wp-content/uploads/2026/05/IMG_2584-scaled.jpg",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?attachment_id=55530",
+    "decision": "301",
+    "target": "/wp-content/uploads/2026/06/Artboard-1.png",
+    "checks": {
+      "GET": [
+        301,
+        "/wp-content/uploads/2026/06/Artboard-1.png",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/wp-content/uploads/2026/06/Artboard-1.png",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/wp-content/uploads/2020/10/Bank-BPD-DIY-LED-Indoor-P2.5-1.jpg",
+    "decision": "200",
+    "target": "/wp-content/uploads/2020/10/Bank-BPD-DIY-LED-Indoor-P2.5-1.jpg",
+    "checks": {
+      "GET": [
+        200,
+        "",
+        0
+      ],
+      "HEAD": [
+        200,
+        "",
+        0
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/wp-content/uploads/2020/10/Billboard-Paramount-Petals.jpg",
+    "decision": "200",
+    "target": "/wp-content/uploads/2020/10/Billboard-Paramount-Petals.jpg",
+    "checks": {
+      "GET": [
+        200,
+        "",
+        0
+      ],
+      "HEAD": [
+        200,
+        "",
+        0
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/wp-content/uploads/2020/10/Billboard-Paramount-Petals-1.jpg",
+    "decision": "301",
+    "target": "/wp-content/uploads/2020/10/Billboard-Paramount-Petals.jpg",
+    "checks": {
+      "GET": [
+        301,
+        "/wp-content/uploads/2020/10/Billboard-Paramount-Petals.jpg",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/wp-content/uploads/2020/10/Billboard-Paramount-Petals.jpg",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/wp-content/uploads/2020/10/display-booth-esse-bekasi.jpg",
+    "decision": "200",
+    "target": "/wp-content/uploads/2020/10/display-booth-esse-bekasi.jpg",
+    "checks": {
+      "GET": [
+        200,
+        "",
+        0
+      ],
+      "HEAD": [
+        200,
+        "",
+        0
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/wp-content/uploads/2020/10/Gedung-DPR-MPR-LED-Indoor.jpg",
+    "decision": "200",
+    "target": "/wp-content/uploads/2020/10/Gedung-DPR-MPR-LED-Indoor.jpg",
+    "checks": {
+      "GET": [
+        200,
+        "",
+        0
+      ],
+      "HEAD": [
+        200,
+        "",
+        0
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/wp-content/uploads/2020/10/Indoor-LED-P3.9-Bandara-soekarno-Hatta-T2.jpg",
+    "decision": "200",
+    "target": "/wp-content/uploads/2020/10/Indoor-LED-P3.9-Bandara-soekarno-Hatta-T2.jpg",
+    "checks": {
+      "GET": [
+        200,
+        "",
+        0
+      ],
+      "HEAD": [
+        200,
+        "",
+        0
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/wp-content/uploads/2020/10/LCD-Shelter-Wallmount-Malang-55inch.jpg",
+    "decision": "200",
+    "target": "/wp-content/uploads/2020/10/LCD-Shelter-Wallmount-Malang-55inch.jpg",
+    "checks": {
+      "GET": [
+        200,
+        "",
+        0
+      ],
+      "HEAD": [
+        200,
+        "",
+        0
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/wp-content/uploads/2020/10/LED-Indoor-P3.9-mall-pesona-depok-jawa-barat-1.jpg",
+    "decision": "200",
+    "target": "/wp-content/uploads/2020/10/LED-Indoor-P3.9-mall-pesona-depok-jawa-barat-1.jpg",
+    "checks": {
+      "GET": [
+        200,
+        "",
+        0
+      ],
+      "HEAD": [
+        200,
+        "",
+        0
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/wp-content/uploads/2020/10/LED-P8-Totem-Sampoerna-Malang.jpg",
+    "decision": "200",
+    "target": "/wp-content/uploads/2020/10/LED-P8-Totem-Sampoerna-Malang.jpg",
+    "checks": {
+      "GET": [
+        200,
+        "",
+        0
+      ],
+      "HEAD": [
+        200,
+        "",
+        0
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/wp-content/uploads/2020/10/LED-Rental-P3.9-event-dynamix-tasikmalaya-1.jpg",
+    "decision": "200",
+    "target": "/wp-content/uploads/2020/10/LED-Rental-P3.9-event-dynamix-tasikmalaya-1.jpg",
+    "checks": {
+      "GET": [
+        200,
+        "",
+        0
+      ],
+      "HEAD": [
+        200,
+        "",
+        0
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/wp-content/uploads/2020/10/LED-Rental-P3.9-paskal-23-bandung-1.jpg",
+    "decision": "200",
+    "target": "/wp-content/uploads/2020/10/LED-Rental-P3.9-paskal-23-bandung-1.jpg",
+    "checks": {
+      "GET": [
+        200,
+        "",
+        0
+      ],
+      "HEAD": [
+        200,
+        "",
+        0
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/wp-content/uploads/2020/10/LED-screen-indoor-P3.9-matahari-mall-jakarta.jpg",
+    "decision": "200",
+    "target": "/wp-content/uploads/2020/10/LED-screen-indoor-P3.9-matahari-mall-jakarta.jpg",
+    "checks": {
+      "GET": [
+        200,
+        "",
+        0
+      ],
+      "HEAD": [
+        200,
+        "",
+        0
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/wp-content/uploads/2020/10/LED-videotron-outdoor-P10-bojonegoro.jpg",
+    "decision": "200",
+    "target": "/wp-content/uploads/2020/10/LED-videotron-outdoor-P10-bojonegoro.jpg",
+    "checks": {
+      "GET": [
+        200,
+        "",
+        0
+      ],
+      "HEAD": [
+        200,
+        "",
+        0
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/wp-content/uploads/2020/10/LED-videotron-outdoor-P10-t-tower-jakarta.jpg",
+    "decision": "200",
+    "target": "/wp-content/uploads/2020/10/LED-videotron-outdoor-P10-t-tower-jakarta.jpg",
+    "checks": {
+      "GET": [
+        200,
+        "",
+        0
+      ],
+      "HEAD": [
+        200,
+        "",
+        0
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/wp-content/uploads/2020/10/LED-videotron-P10-bandara-halim-perdana-kusuma.jpg",
+    "decision": "200",
+    "target": "/wp-content/uploads/2020/10/LED-videotron-P10-bandara-halim-perdana-kusuma.jpg",
+    "checks": {
+      "GET": [
+        200,
+        "",
+        0
+      ],
+      "HEAD": [
+        200,
+        "",
+        0
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/wp-content/uploads/2020/10/LED-videotron-P10-metro-tanah-abang-jakarta-selatan.jpg",
+    "decision": "200",
+    "target": "/wp-content/uploads/2020/10/LED-videotron-P10-metro-tanah-abang-jakarta-selatan.jpg",
+    "checks": {
+      "GET": [
+        200,
+        "",
+        0
+      ],
+      "HEAD": [
+        200,
+        "",
+        0
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/wp-content/uploads/2020/10/Lightbox-0.7m-x-2m-stasiun-railink-sudirman-jakarta.jpg",
+    "decision": "200",
+    "target": "/wp-content/uploads/2020/10/Lightbox-0.7m-x-2m-stasiun-railink-sudirman-jakarta.jpg",
+    "checks": {
+      "GET": [
+        200,
+        "",
+        0
+      ],
+      "HEAD": [
+        200,
+        "",
+        0
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/wp-content/uploads/2020/10/Lightbox-1.2m-x-2m-stasiun-railink-sudirman-jakarta.jpg",
+    "decision": "200",
+    "target": "/wp-content/uploads/2020/10/Lightbox-1.2m-x-2m-stasiun-railink-sudirman-jakarta.jpg",
+    "checks": {
+      "GET": [
+        200,
+        "",
+        0
+      ],
+      "HEAD": [
+        200,
+        "",
+        0
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/wp-content/uploads/2020/10/Lightbox-Sampoerna-Surabaya.jpg",
+    "decision": "200",
+    "target": "/wp-content/uploads/2020/10/Lightbox-Sampoerna-Surabaya.jpg",
+    "checks": {
+      "GET": [
+        200,
+        "",
+        0
+      ],
+      "HEAD": [
+        200,
+        "",
+        0
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/wp-content/uploads/2020/10/Pierre-Tendean-Semarang.jpg",
+    "decision": "200",
+    "target": "/wp-content/uploads/2020/10/Pierre-Tendean-Semarang.jpg",
+    "checks": {
+      "GET": [
+        200,
+        "",
+        0
+      ],
+      "HEAD": [
+        200,
+        "",
+        0
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/wp-content/uploads/2020/10/shopsign-esse-backlight-bekasi.jpg",
+    "decision": "200",
+    "target": "/wp-content/uploads/2020/10/shopsign-esse-backlight-bekasi.jpg",
+    "checks": {
+      "GET": [
+        200,
+        "",
+        0
+      ],
+      "HEAD": [
+        200,
+        "",
+        0
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/wp-content/uploads/2021/02/bfD3UP6BQpwCH9FNS4uHoB-650-80.png",
+    "decision": "200",
+    "target": "/wp-content/uploads/2021/02/bfD3UP6BQpwCH9FNS4uHoB-650-80.png",
+    "checks": {
+      "GET": [
+        200,
+        "",
+        0
+      ],
+      "HEAD": [
+        200,
+        "",
+        0
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/wp-content/uploads/2021/02/Deloitte-JCD-1024x682-1.jpg",
+    "decision": "200",
+    "target": "/wp-content/uploads/2021/02/Deloitte-JCD-1024x682-1.jpg",
+    "checks": {
+      "GET": [
+        200,
+        "",
+        0
+      ],
+      "HEAD": [
+        200,
+        "",
+        0
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/wp-content/uploads/2021/04/Direktur-Visi-Tiga-Media.jpg",
+    "decision": "200",
+    "target": "/wp-content/uploads/2021/04/Direktur-Visi-Tiga-Media.jpg",
+    "checks": {
+      "GET": [
+        200,
+        "",
+        0
+      ],
+      "HEAD": [
+        200,
+        "",
+        0
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/wp-content/uploads/2021/04/Screen-Shot-2021-04-14-at-15.29.56-e1618389412347.png",
+    "decision": "200",
+    "target": "/wp-content/uploads/2021/04/Screen-Shot-2021-04-14-at-15.29.56-e1618389412347.png",
+    "checks": {
+      "GET": [
+        200,
+        "",
+        0
+      ],
+      "HEAD": [
+        200,
+        "",
+        0
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/wp-content/uploads/2021/09/Monitoring-2.jpg",
+    "decision": "200",
+    "target": "/wp-content/uploads/2021/09/Monitoring-2.jpg",
+    "checks": {
+      "GET": [
+        200,
+        "",
+        0
+      ],
+      "HEAD": [
+        200,
+        "",
+        0
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/wp-content/uploads/2022/06/Indoor-LED-P3.9-Bandara-soekarno-Hatta-T2.jpg",
+    "decision": "301",
+    "target": "/wp-content/uploads/2020/10/Indoor-LED-P3.9-Bandara-soekarno-Hatta-T2.jpg",
+    "checks": {
+      "GET": [
+        301,
+        "/wp-content/uploads/2020/10/Indoor-LED-P3.9-Bandara-soekarno-Hatta-T2.jpg",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/wp-content/uploads/2020/10/Indoor-LED-P3.9-Bandara-soekarno-Hatta-T2.jpg",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/wp-content/uploads/2022/08/4.jpg",
+    "decision": "200",
+    "target": "/wp-content/uploads/2022/08/4.jpg",
+    "checks": {
+      "GET": [
+        200,
+        "",
+        0
+      ],
+      "HEAD": [
+        200,
+        "",
+        0
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/wp-content/uploads/2022/10/skuter-v1.jpg",
+    "decision": "200",
+    "target": "/wp-content/uploads/2022/10/skuter-v1.jpg",
+    "checks": {
+      "GET": [
+        200,
+        "",
+        0
+      ],
+      "HEAD": [
+        200,
+        "",
+        0
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/wp-content/uploads/2022/10/workaholic.jpg",
+    "decision": "200",
+    "target": "/wp-content/uploads/2022/10/workaholic.jpg",
+    "checks": {
+      "GET": [
+        200,
+        "",
+        0
+      ],
+      "HEAD": [
+        200,
+        "",
+        0
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/wp-content/uploads/2025/02/1.jpg",
+    "decision": "200",
+    "target": "/wp-content/uploads/2025/02/1.jpg",
+    "checks": {
+      "GET": [
+        200,
+        "",
+        0
+      ],
+      "HEAD": [
+        200,
+        "",
+        0
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/wp-content/uploads/2025/02/high-angle-man-reading-digital-magazine.jpg",
+    "decision": "200",
+    "target": "/wp-content/uploads/2025/02/high-angle-man-reading-digital-magazine.jpg",
+    "checks": {
+      "GET": [
+        200,
+        "",
+        0
+      ],
+      "HEAD": [
+        200,
+        "",
+        0
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/wp-content/uploads/2025/02/konten-1.jpg",
+    "decision": "200",
+    "target": "/wp-content/uploads/2025/02/konten-1.jpg",
+    "checks": {
+      "GET": [
+        200,
+        "",
+        0
+      ],
+      "HEAD": [
+        200,
+        "",
+        0
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/wp-content/uploads/2025/02/Revisi-Logo-01.png",
+    "decision": "200",
+    "target": "/wp-content/uploads/2025/02/Revisi-Logo-01.png",
+    "checks": {
+      "GET": [
+        200,
+        "",
+        0
+      ],
+      "HEAD": [
+        200,
+        "",
+        0
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/wp-content/uploads/2025/04/Banner-Article.jpg",
+    "decision": "200",
+    "target": "/wp-content/uploads/2025/04/Banner-Article.jpg",
+    "checks": {
+      "GET": [
+        200,
+        "",
+        0
+      ],
+      "HEAD": [
+        200,
+        "",
+        0
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/wp-content/uploads/2025/04/Gambar-WhatsApp-2025-04-08-pukul-20.40.25_37048729.jpg",
+    "decision": "200",
+    "target": "/wp-content/uploads/2025/04/Gambar-WhatsApp-2025-04-08-pukul-20.40.25_37048729.jpg",
+    "checks": {
+      "GET": [
+        200,
+        "",
+        0
+      ],
+      "HEAD": [
+        200,
+        "",
+        0
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/wp-content/uploads/2025/04/IMG-20250425-WA0108.jpg",
+    "decision": "200",
+    "target": "/wp-content/uploads/2025/04/IMG-20250425-WA0108.jpg",
+    "checks": {
+      "GET": [
+        200,
+        "",
+        0
+      ],
+      "HEAD": [
+        200,
+        "",
+        0
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/wp-content/uploads/2025/05/Gambar-WhatsApp-2025-05-23-pukul-09.16.08_7f3b905d.jpg",
+    "decision": "200",
+    "target": "/wp-content/uploads/2025/05/Gambar-WhatsApp-2025-05-23-pukul-09.16.08_7f3b905d.jpg",
+    "checks": {
+      "GET": [
+        200,
+        "",
+        0
+      ],
+      "HEAD": [
+        200,
+        "",
+        0
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/wp-content/uploads/2025/05/Gambar-WhatsApp-2025-05-23-pukul-09.16.08_7f3b905d-scaled.jpg",
+    "decision": "200",
+    "target": "/wp-content/uploads/2025/05/Gambar-WhatsApp-2025-05-23-pukul-09.16.08_7f3b905d-scaled.jpg",
+    "checks": {
+      "GET": [
+        200,
+        "",
+        0
+      ],
+      "HEAD": [
+        200,
+        "",
+        0
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/wp-content/uploads/2025/05/IMG_1303-1-scaled-e1747195358520.jpg",
+    "decision": "200",
+    "target": "/wp-content/uploads/2025/05/IMG_1303-1-scaled-e1747195358520.jpg",
+    "checks": {
+      "GET": [
+        200,
+        "",
+        0
+      ],
+      "HEAD": [
+        200,
+        "",
+        0
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/wp-content/uploads/2025/05/IMG_20250511_164906_999.jpg",
+    "decision": "200",
+    "target": "/wp-content/uploads/2025/05/IMG_20250511_164906_999.jpg",
+    "checks": {
+      "GET": [
+        200,
+        "",
+        0
+      ],
+      "HEAD": [
+        200,
+        "",
+        0
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/wp-content/uploads/2025/06/bb602dd9-41cd-4244-840d-a7af38c163f3.jpg",
+    "decision": "200",
+    "target": "/wp-content/uploads/2025/06/bb602dd9-41cd-4244-840d-a7af38c163f3.jpg",
+    "checks": {
+      "GET": [
+        200,
+        "",
+        0
+      ],
+      "HEAD": [
+        200,
+        "",
+        0
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/wp-content/uploads/2025/06/Flickering.png",
+    "decision": "200",
+    "target": "/wp-content/uploads/2025/06/Flickering.png",
+    "checks": {
+      "GET": [
+        200,
+        "",
+        0
+      ],
+      "HEAD": [
+        200,
+        "",
+        0
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/wp-content/uploads/2025/06/IMG_20250528_103156_803.jpg",
+    "decision": "200",
+    "target": "/wp-content/uploads/2025/06/IMG_20250528_103156_803.jpg",
+    "checks": {
+      "GET": [
+        200,
+        "",
+        0
+      ],
+      "HEAD": [
+        200,
+        "",
+        0
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/wp-content/uploads/2025/07/Artc-RataPermukaan.png",
+    "decision": "200",
+    "target": "/wp-content/uploads/2025/07/Artc-RataPermukaan.png",
+    "checks": {
+      "GET": [
+        200,
+        "",
+        0
+      ],
+      "HEAD": [
+        200,
+        "",
+        0
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/wp-content/uploads/2025/09/Artc-Blank.png",
+    "decision": "200",
+    "target": "/wp-content/uploads/2025/09/Artc-Blank.png",
+    "checks": {
+      "GET": [
+        200,
+        "",
+        0
+      ],
+      "HEAD": [
+        200,
+        "",
+        0
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/wp-content/uploads/2025/09/we.jpg",
+    "decision": "200",
+    "target": "/wp-content/uploads/2025/09/we.jpg",
+    "checks": {
+      "GET": [
+        200,
+        "",
+        0
+      ],
+      "HEAD": [
+        200,
+        "",
+        0
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/wp-content/uploads/2025/11/BANDO.jpg",
+    "decision": "200",
+    "target": "/wp-content/uploads/2025/11/BANDO.jpg",
+    "checks": {
+      "GET": [
+        200,
+        "",
+        0
+      ],
+      "HEAD": [
+        200,
+        "",
+        0
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/wp-content/uploads/2025/11/BAZZAr.jpg",
+    "decision": "200",
+    "target": "/wp-content/uploads/2025/11/BAZZAr.jpg",
+    "checks": {
+      "GET": [
+        200,
+        "",
+        0
+      ],
+      "HEAD": [
+        200,
+        "",
+        0
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/wp-content/uploads/2025/11/frame-1-3.jpg",
+    "decision": "200",
+    "target": "/wp-content/uploads/2025/11/frame-1-3.jpg",
+    "checks": {
+      "GET": [
+        200,
+        "",
+        0
+      ],
+      "HEAD": [
+        200,
+        "",
+        0
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/wp-content/uploads/2025/11/IMG_20250912_233227_736.jpg",
+    "decision": "200",
+    "target": "/wp-content/uploads/2025/11/IMG_20250912_233227_736.jpg",
+    "checks": {
+      "GET": [
+        200,
+        "",
+        0
+      ],
+      "HEAD": [
+        200,
+        "",
+        0
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/wp-content/uploads/2025/11/IMG_20250912_233227_736-scaled.jpg",
+    "decision": "200",
+    "target": "/wp-content/uploads/2025/11/IMG_20250912_233227_736-scaled.jpg",
+    "checks": {
+      "GET": [
+        200,
+        "",
+        0
+      ],
+      "HEAD": [
+        200,
+        "",
+        0
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/wp-content/uploads/2025/11/LED-CURVE-SANNUR.jpg",
+    "decision": "200",
+    "target": "/wp-content/uploads/2025/11/LED-CURVE-SANNUR.jpg",
+    "checks": {
+      "GET": [
+        200,
+        "",
+        0
+      ],
+      "HEAD": [
+        200,
+        "",
+        0
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/wp-content/uploads/2025/11/MAC-Ballroom-Wedding.jpg",
+    "decision": "200",
+    "target": "/wp-content/uploads/2025/11/MAC-Ballroom-Wedding.jpg",
+    "checks": {
+      "GET": [
+        200,
+        "",
+        0
+      ],
+      "HEAD": [
+        200,
+        "",
+        0
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/wp-content/uploads/2025/11/Padma-Hotel-JCI-.jpg",
+    "decision": "200",
+    "target": "/wp-content/uploads/2025/11/Padma-Hotel-JCI-.jpg",
+    "checks": {
+      "GET": [
+        200,
+        "",
+        0
+      ],
+      "HEAD": [
+        200,
+        "",
+        0
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/wp-content/uploads/2025/11/PLAZA.jpg",
+    "decision": "200",
+    "target": "/wp-content/uploads/2025/11/PLAZA.jpg",
+    "checks": {
+      "GET": [
+        200,
+        "",
+        0
+      ],
+      "HEAD": [
+        200,
+        "",
+        0
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/wp-content/uploads/2025/11/PO-Hotel-Ultah-bung-budi.jpg",
+    "decision": "200",
+    "target": "/wp-content/uploads/2025/11/PO-Hotel-Ultah-bung-budi.jpg",
+    "checks": {
+      "GET": [
+        200,
+        "",
+        0
+      ],
+      "HEAD": [
+        200,
+        "",
+        0
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/wp-content/uploads/2026/02/IMG_0484.jpg",
+    "decision": "200",
+    "target": "/wp-content/uploads/2026/02/IMG_0484.jpg",
+    "checks": {
+      "GET": [
+        200,
+        "",
+        0
+      ],
+      "HEAD": [
+        200,
+        "",
+        0
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/wp-content/uploads/2026/02/IMG_0494.jpg",
+    "decision": "200",
+    "target": "/wp-content/uploads/2026/02/IMG_0494.jpg",
+    "checks": {
+      "GET": [
+        200,
+        "",
+        0
+      ],
+      "HEAD": [
+        200,
+        "",
+        0
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/wp-content/uploads/2026/02/IMG_0514.jpg",
+    "decision": "200",
+    "target": "/wp-content/uploads/2026/02/IMG_0514.jpg",
+    "checks": {
+      "GET": [
+        200,
+        "",
+        0
+      ],
+      "HEAD": [
+        200,
+        "",
+        0
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/wp-content/uploads/2026/02/IMG_0514-scaled.jpg",
+    "decision": "200",
+    "target": "/wp-content/uploads/2026/02/IMG_0514-scaled.jpg",
+    "checks": {
+      "GET": [
+        200,
+        "",
+        0
+      ],
+      "HEAD": [
+        200,
+        "",
+        0
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/wp-content/uploads/2026/02/IMG_9543.jpg",
+    "decision": "200",
+    "target": "/wp-content/uploads/2026/02/IMG_9543.jpg",
+    "checks": {
+      "GET": [
+        200,
+        "",
+        0
+      ],
+      "HEAD": [
+        200,
+        "",
+        0
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/wp-content/uploads/2026/02/IMG_9553.jpg",
+    "decision": "200",
+    "target": "/wp-content/uploads/2026/02/IMG_9553.jpg",
+    "checks": {
+      "GET": [
+        200,
+        "",
+        0
+      ],
+      "HEAD": [
+        200,
+        "",
+        0
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/wp-content/uploads/2026/02/IMG_9584.jpg",
+    "decision": "200",
+    "target": "/wp-content/uploads/2026/02/IMG_9584.jpg",
+    "checks": {
+      "GET": [
+        200,
+        "",
+        0
+      ],
+      "HEAD": [
+        200,
+        "",
+        0
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/wp-content/uploads/2026/02/IMG_9958.jpg",
+    "decision": "200",
+    "target": "/wp-content/uploads/2026/02/IMG_9958.jpg",
+    "checks": {
+      "GET": [
+        200,
+        "",
+        0
+      ],
+      "HEAD": [
+        200,
+        "",
+        0
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/wp-content/uploads/2026/02/IMG_9999.jpg",
+    "decision": "200",
+    "target": "/wp-content/uploads/2026/02/IMG_9999.jpg",
+    "checks": {
+      "GET": [
+        200,
+        "",
+        0
+      ],
+      "HEAD": [
+        200,
+        "",
+        0
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/wp-content/uploads/2026/02/WhatsApp-Image-2026-02-18-at-9.29.09-AM.jpg",
+    "decision": "200",
+    "target": "/wp-content/uploads/2026/02/WhatsApp-Image-2026-02-18-at-9.29.09-AM.jpg",
+    "checks": {
+      "GET": [
+        200,
+        "",
+        0
+      ],
+      "HEAD": [
+        200,
+        "",
+        0
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/wp-content/uploads/2026/03/IMG_6406.jpg",
+    "decision": "200",
+    "target": "/wp-content/uploads/2026/03/IMG_6406.jpg",
+    "checks": {
+      "GET": [
+        200,
+        "",
+        0
+      ],
+      "HEAD": [
+        200,
+        "",
+        0
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/wp-content/uploads/2026/04/crowded-city-square-night-with-illuminated-buildings-1.jpg",
+    "decision": "200",
+    "target": "/wp-content/uploads/2026/04/crowded-city-square-night-with-illuminated-buildings-1.jpg",
+    "checks": {
+      "GET": [
+        200,
+        "",
+        0
+      ],
+      "HEAD": [
+        200,
+        "",
+        0
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/wp-content/uploads/2026/04/crowded-city-square-night-with-illuminated-buildings-1-scaled.jpg",
+    "decision": "200",
+    "target": "/wp-content/uploads/2026/04/crowded-city-square-night-with-illuminated-buildings-1-scaled.jpg",
+    "checks": {
+      "GET": [
+        200,
+        "",
+        0
+      ],
+      "HEAD": [
+        200,
+        "",
+        0
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/wp-content/uploads/2026/05/cover-web-artikel-2-1.png",
+    "decision": "200",
+    "target": "/wp-content/uploads/2026/05/cover-web-artikel-2-1.png",
+    "checks": {
+      "GET": [
+        200,
+        "",
+        0
+      ],
+      "HEAD": [
+        200,
+        "",
+        0
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/wp-content/uploads/2026/05/IMG_2584.jpg",
+    "decision": "200",
+    "target": "/wp-content/uploads/2026/05/IMG_2584.jpg",
+    "checks": {
+      "GET": [
+        200,
+        "",
+        0
+      ],
+      "HEAD": [
+        200,
+        "",
+        0
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/wp-content/uploads/2026/05/IMG_2584-scaled.jpg",
+    "decision": "200",
+    "target": "/wp-content/uploads/2026/05/IMG_2584-scaled.jpg",
+    "checks": {
+      "GET": [
+        200,
+        "",
+        0
+      ],
+      "HEAD": [
+        200,
+        "",
+        0
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/wp-content/uploads/2026/05/Indoo.jpeg",
+    "decision": "200",
+    "target": "/wp-content/uploads/2026/05/Indoo.jpeg",
+    "checks": {
+      "GET": [
+        200,
+        "",
+        0
+      ],
+      "HEAD": [
+        200,
+        "",
+        0
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/wp-content/uploads/2026/05/outdoo.jpeg",
+    "decision": "200",
+    "target": "/wp-content/uploads/2026/05/outdoo.jpeg",
+    "checks": {
+      "GET": [
+        200,
+        "",
+        0
+      ],
+      "HEAD": [
+        200,
+        "",
+        0
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/wp-content/uploads/2026/06/Artboard-1.png",
+    "decision": "200",
+    "target": "/wp-content/uploads/2026/06/Artboard-1.png",
+    "checks": {
+      "GET": [
+        200,
+        "",
+        0
+      ],
+      "HEAD": [
+        200,
+        "",
+        0
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/category/business/",
+    "decision": "301",
+    "target": "/id/news/?archive=category-business",
+    "checks": {
+      "GET": [
+        301,
+        "/id/news/?archive=category-business",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/news/?archive=category-business",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/category/components/",
+    "decision": "301",
+    "target": "/id/news/?archive=category-components",
+    "checks": {
+      "GET": [
+        301,
+        "/id/news/?archive=category-components",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/news/?archive=category-components",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/category/digital-signage/",
+    "decision": "301",
+    "target": "/id/news/?archive=category-digital-signage",
+    "checks": {
+      "GET": [
+        301,
+        "/id/news/?archive=category-digital-signage",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/news/?archive=category-digital-signage",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/category/electrical/",
+    "decision": "301",
+    "target": "/id/news/?archive=category-electrical",
+    "checks": {
+      "GET": [
+        301,
+        "/id/news/?archive=category-electrical",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/news/?archive=category-electrical",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/category/events/",
+    "decision": "301",
+    "target": "/id/news/?archive=category-events",
+    "checks": {
+      "GET": [
+        301,
+        "/id/news/?archive=category-events",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/news/?archive=category-events",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/category/indoor-led/",
+    "decision": "301",
+    "target": "/id/news/?archive=category-indoor-led",
+    "checks": {
+      "GET": [
+        301,
+        "/id/news/?archive=category-indoor-led",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/news/?archive=category-indoor-led",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/category/international/",
+    "decision": "301",
+    "target": "/id/news/?archive=category-international",
+    "checks": {
+      "GET": [
+        301,
+        "/id/news/?archive=category-international",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/news/?archive=category-international",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/category/led-information/",
+    "decision": "301",
+    "target": "/id/news/?archive=category-led-information",
+    "checks": {
+      "GET": [
+        301,
+        "/id/news/?archive=category-led-information",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/news/?archive=category-led-information",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/category/letter-sign/",
+    "decision": "301",
+    "target": "/id/news/implementasi-letter-sign-dalam-berbagai-aspek-perusahaan/",
+    "checks": {
+      "GET": [
+        301,
+        "/id/news/implementasi-letter-sign-dalam-berbagai-aspek-perusahaan/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/news/implementasi-letter-sign-dalam-berbagai-aspek-perusahaan/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/category/ooh-dooh/",
+    "decision": "301",
+    "target": "/id/news/?archive=category-ooh-dooh",
+    "checks": {
+      "GET": [
+        301,
+        "/id/news/?archive=category-ooh-dooh",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/news/?archive=category-ooh-dooh",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/category/outdoor-led/",
+    "decision": "301",
+    "target": "/id/news/?archive=category-outdoor-led",
+    "checks": {
+      "GET": [
+        301,
+        "/id/news/?archive=category-outdoor-led",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/news/?archive=category-outdoor-led",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/category/technology/",
+    "decision": "301",
+    "target": "/id/news/?archive=category-technology",
+    "checks": {
+      "GET": [
+        301,
+        "/id/news/?archive=category-technology",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/news/?archive=category-technology",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/dt_gallery_category/conventional-media/",
+    "decision": "301",
+    "target": "/id/portfolio/?category=conventional",
+    "checks": {
+      "GET": [
+        301,
+        "/id/portfolio/?category=conventional",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/portfolio/?category=conventional",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/dt_gallery_category/indoor-media/",
+    "decision": "301",
+    "target": "/id/portfolio/?category=indoor",
+    "checks": {
+      "GET": [
+        301,
+        "/id/portfolio/?category=indoor",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/portfolio/?category=indoor",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/dt_gallery_category/outdoor-media/",
+    "decision": "301",
+    "target": "/id/portfolio/?category=outdoor",
+    "checks": {
+      "GET": [
+        301,
+        "/id/portfolio/?category=outdoor",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/portfolio/?category=outdoor",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/dt_gallery_category/rental-led/",
+    "decision": "301",
+    "target": "/id/portfolio/?category=rental",
+    "checks": {
+      "GET": [
+        301,
+        "/id/portfolio/?category=rental",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/portfolio/?category=rental",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/project-category/audio-visual/",
+    "decision": "301",
+    "target": "/id/portfolio/?category=audio-visual",
+    "checks": {
+      "GET": [
+        301,
+        "/id/portfolio/?category=audio-visual",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/portfolio/?category=audio-visual",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/project-category/conventional-media/",
+    "decision": "301",
+    "target": "/id/portfolio/?category=conventional",
+    "checks": {
+      "GET": [
+        301,
+        "/id/portfolio/?category=conventional",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/portfolio/?category=conventional",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/project-category/indoor-media/",
+    "decision": "301",
+    "target": "/id/portfolio/?category=indoor",
+    "checks": {
+      "GET": [
+        301,
+        "/id/portfolio/?category=indoor",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/portfolio/?category=indoor",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/project-category/outdoor-media/",
+    "decision": "301",
+    "target": "/id/portfolio/?category=outdoor",
+    "checks": {
+      "GET": [
+        301,
+        "/id/portfolio/?category=outdoor",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/portfolio/?category=outdoor",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/project-category/rental-led/",
+    "decision": "301",
+    "target": "/id/portfolio/?category=rental",
+    "checks": {
+      "GET": [
+        301,
+        "/id/portfolio/?category=rental",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/portfolio/?category=rental",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/tag/360-led/",
+    "decision": "301",
+    "target": "/id/news/apa-itu-tampilan-led-display-immersive/",
+    "checks": {
+      "GET": [
+        301,
+        "/id/news/apa-itu-tampilan-led-display-immersive/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/news/apa-itu-tampilan-led-display-immersive/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/tag/3d-space/",
+    "decision": "301",
+    "target": "/id/news/apa-itu-tampilan-led-display-immersive/",
+    "checks": {
+      "GET": [
+        301,
+        "/id/news/apa-itu-tampilan-led-display-immersive/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/news/apa-itu-tampilan-led-display-immersive/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/tag/c/",
+    "decision": "404",
+    "target": null,
+    "checks": {
+      "GET": [
+        404,
+        "",
+        0
+      ],
+      "HEAD": [
+        404,
+        "",
+        0
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/tag/company/",
+    "decision": "301",
+    "target": "/id/news/?archive=tag-company",
+    "checks": {
+      "GET": [
+        301,
+        "/id/news/?archive=tag-company",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/news/?archive=tag-company",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/tag/components/",
+    "decision": "301",
+    "target": "/id/news/?archive=tag-components",
+    "checks": {
+      "GET": [
+        301,
+        "/id/news/?archive=tag-components",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/news/?archive=tag-components",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/tag/dooh/",
+    "decision": "301",
+    "target": "/id/news/?archive=tag-dooh",
+    "checks": {
+      "GET": [
+        301,
+        "/id/news/?archive=tag-dooh",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/news/?archive=tag-dooh",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/tag/electrical/",
+    "decision": "301",
+    "target": "/id/news/?archive=tag-electrical",
+    "checks": {
+      "GET": [
+        301,
+        "/id/news/?archive=tag-electrical",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/news/?archive=tag-electrical",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/tag/immersive/",
+    "decision": "301",
+    "target": "/id/news/apa-itu-tampilan-led-display-immersive/",
+    "checks": {
+      "GET": [
+        301,
+        "/id/news/apa-itu-tampilan-led-display-immersive/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/news/apa-itu-tampilan-led-display-immersive/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/tag/led/",
+    "decision": "301",
+    "target": "/id/news/?archive=tag-led",
+    "checks": {
+      "GET": [
+        301,
+        "/id/news/?archive=tag-led",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/news/?archive=tag-led",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/tag/led-display/",
+    "decision": "301",
+    "target": "/id/news/?archive=tag-led-display",
+    "checks": {
+      "GET": [
+        301,
+        "/id/news/?archive=tag-led-display",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/news/?archive=tag-led-display",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/tag/led-type/",
+    "decision": "301",
+    "target": "/id/news/?archive=tag-led-type",
+    "checks": {
+      "GET": [
+        301,
+        "/id/news/?archive=tag-led-type",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/news/?archive=tag-led-type",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/tag/letter-sign/",
+    "decision": "301",
+    "target": "/id/news/implementasi-letter-sign-dalam-berbagai-aspek-perusahaan/",
+    "checks": {
+      "GET": [
+        301,
+        "/id/news/implementasi-letter-sign-dalam-berbagai-aspek-perusahaan/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/news/implementasi-letter-sign-dalam-berbagai-aspek-perusahaan/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/tag/modern-city/",
+    "decision": "301",
+    "target": "/id/news/?archive=tag-modern-city",
+    "checks": {
+      "GET": [
+        301,
+        "/id/news/?archive=tag-modern-city",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/news/?archive=tag-modern-city",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/tag/ooh/",
+    "decision": "301",
+    "target": "/id/news/?archive=tag-ooh",
+    "checks": {
+      "GET": [
+        301,
+        "/id/news/?archive=tag-ooh",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/news/?archive=tag-ooh",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/tag/outdoor/",
+    "decision": "301",
+    "target": "/id/news/?archive=tag-outdoor",
+    "checks": {
+      "GET": [
+        301,
+        "/id/news/?archive=tag-outdoor",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/news/?archive=tag-outdoor",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/tag/technology/",
+    "decision": "301",
+    "target": "/id/news/?archive=tag-technology",
+    "checks": {
+      "GET": [
+        301,
+        "/id/news/?archive=tag-technology",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/news/?archive=tag-technology",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/tag/videotron/",
+    "decision": "301",
+    "target": "/id/news/?archive=tag-videotron",
+    "checks": {
+      "GET": [
+        301,
+        "/id/news/?archive=tag-videotron",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/news/?archive=tag-videotron",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?p=184",
+    "decision": "404",
+    "target": null,
+    "checks": {
+      "GET": [
+        404,
+        "",
+        0
+      ],
+      "HEAD": [
+        404,
+        "",
+        0
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?p=1915",
+    "decision": "301",
+    "target": "/id/portfolio/?category=outdoor",
+    "checks": {
+      "GET": [
+        301,
+        "/id/portfolio/?category=outdoor",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/portfolio/?category=outdoor",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?p=1925",
+    "decision": "301",
+    "target": "/id/portfolio/?category=indoor",
+    "checks": {
+      "GET": [
+        301,
+        "/id/portfolio/?category=indoor",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/portfolio/?category=indoor",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?p=1934",
+    "decision": "301",
+    "target": "/id/portfolio/?category=conventional",
+    "checks": {
+      "GET": [
+        301,
+        "/id/portfolio/?category=conventional",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/portfolio/?category=conventional",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?p=55328",
+    "decision": "301",
+    "target": "/id/portfolio/?category=rental",
+    "checks": {
+      "GET": [
+        301,
+        "/id/portfolio/?category=rental",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/portfolio/?category=rental",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?page_id=13",
+    "decision": "301",
+    "target": "/en/contact/",
+    "checks": {
+      "GET": [
+        301,
+        "/en/contact/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/en/contact/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?page_id=1594",
+    "decision": "301",
+    "target": "/en/news/",
+    "checks": {
+      "GET": [
+        301,
+        "/en/news/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/en/news/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?page_id=1995",
+    "decision": "301",
+    "target": "/en/portfolio/",
+    "checks": {
+      "GET": [
+        301,
+        "/en/portfolio/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/en/portfolio/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?page_id=363",
+    "decision": "301",
+    "target": "/en/",
+    "checks": {
+      "GET": [
+        301,
+        "/en/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/en/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?page_id=54920",
+    "decision": "404",
+    "target": null,
+    "checks": {
+      "GET": [
+        404,
+        "",
+        0
+      ],
+      "HEAD": [
+        404,
+        "",
+        0
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/?page_id=7",
+    "decision": "301",
+    "target": "/en/services/",
+    "checks": {
+      "GET": [
+        301,
+        "/en/services/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/en/services/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/author/administrator/",
+    "decision": "404",
+    "target": null,
+    "checks": {
+      "GET": [
+        404,
+        "",
+        0
+      ],
+      "HEAD": [
+        404,
+        "",
+        0
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/dt_gallery/",
+    "decision": "301",
+    "target": "/id/portfolio/",
+    "checks": {
+      "GET": [
+        301,
+        "/id/portfolio/",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/portfolio/",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/dt_gallery/conventional-media/",
+    "decision": "301",
+    "target": "/id/portfolio/?category=conventional",
+    "checks": {
+      "GET": [
+        301,
+        "/id/portfolio/?category=conventional",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/portfolio/?category=conventional",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/dt_gallery/indoor-media/",
+    "decision": "301",
+    "target": "/id/portfolio/?category=indoor",
+    "checks": {
+      "GET": [
+        301,
+        "/id/portfolio/?category=indoor",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/portfolio/?category=indoor",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/dt_gallery/led-rental/",
+    "decision": "301",
+    "target": "/id/portfolio/?category=rental",
+    "checks": {
+      "GET": [
+        301,
+        "/id/portfolio/?category=rental",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/portfolio/?category=rental",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/dt_gallery/our-gallery/",
+    "decision": "404",
+    "target": null,
+    "checks": {
+      "GET": [
+        404,
+        "",
+        0
+      ],
+      "HEAD": [
+        404,
+        "",
+        0
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/dt_gallery/outdoor-media/",
+    "decision": "301",
+    "target": "/id/portfolio/?category=outdoor",
+    "checks": {
+      "GET": [
+        301,
+        "/id/portfolio/?category=outdoor",
+        200
+      ],
+      "HEAD": [
+        301,
+        "/id/portfolio/?category=outdoor",
+        200
+      ]
+    },
+    "ok": true
+  },
+  {
+    "source": "/test/",
+    "decision": "404",
+    "target": null,
+    "checks": {
+      "GET": [
+        404,
+        "",
+        0
+      ],
+      "HEAD": [
+        404,
+        "",
+        0
+      ]
+    },
+    "ok": true
+  }
+]

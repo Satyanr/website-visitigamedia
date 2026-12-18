@@ -1,0 +1,170 @@
+[
+  {
+    "wp": "55179",
+    "decision": "INSERT",
+    "originalTitle": "The future of digital out-of-home marketing",
+    "finalTitle": "The future of digital out-of-home marketing",
+    "canonical": "/en/news/the-future-of-digital-out-of-home-marketing-2/",
+    "reason": "Koreksi proyeksi WARC, sektor AS dan pembanding China. Sumber EN."
+  },
+  {
+    "wp": "55149",
+    "decision": "CONSOLIDATE",
+    "originalTitle": "Peran Videotron dalam Memperkaya Pengalaman Masyarakat di Ruang Kota",
+    "finalTitle": "Peran Videotron dalam Meningkatkan Pengalaman Publik di Ruang Kota",
+    "canonical": "/id/news/peran-videotron-dalam-meningkatkan-pengalaman-publik-di-ruang-kota/",
+    "reason": "Tema dan tujuan pencarian sama. Gunakan naskah 55092 yang lebih lengkap."
+  },
+  {
+    "wp": "55138",
+    "decision": "INSERT",
+    "originalTitle": "Professional Lighting untuk Nuansa Sempurna: Rahasia Menciptakan Atmosfer yang Menakjubkan",
+    "finalTitle": "Professional Lighting untuk Nuansa Sempurna: Rahasia Menciptakan Atmosfer yang Menakjubkan",
+    "canonical": "/id/news/professional-lighting-untuk-nuansa-sempurna-rahasia-menciptakan-atmosfer-yang-menakjubkan/",
+    "reason": "Hapus persentase kenyamanan dan kelelahan mata yang tanpa dasar. Berikan contoh pencahayaan."
+  },
+  {
+    "wp": "55077",
+    "decision": "CONSOLIDATE",
+    "originalTitle": "Digital Signage: Terhubunganya Kota dan Warganya dalam Era Smart City",
+    "finalTitle": "Perdana Peluncuran Provider Weave Connect",
+    "canonical": "/id/news/perdana-peluncuran-provider-weave-connect/",
+    "reason": "Isi dan tiga gambar identik dengan WP 2355. Teks membahas Weave meski judul menyebut Smart City."
+  },
+  {
+    "wp": "55052",
+    "decision": "INSERT",
+    "originalTitle": "Mendukung Teknologi Berkelanjutan Pada Smart Cities dengan Teknologi Kertas Digital",
+    "finalTitle": "Mendukung Teknologi Berkelanjutan Pada Smart Cities dengan Teknologi Kertas Digital",
+    "canonical": "/id/news/mendukung-teknologi-berkelanjutan-pada-smart-cities-dengan-teknologi-kertas-digital/",
+    "reason": "Izin dan validasi naskah dikonfirmasi pengguna. Bahasa sumber dan atribusi dipertahankan."
+  },
+  {
+    "wp": "55046",
+    "decision": "INSERT",
+    "originalTitle": "Refleksi ke mana arah Industri OOH di tahun 2023",
+    "finalTitle": "Refleksi ke mana arah Industri OOH di tahun 2023",
+    "canonical": "/id/news/refleksi-ke-mana-arah-industri-ooh-di-tahun-2023/",
+    "reason": "Izin dan validasi naskah dikonfirmasi pengguna. Bahasa sumber dan atribusi dipertahankan."
+  },
+  {
+    "wp": "55027",
+    "decision": "INSERT",
+    "originalTitle": "Sebuah Event dan LED Rental",
+    "finalTitle": "Sebuah Event dan LED Rental",
+    "canonical": "/id/news/sebuah-event-dan-led-rental/",
+    "reason": "Izin dan validasi naskah dikonfirmasi pengguna. Bahasa sumber dan atribusi dipertahankan."
+  },
+  {
+    "wp": "55018",
+    "decision": "INSERT",
+    "originalTitle": "Mengenal Media Interaktif",
+    "finalTitle": "Mengenal Media Interaktif",
+    "canonical": "/id/news/mengenal-media-interaktif/",
+    "reason": "Izin dan validasi naskah dikonfirmasi pengguna. Bahasa sumber dan atribusi dipertahankan."
+  },
+  {
+    "wp": "55011",
+    "decision": "INSERT",
+    "originalTitle": "Apa itu Digital Signage? Bagaimana Dapat Membantu Bisnis Anda",
+    "finalTitle": "Apa itu Digital Signage? Bagaimana Dapat Membantu Bisnis Anda",
+    "canonical": "/id/news/apa-itu-digital-signage-bagaimana-dapat-membantu-bisnis-anda/",
+    "reason": "Izin dan validasi naskah dikonfirmasi pengguna. Bahasa sumber dan atribusi dipertahankan."
+  },
+  {
+    "wp": "55003",
+    "decision": "INSERT",
+    "originalTitle": "Mengenal Videotron atau Layar LED Luar Ruang",
+    "finalTitle": "Mengenal Videotron atau Layar LED Luar Ruang",
+    "canonical": "/id/news/mengenal-videotron-atau-layar-led-luar-ruang/",
+    "reason": "Izin dan validasi naskah dikonfirmasi pengguna. Bahasa sumber dan atribusi dipertahankan."
+  },
+  {
+    "wp": "2355",
+    "decision": "INSERT",
+    "originalTitle": "Perdana Peluncuran Provider Weave Connect",
+    "finalTitle": "Perdana Peluncuran Provider Weave Connect",
+    "canonical": "/id/news/perdana-peluncuran-provider-weave-connect/",
+    "reason": "Pertahankan liputan peluncuran dan dokumentasi. Perbaiki pengulangan dan hapus jaminan absolut."
+  },
+  {
+    "wp": "2244",
+    "decision": "INSERT",
+    "originalTitle": "Ilusi 3D Anamorphic pada LED Display Videotron",
+    "finalTitle": "Ilusi 3D Anamorphic pada LED Display Videotron",
+    "canonical": "/id/news/ilusi-3d-anamorphic-pada-led-display-videotron/",
+    "reason": "Ganti iframe dengan tautan HTTPS YouTube. Hindari atribusi dan durasi produksi yang belum pasti."
+  },
+  {
+    "wp": "2213",
+    "decision": "INSERT",
+    "originalTitle": "Digital Signage And Smart Content – A Match Made In Heaven",
+    "finalTitle": "Digital Signage And Smart Content – A Match Made In Heaven",
+    "canonical": "/en/news/digital-signage-and-smart-content-a-match-made-in-heaven/",
+    "reason": "Izin dan validasi naskah dikonfirmasi pengguna. Bahasa sumber dan atribusi dipertahankan."
+  },
+  {
+    "wp": "2209",
+    "decision": "INSERT",
+    "originalTitle": "What is Dynamic Digital Signage Content?",
+    "finalTitle": "What is Dynamic Digital Signage Content?",
+    "canonical": "/en/news/what-is-dynamic-digital-signage-content/",
+    "reason": "Izin dan validasi naskah dikonfirmasi pengguna. Bahasa sumber dan atribusi dipertahankan."
+  },
+  {
+    "wp": "2206",
+    "decision": "INSERT",
+    "originalTitle": "How Location Data Can Predict Interests Better Than Online Data – and What This Means for Out-of-Home",
+    "finalTitle": "How Location Data Can Predict Interests Better Than Online Data – and What This Means for Out-of-Home",
+    "canonical": "/en/news/how-location-data-can-predict-interests-better-than-online-data-and-what-this-means-for-out-of-home/",
+    "reason": "Izin dan validasi naskah dikonfirmasi pengguna. Bahasa sumber dan atribusi dipertahankan."
+  },
+  {
+    "wp": "2202",
+    "decision": "INSERT",
+    "originalTitle": "How Will 5G Change the Future of Advertising? Look to OOH for Answers.",
+    "finalTitle": "How Will 5G Change the Future of Advertising? Look to OOH for Answers.",
+    "canonical": "/en/news/how-will-5g-change-the-future-of-advertising-look-to-ooh-for-answers/",
+    "reason": "Izin dan validasi naskah dikonfirmasi pengguna. Bahasa sumber dan atribusi dipertahankan."
+  },
+  {
+    "wp": "2200",
+    "decision": "INSERT",
+    "originalTitle": "Why Google, Netflix and Microsoft Believe in Billboards",
+    "finalTitle": "Why Google, Netflix and Microsoft Believe in Billboards",
+    "canonical": "/en/news/why-google-netflix-and-microsoft-believe-in-billboards/",
+    "reason": "Izin dan validasi naskah dikonfirmasi pengguna. Bahasa sumber dan atribusi dipertahankan."
+  },
+  {
+    "wp": "2196",
+    "decision": "INSERT",
+    "originalTitle": "MicroLED: Emerging as a Next Generation Display Technology",
+    "finalTitle": "MicroLED: Emerging as a Next Generation Display Technology",
+    "canonical": "/en/news/microled-emerging-as-a-next-generation-display-technology/",
+    "reason": "Dua caption tanpa foto dihapus. Foto CMS yang tersedia tetap dipakai."
+  },
+  {
+    "wp": "2187",
+    "decision": "INSERT",
+    "originalTitle": "JCDecaux Research Highlights Effectiveness of B2B Airport Advertising for Reaching Decision Makers",
+    "finalTitle": "JCDecaux Research Highlights Effectiveness of B2B Airport Advertising for Reaching Decision Makers",
+    "canonical": "/en/news/jcdecaux-research-highlights-effectiveness-of-b2b-airport-advertising-for-reaching-decision-makers/",
+    "reason": "Izin dan validasi naskah dikonfirmasi pengguna. Bahasa sumber dan atribusi dipertahankan."
+  },
+  {
+    "wp": "2184",
+    "decision": "INSERT",
+    "originalTitle": "The future of digital out-of-home marketing",
+    "finalTitle": "How LG System-on-Chip Displays Run Digital Signage",
+    "canonical": "/en/news/lg-system-on-chip-displays-for-digital-signage/",
+    "reason": "Sesuaikan judul, slug dan metadata dengan isi tentang LG SoC. Pertahankan slug sumber sebagai alias."
+  },
+  {
+    "wp": "2169",
+    "decision": "INSERT",
+    "originalTitle": "AV Systems Integrators Have a Natural Advantage When It Comes To Digital Signage Systems for Hospitals",
+    "finalTitle": "AV Systems Integrators Have a Natural Advantage When It Comes To Digital Signage Systems for Hospitals",
+    "canonical": "/en/news/av-systems-integrators-have-a-natural-advantage-when-it-comes-to-digital-signage-systems-for-hospitals/",
+    "reason": "Izin dan validasi naskah dikonfirmasi pengguna. Bahasa sumber dan atribusi dipertahankan."
+  }
+]

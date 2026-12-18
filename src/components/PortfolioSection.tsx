@@ -1,4 +1,5 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
+import { useSearchParams } from 'react-router-dom';
 import { LocalizedLink as Link } from '@/components/LocalizedLink';
 import { useTranslation } from '@/i18n';
 import { getPrerenderData } from '@/lib/prerenderData';
@@ -10,7 +11,13 @@ export default function PortfolioSection() {
   const { lang } = useTranslation();
   const [projects, setProjects] = useState<Portfolio[]>(getPrerenderData()?.portfolios ?? []);
   const hasInitialProjects = useRef(projects.length > 0);
-  const [category, setCategory] = useState<PortfolioCategoryKey | null>(null);
+  const [params, setParams] = useSearchParams();
+  function setCategory(key: PortfolioCategoryKey | null) {
+    const next = new URLSearchParams(params);
+    if (key) next.set('category', key);
+    else next.delete('category');
+    setParams(next, { replace: true, preventScrollReset: true });
+  }
   const [error, setError] = useState(false);
   useEffect(() => {
     let active = true;
@@ -27,7 +34,7 @@ export default function PortfolioSection() {
   const localizedProjects = useMemo(() => projects.map((project) => localizedPortfolio(project, lang)), [lang, projects]);
   const allLabel = lang === 'en' ? 'All projects' : 'Lihat semua';
   const categories = useMemo(() => [...new Set(localizedProjects.map((project) => portfolioCategoryKey(project.category)))], [localizedProjects]);
-  const selectedCategory = category ?? allLabel;
+  const selectedCategory = categories.find((key) => key === params.get('category')) ?? allLabel;
   const filtered = selectedCategory === allLabel ? localizedProjects : localizedProjects.filter((project) => portfolioCategoryKey(project.category) === selectedCategory);
   return <div>
     <section id="portfolio" className="theme-section-alt public-surface-alt px-5 py-16 sm:px-8 lg:px-12 lg:py-20">

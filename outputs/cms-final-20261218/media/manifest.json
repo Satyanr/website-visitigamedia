@@ -1,0 +1,4504 @@
+{
+  "files": [
+    {
+      "path": "imported/adf1991e-542b-5a24-8850-b8de8ea1bc57.png",
+      "sha256": "984264e6bd1494b102ccd0ec5a07a1fb2a14c6c9d8cd48ecae21a3124bde7b03",
+      "mime": "image/png",
+      "bytes": 362444,
+      "storage": "566dfaf199e53a0cea207ea33f5833724fb50abb30cbcb115e22188f132765e8",
+      "wp": [
+        "2169"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2021/02/VHf7mmGFE9AcyphmtzvqJD-650-80.png",
+      "original_sha256": "984264e6bd1494b102ccd0ec5a07a1fb2a14c6c9d8cd48ecae21a3124bde7b03",
+      "uses": [
+        "News",
+        "301"
+      ]
+    },
+    {
+      "path": "imported/33e3cd37-3d10-5f8f-88d1-81b6888a47cd.jpg",
+      "sha256": "4365093c11c6a19c242dc337abf7e127a52de643aeca7e3b2cab114f2062baa1",
+      "mime": "image/jpeg",
+      "bytes": 100387,
+      "storage": "fe377c14e5c3c97c22b53f4ae17c7a5357a3f3883bccbe2eb64fb43bb82da332",
+      "wp": [
+        "2184"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2021/02/489336-625x417-1.jpg",
+      "original_sha256": "4365093c11c6a19c242dc337abf7e127a52de643aeca7e3b2cab114f2062baa1",
+      "uses": [
+        "News",
+        "301"
+      ]
+    },
+    {
+      "path": "imported/88bde39a-8406-55e8-8094-5a38daf6884c.jpg",
+      "sha256": "d67720db5838ef50a5f89dfdc2fdd9308e8ba3a96eff4b4a893303abc9d1efee",
+      "mime": "image/jpeg",
+      "bytes": 15490,
+      "storage": "7897b6dde2ee8aff8af5854ad87da636a6de9eec7d500ac6b2311d4e8995e760",
+      "wp": [
+        "2187"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2021/02/Deloitte-JCD-1024x682-1-300x200.jpg",
+      "original_sha256": "d67720db5838ef50a5f89dfdc2fdd9308e8ba3a96eff4b4a893303abc9d1efee",
+      "uses": [
+        "News"
+      ]
+    },
+    {
+      "path": "imported/b2eff4be-238f-59ab-80c7-99599e01a99a.jpg",
+      "sha256": "46a0cb890b4e3988e41aa203713f0e9ec753877891148869497f9542b01b2e29",
+      "mime": "image/jpeg",
+      "bytes": 145973,
+      "storage": "9cd7679a53e695e2c737e8c787a7f595663b6fc576bae1cf021110e32da963ef",
+      "wp": [
+        "2187"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2021/02/JCD-B2B-audience-Jupiter-Asset-Management-1024x682-1.jpg",
+      "original_sha256": "46a0cb890b4e3988e41aa203713f0e9ec753877891148869497f9542b01b2e29",
+      "uses": [
+        "News",
+        "301"
+      ]
+    },
+    {
+      "path": "imported/3de5ca2b-52d7-5db5-8279-953ba699db78.jpg",
+      "sha256": "330c4117c6fb85079772150c779303fe1a1d55d3344474e330bd534b06e57628",
+      "mime": "image/jpeg",
+      "bytes": 44844,
+      "storage": "89a54e09b2b1147351feb548669d83d05222528402be1c3add527d987d6bc72a",
+      "wp": [
+        "2196"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2021/02/Picture1_microled.jpg",
+      "original_sha256": "330c4117c6fb85079772150c779303fe1a1d55d3344474e330bd534b06e57628",
+      "uses": [
+        "News",
+        "301"
+      ]
+    },
+    {
+      "path": "imported/0b9e17ba-a72f-5019-8b48-13f5acd47334.png",
+      "sha256": "811edf02242fa60b897fa55f981196d6211d25557547ac9e9ef74cb768d45b7b",
+      "mime": "image/png",
+      "bytes": 213918,
+      "storage": "98795d1ed9a691aa3e2f724ba88c643a880dd05796790702b023ddf6342184ad",
+      "wp": [
+        "2213"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2021/02/mvix-digital-signage-corporate-01-1-e1560964261342.png",
+      "original_sha256": "811edf02242fa60b897fa55f981196d6211d25557547ac9e9ef74cb768d45b7b",
+      "uses": [
+        "News",
+        "301"
+      ]
+    },
+    {
+      "path": "imported/a7beadb6-3e0c-51e4-8592-4720557c68ca.jpg",
+      "sha256": "309bc227f7363fa897f3e8a159a0e7258c3f83ac7b4b20cc23997f73f1e34507",
+      "mime": "image/jpeg",
+      "bytes": 607328,
+      "storage": "d5513eb760e7c45a817f7c4e0c7d2204a40ac89fe6e1e57379a51f36599e8cfa",
+      "wp": [
+        "2216",
+        "54691"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2020/10/1500x1000-4.jpg",
+      "original_sha256": "309bc227f7363fa897f3e8a159a0e7258c3f83ac7b4b20cc23997f73f1e34507",
+      "uses": [
+        "News",
+        "301"
+      ]
+    },
+    {
+      "path": "imported/83d79aea-7f74-5ae2-8ec3-0bb471a4bd7e.jpg",
+      "sha256": "d4ff1bc738da6c3e0d46a5e6260aaf343089f8ba54d1a9551ed5dbfc7e234fc8",
+      "mime": "image/jpeg",
+      "bytes": 71930,
+      "storage": "b27bd557bcf79c592ed7ed092c29aca5bd749d24e53127c4895952013dccd08b",
+      "wp": [
+        "2219"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2021/02/digital-signage-display-screen-768x429-1.jpg",
+      "original_sha256": "d4ff1bc738da6c3e0d46a5e6260aaf343089f8ba54d1a9551ed5dbfc7e234fc8",
+      "uses": [
+        "News",
+        "301"
+      ]
+    },
+    {
+      "path": "imported/2d33c49a-ea71-534a-8a8b-2666ad218613.jpg",
+      "sha256": "e12d060707e76cd3accceb0ef0aabca264730eba0fc735cea3b4fa6b53b7c3f6",
+      "mime": "image/jpeg",
+      "bytes": 66256,
+      "storage": "f7748850b3305841e7ab2266c13b55b6d55d2128ae183d434d91830409ca3a7b",
+      "wp": [
+        "2244"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2021/07/Led-Videotron-Ilusi-Anamorphic-1.jpg",
+      "original_sha256": "e12d060707e76cd3accceb0ef0aabca264730eba0fc735cea3b4fa6b53b7c3f6",
+      "uses": [
+        "News",
+        "301"
+      ]
+    },
+    {
+      "path": "imported/076c85eb-b12e-510a-802e-fc43f7bffb31.jpg",
+      "sha256": "7ab847b825e7b4d8820ca2af6a6eee4fc887802fd1f38121e90cf75ce7518a7f",
+      "mime": "image/jpeg",
+      "bytes": 83611,
+      "storage": "ec4fab7f67fadb0ea4d0c1e66703a59e114cbd8b083e0e4534d1ba47f84cb0bf",
+      "wp": [
+        "2244"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2021/07/Led-Videotron-Ilusi-Anamorphic.jpg",
+      "original_sha256": "7ab847b825e7b4d8820ca2af6a6eee4fc887802fd1f38121e90cf75ce7518a7f",
+      "uses": [
+        "News",
+        "301"
+      ]
+    },
+    {
+      "path": "imported/7d2b3589-abe9-5e4d-8eba-7bd5dffabc53.jpg",
+      "sha256": "3fcecf179492c803c9593a47807fe3dfe9e73c43fef60b99ffe0ccf9468d844f",
+      "mime": "image/jpeg",
+      "bytes": 84656,
+      "storage": "de5cbd165f11ee5500af0ea214a32f916134b4030aad88b9982183a326dae0ef",
+      "wp": [
+        "2257"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2021/08/hanan-attaki-meteora-1.jpg",
+      "original_sha256": "3fcecf179492c803c9593a47807fe3dfe9e73c43fef60b99ffe0ccf9468d844f",
+      "uses": [
+        "News",
+        "301"
+      ]
+    },
+    {
+      "path": "imported/dab1c1b5-6e3b-5b80-8713-52ab0bc5ce85.jpg",
+      "sha256": "803f2a7a0234179ce77a0a4ea7fc90be685062195ff0435f13ea0e7f8899718a",
+      "mime": "image/jpeg",
+      "bytes": 106635,
+      "storage": "e20a047651b5ccff62e3687b5744ef95f3cf9df546c676e33e3dc11c46cd09bf",
+      "wp": [
+        "2257"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2021/08/hanan-attaki-meteora-2.jpg",
+      "original_sha256": "803f2a7a0234179ce77a0a4ea7fc90be685062195ff0435f13ea0e7f8899718a",
+      "uses": [
+        "News",
+        "301"
+      ]
+    },
+    {
+      "path": "imported/188b07b4-39f2-5843-8b3a-87bddb16d1cb.jpg",
+      "sha256": "20d3a161062c0401588c30b66877a16f23746335c2e94fede67a34e37b14c33e",
+      "mime": "image/jpeg",
+      "bytes": 110126,
+      "storage": "617313a333a2764ac82b86074355cdf393409af27522a4f8d54d4f221586c6ee",
+      "wp": [
+        "2257"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2021/08/hanan-attaki-meteora-3.jpg",
+      "original_sha256": "20d3a161062c0401588c30b66877a16f23746335c2e94fede67a34e37b14c33e",
+      "uses": [
+        "News",
+        "301"
+      ]
+    },
+    {
+      "path": "imported/3b5f17fb-b864-570b-869f-98bac4474d3d.jpg",
+      "sha256": "cc3a3371e2829ad17b789e3d1074308556a76c289c1229bd3bffe17a31a96388",
+      "mime": "image/jpeg",
+      "bytes": 78524,
+      "storage": "9f63eef5e91638e67d2d4ccaaf5579d1f9e79ef8f51450b8b983583f8ca242f9",
+      "wp": [
+        "2257"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2021/08/hanan-attaki-meteora-4.jpg",
+      "original_sha256": "cc3a3371e2829ad17b789e3d1074308556a76c289c1229bd3bffe17a31a96388",
+      "uses": [
+        "News",
+        "301"
+      ]
+    },
+    {
+      "path": "imported/88e05d6b-714d-5c1d-8ca4-10d5aa483be9.jpeg",
+      "sha256": "1f3019c48c7dbaa5b88235a85fa2469e2d992ee30fadcec58cc0f7095a7e693d",
+      "mime": "image/jpeg",
+      "bytes": 137126,
+      "storage": "300fbd033582a4a7fda54a54a280a03aea0ee1d2b8422d685c49085816d0e126",
+      "wp": [
+        "2273"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2021/09/sebelum-pencucian-led.jpeg",
+      "original_sha256": "1f3019c48c7dbaa5b88235a85fa2469e2d992ee30fadcec58cc0f7095a7e693d",
+      "uses": [
+        "News",
+        "301"
+      ]
+    },
+    {
+      "path": "imported/40519d22-bda0-5ee2-8775-d80020b711c8.jpeg",
+      "sha256": "79f55847bb81309a742660302b6e0e141104decd93f76d9f77e7ca9d13263238",
+      "mime": "image/jpeg",
+      "bytes": 138226,
+      "storage": "54c6330489f7eb2e4561b977fa63c27c87e65f382ef11faa389e43053edd4dda",
+      "wp": [
+        "2273"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2021/09/proses-pencucian-led.jpeg",
+      "original_sha256": "79f55847bb81309a742660302b6e0e141104decd93f76d9f77e7ca9d13263238",
+      "uses": [
+        "News",
+        "301"
+      ]
+    },
+    {
+      "path": "imported/ae97a6e6-b982-575c-8ca2-790157d85cf7.jpeg",
+      "sha256": "091a44656618a0b50a076f8e70adf2f30d1f95904157acf1b87ca4e2328f6dbb",
+      "mime": "image/jpeg",
+      "bytes": 114455,
+      "storage": "f164c8060cd5d6283dc274725423816ed80c0c85b835c320518089f799ad762e",
+      "wp": [
+        "2273"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2021/09/sesudah-pencucian-led.jpeg",
+      "original_sha256": "091a44656618a0b50a076f8e70adf2f30d1f95904157acf1b87ca4e2328f6dbb",
+      "uses": [
+        "News",
+        "301"
+      ]
+    },
+    {
+      "path": "imported/5ca1db1d-e98c-5447-8140-7ae29e279b71.jpg",
+      "sha256": "b80910f04d3f9a7c246a1b72e5df43c08c81910ceef8e821431b2568a7f557c9",
+      "mime": "image/jpeg",
+      "bytes": 124803,
+      "storage": "867cab17eb915a61dd0c30e493b20f163ea6cb99809bd0c85657f7a8fdb51847",
+      "wp": [
+        "2300"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2021/09/Monitoring-1.jpg",
+      "original_sha256": "b80910f04d3f9a7c246a1b72e5df43c08c81910ceef8e821431b2568a7f557c9",
+      "uses": [
+        "News",
+        "301"
+      ]
+    },
+    {
+      "path": "imported/f9fb0401-fd7a-5a88-8530-e16133aa7b5c.jpg",
+      "sha256": "156b66e954087698a1264344613280812fa8efc816b639a5df040dc859af2378",
+      "mime": "image/jpeg",
+      "bytes": 94076,
+      "storage": "0948a9941c225f1be09aa6a25d6f945e4dbc1152b977e561e3f58341fc2b3324",
+      "wp": [
+        "2300"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2021/09/Monitoring-3.jpg",
+      "original_sha256": "156b66e954087698a1264344613280812fa8efc816b639a5df040dc859af2378",
+      "uses": [
+        "News",
+        "301"
+      ]
+    },
+    {
+      "path": "imported/79d5b66f-ff98-5cd0-8015-b52e8832c360.jpg",
+      "sha256": "0139b17ff40b01eb53166799ee63641286770ef03497332920a730899b168858",
+      "mime": "image/jpeg",
+      "bytes": 91518,
+      "storage": "f5ff140a58b1dc5aac65b8a8a840936f8c9783206e999a0dc70a6971b641ef34",
+      "wp": [
+        "2312"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2021/09/brochure-icon-play-2-1-1.jpg",
+      "original_sha256": "0139b17ff40b01eb53166799ee63641286770ef03497332920a730899b168858",
+      "uses": [
+        "News",
+        "301"
+      ]
+    },
+    {
+      "path": "imported/1212059e-537f-5eec-82d3-cde8d8bc0019.mp4",
+      "sha256": "d7ae929a972bf5373e40bb39c41dcc9c034c92c16a1c40befcb7d9c375f23453",
+      "mime": "video/mp4",
+      "bytes": 1718010,
+      "storage": "ac6cef43efa486a492818ecd4700ee57d50a260bfd2446b5862d1a9de34e7431",
+      "wp": [
+        "2323"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2021/09/Menkominfo-2021.mp4",
+      "original_sha256": "d7ae929a972bf5373e40bb39c41dcc9c034c92c16a1c40befcb7d9c375f23453",
+      "uses": [
+        "News",
+        "301"
+      ]
+    },
+    {
+      "path": "imported/ce6e38ff-c254-5b6f-8af3-245e0b22de34.jpg",
+      "sha256": "43002263581e6297ae29feb108c82a1222e4159d51c3ad6fbaa639d19660f16f",
+      "mime": "image/jpeg",
+      "bytes": 67063,
+      "storage": "b8ef326b5a45c2e34f7db55bff534f24ae50fad34e12cff34877aaf9fbd3edcc",
+      "wp": [
+        "2323"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2021/09/Menkominfo-2021.jpg",
+      "original_sha256": "43002263581e6297ae29feb108c82a1222e4159d51c3ad6fbaa639d19660f16f",
+      "uses": [
+        "News",
+        "301"
+      ]
+    },
+    {
+      "path": "imported/8436e8f4-4ee2-5d03-8228-0909b1d7372b.jpg",
+      "sha256": "f9a08d313e6b5062b3c1ed182d5ef436cee54d09c71c4f54b546b7c068685fce",
+      "mime": "image/jpeg",
+      "bytes": 96793,
+      "storage": "1f58eccc5b9890582444b557ee3ac4e3ce39b71905cac30df6b331df608a07ca",
+      "wp": [
+        "2345"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2021/10/Rakernas-BRI-2021-1.jpg",
+      "original_sha256": "f9a08d313e6b5062b3c1ed182d5ef436cee54d09c71c4f54b546b7c068685fce",
+      "uses": [
+        "News",
+        "301"
+      ]
+    },
+    {
+      "path": "imported/14e61c62-fbd7-5909-81f7-0ec4b67de3e5.jpg",
+      "sha256": "f765409370cb2efc87ab053928f162b02fdfdbddf7b06904d477627a7ae6f76d",
+      "mime": "image/jpeg",
+      "bytes": 81076,
+      "storage": "ba8c5c3938cbbdf09653bf720aef41f8b4c8457e6ca28140fa79430dd18c488a",
+      "wp": [
+        "2345"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2021/10/Rakernas-BRI-2021-3.jpg",
+      "original_sha256": "f765409370cb2efc87ab053928f162b02fdfdbddf7b06904d477627a7ae6f76d",
+      "uses": [
+        "News",
+        "301"
+      ]
+    },
+    {
+      "path": "imported/4d22a1f0-b15e-5a9d-84f3-836d4ce0aa1e.jpg",
+      "sha256": "c790787e56d604795f5e5b4c949272927f5074cbd016ac2be9387d682a390259",
+      "mime": "image/jpeg",
+      "bytes": 86077,
+      "storage": "c23e5a479ea43446ff9bc376a2045e64f1e7263f974a925cc1ac1d1039a20082",
+      "wp": [
+        "2345"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2021/10/Rakernas-BRI-2021-2.jpg",
+      "original_sha256": "c790787e56d604795f5e5b4c949272927f5074cbd016ac2be9387d682a390259",
+      "uses": [
+        "News",
+        "301"
+      ]
+    },
+    {
+      "path": "imported/a16726bf-c84d-529d-8362-83e46d66c4d9.jpg",
+      "sha256": "d52b9fa4488fc990806edf63e554954872ceee779cfdf117239d9f063d3f3cca",
+      "mime": "image/jpeg",
+      "bytes": 211854,
+      "storage": "f2f22cab3ea2e098385992d7f6359cd22609d86d300de6aa473fd6b75700ac10",
+      "wp": [
+        "55077",
+        "55027",
+        "2355"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2021/10/Weave-Connect-1.jpg",
+      "original_sha256": "d52b9fa4488fc990806edf63e554954872ceee779cfdf117239d9f063d3f3cca",
+      "uses": [
+        "News",
+        "301"
+      ]
+    },
+    {
+      "path": "imported/92e46722-95e3-5bf9-8162-e97685243412.jpg",
+      "sha256": "420660a7aea60fabb88fcd622367427d296019761d2c0c433b4d0278d02bb542",
+      "mime": "image/jpeg",
+      "bytes": 120114,
+      "storage": "d11d9f788d14b346f6cc3ff8b6e8f8e7271f6cfacc9923bffd9d42ebaf9f13c4",
+      "wp": [
+        "55077",
+        "55027",
+        "2355"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2021/10/Weave-Connect-3.jpg",
+      "original_sha256": "420660a7aea60fabb88fcd622367427d296019761d2c0c433b4d0278d02bb542",
+      "uses": [
+        "News",
+        "301"
+      ]
+    },
+    {
+      "path": "imported/36c7b299-7b62-5bde-8f80-613d27ebeb29.jpg",
+      "sha256": "0d39842823e33a3da71f63e8bfb7962946854a7266c74554f344e3e41babb90c",
+      "mime": "image/jpeg",
+      "bytes": 192961,
+      "storage": "f75208129f16ae232d441449b23eff0baf2e04498177f7179c0107226855f9c8",
+      "wp": [
+        "55077",
+        "2355"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2021/10/Weave-Connect-2.jpg",
+      "original_sha256": "0d39842823e33a3da71f63e8bfb7962946854a7266c74554f344e3e41babb90c",
+      "uses": [
+        "News",
+        "301"
+      ]
+    },
+    {
+      "path": "imported/b591a2c7-defe-5ec4-8e74-324c941daf22.jpg",
+      "sha256": "af9b0dcc9b46141a543157bb381799a78d0ff252ac99c38c1279b8e1976527d8",
+      "mime": "image/jpeg",
+      "bytes": 56620,
+      "storage": "43b4f709124cd61346effcdb1cb815f439bd52c4cd504632441f224e5675227a",
+      "wp": [
+        "2375"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2022/01/cover_image_1639147303.jpg.760x400_q85_crop_upscale.jpg",
+      "original_sha256": "af9b0dcc9b46141a543157bb381799a78d0ff252ac99c38c1279b8e1976527d8",
+      "uses": [
+        "News",
+        "301"
+      ]
+    },
+    {
+      "path": "imported/4b90bc8b-2800-5229-8d0f-b81b4baf80bc.jpeg",
+      "sha256": "a38e8c5c094c3cdd526e3287e05c64c45f7b42ee6d2d6343a8cb03860c11aec9",
+      "mime": "image/jpeg",
+      "bytes": 115796,
+      "storage": "165e1b86d54820b32720265eda7ddcb50bdf89c67b421a3a8a8f769020f46b50",
+      "wp": [
+        "54695"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2022/06/Main-Gate-Bandara-Halim-Perdana-Kusuma.jpeg",
+      "original_sha256": "a38e8c5c094c3cdd526e3287e05c64c45f7b42ee6d2d6343a8cb03860c11aec9",
+      "uses": [
+        "301"
+      ]
+    },
+    {
+      "path": "imported/142c54e6-349a-5d91-8f28-02a6740a3d33.jpeg",
+      "sha256": "81e610f4783b1740ea3263a2cb9fee3fc8b77b07de704a6c298e698132f2b69b",
+      "mime": "image/jpeg",
+      "bytes": 84666,
+      "storage": "a7681f59c1df85ecd1c052c921ced9e21130659f0d3708361d7f4dd2fa0aa47e",
+      "wp": [
+        "54702"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2022/06/T-Tower.jpeg",
+      "original_sha256": "81e610f4783b1740ea3263a2cb9fee3fc8b77b07de704a6c298e698132f2b69b",
+      "uses": [
+        "301"
+      ]
+    },
+    {
+      "path": "imported/8471fdd4-2a32-543e-83e4-ca83b871a9ec.jpeg",
+      "sha256": "f993144084d5c06201ce846d72a15ee7b83bcd685fb5e3ec36067a82dbb17727",
+      "mime": "image/jpeg",
+      "bytes": 98388,
+      "storage": "6100585807e59fd1f1b29edf457e5c83159bc2ded34624d193499bb8f40c72f1",
+      "wp": [
+        "55003",
+        "54707"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2022/06/Pemkab-Bojonegoro.jpeg",
+      "original_sha256": "f993144084d5c06201ce846d72a15ee7b83bcd685fb5e3ec36067a82dbb17727",
+      "uses": [
+        "News",
+        "301"
+      ]
+    },
+    {
+      "path": "imported/4cede198-62d1-5498-8736-45aa6a6449ae.jpg",
+      "sha256": "680a9ee89246d56df46c2949970267d7ab5c6344a0b787a0af9c44c8c2afe97b",
+      "mime": "image/jpeg",
+      "bytes": 100076,
+      "storage": "e73c9cbd58830af1f5eebea33a3f994103dc920538f3392228f055ac16625002",
+      "wp": [
+        "54710"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2022/06/Totem-Minitron-Palembang.jpg",
+      "original_sha256": "680a9ee89246d56df46c2949970267d7ab5c6344a0b787a0af9c44c8c2afe97b",
+      "uses": [
+        "301"
+      ]
+    },
+    {
+      "path": "imported/2dba363e-116c-59d0-8d10-0c9f1f03f813.jpeg",
+      "sha256": "3b6c7665e5f507ca2acb7ef60c20a4c1c131d62e3099b90ed64d054edf5582a7",
+      "mime": "image/jpeg",
+      "bytes": 108529,
+      "storage": "e86cb61dd02c6716ab11ef48f6ccaeeee6e2c41c970fc9498b12dc30093aa5ef",
+      "wp": [
+        "54716"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2022/06/LED-P3.9-Pesona-Square-Mall.jpeg",
+      "original_sha256": "3b6c7665e5f507ca2acb7ef60c20a4c1c131d62e3099b90ed64d054edf5582a7",
+      "uses": [
+        "301"
+      ]
+    },
+    {
+      "path": "imported/338c0ab1-16d3-59cb-88b0-d814eb7bfaf5.jpeg",
+      "sha256": "b6b604ccd5845c6ad3439d3cff40c162906e7bd732bfa568d2b2a918f130413f",
+      "mime": "image/jpeg",
+      "bytes": 92677,
+      "storage": "ae6367a00cafcd10e7984eb6100e34f23d710a199d349c8d81221c24002eb79e",
+      "wp": [
+        "54721"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2022/06/MATAHARI-DEPT-STORE-KARAWACI.jpeg",
+      "original_sha256": "b6b604ccd5845c6ad3439d3cff40c162906e7bd732bfa568d2b2a918f130413f",
+      "uses": [
+        "301"
+      ]
+    },
+    {
+      "path": "imported/a54342f6-80f3-5058-8c2c-6532fc03bf80.jpeg",
+      "sha256": "52da1d406d7a8b654a652e5c3ae187f8650aa56f0bc350f6bde88376ecf409f8",
+      "mime": "image/jpeg",
+      "bytes": 259677,
+      "storage": "9d54eb736e8b9429b449f629369461e662abe96a0db278ce3bc6491a4f55b4a1",
+      "wp": [
+        "55027",
+        "54727"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2022/06/LED-Videotron-Rental-Paskal-23-Bandung.jpeg",
+      "original_sha256": "52da1d406d7a8b654a652e5c3ae187f8650aa56f0bc350f6bde88376ecf409f8",
+      "uses": [
+        "News",
+        "301"
+      ]
+    },
+    {
+      "path": "imported/04a71ddf-5c4a-5533-80df-8aafd32a5dda.jpeg",
+      "sha256": "7105b11f03ff0f9902c61b0894f51426a453a8ad4b92753bf10986eaa960d82e",
+      "mime": "image/jpeg",
+      "bytes": 172340,
+      "storage": "a005c445855ef489625c16254ee22bedefa5fec325cf5521c26387304f473bf9",
+      "wp": [
+        "54732"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2022/06/Lightbox-Indoor-Railink-Sudirman.jpeg",
+      "original_sha256": "7105b11f03ff0f9902c61b0894f51426a453a8ad4b92753bf10986eaa960d82e",
+      "uses": [
+        "301"
+      ]
+    },
+    {
+      "path": "imported/f07b328c-813a-5c71-8c9d-51b4c2167b6c.jpeg",
+      "sha256": "e9a75b10159dd414eae20a174bf860a221c45f6b074e0705ee5f01499e87dcee",
+      "mime": "image/jpeg",
+      "bytes": 43427,
+      "storage": "49802d8996d3130efe671c7d154f8ab1628f8b0a56cb62dafb7c315fbaca0389",
+      "wp": [
+        "54738"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2022/06/Shopsign-Toko-Taurus-Braga-Bandung.jpeg",
+      "original_sha256": "e9a75b10159dd414eae20a174bf860a221c45f6b074e0705ee5f01499e87dcee",
+      "uses": [
+        "301"
+      ]
+    },
+    {
+      "path": "imported/b135a1a3-4794-58d8-8654-74dddb37a7af.jpg",
+      "sha256": "71b37411fab115ed9a5101fe63a6a1cb96e9e2e5c7a7eb39454035fabe5fbd21",
+      "mime": "image/jpeg",
+      "bytes": 93031,
+      "storage": "df21c68b66f5cb90f8536fc94ea4cd6f449d5f8f68f521fb2dcfd1ff21047c15",
+      "wp": [
+        "54924"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2022/06/LED-Rental-P3.9-event-dynamix-tasikmalaya.jpg",
+      "original_sha256": "71b37411fab115ed9a5101fe63a6a1cb96e9e2e5c7a7eb39454035fabe5fbd21",
+      "uses": [
+        "301"
+      ]
+    },
+    {
+      "path": "imported/46611fcd-a7d7-5281-87f1-b96f2c2c5fc6.jpg",
+      "sha256": "5b113ca319f48912d14bf1ff680e72deb35d940d25a3f6d3c6efebe698cf8cf9",
+      "mime": "image/jpeg",
+      "bytes": 67265,
+      "storage": "5ad6554bceaa9fb9fcd6039362a438fed9cfda9716bb91178774d2f255ea3293",
+      "wp": [
+        "54929"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2022/06/Bank-BPD-DIY-LED-Indoor-P2.5.jpg",
+      "original_sha256": "5b113ca319f48912d14bf1ff680e72deb35d940d25a3f6d3c6efebe698cf8cf9",
+      "uses": [
+        "301"
+      ]
+    },
+    {
+      "path": "imported/f80e0ae1-b352-536f-8975-9feb58f47f37.jpeg",
+      "sha256": "53ed7cec5ae1bd87734d66a2296d23e0d7190d89657e1946e9283d716b5f0ab0",
+      "mime": "image/jpeg",
+      "bytes": 170183,
+      "storage": "3bcec2030b684a9dd7dc15cef3182fbdbf198106189d1a01af5a46c59ddd0207",
+      "wp": [
+        "54934"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2022/06/Indoor-LED-P3.9-Bandara-soekarno-Hatta-T2.jpeg",
+      "original_sha256": "53ed7cec5ae1bd87734d66a2296d23e0d7190d89657e1946e9283d716b5f0ab0",
+      "uses": [
+        "301"
+      ]
+    },
+    {
+      "path": "imported/a1d3c556-1e65-5b31-84f4-7dc26d412606.jpeg",
+      "sha256": "632c883abe4993ba9a60bf77d966f7c4b780973f7ca54fe487d475962ed1520c",
+      "mime": "image/jpeg",
+      "bytes": 93044,
+      "storage": "c6fb0a63aa241d912c11ebda5d1b9089a9c53f808688a31464ff71fe586422de",
+      "wp": [
+        "54940"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2022/06/Gedung-DPR-MPR-LED-Indoor.jpeg",
+      "original_sha256": "632c883abe4993ba9a60bf77d966f7c4b780973f7ca54fe487d475962ed1520c",
+      "uses": [
+        "301"
+      ]
+    },
+    {
+      "path": "imported/3db3e3e3-9d36-5545-8b71-fb5263f6104c.jpeg",
+      "sha256": "276c983cd8965744d3e9b7a0a93ef22304b2d8016ded1f81adec5325ed4681e1",
+      "mime": "image/jpeg",
+      "bytes": 132509,
+      "storage": "9adb8a21a945a7fb1c496a8aa0406f61d45f84632d43ea1e4c6fc669954113cc",
+      "wp": [
+        "54945"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2022/06/Bank-BPD-DIY.jpeg",
+      "original_sha256": "276c983cd8965744d3e9b7a0a93ef22304b2d8016ded1f81adec5325ed4681e1",
+      "uses": [
+        "301"
+      ]
+    },
+    {
+      "path": "imported/a812e0f4-926b-5d7f-84f0-414a455bfaea.jpeg",
+      "sha256": "faaf6d3d15a23b981cd24a49c3b66f698d7a4129a08fa3ea1f96c069f1c5b256",
+      "mime": "image/jpeg",
+      "bytes": 134082,
+      "storage": "ebc9cc658817aa4cda7d243469da827fb0e9854f21d40a28a2cfab6dbe79b604",
+      "wp": [
+        "54950"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2022/06/Display-Booth.jpeg",
+      "original_sha256": "faaf6d3d15a23b981cd24a49c3b66f698d7a4129a08fa3ea1f96c069f1c5b256",
+      "uses": [
+        "301"
+      ]
+    },
+    {
+      "path": "imported/ec346437-ed39-5b1c-8e19-bcac66977284.jpeg",
+      "sha256": "477ada0aa26e354fe58c825217116566cc9be3db998ec65184e4e0ef3d34f731",
+      "mime": "image/jpeg",
+      "bytes": 33010,
+      "storage": "703a68819ec920e1a6991455bc634cf36cab66dc82bfe51ba35e0db464b6ebcb",
+      "wp": [
+        "54955"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2022/06/Lightbox-Outdoor.jpeg",
+      "original_sha256": "477ada0aa26e354fe58c825217116566cc9be3db998ec65184e4e0ef3d34f731",
+      "uses": [
+        "301"
+      ]
+    },
+    {
+      "path": "imported/5b2c0e2a-8044-5b80-8808-bb59b6e58d84.jpg",
+      "sha256": "4c792b29b50974d2d55fe22004b289541bdcb7d1db0d5ce705b7f3cec9007dfd",
+      "mime": "image/jpeg",
+      "bytes": 209105,
+      "storage": "83a491bec1564fb33df88bdb2d4271b6e242099dd27c9695a68a6dc2b4362499",
+      "wp": [
+        "55003",
+        "54961"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2022/06/Videotron-Signature-Park-Pierre-Tendean.jpg",
+      "original_sha256": "4c792b29b50974d2d55fe22004b289541bdcb7d1db0d5ce705b7f3cec9007dfd",
+      "uses": [
+        "News",
+        "301"
+      ]
+    },
+    {
+      "path": "imported/a1799307-cde4-5d7b-874a-e8c16989251a.jpeg",
+      "sha256": "a36abf6525ce0ae67e3d6cc8d8826436a156f45b64545f274cf8a2d10049c99a",
+      "mime": "image/jpeg",
+      "bytes": 233090,
+      "storage": "185de0fbe2518e3fe5acd63dfb0d40d52105cba51b6aa6a2076b467f4c4ad716",
+      "wp": [
+        "54967"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2022/06/Billboard-Paramount-Petals.jpeg",
+      "original_sha256": "a36abf6525ce0ae67e3d6cc8d8826436a156f45b64545f274cf8a2d10049c99a",
+      "uses": [
+        "301"
+      ]
+    },
+    {
+      "path": "imported/4a5ff917-6ea8-523a-8774-dfae836fe786.jpg",
+      "sha256": "29baf691bdad0b84b4eee3b1d081af1a9ce656b7bcd3f6334b7142792a593436",
+      "mime": "image/jpeg",
+      "bytes": 136691,
+      "storage": "af2a104e2ddf3ed14f1ed692470dddb090247b2ff86673704b687762145e8092",
+      "wp": [
+        "54973"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2022/08/LCD-IQOS-Plaza-Indonesia.jpg",
+      "original_sha256": "29baf691bdad0b84b4eee3b1d081af1a9ce656b7bcd3f6334b7142792a593436",
+      "uses": [
+        "301"
+      ]
+    },
+    {
+      "path": "imported/9a2c3c7b-6e3d-5cf3-8abe-ae8c466a87ee.jpeg",
+      "sha256": "0038b7602ccaf81d1e5f28a43114c8d971350cc963bdaec933b72f95a0f8926d",
+      "mime": "image/jpeg",
+      "bytes": 96697,
+      "storage": "b0bc02fadfcc5a3cd6ffa3317006743bef393978803bd22aacda1d49c9674b44",
+      "wp": [
+        "54976"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2022/08/10-JUNI-LED-BPD-DIY-SENOPATI-2.jpeg",
+      "original_sha256": "0038b7602ccaf81d1e5f28a43114c8d971350cc963bdaec933b72f95a0f8926d",
+      "uses": [
+        "301"
+      ]
+    },
+    {
+      "path": "imported/c5fb0201-4b9a-5fa2-849f-d747947ba0f0.jpg",
+      "sha256": "c6a89762b558a59b205ce435c371fe834b8ed036af22ea6c5f32386e6e2684ef",
+      "mime": "image/jpeg",
+      "bytes": 104975,
+      "storage": "6173407cbec92a2131a91af2dd50334ae80d3a1605bf7cb24879c561352e9a3b",
+      "wp": [
+        "54982"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2022/08/Simpang-Lima-Semarang.jpg",
+      "original_sha256": "c6a89762b558a59b205ce435c371fe834b8ed036af22ea6c5f32386e6e2684ef",
+      "uses": [
+        "301"
+      ]
+    },
+    {
+      "path": "imported/09f91a60-4b23-57f0-8a74-f538d5540827.jpg",
+      "sha256": "e7acd93552fd923e4e05d19e21470a6504f507dde6e8e062672bb1d71444017a",
+      "mime": "image/jpeg",
+      "bytes": 106066,
+      "storage": "1fa25960bfe0f031d5d8ab5c5c140726bfa71f5db5dcf0002aae81d99b752ab1",
+      "wp": [
+        "54990"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2022/08/RS-EMC-Pekayon.jpg",
+      "original_sha256": "e7acd93552fd923e4e05d19e21470a6504f507dde6e8e062672bb1d71444017a",
+      "uses": [
+        "301"
+      ]
+    },
+    {
+      "path": "imported/b956c461-0efa-5deb-8a08-1fb785e238e8.jpg",
+      "sha256": "cd42146eb290a063ec15c0618c71a478f30f66af9edb272a1136b7083a812d60",
+      "mime": "image/jpeg",
+      "bytes": 132921,
+      "storage": "beac91872adb6165418e71c2e92644fe9e271ae7fef26cc5cc04488ff382a6fb",
+      "wp": [
+        "54995"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2022/08/RS-EMC-Alam-Sutera.jpg",
+      "original_sha256": "cd42146eb290a063ec15c0618c71a478f30f66af9edb272a1136b7083a812d60",
+      "uses": [
+        "301"
+      ]
+    },
+    {
+      "path": "imported/da7b4c07-84ce-507d-8caa-ba222b1e2f90.jpg",
+      "sha256": "3279db7d4e4e20bc9b69e81d8c3f38f40eac3f73a999c12429d66dc759337df1",
+      "mime": "image/jpeg",
+      "bytes": 269314,
+      "storage": "7dae6b9aa1c8fb6e7e62e9c66ddeadf5c0c4d89821797660e8a434723025de41",
+      "wp": [
+        "55011"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2022/10/digital-signage-1.jpg",
+      "original_sha256": "3279db7d4e4e20bc9b69e81d8c3f38f40eac3f73a999c12429d66dc759337df1",
+      "uses": [
+        "News",
+        "301"
+      ]
+    },
+    {
+      "path": "imported/55ff10aa-4c4d-534f-8c7f-53ff6e27fd02.webp",
+      "sha256": "7167c6ecf03ca72519e7b195368dbb51ebce14f2451b9590472764ef6c73703d",
+      "mime": "image/webp",
+      "bytes": 178566,
+      "storage": "940271a7399017e1b2d7e6c5804d88a75f41f8d89d5993bbf9dc77427ca3f120",
+      "wp": [
+        "55018"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2022/10/workaholic.jpg",
+      "original_sha256": "334d3907d45e52ab449baeef4ebd0745dee96c83e66fda00bb6a448bad24651f",
+      "uses": [
+        "News"
+      ]
+    },
+    {
+      "path": "imported/90f4ce07-cb8f-5c19-89a5-0ecb80165487.jpg",
+      "sha256": "950c2eb10ac2273c65fe15378b52fc361dd1e2caa90544fa33af8c32bf5c75ab",
+      "mime": "image/jpeg",
+      "bytes": 576168,
+      "storage": "1b7a63f04194f4f020b08003db5dfd1a48103ab4bf7c051bd6267d98f2479644",
+      "wp": [
+        "55046"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2022/11/times-square-ga7ed8aab3_1280.jpg",
+      "original_sha256": "950c2eb10ac2273c65fe15378b52fc361dd1e2caa90544fa33af8c32bf5c75ab",
+      "uses": [
+        "News",
+        "301"
+      ]
+    },
+    {
+      "path": "imported/2da52193-20d1-56bf-8297-e3997abd7f98.jpg",
+      "sha256": "0626e1bb0d61850d7eacae65d0ba09e733ab38cceb61312dc28e429f820fcbfd",
+      "mime": "image/jpeg",
+      "bytes": 77379,
+      "storage": "df3dddb58bfa98c9b3a1bfa9f3a61e1c22716d0baa656192ec41d6202b5aff0f",
+      "wp": [
+        "55052"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2022/11/cover_image_1667311224.jpg.760x400_q85_crop_upscale.jpg",
+      "original_sha256": "0626e1bb0d61850d7eacae65d0ba09e733ab38cceb61312dc28e429f820fcbfd",
+      "uses": [
+        "News",
+        "301"
+      ]
+    },
+    {
+      "path": "imported/89c38d1c-32c1-552a-801f-34353ee26ebf.jpg",
+      "sha256": "a57fa876b90e629b97041480f4b208239cbcfb95d331fc6fbf0d6303a5eaf5a6",
+      "mime": "image/jpeg",
+      "bytes": 163838,
+      "storage": "02c70f358d42148c05fa68a2cb4a06605846ac5b9e64aec3d1777141637d8f75",
+      "wp": [
+        "55077"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2025/02/img-DNFj1dSGIdIghrLEQViU6.jpg",
+      "original_sha256": "a57fa876b90e629b97041480f4b208239cbcfb95d331fc6fbf0d6303a5eaf5a6",
+      "uses": [
+        "301"
+      ]
+    },
+    {
+      "path": "imported/f0ed56b0-a7b8-5064-8b59-0baecb3d6454.png",
+      "sha256": "028495c5b30752a733145287f16bcc2ba4bc2cdfe268afca7706eb9e9f308dc2",
+      "mime": "image/png",
+      "bytes": 837526,
+      "storage": "822e426c34e905cc396696733a3f42e99bc3c4bb3e69e52bf59b9f23a9d5f09f",
+      "wp": [
+        "55092"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2025/02/015e3431-1e40-47dd-ba47-86a0800e092d.png",
+      "original_sha256": "028495c5b30752a733145287f16bcc2ba4bc2cdfe268afca7706eb9e9f308dc2",
+      "uses": [
+        "News",
+        "301"
+      ]
+    },
+    {
+      "path": "imported/9d9c0ab7-6092-5ecc-8c79-214b59d01af6.jpg",
+      "sha256": "0c9caae5326f993ccca2979d7cabbaa05ea413766a6aa27126d28a4249a49b9f",
+      "mime": "image/jpeg",
+      "bytes": 209448,
+      "storage": "591bb67831d518e895e3aa57870646d0f60501f55aa6bc1dabd6f0ace3da57b8",
+      "wp": [
+        "55125"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2025/02/img-N3C9ao5ZNhzzW7YkMFALv.jpg",
+      "original_sha256": "0c9caae5326f993ccca2979d7cabbaa05ea413766a6aa27126d28a4249a49b9f",
+      "uses": [
+        "News",
+        "301"
+      ]
+    },
+    {
+      "path": "imported/43875731-ae94-50c4-8cf9-5f0b4e33ea75.png",
+      "sha256": "58cb351fe6c8bf095c749446622926297809c6028ed80929d3c4d725b50a1f70",
+      "mime": "image/png",
+      "bytes": 1299322,
+      "storage": "4ce70cc0d0880234bca0c7e355066368f2e75a9a9e5c13f05e6704ee54b5eb09",
+      "wp": [
+        "55138"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2025/02/image.png",
+      "original_sha256": "58cb351fe6c8bf095c749446622926297809c6028ed80929d3c4d725b50a1f70",
+      "uses": [
+        "News",
+        "301"
+      ]
+    },
+    {
+      "path": "imported/d286eda2-c3aa-5af9-8d02-f8f2328629d3.jpeg",
+      "sha256": "e6f8a2b0201e914fb673f9c0626d4f7487020b90c93240f256bef2094d690503",
+      "mime": "image/jpeg",
+      "bytes": 107861,
+      "storage": "444df09a67393c47f9cce6087f88ebf7d987c101cb96364cd60e029cba96dd14",
+      "wp": [
+        "55149"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2025/02/WhatsApp-Image-2025-02-21-at-15.38.59.jpeg",
+      "original_sha256": "e6f8a2b0201e914fb673f9c0626d4f7487020b90c93240f256bef2094d690503",
+      "uses": [
+        "301"
+      ]
+    },
+    {
+      "path": "imported/529682d3-1cb0-5d67-8164-52b60abd1c15.jpg",
+      "sha256": "4cb0460077967527ded65b5551ade593d0f6990501410cb90eb812d2fd5b60cb",
+      "mime": "image/jpeg",
+      "bytes": 326779,
+      "storage": "7196946bfaabfc485848bcbeed8c285f2b9c9f2286dfd0cfbf36b5873eebe015",
+      "wp": [
+        "55172"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2025/02/ooh-1.jpg",
+      "original_sha256": "4cb0460077967527ded65b5551ade593d0f6990501410cb90eb812d2fd5b60cb",
+      "uses": [
+        "News",
+        "301"
+      ]
+    },
+    {
+      "path": "imported/7244e625-6c1c-515e-821a-1b4ae6a0085f.png",
+      "sha256": "1cb7c0af4f43921380a88dc5c79725cffe04695220940c7cd354ce30f15de149",
+      "mime": "image/png",
+      "bytes": 1446735,
+      "storage": "5743e9224da17dd9825b59b8f02268efe7d4239990fa82489760c42635eb6dfb",
+      "wp": [
+        "55179"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2025/02/image-1.png",
+      "original_sha256": "1cb7c0af4f43921380a88dc5c79725cffe04695220940c7cd354ce30f15de149",
+      "uses": [
+        "News",
+        "301"
+      ]
+    },
+    {
+      "path": "imported/318e244d-5e1b-55ae-8fa2-afbae309703e.webp",
+      "sha256": "bb7ea7828bcf25c0ae0b7378fb71372da26dfa8b6672f292da2dc6c94128b9a6",
+      "mime": "image/webp",
+      "bytes": 114848,
+      "storage": "5e255a74bbc2eb0b8b8b0e35102189b5c3b888b2c4f9494b49d6d50d44bc3229",
+      "wp": [
+        "55192"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2025/02/Revisi-Logo-01.png",
+      "original_sha256": "d000779298fa4a466d0f27c20e89b33600de43a31ecf10b894468d2991c9093c",
+      "uses": [
+        "News"
+      ]
+    },
+    {
+      "path": "imported/fc30599d-f361-58b8-8677-7533cb467457.jpeg",
+      "sha256": "f2b24b0a9bbe5406130601569396d7c39a2781dadec6d6a114a9bb7c27c0631d",
+      "mime": "image/jpeg",
+      "bytes": 136746,
+      "storage": "f7b427b49a276e96dfd939c87a5db23ef5a78845b47f0918acf431a1c0a66d17",
+      "wp": [
+        "55192"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2025/02/WhatsApp-Image-2025-02-22-at-04.48.10.jpeg",
+      "original_sha256": "f2b24b0a9bbe5406130601569396d7c39a2781dadec6d6a114a9bb7c27c0631d",
+      "uses": [
+        "News",
+        "301"
+      ]
+    },
+    {
+      "path": "imported/5a61ae46-416c-57c4-8572-8dd11c59ee75.jpeg",
+      "sha256": "cb88112baf88b2a1523a168370ad86693b557e648e11d48b54bd9c81ab27a9aa",
+      "mime": "image/jpeg",
+      "bytes": 286614,
+      "storage": "8899704b1bfab576baf4759a37de8d73d031de471b385f4ffe572f78a3d3187a",
+      "wp": [
+        "55205"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2025/02/WhatsApp-Image-2025-02-22-at-04.48.09-2.jpeg",
+      "original_sha256": "cb88112baf88b2a1523a168370ad86693b557e648e11d48b54bd9c81ab27a9aa",
+      "uses": [
+        "News",
+        "301"
+      ]
+    },
+    {
+      "path": "imported/2293a7b7-4bb6-5eab-850f-4fd184218518.jpg",
+      "sha256": "0cf409e5492ef169ff54d0f5909063a0072ba3bc7f16cdd1cc26907de2090065",
+      "mime": "image/jpeg",
+      "bytes": 79714,
+      "storage": "0cf23461f46948754ce0bb05be8ce2a4f23377e564338da233da2d103979375b",
+      "wp": [
+        "55212"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2025/03/Gambar-WhatsApp-2025-02-12-pukul-11.44.40_7ff54917.jpg",
+      "original_sha256": "0cf409e5492ef169ff54d0f5909063a0072ba3bc7f16cdd1cc26907de2090065",
+      "uses": [
+        "News",
+        "301"
+      ]
+    },
+    {
+      "path": "imported/197092bd-9188-51df-8c32-950cc31b5811.jpeg",
+      "sha256": "6759f27720fe2409a030c2e00672708ce6d565bfd2eec2ec27dc8738537c1341",
+      "mime": "image/jpeg",
+      "bytes": 159500,
+      "storage": "4b1cb0436033a87120f42370291ed94f97c1789e4ccb10ce7dfb410dbd9ca566",
+      "wp": [
+        "55218"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2025/03/WhatsApp-Image-2025-02-22-at-04.48.09-1.jpeg",
+      "original_sha256": "6759f27720fe2409a030c2e00672708ce6d565bfd2eec2ec27dc8738537c1341",
+      "uses": [
+        "News",
+        "301"
+      ]
+    },
+    {
+      "path": "imported/a8fb5fce-dc75-537a-892c-8fa64c5bd518.png",
+      "sha256": "0234b92639aeb3ee15c629840ca079ef6bd336008f6e7a8c7ff012d797e89703",
+      "mime": "image/png",
+      "bytes": 171362,
+      "storage": "050f80f87ebbd093ef4b6a8ce6b7bad304bf981f125b752e72e09ff9656afe25",
+      "wp": [
+        "55225"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2025/03/Picture1.png",
+      "original_sha256": "0234b92639aeb3ee15c629840ca079ef6bd336008f6e7a8c7ff012d797e89703",
+      "uses": [
+        "News",
+        "301"
+      ]
+    },
+    {
+      "path": "imported/75db8023-6461-52d2-89b7-eaadfd27fb79.jpeg",
+      "sha256": "c91630667e25149067b20ab6e9e325dab7561653b77729eb577f65a8173d0e39",
+      "mime": "image/jpeg",
+      "bytes": 12845,
+      "storage": "61b5239eed53695d5d338d3ec469c45461d08f18d0d3739bbba7ef7ba559ad55",
+      "wp": [
+        "55249"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2025/03/image-1.jpeg",
+      "original_sha256": "c91630667e25149067b20ab6e9e325dab7561653b77729eb577f65a8173d0e39",
+      "uses": [
+        "News",
+        "301"
+      ]
+    },
+    {
+      "path": "imported/4fbf54eb-95eb-580e-8e57-dd36121729a7.webp",
+      "sha256": "796409aeceed28f8b4b7620dd0bb9a48c74872b9d29989456285d2e7bd4643af",
+      "mime": "image/webp",
+      "bytes": 113864,
+      "storage": "b9058477534c75317d75c87fd78debe798cfc89e501a8e150361f8487db30c00",
+      "wp": [
+        "55259"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2025/04/Banner-Article.jpg",
+      "original_sha256": "5276a28dec4022fd1dd4c5a316ca4ba7b44afb88451fc042ddde6aa9f6cfe28d",
+      "uses": [
+        "News"
+      ]
+    },
+    {
+      "path": "imported/43a7d26c-83c2-5dca-8c47-2ac4cc07a4c0.jpg",
+      "sha256": "31530ebcc8c9cb467811447b9d869dd251f4564755cb3ce30476a105518952dd",
+      "mime": "image/jpeg",
+      "bytes": 164623,
+      "storage": "3c4dcb5147e7f709255663b7e93641a9785f0da32863ee27e11f40f68819c19f",
+      "wp": [
+        "55267"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2025/04/IMG-20250425-WA0108-e1745892039904.jpg",
+      "original_sha256": "31530ebcc8c9cb467811447b9d869dd251f4564755cb3ce30476a105518952dd",
+      "uses": [
+        "301"
+      ]
+    },
+    {
+      "path": "imported/9869a5a4-f7e3-539c-8725-0e295cdb35c4.jpg",
+      "sha256": "8e2bb355e79a61546a100f94602d7dbaff4f416358b9b7b7382d09ce11ed2978",
+      "mime": "image/jpeg",
+      "bytes": 111656,
+      "storage": "e3a0b2c2a45b2fa31af48bb0886b161f63ce66744a7c55e8e545560b32201911",
+      "wp": [
+        "55272"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2025/04/Gambar-WhatsApp-2025-04-08-pukul-10.30.44_fca1b51d.jpg",
+      "original_sha256": "8e2bb355e79a61546a100f94602d7dbaff4f416358b9b7b7382d09ce11ed2978",
+      "uses": [
+        "301"
+      ]
+    },
+    {
+      "path": "imported/cce547d3-29ec-5550-8b7e-6bf48efae39d.jpg",
+      "sha256": "d5f3fa5b08584db3a5a5e9421b89e19b1b8707133745ef34054af4117a6a4717",
+      "mime": "image/jpeg",
+      "bytes": 368784,
+      "storage": "714a4ebe97aa42ed5afc7645fa9b63c420e1717d4535df886c124553d887ba81",
+      "wp": [
+        "55276"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2025/04/Panel-Listrik.jpg",
+      "original_sha256": "d5f3fa5b08584db3a5a5e9421b89e19b1b8707133745ef34054af4117a6a4717",
+      "uses": [
+        "News",
+        "301"
+      ]
+    },
+    {
+      "path": "imported/58c44f97-3e3f-5628-861f-e2735573c20c.png",
+      "sha256": "31c2a9d2a2822cdccbe1ba3ccfdfa86b4a849a7f1432ecdce04f4de44392b41f",
+      "mime": "image/png",
+      "bytes": 1535176,
+      "storage": "fd27943a71a24b98e057daec249360b16dab6ff3e1050ec462fbf538fb453754",
+      "wp": [
+        "55276"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2025/04/pANEL-2.png",
+      "original_sha256": "31c2a9d2a2822cdccbe1ba3ccfdfa86b4a849a7f1432ecdce04f4de44392b41f",
+      "uses": [
+        "News",
+        "301"
+      ]
+    },
+    {
+      "path": "imported/433881e5-7457-5be7-87dc-2cd3f84a4078.jpg",
+      "sha256": "93b479d0f2deee3b6355d3396b81d78f8d61b9effe120b133e571d74b43a0507",
+      "mime": "image/jpeg",
+      "bytes": 84865,
+      "storage": "3e0ab113ccb9dfa9eff6667eee593e56db9c4d75ac53c7da197884b664ca2f9c",
+      "wp": [
+        "55290"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2025/05/Power-Supply-V2.jpg",
+      "original_sha256": "93b479d0f2deee3b6355d3396b81d78f8d61b9effe120b133e571d74b43a0507",
+      "uses": [
+        "News",
+        "301"
+      ]
+    },
+    {
+      "path": "imported/89cb36e6-1e3d-55b0-835e-bf3597620d60.jpg",
+      "sha256": "ddeaab7e31e78c94ef125533c2b34c024d7e85761c85d00107643c094288483b",
+      "mime": "image/jpeg",
+      "bytes": 52921,
+      "storage": "00280d3ab97f30fc8e6fda8ebc92298914f1aa9a0abaec32a9d04e66ef17ec5d",
+      "wp": [
+        "55293"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2025/05/Panel-Listrik.jpg",
+      "original_sha256": "ddeaab7e31e78c94ef125533c2b34c024d7e85761c85d00107643c094288483b",
+      "uses": [
+        "News",
+        "301"
+      ]
+    },
+    {
+      "path": "imported/5ede062d-1d8e-5dbd-8a84-f47f6ea8f6da.png",
+      "sha256": "0df3e5fa89a60052b7e5f27853a00b0f79760762f086577516cdca15a027467c",
+      "mime": "image/png",
+      "bytes": 177066,
+      "storage": "ec8fe7c6d915f1507be17f717c300e752d6e1f1a35c7202ed12ad7fcdf8eb536",
+      "wp": [
+        "55310"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2025/05/Konsumsi-Listrik.png",
+      "original_sha256": "0df3e5fa89a60052b7e5f27853a00b0f79760762f086577516cdca15a027467c",
+      "uses": [
+        "News",
+        "301"
+      ]
+    },
+    {
+      "path": "imported/45b4c3de-4328-561f-8d46-02d6e9a56007.png",
+      "sha256": "65739eff0b0d2ba5afc661c0cc2487550615e4d7058c24c0ddb012b95514af18",
+      "mime": "image/png",
+      "bytes": 212867,
+      "storage": "1653367b8c51984872179bcfc7028bb61091b9a3a7eca881e3d6a6846be1cbb3",
+      "wp": [
+        "55325"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2025/06/Panas-dan-air-Videotron.png",
+      "original_sha256": "65739eff0b0d2ba5afc661c0cc2487550615e4d7058c24c0ddb012b95514af18",
+      "uses": [
+        "News",
+        "301"
+      ]
+    },
+    {
+      "path": "imported/0dc16d10-4d3c-50a3-8524-8b6b2b8f4d54.jpg",
+      "sha256": "ddc1cab4df76b5298524d1bc7037c31ff9409ff4af1ecebe83218a6d726638fb",
+      "mime": "image/jpeg",
+      "bytes": 128681,
+      "storage": "439f87be52ef1aafc924074f82fd7d718afafbe22cb03033acf2e3b7b6c08412",
+      "wp": [
+        "55331"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2025/06/ac0271fe-ad4f-48b1-a58d-24a969e7b4b2.jpg",
+      "original_sha256": "ddc1cab4df76b5298524d1bc7037c31ff9409ff4af1ecebe83218a6d726638fb",
+      "uses": [
+        "301"
+      ]
+    },
+    {
+      "path": "imported/6eb6b59c-0d69-5c96-828e-f532d6bf58c6.webp",
+      "sha256": "e7370155472eb2439a98d27c2e8ce284a5560922a712de43500519e4f5d76970",
+      "mime": "image/webp",
+      "bytes": 484894,
+      "storage": "92db59cdc1d0fd94a019c184ef85eb92e339d3246c56b2b35ebd316efd48832d",
+      "wp": [
+        "55338"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2025/06/bb602dd9-41cd-4244-840d-a7af38c163f3.jpg",
+      "original_sha256": "90232e19e0ddeb480440fe27cbaec8384e904009a5fcf13bc9404be2e04c4931",
+      "uses": [
+        "Portfolio"
+      ]
+    },
+    {
+      "path": "imported/b2a6cc80-b3e2-5f95-8f92-1c40586b2750.webp",
+      "sha256": "6477fa77c33013358e5883a45c169d0ca15305b6734a5db23ff68f415e74f745",
+      "mime": "image/webp",
+      "bytes": 64162,
+      "storage": "3e89dedb19815d28948a57fd879b590ddbeb4b2b1d016a71508237eebd024565",
+      "wp": [
+        "55343"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2025/06/Flickering.png",
+      "original_sha256": "076076d61912e71f499e59f120cbb015073dfba60ea50f9e7e8138b7afbef926",
+      "uses": [
+        "News"
+      ]
+    },
+    {
+      "path": "imported/ebd4d2be-7628-571d-890a-1cfb36e832af.png",
+      "sha256": "fcdbf8b696999e60b3fbd2dfbe3818c4236b67936e453f0fb05f9f930b2a8633",
+      "mime": "image/png",
+      "bytes": 2021282,
+      "storage": "aef42132b5d25f90bb65dc827154e76e2e4bb1092c92e5016c94b63be2e70de7",
+      "wp": [
+        "55347"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2025/07/Refresh-Rate.png",
+      "original_sha256": "fcdbf8b696999e60b3fbd2dfbe3818c4236b67936e453f0fb05f9f930b2a8633",
+      "uses": [
+        "News",
+        "301"
+      ]
+    },
+    {
+      "path": "imported/7dfd0076-2f8f-5a9c-8778-dbc036c94ac7.webp",
+      "sha256": "107231b3ddcc9a87e5ac2531f22c4e4fb27c9d99e0327415517a26a03619f9c2",
+      "mime": "image/webp",
+      "bytes": 52612,
+      "storage": "3ec5e6ae5a52d7f4e26439fa5bc9267b5df7732f7a9b3bc389f31071635dc391",
+      "wp": [
+        "55351"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2025/07/Artc-RataPermukaan.png",
+      "original_sha256": "d9b29225389b2cb597b03b0edae365e13302d57884760e85f6a337b68d354d53",
+      "uses": [
+        "News"
+      ]
+    },
+    {
+      "path": "imported/60249ed7-37b3-5d6a-870e-414546507b79.png",
+      "sha256": "4a295789854ad140bba6a88ebec20ec0008fc551eea31ed92a2b03a5f450eef4",
+      "mime": "image/png",
+      "bytes": 1230033,
+      "storage": "bdd703107e1d19d94a9ebf4e9fc242a2d50f26a8ab1afc967ed86a38a2c1749d",
+      "wp": [
+        "55358"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2025/07/Artc-Ghosting.png",
+      "original_sha256": "4a295789854ad140bba6a88ebec20ec0008fc551eea31ed92a2b03a5f450eef4",
+      "uses": [
+        "News",
+        "301"
+      ]
+    },
+    {
+      "path": "imported/7b5f206b-1a2b-5fc6-847f-9b06d307424f.png",
+      "sha256": "b5a26f3db2cc9c2b46b8540cd65876a70d755cdecc6e438352b734c665b0f249",
+      "mime": "image/png",
+      "bytes": 1529474,
+      "storage": "625467082a3b5d7d0fcd405a83bf9c4eef6db1bebadb88e34d14c2fbbbbe1d26",
+      "wp": [
+        "55362"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2025/07/Artc-Fan.png",
+      "original_sha256": "b5a26f3db2cc9c2b46b8540cd65876a70d755cdecc6e438352b734c665b0f249",
+      "uses": [
+        "News",
+        "301"
+      ]
+    },
+    {
+      "path": "imported/d14d614b-ea1e-5a72-8447-08ac3539af9c.jpg",
+      "sha256": "95ea570b4b08f248c0544c44d7075b11a144af1c88a3f947b094875eabd1fc7c",
+      "mime": "image/jpeg",
+      "bytes": 574547,
+      "storage": "336ca60b77f6a8cab8a13113544614f09d54d860c964e22cc5db96ac1e888d3d",
+      "wp": [
+        "55365"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2025/07/UAI.jpg",
+      "original_sha256": "95ea570b4b08f248c0544c44d7075b11a144af1c88a3f947b094875eabd1fc7c",
+      "uses": [
+        "301"
+      ]
+    },
+    {
+      "path": "imported/36616b20-987b-5214-815b-e22a046f7952.jpg",
+      "sha256": "f87001c0d984c6d01b379ea2d81f1736f4ceac67eb3e2cc23e14532725aab9c6",
+      "mime": "image/jpeg",
+      "bytes": 342409,
+      "storage": "cad5fdb698c0e539b1b601d41eb256df4f3cca051486ac6c477ab13f02d7fe4f",
+      "wp": [
+        "55369"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2025/08/simpang-5.jpg",
+      "original_sha256": "f87001c0d984c6d01b379ea2d81f1736f4ceac67eb3e2cc23e14532725aab9c6",
+      "uses": [
+        "301"
+      ]
+    },
+    {
+      "path": "imported/8c28c437-788e-56e5-8a3f-5bed73ee5852.png",
+      "sha256": "6f6e06838135acd4547443385c079844928e0aedd3bb6a893aa0a0c20f294b98",
+      "mime": "image/png",
+      "bytes": 1365604,
+      "storage": "6d800b0ddb9706fe0105a1540c6041cf681fe2fd74205de7bc1993f828d65068",
+      "wp": [
+        "55375"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2025/08/Artc-Konten-Tidak-Tampil.png",
+      "original_sha256": "6f6e06838135acd4547443385c079844928e0aedd3bb6a893aa0a0c20f294b98",
+      "uses": [
+        "News",
+        "301"
+      ]
+    },
+    {
+      "path": "imported/f42ee0dc-3ab7-5957-879b-9b4472281d49.png",
+      "sha256": "3fb328414d47a4e32bed509f4571766062d3854d55d9d217462fe7328451d799",
+      "mime": "image/png",
+      "bytes": 1464088,
+      "storage": "3a7a54b4c6833f15c8f0199cd21813df9a5246c14a5f1b21807ba03c440024ed",
+      "wp": [
+        "55379"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2025/08/Artc-Muted-LED.png",
+      "original_sha256": "3fb328414d47a4e32bed509f4571766062d3854d55d9d217462fe7328451d799",
+      "uses": [
+        "News",
+        "301"
+      ]
+    },
+    {
+      "path": "imported/336cd5d7-9122-5c54-81cd-864f70760a20.png",
+      "sha256": "55fed7896f5a60d6bd60b9ab5aabf2343ef3beb7f222861476960fd417e2fc5c",
+      "mime": "image/png",
+      "bytes": 1742976,
+      "storage": "b3278d5d94c99608b788675eda7beee595470d20dd30e7ec385149a2d39e178e",
+      "wp": [
+        "55383"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2025/08/Artc-Delay-Vdtrn.png",
+      "original_sha256": "55fed7896f5a60d6bd60b9ab5aabf2343ef3beb7f222861476960fd417e2fc5c",
+      "uses": [
+        "News",
+        "301"
+      ]
+    },
+    {
+      "path": "imported/0b678875-b074-563e-8840-bc20c737a7b4.png",
+      "sha256": "8a3144ead6fec358a1155d7fa422a3659c2a4178436746645a7c91747289b573",
+      "mime": "image/png",
+      "bytes": 1475388,
+      "storage": "b5acaf276668e15b68a6bad2286e1c5959edd74bb56c4f4794b48486f6b5efb1",
+      "wp": [
+        "55386"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2025/09/Artc-Redup-Vdtrn.png",
+      "original_sha256": "8a3144ead6fec358a1155d7fa422a3659c2a4178436746645a7c91747289b573",
+      "uses": [
+        "News",
+        "301"
+      ]
+    },
+    {
+      "path": "imported/10678878-a471-5451-8f43-cb0c0161c53e.webp",
+      "sha256": "7ebdb8709b59cb56a162d3f2dc80d8ea8c200e0bf860b4994c73b88e051bf06a",
+      "mime": "image/webp",
+      "bytes": 65236,
+      "storage": "ef192d1897b7c689129461ba6f557f4162f1299fb17249b756d30a7c618a6e04",
+      "wp": [
+        "55389"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2025/09/Artc-Blank.png",
+      "original_sha256": "762feb25887b0004a76494d08ce07c6b4826a8ac0b97986973cfe1626ddbc780",
+      "uses": [
+        "News"
+      ]
+    },
+    {
+      "path": "imported/feed5cd9-9777-5089-87e4-4fd011235192.jpg",
+      "sha256": "f2e33fc84a4f14d1cd62711689a183d154198c9ec86b8a4139429e6da4dc203a",
+      "mime": "image/jpeg",
+      "bytes": 144786,
+      "storage": "929c9427c3a198fc11c6e357fe8ba4e8452688b6366f238c6028e5dce0bb0ec3",
+      "wp": [
+        "55392"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2025/09/we-e1756873434878.jpg",
+      "original_sha256": "f2e33fc84a4f14d1cd62711689a183d154198c9ec86b8a4139429e6da4dc203a",
+      "uses": [
+        "301"
+      ]
+    },
+    {
+      "path": "imported/13a98669-ffcf-577d-81b1-81250200dee0.jpg",
+      "sha256": "2ae8fd4fd7af8b0522c5f88178a68e8974d4e3259c88da8959c029c8a2f7e2df",
+      "mime": "image/jpeg",
+      "bytes": 138133,
+      "storage": "2b4785e2602de8920fccd6550cab7f1cb2e6c577ab5408aace738c0b2ac7399b",
+      "wp": [
+        "55419"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2025/11/frame-1-2.jpg",
+      "original_sha256": "2ae8fd4fd7af8b0522c5f88178a68e8974d4e3259c88da8959c029c8a2f7e2df",
+      "uses": [
+        "301"
+      ]
+    },
+    {
+      "path": "imported/de3160b4-e30d-5ce0-83c6-9cfdd0805af3.webp",
+      "sha256": "6aa92098f6b8b17fd25a8c9b43e9e4a99943462e0c51a91b608fa64ea5c42898",
+      "mime": "image/webp",
+      "bytes": 191380,
+      "storage": "d7f426609d986bf3c0344b501ca2e6819c36f467a981528876f2fdab16b595c2",
+      "wp": [
+        "55419"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2025/11/frame-1-3.jpg",
+      "original_sha256": "97d99a187fc3caf50e00982ecc2a11c9bfd6779d0ac6a18d141ba539db775051",
+      "uses": [
+        "Portfolio"
+      ]
+    },
+    {
+      "path": "imported/d0333c06-4f5a-59b9-83e5-efa733684287.png",
+      "sha256": "89502b2bb0a8c70583f3b7f539fb142efe9bf3b2d6669518ab3f56da520ec734",
+      "mime": "image/png",
+      "bytes": 1761165,
+      "storage": "e99635564636314f3a1e5b76b34746a846e300bae46fcb3c8afe1e1fcbc69094",
+      "wp": [
+        "55440"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2025/09/Artc-Posisi-Matahari.png",
+      "original_sha256": "89502b2bb0a8c70583f3b7f539fb142efe9bf3b2d6669518ab3f56da520ec734",
+      "uses": [
+        "News",
+        "301"
+      ]
+    },
+    {
+      "path": "imported/13f96d70-01f2-55ff-8204-0cacfbde563e.webp",
+      "sha256": "4149dc368c887092c08e48a393a41863c038b8f7539641e7ddfc436f82dca651",
+      "mime": "image/webp",
+      "bytes": 225378,
+      "storage": "2b35152e703e8158ac133e6d0515b7f3954a084b4ad6aef3b7495bd896d7bd97",
+      "wp": [
+        "55443"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2026/02/IMG_0494-scaled.jpg",
+      "original_sha256": "b7d7ab168ea991a77fe599aed68df9cfb6025e9a07e67212c274c6581a86c155",
+      "uses": [
+        "Portfolio"
+      ]
+    },
+    {
+      "path": "imported/4ade2399-8fab-5720-8884-48ce38a64ae7.webp",
+      "sha256": "f9e5414d7f26d19e376d534c46bae62b2ffd1b69cea3072283166794b20d0cf6",
+      "mime": "image/webp",
+      "bytes": 254386,
+      "storage": "af0a8ee98992c0c48acdc899e2e981da57d7f01f2f9f5353d54b7162a431fff5",
+      "wp": [
+        "55443"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2026/02/IMG_0484-scaled.jpg",
+      "original_sha256": "9547fb28f134685c5f6a3097dcc185e678033d200e24c0f418ee06f77021e5a6",
+      "uses": [
+        "Portfolio"
+      ]
+    },
+    {
+      "path": "imported/369d4962-dea1-57f3-88ad-1286ed6239b4.webp",
+      "sha256": "7bea17cb6faba345afa95986c5e7b4e11b4b49376817995ca4731faf93eabd15",
+      "mime": "image/webp",
+      "bytes": 187798,
+      "storage": "a5a3e85fc85f162a6c0931ff92370b7517e071e942736fcbe22b7ab7faadb62e",
+      "wp": [
+        "55450"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2026/02/IMG_9553-scaled.jpg",
+      "original_sha256": "39bb00aeca676815a66ef531af87d3c919498806f544805c7d918c1e04f7cba9",
+      "uses": [
+        "Portfolio"
+      ]
+    },
+    {
+      "path": "imported/01c8abd4-0251-506f-8778-fb616b68c30c.webp",
+      "sha256": "af66aa69750dde8b2d6e55261f22a74b8ba61393dc0958c63d95c910bf929f44",
+      "mime": "image/webp",
+      "bytes": 398356,
+      "storage": "fbf454c6a117f6bccd22ec4e43832477016e1e18e645e468b2db4edf4e1ec121",
+      "wp": [
+        "55450"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2026/02/IMG_9958-scaled.jpg",
+      "original_sha256": "691291be74e41c7b85c89c853c439c36ac78f956724053d688991c45cd79d574",
+      "uses": [
+        "Portfolio"
+      ]
+    },
+    {
+      "path": "imported/25d569e6-2dc8-5f3a-80f8-f34008c2f9f9.webp",
+      "sha256": "8c58e840b2708aceb1107c1909d7963f8c4de87f33902787d87073230b1ffeb7",
+      "mime": "image/webp",
+      "bytes": 298272,
+      "storage": "a75ab146f31be3680aa362cb793c885f71eea06ba362a20936b06e039c4a7454",
+      "wp": [
+        "55450"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2026/02/IMG_9999-scaled.jpg",
+      "original_sha256": "88ea4538e0c825a7b73aa7f28021e94c9fe2b00e121ff4f53819d9f924ca8662",
+      "uses": [
+        "Portfolio"
+      ]
+    },
+    {
+      "path": "imported/b22e736c-ac59-5204-869d-3fd5d6caf8d4.png",
+      "sha256": "23d0a5ca3c9f63d26fbd22da4f7f340f59808504ceb858e5b69cd9ee79197220",
+      "mime": "image/png",
+      "bytes": 867373,
+      "storage": "2fe2ed35322babab3cd475499e30613fa93438e801701447c59e7906c7058134",
+      "wp": [
+        "55471"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2026/02/ChatGPT-Image-Feb-18-2026-02_33_55-PM.png",
+      "original_sha256": "23d0a5ca3c9f63d26fbd22da4f7f340f59808504ceb858e5b69cd9ee79197220",
+      "uses": [
+        "News",
+        "301"
+      ]
+    },
+    {
+      "path": "imported/c6452902-8f6f-5a00-8a8f-8c02f5e79fb8.jpg",
+      "sha256": "e110c1a5d8d5738c597efebfa84bce32c72bfafe3663db9fa34136020d358da9",
+      "mime": "image/jpeg",
+      "bytes": 151421,
+      "storage": "07c750e77d28c0ddf79ff98fc8d50a9442c07c29936ae8713348c7c12f31efe4",
+      "wp": [
+        "55474"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2026/03/Untitled-1.jpg",
+      "original_sha256": "e110c1a5d8d5738c597efebfa84bce32c72bfafe3663db9fa34136020d358da9",
+      "uses": [
+        "News",
+        "301"
+      ]
+    },
+    {
+      "path": "imported/e7539c25-0a44-55eb-8316-17f34ec1ef76.webp",
+      "sha256": "230eced7569a7877d808b4d692280350ca60b030feafefdbd5ab85b3396cdf7e",
+      "mime": "image/webp",
+      "bytes": 303298,
+      "storage": "b6a3c39b06564320c3844998df2db29b6457494045647ffd260854785bf52955",
+      "wp": [
+        "55489"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2026/04/crowded-city-square-night-with-illuminated-buildings-1-scaled.jpg",
+      "original_sha256": "c7ee35f1b87b162da27095c4796a42317e6b6bc3613fb35da684c63f8dccebe7",
+      "uses": [
+        "News"
+      ]
+    },
+    {
+      "path": "imported/539bd69b-9e24-50d8-83bb-88e1c901d7f2.jpeg",
+      "sha256": "4f4733eb850f087650a562315beea33555dc869449c773304327eb675cbe8dcd",
+      "mime": "image/jpeg",
+      "bytes": 10330,
+      "storage": "3df466af4ede048e0e96887888c7b103acacc40d2549fe3635152b1971d44e44",
+      "wp": [
+        "55505"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2026/05/Indoo-300x200.jpeg",
+      "original_sha256": "4f4733eb850f087650a562315beea33555dc869449c773304327eb675cbe8dcd",
+      "uses": [
+        "News"
+      ]
+    },
+    {
+      "path": "imported/110867a0-7383-57f2-8a9f-77f91103d4ce.jpeg",
+      "sha256": "f46eb0910a104fc6b6192365a2f38f6b852235baba8a09288eafc74bbdfd8a3f",
+      "mime": "image/jpeg",
+      "bytes": 16869,
+      "storage": "8f9ce80cd38b114c238f1f37e99d22deda66c3362d9ffd2f85a660300e1ecba7",
+      "wp": [
+        "55505"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2026/05/outdoo-300x200.jpeg",
+      "original_sha256": "f46eb0910a104fc6b6192365a2f38f6b852235baba8a09288eafc74bbdfd8a3f",
+      "uses": [
+        "News"
+      ]
+    },
+    {
+      "path": "imported/ff9e0f92-6d90-55de-8b48-accb8a4b00ae.webp",
+      "sha256": "7b97cdd3cee4e741f76fdcfa1516c167ff69b5ceaaa726131dd1fd0d78fbe472",
+      "mime": "image/webp",
+      "bytes": 1089866,
+      "storage": "d43eb63704a5a2496b53fa306a8aa3fb91bd62303b6f041ecbcd36762f475560",
+      "wp": [
+        "55527",
+        "55517"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2026/05/Enscape_2026-04-10-17-17-16.webp",
+      "original_sha256": "7b97cdd3cee4e741f76fdcfa1516c167ff69b5ceaaa726131dd1fd0d78fbe472",
+      "uses": [
+        "News",
+        "301"
+      ]
+    }
+  ],
+  "verifiedRights": [
+    {
+      "file": "SMPTE_test_pattern_for_calibration_of_display_monitor.jpg",
+      "wp": 2282,
+      "decision": "OPTIONAL_OFFLINE",
+      "mime": "image/jpeg",
+      "bytes": 1429937,
+      "sha256": "43c898663b717dd8a41a3f1799ed2b8179de1f9fb50972e90c1a0289092f3e42",
+      "width": 3122,
+      "height": 3197,
+      "author": "Cerevisae",
+      "title": "SMPTE test pattern for calibration of display monitor",
+      "source": "https://commons.wikimedia.org/wiki/File:SMPTE_test_pattern_for_calibration_of_display_monitor.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes": "Tidak ada. File asli.",
+      "alt": "Pola uji SMPTE dengan bidang abu-abu dan garis berkontras tinggi untuk memeriksa tampilan monitor."
+    }
+  ],
+  "held": [],
+  "excluded": [
+    {
+      "wp_id": 2196,
+      "kind": "external_media",
+      "usage": "img",
+      "source": "https://www.displaydaily.com/images/2019/April/Display_Daily/Picture2_microled.jpg",
+      "reason": "No matching attachment in authorized backup"
+    },
+    {
+      "wp_id": 2196,
+      "kind": "external_media",
+      "usage": "img",
+      "source": "https://www.displaydaily.com/images/2019/April/Display_Daily/Picture3_microled.jpg",
+      "reason": "No matching attachment in authorized backup"
+    },
+    {
+      "wp_id": 2200,
+      "kind": "external_media",
+      "usage": "img",
+      "source": "https://thoughtleadership.oaaa.org/wp-content/uploads/2019/04/netflix-_-billboard-netflix-is-a-joke-battery.jpg",
+      "reason": "No matching attachment in authorized backup"
+    },
+    {
+      "wp_id": 2202,
+      "kind": "external_media",
+      "usage": "img",
+      "source": "https://www.mediavillage.com/media/articles/L_Train_BK.JPG.1440x1000_q85_box-80%2C0%2C3920%2C2672_crop_detail.jpg",
+      "reason": "No matching attachment in authorized backup"
+    }
+  ],
+  "retained": [
+    {
+      "path": "/news/digital-advertising.webp",
+      "sha256": "5aa78365550750e6a235057c75d409702e96c0e1db553423b138a33d3a131625",
+      "bytes": 138562
+    },
+    {
+      "path": "/news/led-indoor-vs-outdoor.webp",
+      "sha256": "ac86990326fea76d65305a4020178cd0e3c5810fab2356bcb2d03af4667a6a74",
+      "bytes": 16906
+    },
+    {
+      "path": "/news/mandalika.webp",
+      "sha256": "51da6f4eca186385cf1d1802ea803dcf9fd78bbea034efcd5947bc08fc013c30",
+      "bytes": 52868
+    },
+    {
+      "path": "/news/technology-visual.webp",
+      "sha256": "5d51c6d4a9924477b4bf924da070d4088a9b62b8b4f06d41a2756271e7c99289",
+      "bytes": 214532
+    },
+    {
+      "path": "/news/digital-signage.webp",
+      "sha256": "0b3b91fcd5328481f4e8e9dff4d891c27f6e51a2762f40dc4d2c264e2d5d808c",
+      "bytes": 111106
+    },
+    {
+      "path": "/portfolio/indoor-8.webp",
+      "sha256": "3bd4bfe39300825583894e1e7a217f8b3143fd2ad0cd1075ce58077c46dde508",
+      "bytes": 34496
+    },
+    {
+      "path": "/portfolio/outdoor/outdoor-7.webp",
+      "sha256": "16f7b9423061d24b503b1c8a64d6692237119bfd2831b2e714e886fa2b863fa7",
+      "bytes": 56362
+    },
+    {
+      "path": "/portfolio/indoor/indoor-9.webp",
+      "sha256": "8e6292a9d082498aeefb3c30b2b5e0f79635f3afbd2c64e5c37abfabe233a311",
+      "bytes": 39894
+    },
+    {
+      "path": "/portfolio/outdoor/outdoor-9.webp",
+      "sha256": "f79c4c739434c2cc2a715fde6066c691eebdf76b3b6790a39484674523553fcd",
+      "bytes": 43226
+    },
+    {
+      "path": "/portfolio/conventional/Shopsign-Toko-Taurus-Braga-Bandung.webp",
+      "sha256": "204133abb75dc8fe8a789f1ebae340155e500df8b5b8ca51386841d8d3e67d71",
+      "bytes": 20450
+    },
+    {
+      "path": "/portfolio/audiovisual/IMG_6406-scaled.webp",
+      "sha256": "d597e64e00025f4070e003cd80f100f1692e643fe453a222dad0803ba475a270",
+      "bytes": 206156
+    },
+    {
+      "path": "/portfolio/conventional/Lightbox-Outdoor.webp",
+      "sha256": "ac86990326fea76d65305a4020178cd0e3c5810fab2356bcb2d03af4667a6a74",
+      "bytes": 16906
+    },
+    {
+      "path": "/portfolio/outdoor/outdoor-3.webp",
+      "sha256": "f37991d0f49935bbba64063e07234fa782b4d7a78e79fa5b54131b3c5bfa36b2",
+      "bytes": 43910
+    },
+    {
+      "path": "/portfolio/indoor-3.webp",
+      "sha256": "afa771a5c8b5d3ef72490c6e4027049e428c43e8c93fe8d2638abcb9d7537489",
+      "bytes": 180620
+    },
+    {
+      "path": "/portfolio/indoor-12.webp",
+      "sha256": "3fc5123a2f2a101d21ca38dec6fd8d23d32f35798549be88602627228e95226c",
+      "bytes": 142666
+    },
+    {
+      "path": "/portfolio/outdoor/outdoor-1.webp",
+      "sha256": "56cd0f7da2d0b6212acf887ea63f67339ad9d5d1683240eabf5fba8e70cd23ae",
+      "bytes": 68780
+    },
+    {
+      "path": "/portfolio/outdoor/outdoor-13.webp",
+      "sha256": "bafa0d47b8e3c984590d99207d7f69bdba313d2d4113f004aad26f17edc6fa26",
+      "bytes": 137188
+    },
+    {
+      "path": "/portfolio/rental/rental-4.webp",
+      "sha256": "7aa04fe4568e788c94b01e5fd6e50e1948c0f89ce67353f3473f6535b7afcb7e",
+      "bytes": 84604
+    },
+    {
+      "path": "/portfolio/outdoor/outdoor-17.webp",
+      "sha256": "5aa78365550750e6a235057c75d409702e96c0e1db553423b138a33d3a131625",
+      "bytes": 138562
+    },
+    {
+      "path": "/portfolio/outdoor/outdoor-8.webp",
+      "sha256": "0062b76268e5f8ccea81ac0728eab656e06b90eca917ca679a024c7247dad055",
+      "bytes": 41958
+    },
+    {
+      "path": "/portfolio/rental/rental-5.webp",
+      "sha256": "1eacdf2ad27cca265b703d1606717b39b2b3a4dd1c92eb30509e9ddae26ffd30",
+      "bytes": 47924
+    },
+    {
+      "path": "/portfolio/conventional/Lightbox-Indoor-Railink-Sudirman.webp",
+      "sha256": "bfe231660fa4b8a648ce04db045372a9fed020627322596770fc2ae0e987253c",
+      "bytes": 103766
+    },
+    {
+      "path": "/portfolio/outdoor/outdoor-6.webp",
+      "sha256": "4075eff0352e9db26d63f7d010f9fa0463229163fe4ffcdf5edbc8b1782b458d",
+      "bytes": 101406
+    },
+    {
+      "path": "/portfolio/outdoor/outdoor-12.webp",
+      "sha256": "9e89c2289dfbaf9ed79699439ed833edecf2cda2b6003e5bfb76c0748e3d5c0c",
+      "bytes": 231426
+    },
+    {
+      "path": "/portfolio/indoor-6.webp",
+      "sha256": "e23785a3f2b3e9c6ec813f7389b034d92bb3422da19a22a21c3f4d9b5ffb991f",
+      "bytes": 96126
+    },
+    {
+      "path": "/portfolio/rental/rental-2.webp",
+      "sha256": "37948f5e020aa66cf9511fcfdffff938f246e345ab34732a657bdd05d97277bb",
+      "bytes": 181998
+    },
+    {
+      "path": "/portfolio/indoor-11.webp",
+      "sha256": "0ffbecc85b35ec8c9a1a9e29a286f7f0ff9f2787ffa5aaddf6351d79d5ba7409",
+      "bytes": 52930
+    },
+    {
+      "path": "/portfolio/rental/rental-3.webp",
+      "sha256": "d07fe2e1568756b6e8bed941a8f8f52207195873cbbe210539022288019622b1",
+      "bytes": 213196
+    },
+    {
+      "path": "/portfolio/rental/rental-9.webp",
+      "sha256": "7b3c67bfd73b29f48a107d66b1d4ae591f7ed25aaa142416bd313ef8c3e02b7a",
+      "bytes": 138456
+    },
+    {
+      "path": "/portfolio/indoor-4.webp",
+      "sha256": "b20c9a32ee3948e886186e5f431d1e423ed73a3734ca53e1e2709aef97445c89",
+      "bytes": 61316
+    },
+    {
+      "path": "/portfolio/outdoor/outdoor-5.webp",
+      "sha256": "4efaf5f7f445da14da982531284f30833803ab1e64ed345c7e9fd39a7746ba0c",
+      "bytes": 56122
+    },
+    {
+      "path": "/portfolio/outdoor/outdoor-4.webp",
+      "sha256": "1f5e01351427c5489ae8124d049b8006f73c4b3ba7e571cd48a410b3153f06b9",
+      "bytes": 53536
+    },
+    {
+      "path": "/portfolio/conventional/Billboard-Paramount-Petals.webp",
+      "sha256": "d436aca5964f07a236fec21aafd189664847d097bef14384421298b5050ad524",
+      "bytes": 64936
+    },
+    {
+      "path": "/portfolio/outdoor/outdoor-11.webp",
+      "sha256": "66d6530becfd0c7631525183abb8f1d4c0caa7953bd3300097ccdd6e2cc338f9",
+      "bytes": 109246
+    },
+    {
+      "path": "/portfolio/outdoor/outdoor-14.webp",
+      "sha256": "fbf1264f6351ad14c5bb858391ff3732a49b7ca53d5de9a688774ab00b063fd0",
+      "bytes": 76500
+    },
+    {
+      "path": "/portfolio/outdoor/outdoor-10.webp",
+      "sha256": "4ddbc9d27b0898afba8d9793aea9958eaf4cc320f370e1c12aaec86eb581fc99",
+      "bytes": 74604
+    },
+    {
+      "path": "/portfolio/outdoor/outdoor-16.webp",
+      "sha256": "e21a5ef51240008c73f34c47c75dc82c493366b1ae3d152c81537bc5bef45ebf",
+      "bytes": 75330
+    },
+    {
+      "path": "/portfolio/rental/rental-7.webp",
+      "sha256": "3d7c5767bed3778c06928dfe661e65b8a07a63363eeec4428b3a1ed31c18423e",
+      "bytes": 68378
+    },
+    {
+      "path": "/portfolio/rental/rental-10.webp",
+      "sha256": "3aab26ca69644a1960a247fa68c5c7b304a7533ce635eb88425c122788e3538f",
+      "bytes": 151534
+    },
+    {
+      "path": "/portfolio/outdoor/outdoor-2.webp",
+      "sha256": "d1601b859aa0696265b4a50308f947104f5ff300172473f2793446fbb0705b4c",
+      "bytes": 72422
+    },
+    {
+      "path": "/portfolio/conventional/Gambar-WhatsApp-2025-04-08-pukul-10.30.44_fca1b51d.webp",
+      "sha256": "6096fcce24d662ec77fe222dfdb0220c05f2e5dcc5f1250c834602a8e682fc2a",
+      "bytes": 51862
+    },
+    {
+      "path": "/portfolio/indoor-5.webp",
+      "sha256": "fc602555f5fb4a820811258c1878efabe41bb1c14b4f1b390ff45972160f75b9",
+      "bytes": 32992
+    },
+    {
+      "path": "/portfolio/rental/rental-1.webp",
+      "sha256": "460603a63ceb9d070665b7a2499a54d246e7219be8a04f1adcc34b69ed4d40cc",
+      "bytes": 114348
+    },
+    {
+      "path": "/portfolio/rental/rental-6.webp",
+      "sha256": "375dfa5bcd761e6a654b692a8fccdf425fdbcd5bcbbbf137aad2177ad5c57158",
+      "bytes": 161156
+    },
+    {
+      "path": "/portfolio/indoor-2.webp",
+      "sha256": "a0c1b9f471f8f37d4a6565eaa35d33ee6c8b4a6c6c5ae86d77352964d5a75e75",
+      "bytes": 45342
+    },
+    {
+      "path": "/portfolio/conventional/Display-Booth.webp",
+      "sha256": "ba99ac89bbeb0396a89ab6555b2e19e5f08db2a05f0e4834265edc63c986bb61",
+      "bytes": 69174
+    },
+    {
+      "path": "/portfolio/audiovisual/IMG_9584-scaled.webp",
+      "sha256": "c1b43681d67404e638da6bb7652b12c32f9e127c4cfa566447be5bb7bbeaa737",
+      "bytes": 281304
+    },
+    {
+      "path": "/portfolio/indoor-7.webp",
+      "sha256": "0941f664b604ceb5599b8c6c00c2251e08432847098918336f468a8e6e6e3514",
+      "bytes": 47658
+    },
+    {
+      "path": "/portfolio/rental/rental-11.webp",
+      "sha256": "2d6711ff887aa79b8a70b2b73ed0235cb8882496e3a1139ede124f58d93a4fba",
+      "bytes": 160438
+    },
+    {
+      "path": "/portfolio/indoor-1.webp",
+      "sha256": "8b21ed804e89efe5ff79e4607f6389ba95d234966c235eec35b2bc9bdea80cd0",
+      "bytes": 60660
+    },
+    {
+      "path": "/portfolio/indoor-10.webp",
+      "sha256": "405c46277a5bed197cfd4f88c449eec22a8d26d20df52246955574afb5b950a7",
+      "bytes": 178646
+    },
+    {
+      "path": "/portfolio/rental/rental-8.webp",
+      "sha256": "9980a09d97c408da28e5c522e8a84e0f6ed979cc8bd41a24e0dc6c287fadaaea",
+      "bytes": 54398
+    },
+    {
+      "path": "/portfolio/rental/rental-12.webp",
+      "sha256": "1c0dbf65af6d89a3df485f75aaed5050986a3f983775236afefa78b5d2701715",
+      "bytes": 223698
+    },
+    {
+      "path": "/portfolio/outdoor/outdoor-15.webp",
+      "sha256": "d01d1cad79c830fd346f9a65ce146f1e16e137c3f6764e2d66b32f0bedd805e9",
+      "bytes": 92968
+    }
+  ],
+  "storageExisting": [
+    {
+      "path": "news/23c4f903-e41b-41d5-8d7c-9b19b06f9fd4.webp",
+      "mime": "image/webp",
+      "bytes": 122288,
+      "sha256": "1cb2dcf0baf54ff5e3705bf3687e16f5a918a43b21330836cb058ec1e414315b",
+      "visibility": "public",
+      "created_at": "2026-11-26 04:01:55.794071",
+      "storage": "5eaee0f340f579ec1f28c9992ea3791c6ed77d0eb2d18501aed024db6a72942f",
+      "status": "VERIFIED_BY_USER_2026_12_18"
+    },
+    {
+      "path": "news/68867490-46f7-4e2d-ac3b-4d3b8fa95d2c.webp",
+      "mime": "image/webp",
+      "bytes": 122288,
+      "sha256": "1cb2dcf0baf54ff5e3705bf3687e16f5a918a43b21330836cb058ec1e414315b",
+      "visibility": "public",
+      "created_at": "2026-11-26 04:05:26.210704",
+      "storage": "be32a064be8b29bea808f27740e86482a8badbaf72d972780a0f8a9c0a9068ac",
+      "status": "VERIFIED_BY_USER_2026_12_18"
+    },
+    {
+      "path": "news/6a058780-49a5-4e49-af95-c91708cf5773.webp",
+      "mime": "image/webp",
+      "bytes": 122288,
+      "sha256": "1cb2dcf0baf54ff5e3705bf3687e16f5a918a43b21330836cb058ec1e414315b",
+      "visibility": "public",
+      "created_at": "2026-11-26 04:09:05.179199",
+      "storage": "ccf1992354ef204517ccb5aa937941e9a4b6a62404b7e49d4a905a2090f8722f",
+      "status": "VERIFIED_BY_USER_2026_12_18"
+    },
+    {
+      "path": "news/8e5a6f81-6702-4423-b199-e9b6a7e7686f.png",
+      "mime": "image/png",
+      "bytes": 323020,
+      "sha256": "f6c904f68dcff5f1bf4e5fda849361819f2964a8bfa9a4b0db733711ab2e8a1d",
+      "visibility": "public",
+      "created_at": "2026-11-26 05:31:26.346547",
+      "storage": "948f6ad0ba9a8a223274c225742b39a51b344b89e14d33d58c395b4feb437247",
+      "status": "VERIFIED_BY_USER_2026_12_18"
+    },
+    {
+      "path": "news/940b4c70-9de4-4acb-843c-fa6a5b8cbd2a.webp",
+      "mime": "image/webp",
+      "bytes": 122288,
+      "sha256": "1cb2dcf0baf54ff5e3705bf3687e16f5a918a43b21330836cb058ec1e414315b",
+      "visibility": "public",
+      "created_at": "2026-11-26 05:30:33.898841",
+      "storage": "cdfcd458b66211a8bfc4e48596912a2588cdea41cc4ee75bf6403576c727a68f",
+      "status": "VERIFIED_BY_USER_2026_12_18"
+    },
+    {
+      "path": "news/eaf863c7-e621-4b69-b843-25a675041a56.webp",
+      "mime": "image/webp",
+      "bytes": 122288,
+      "sha256": "1cb2dcf0baf54ff5e3705bf3687e16f5a918a43b21330836cb058ec1e414315b",
+      "visibility": "public",
+      "created_at": "2026-11-26 04:08:24.387502",
+      "storage": "e6909bea4da94700451bb4e5ecb798222593df8ead212fb597d98800668b6726",
+      "status": "VERIFIED_BY_USER_2026_12_18"
+    },
+    {
+      "path": "portfolios/44f74201-5ff9-454e-9d5f-5d0b1bb78fe1.png",
+      "mime": "image/png",
+      "bytes": 103492,
+      "sha256": "2c73bc83ec3e6c3bb22c7dc320d8554d1e4381e31079ac2409d93592a869a6cd",
+      "visibility": "public",
+      "created_at": "2026-11-26 04:01:13.732804",
+      "storage": "45da8f028d73b1971bd5bc9b61526a18ce0cb7c28b7621427efc8c104ee20b08",
+      "status": "VERIFIED_BY_USER_2026_12_18"
+    }
+  ],
+  "legacyStatic": [],
+  "inventory": [
+    {
+      "path": "imported/adf1991e-542b-5a24-8850-b8de8ea1bc57.png",
+      "sha256": "984264e6bd1494b102ccd0ec5a07a1fb2a14c6c9d8cd48ecae21a3124bde7b03",
+      "mime": "image/png",
+      "bytes": 362444,
+      "storage": "566dfaf199e53a0cea207ea33f5833724fb50abb30cbcb115e22188f132765e8",
+      "wp": [
+        "2169"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2021/02/VHf7mmGFE9AcyphmtzvqJD-650-80.png",
+      "original_sha256": "984264e6bd1494b102ccd0ec5a07a1fb2a14c6c9d8cd48ecae21a3124bde7b03",
+      "uses": [
+        "News",
+        "301"
+      ]
+    },
+    {
+      "path": "imported/33e3cd37-3d10-5f8f-88d1-81b6888a47cd.jpg",
+      "sha256": "4365093c11c6a19c242dc337abf7e127a52de643aeca7e3b2cab114f2062baa1",
+      "mime": "image/jpeg",
+      "bytes": 100387,
+      "storage": "fe377c14e5c3c97c22b53f4ae17c7a5357a3f3883bccbe2eb64fb43bb82da332",
+      "wp": [
+        "2184"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2021/02/489336-625x417-1.jpg",
+      "original_sha256": "4365093c11c6a19c242dc337abf7e127a52de643aeca7e3b2cab114f2062baa1",
+      "uses": [
+        "News",
+        "301"
+      ]
+    },
+    {
+      "path": "imported/88bde39a-8406-55e8-8094-5a38daf6884c.jpg",
+      "sha256": "d67720db5838ef50a5f89dfdc2fdd9308e8ba3a96eff4b4a893303abc9d1efee",
+      "mime": "image/jpeg",
+      "bytes": 15490,
+      "storage": "7897b6dde2ee8aff8af5854ad87da636a6de9eec7d500ac6b2311d4e8995e760",
+      "wp": [
+        "2187"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2021/02/Deloitte-JCD-1024x682-1-300x200.jpg",
+      "original_sha256": "d67720db5838ef50a5f89dfdc2fdd9308e8ba3a96eff4b4a893303abc9d1efee",
+      "uses": [
+        "News"
+      ]
+    },
+    {
+      "path": "imported/b2eff4be-238f-59ab-80c7-99599e01a99a.jpg",
+      "sha256": "46a0cb890b4e3988e41aa203713f0e9ec753877891148869497f9542b01b2e29",
+      "mime": "image/jpeg",
+      "bytes": 145973,
+      "storage": "9cd7679a53e695e2c737e8c787a7f595663b6fc576bae1cf021110e32da963ef",
+      "wp": [
+        "2187"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2021/02/JCD-B2B-audience-Jupiter-Asset-Management-1024x682-1.jpg",
+      "original_sha256": "46a0cb890b4e3988e41aa203713f0e9ec753877891148869497f9542b01b2e29",
+      "uses": [
+        "News",
+        "301"
+      ]
+    },
+    {
+      "path": "imported/3de5ca2b-52d7-5db5-8279-953ba699db78.jpg",
+      "sha256": "330c4117c6fb85079772150c779303fe1a1d55d3344474e330bd534b06e57628",
+      "mime": "image/jpeg",
+      "bytes": 44844,
+      "storage": "89a54e09b2b1147351feb548669d83d05222528402be1c3add527d987d6bc72a",
+      "wp": [
+        "2196"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2021/02/Picture1_microled.jpg",
+      "original_sha256": "330c4117c6fb85079772150c779303fe1a1d55d3344474e330bd534b06e57628",
+      "uses": [
+        "News",
+        "301"
+      ]
+    },
+    {
+      "path": "imported/0b9e17ba-a72f-5019-8b48-13f5acd47334.png",
+      "sha256": "811edf02242fa60b897fa55f981196d6211d25557547ac9e9ef74cb768d45b7b",
+      "mime": "image/png",
+      "bytes": 213918,
+      "storage": "98795d1ed9a691aa3e2f724ba88c643a880dd05796790702b023ddf6342184ad",
+      "wp": [
+        "2213"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2021/02/mvix-digital-signage-corporate-01-1-e1560964261342.png",
+      "original_sha256": "811edf02242fa60b897fa55f981196d6211d25557547ac9e9ef74cb768d45b7b",
+      "uses": [
+        "News",
+        "301"
+      ]
+    },
+    {
+      "path": "imported/a7beadb6-3e0c-51e4-8592-4720557c68ca.jpg",
+      "sha256": "309bc227f7363fa897f3e8a159a0e7258c3f83ac7b4b20cc23997f73f1e34507",
+      "mime": "image/jpeg",
+      "bytes": 607328,
+      "storage": "d5513eb760e7c45a817f7c4e0c7d2204a40ac89fe6e1e57379a51f36599e8cfa",
+      "wp": [
+        "2216",
+        "54691"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2020/10/1500x1000-4.jpg",
+      "original_sha256": "309bc227f7363fa897f3e8a159a0e7258c3f83ac7b4b20cc23997f73f1e34507",
+      "uses": [
+        "News",
+        "301"
+      ]
+    },
+    {
+      "path": "imported/83d79aea-7f74-5ae2-8ec3-0bb471a4bd7e.jpg",
+      "sha256": "d4ff1bc738da6c3e0d46a5e6260aaf343089f8ba54d1a9551ed5dbfc7e234fc8",
+      "mime": "image/jpeg",
+      "bytes": 71930,
+      "storage": "b27bd557bcf79c592ed7ed092c29aca5bd749d24e53127c4895952013dccd08b",
+      "wp": [
+        "2219"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2021/02/digital-signage-display-screen-768x429-1.jpg",
+      "original_sha256": "d4ff1bc738da6c3e0d46a5e6260aaf343089f8ba54d1a9551ed5dbfc7e234fc8",
+      "uses": [
+        "News",
+        "301"
+      ]
+    },
+    {
+      "path": "imported/2d33c49a-ea71-534a-8a8b-2666ad218613.jpg",
+      "sha256": "e12d060707e76cd3accceb0ef0aabca264730eba0fc735cea3b4fa6b53b7c3f6",
+      "mime": "image/jpeg",
+      "bytes": 66256,
+      "storage": "f7748850b3305841e7ab2266c13b55b6d55d2128ae183d434d91830409ca3a7b",
+      "wp": [
+        "2244"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2021/07/Led-Videotron-Ilusi-Anamorphic-1.jpg",
+      "original_sha256": "e12d060707e76cd3accceb0ef0aabca264730eba0fc735cea3b4fa6b53b7c3f6",
+      "uses": [
+        "News",
+        "301"
+      ]
+    },
+    {
+      "path": "imported/076c85eb-b12e-510a-802e-fc43f7bffb31.jpg",
+      "sha256": "7ab847b825e7b4d8820ca2af6a6eee4fc887802fd1f38121e90cf75ce7518a7f",
+      "mime": "image/jpeg",
+      "bytes": 83611,
+      "storage": "ec4fab7f67fadb0ea4d0c1e66703a59e114cbd8b083e0e4534d1ba47f84cb0bf",
+      "wp": [
+        "2244"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2021/07/Led-Videotron-Ilusi-Anamorphic.jpg",
+      "original_sha256": "7ab847b825e7b4d8820ca2af6a6eee4fc887802fd1f38121e90cf75ce7518a7f",
+      "uses": [
+        "News",
+        "301"
+      ]
+    },
+    {
+      "path": "imported/7d2b3589-abe9-5e4d-8eba-7bd5dffabc53.jpg",
+      "sha256": "3fcecf179492c803c9593a47807fe3dfe9e73c43fef60b99ffe0ccf9468d844f",
+      "mime": "image/jpeg",
+      "bytes": 84656,
+      "storage": "de5cbd165f11ee5500af0ea214a32f916134b4030aad88b9982183a326dae0ef",
+      "wp": [
+        "2257"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2021/08/hanan-attaki-meteora-1.jpg",
+      "original_sha256": "3fcecf179492c803c9593a47807fe3dfe9e73c43fef60b99ffe0ccf9468d844f",
+      "uses": [
+        "News",
+        "301"
+      ]
+    },
+    {
+      "path": "imported/dab1c1b5-6e3b-5b80-8713-52ab0bc5ce85.jpg",
+      "sha256": "803f2a7a0234179ce77a0a4ea7fc90be685062195ff0435f13ea0e7f8899718a",
+      "mime": "image/jpeg",
+      "bytes": 106635,
+      "storage": "e20a047651b5ccff62e3687b5744ef95f3cf9df546c676e33e3dc11c46cd09bf",
+      "wp": [
+        "2257"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2021/08/hanan-attaki-meteora-2.jpg",
+      "original_sha256": "803f2a7a0234179ce77a0a4ea7fc90be685062195ff0435f13ea0e7f8899718a",
+      "uses": [
+        "News",
+        "301"
+      ]
+    },
+    {
+      "path": "imported/188b07b4-39f2-5843-8b3a-87bddb16d1cb.jpg",
+      "sha256": "20d3a161062c0401588c30b66877a16f23746335c2e94fede67a34e37b14c33e",
+      "mime": "image/jpeg",
+      "bytes": 110126,
+      "storage": "617313a333a2764ac82b86074355cdf393409af27522a4f8d54d4f221586c6ee",
+      "wp": [
+        "2257"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2021/08/hanan-attaki-meteora-3.jpg",
+      "original_sha256": "20d3a161062c0401588c30b66877a16f23746335c2e94fede67a34e37b14c33e",
+      "uses": [
+        "News",
+        "301"
+      ]
+    },
+    {
+      "path": "imported/3b5f17fb-b864-570b-869f-98bac4474d3d.jpg",
+      "sha256": "cc3a3371e2829ad17b789e3d1074308556a76c289c1229bd3bffe17a31a96388",
+      "mime": "image/jpeg",
+      "bytes": 78524,
+      "storage": "9f63eef5e91638e67d2d4ccaaf5579d1f9e79ef8f51450b8b983583f8ca242f9",
+      "wp": [
+        "2257"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2021/08/hanan-attaki-meteora-4.jpg",
+      "original_sha256": "cc3a3371e2829ad17b789e3d1074308556a76c289c1229bd3bffe17a31a96388",
+      "uses": [
+        "News",
+        "301"
+      ]
+    },
+    {
+      "path": "imported/88e05d6b-714d-5c1d-8ca4-10d5aa483be9.jpeg",
+      "sha256": "1f3019c48c7dbaa5b88235a85fa2469e2d992ee30fadcec58cc0f7095a7e693d",
+      "mime": "image/jpeg",
+      "bytes": 137126,
+      "storage": "300fbd033582a4a7fda54a54a280a03aea0ee1d2b8422d685c49085816d0e126",
+      "wp": [
+        "2273"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2021/09/sebelum-pencucian-led.jpeg",
+      "original_sha256": "1f3019c48c7dbaa5b88235a85fa2469e2d992ee30fadcec58cc0f7095a7e693d",
+      "uses": [
+        "News",
+        "301"
+      ]
+    },
+    {
+      "path": "imported/40519d22-bda0-5ee2-8775-d80020b711c8.jpeg",
+      "sha256": "79f55847bb81309a742660302b6e0e141104decd93f76d9f77e7ca9d13263238",
+      "mime": "image/jpeg",
+      "bytes": 138226,
+      "storage": "54c6330489f7eb2e4561b977fa63c27c87e65f382ef11faa389e43053edd4dda",
+      "wp": [
+        "2273"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2021/09/proses-pencucian-led.jpeg",
+      "original_sha256": "79f55847bb81309a742660302b6e0e141104decd93f76d9f77e7ca9d13263238",
+      "uses": [
+        "News",
+        "301"
+      ]
+    },
+    {
+      "path": "imported/ae97a6e6-b982-575c-8ca2-790157d85cf7.jpeg",
+      "sha256": "091a44656618a0b50a076f8e70adf2f30d1f95904157acf1b87ca4e2328f6dbb",
+      "mime": "image/jpeg",
+      "bytes": 114455,
+      "storage": "f164c8060cd5d6283dc274725423816ed80c0c85b835c320518089f799ad762e",
+      "wp": [
+        "2273"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2021/09/sesudah-pencucian-led.jpeg",
+      "original_sha256": "091a44656618a0b50a076f8e70adf2f30d1f95904157acf1b87ca4e2328f6dbb",
+      "uses": [
+        "News",
+        "301"
+      ]
+    },
+    {
+      "path": "imported/5ca1db1d-e98c-5447-8140-7ae29e279b71.jpg",
+      "sha256": "b80910f04d3f9a7c246a1b72e5df43c08c81910ceef8e821431b2568a7f557c9",
+      "mime": "image/jpeg",
+      "bytes": 124803,
+      "storage": "867cab17eb915a61dd0c30e493b20f163ea6cb99809bd0c85657f7a8fdb51847",
+      "wp": [
+        "2300"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2021/09/Monitoring-1.jpg",
+      "original_sha256": "b80910f04d3f9a7c246a1b72e5df43c08c81910ceef8e821431b2568a7f557c9",
+      "uses": [
+        "News",
+        "301"
+      ]
+    },
+    {
+      "path": "imported/f9fb0401-fd7a-5a88-8530-e16133aa7b5c.jpg",
+      "sha256": "156b66e954087698a1264344613280812fa8efc816b639a5df040dc859af2378",
+      "mime": "image/jpeg",
+      "bytes": 94076,
+      "storage": "0948a9941c225f1be09aa6a25d6f945e4dbc1152b977e561e3f58341fc2b3324",
+      "wp": [
+        "2300"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2021/09/Monitoring-3.jpg",
+      "original_sha256": "156b66e954087698a1264344613280812fa8efc816b639a5df040dc859af2378",
+      "uses": [
+        "News",
+        "301"
+      ]
+    },
+    {
+      "path": "imported/79d5b66f-ff98-5cd0-8015-b52e8832c360.jpg",
+      "sha256": "0139b17ff40b01eb53166799ee63641286770ef03497332920a730899b168858",
+      "mime": "image/jpeg",
+      "bytes": 91518,
+      "storage": "f5ff140a58b1dc5aac65b8a8a840936f8c9783206e999a0dc70a6971b641ef34",
+      "wp": [
+        "2312"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2021/09/brochure-icon-play-2-1-1.jpg",
+      "original_sha256": "0139b17ff40b01eb53166799ee63641286770ef03497332920a730899b168858",
+      "uses": [
+        "News",
+        "301"
+      ]
+    },
+    {
+      "path": "imported/1212059e-537f-5eec-82d3-cde8d8bc0019.mp4",
+      "sha256": "d7ae929a972bf5373e40bb39c41dcc9c034c92c16a1c40befcb7d9c375f23453",
+      "mime": "video/mp4",
+      "bytes": 1718010,
+      "storage": "ac6cef43efa486a492818ecd4700ee57d50a260bfd2446b5862d1a9de34e7431",
+      "wp": [
+        "2323"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2021/09/Menkominfo-2021.mp4",
+      "original_sha256": "d7ae929a972bf5373e40bb39c41dcc9c034c92c16a1c40befcb7d9c375f23453",
+      "uses": [
+        "News",
+        "301"
+      ]
+    },
+    {
+      "path": "imported/ce6e38ff-c254-5b6f-8af3-245e0b22de34.jpg",
+      "sha256": "43002263581e6297ae29feb108c82a1222e4159d51c3ad6fbaa639d19660f16f",
+      "mime": "image/jpeg",
+      "bytes": 67063,
+      "storage": "b8ef326b5a45c2e34f7db55bff534f24ae50fad34e12cff34877aaf9fbd3edcc",
+      "wp": [
+        "2323"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2021/09/Menkominfo-2021.jpg",
+      "original_sha256": "43002263581e6297ae29feb108c82a1222e4159d51c3ad6fbaa639d19660f16f",
+      "uses": [
+        "News",
+        "301"
+      ]
+    },
+    {
+      "path": "imported/8436e8f4-4ee2-5d03-8228-0909b1d7372b.jpg",
+      "sha256": "f9a08d313e6b5062b3c1ed182d5ef436cee54d09c71c4f54b546b7c068685fce",
+      "mime": "image/jpeg",
+      "bytes": 96793,
+      "storage": "1f58eccc5b9890582444b557ee3ac4e3ce39b71905cac30df6b331df608a07ca",
+      "wp": [
+        "2345"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2021/10/Rakernas-BRI-2021-1.jpg",
+      "original_sha256": "f9a08d313e6b5062b3c1ed182d5ef436cee54d09c71c4f54b546b7c068685fce",
+      "uses": [
+        "News",
+        "301"
+      ]
+    },
+    {
+      "path": "imported/14e61c62-fbd7-5909-81f7-0ec4b67de3e5.jpg",
+      "sha256": "f765409370cb2efc87ab053928f162b02fdfdbddf7b06904d477627a7ae6f76d",
+      "mime": "image/jpeg",
+      "bytes": 81076,
+      "storage": "ba8c5c3938cbbdf09653bf720aef41f8b4c8457e6ca28140fa79430dd18c488a",
+      "wp": [
+        "2345"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2021/10/Rakernas-BRI-2021-3.jpg",
+      "original_sha256": "f765409370cb2efc87ab053928f162b02fdfdbddf7b06904d477627a7ae6f76d",
+      "uses": [
+        "News",
+        "301"
+      ]
+    },
+    {
+      "path": "imported/4d22a1f0-b15e-5a9d-84f3-836d4ce0aa1e.jpg",
+      "sha256": "c790787e56d604795f5e5b4c949272927f5074cbd016ac2be9387d682a390259",
+      "mime": "image/jpeg",
+      "bytes": 86077,
+      "storage": "c23e5a479ea43446ff9bc376a2045e64f1e7263f974a925cc1ac1d1039a20082",
+      "wp": [
+        "2345"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2021/10/Rakernas-BRI-2021-2.jpg",
+      "original_sha256": "c790787e56d604795f5e5b4c949272927f5074cbd016ac2be9387d682a390259",
+      "uses": [
+        "News",
+        "301"
+      ]
+    },
+    {
+      "path": "imported/a16726bf-c84d-529d-8362-83e46d66c4d9.jpg",
+      "sha256": "d52b9fa4488fc990806edf63e554954872ceee779cfdf117239d9f063d3f3cca",
+      "mime": "image/jpeg",
+      "bytes": 211854,
+      "storage": "f2f22cab3ea2e098385992d7f6359cd22609d86d300de6aa473fd6b75700ac10",
+      "wp": [
+        "55077",
+        "55027",
+        "2355"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2021/10/Weave-Connect-1.jpg",
+      "original_sha256": "d52b9fa4488fc990806edf63e554954872ceee779cfdf117239d9f063d3f3cca",
+      "uses": [
+        "News",
+        "301"
+      ]
+    },
+    {
+      "path": "imported/92e46722-95e3-5bf9-8162-e97685243412.jpg",
+      "sha256": "420660a7aea60fabb88fcd622367427d296019761d2c0c433b4d0278d02bb542",
+      "mime": "image/jpeg",
+      "bytes": 120114,
+      "storage": "d11d9f788d14b346f6cc3ff8b6e8f8e7271f6cfacc9923bffd9d42ebaf9f13c4",
+      "wp": [
+        "55077",
+        "55027",
+        "2355"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2021/10/Weave-Connect-3.jpg",
+      "original_sha256": "420660a7aea60fabb88fcd622367427d296019761d2c0c433b4d0278d02bb542",
+      "uses": [
+        "News",
+        "301"
+      ]
+    },
+    {
+      "path": "imported/36c7b299-7b62-5bde-8f80-613d27ebeb29.jpg",
+      "sha256": "0d39842823e33a3da71f63e8bfb7962946854a7266c74554f344e3e41babb90c",
+      "mime": "image/jpeg",
+      "bytes": 192961,
+      "storage": "f75208129f16ae232d441449b23eff0baf2e04498177f7179c0107226855f9c8",
+      "wp": [
+        "55077",
+        "2355"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2021/10/Weave-Connect-2.jpg",
+      "original_sha256": "0d39842823e33a3da71f63e8bfb7962946854a7266c74554f344e3e41babb90c",
+      "uses": [
+        "News",
+        "301"
+      ]
+    },
+    {
+      "path": "imported/b591a2c7-defe-5ec4-8e74-324c941daf22.jpg",
+      "sha256": "af9b0dcc9b46141a543157bb381799a78d0ff252ac99c38c1279b8e1976527d8",
+      "mime": "image/jpeg",
+      "bytes": 56620,
+      "storage": "43b4f709124cd61346effcdb1cb815f439bd52c4cd504632441f224e5675227a",
+      "wp": [
+        "2375"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2022/01/cover_image_1639147303.jpg.760x400_q85_crop_upscale.jpg",
+      "original_sha256": "af9b0dcc9b46141a543157bb381799a78d0ff252ac99c38c1279b8e1976527d8",
+      "uses": [
+        "News",
+        "301"
+      ]
+    },
+    {
+      "path": "imported/4b90bc8b-2800-5229-8d0f-b81b4baf80bc.jpeg",
+      "sha256": "a38e8c5c094c3cdd526e3287e05c64c45f7b42ee6d2d6343a8cb03860c11aec9",
+      "mime": "image/jpeg",
+      "bytes": 115796,
+      "storage": "165e1b86d54820b32720265eda7ddcb50bdf89c67b421a3a8a8f769020f46b50",
+      "wp": [
+        "54695"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2022/06/Main-Gate-Bandara-Halim-Perdana-Kusuma.jpeg",
+      "original_sha256": "a38e8c5c094c3cdd526e3287e05c64c45f7b42ee6d2d6343a8cb03860c11aec9",
+      "uses": [
+        "301"
+      ]
+    },
+    {
+      "path": "imported/142c54e6-349a-5d91-8f28-02a6740a3d33.jpeg",
+      "sha256": "81e610f4783b1740ea3263a2cb9fee3fc8b77b07de704a6c298e698132f2b69b",
+      "mime": "image/jpeg",
+      "bytes": 84666,
+      "storage": "a7681f59c1df85ecd1c052c921ced9e21130659f0d3708361d7f4dd2fa0aa47e",
+      "wp": [
+        "54702"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2022/06/T-Tower.jpeg",
+      "original_sha256": "81e610f4783b1740ea3263a2cb9fee3fc8b77b07de704a6c298e698132f2b69b",
+      "uses": [
+        "301"
+      ]
+    },
+    {
+      "path": "imported/8471fdd4-2a32-543e-83e4-ca83b871a9ec.jpeg",
+      "sha256": "f993144084d5c06201ce846d72a15ee7b83bcd685fb5e3ec36067a82dbb17727",
+      "mime": "image/jpeg",
+      "bytes": 98388,
+      "storage": "6100585807e59fd1f1b29edf457e5c83159bc2ded34624d193499bb8f40c72f1",
+      "wp": [
+        "55003",
+        "54707"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2022/06/Pemkab-Bojonegoro.jpeg",
+      "original_sha256": "f993144084d5c06201ce846d72a15ee7b83bcd685fb5e3ec36067a82dbb17727",
+      "uses": [
+        "News",
+        "301"
+      ]
+    },
+    {
+      "path": "imported/4cede198-62d1-5498-8736-45aa6a6449ae.jpg",
+      "sha256": "680a9ee89246d56df46c2949970267d7ab5c6344a0b787a0af9c44c8c2afe97b",
+      "mime": "image/jpeg",
+      "bytes": 100076,
+      "storage": "e73c9cbd58830af1f5eebea33a3f994103dc920538f3392228f055ac16625002",
+      "wp": [
+        "54710"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2022/06/Totem-Minitron-Palembang.jpg",
+      "original_sha256": "680a9ee89246d56df46c2949970267d7ab5c6344a0b787a0af9c44c8c2afe97b",
+      "uses": [
+        "301"
+      ]
+    },
+    {
+      "path": "imported/2dba363e-116c-59d0-8d10-0c9f1f03f813.jpeg",
+      "sha256": "3b6c7665e5f507ca2acb7ef60c20a4c1c131d62e3099b90ed64d054edf5582a7",
+      "mime": "image/jpeg",
+      "bytes": 108529,
+      "storage": "e86cb61dd02c6716ab11ef48f6ccaeeee6e2c41c970fc9498b12dc30093aa5ef",
+      "wp": [
+        "54716"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2022/06/LED-P3.9-Pesona-Square-Mall.jpeg",
+      "original_sha256": "3b6c7665e5f507ca2acb7ef60c20a4c1c131d62e3099b90ed64d054edf5582a7",
+      "uses": [
+        "301"
+      ]
+    },
+    {
+      "path": "imported/338c0ab1-16d3-59cb-88b0-d814eb7bfaf5.jpeg",
+      "sha256": "b6b604ccd5845c6ad3439d3cff40c162906e7bd732bfa568d2b2a918f130413f",
+      "mime": "image/jpeg",
+      "bytes": 92677,
+      "storage": "ae6367a00cafcd10e7984eb6100e34f23d710a199d349c8d81221c24002eb79e",
+      "wp": [
+        "54721"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2022/06/MATAHARI-DEPT-STORE-KARAWACI.jpeg",
+      "original_sha256": "b6b604ccd5845c6ad3439d3cff40c162906e7bd732bfa568d2b2a918f130413f",
+      "uses": [
+        "301"
+      ]
+    },
+    {
+      "path": "imported/a54342f6-80f3-5058-8c2c-6532fc03bf80.jpeg",
+      "sha256": "52da1d406d7a8b654a652e5c3ae187f8650aa56f0bc350f6bde88376ecf409f8",
+      "mime": "image/jpeg",
+      "bytes": 259677,
+      "storage": "9d54eb736e8b9429b449f629369461e662abe96a0db278ce3bc6491a4f55b4a1",
+      "wp": [
+        "55027",
+        "54727"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2022/06/LED-Videotron-Rental-Paskal-23-Bandung.jpeg",
+      "original_sha256": "52da1d406d7a8b654a652e5c3ae187f8650aa56f0bc350f6bde88376ecf409f8",
+      "uses": [
+        "News",
+        "301"
+      ]
+    },
+    {
+      "path": "imported/04a71ddf-5c4a-5533-80df-8aafd32a5dda.jpeg",
+      "sha256": "7105b11f03ff0f9902c61b0894f51426a453a8ad4b92753bf10986eaa960d82e",
+      "mime": "image/jpeg",
+      "bytes": 172340,
+      "storage": "a005c445855ef489625c16254ee22bedefa5fec325cf5521c26387304f473bf9",
+      "wp": [
+        "54732"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2022/06/Lightbox-Indoor-Railink-Sudirman.jpeg",
+      "original_sha256": "7105b11f03ff0f9902c61b0894f51426a453a8ad4b92753bf10986eaa960d82e",
+      "uses": [
+        "301"
+      ]
+    },
+    {
+      "path": "imported/f07b328c-813a-5c71-8c9d-51b4c2167b6c.jpeg",
+      "sha256": "e9a75b10159dd414eae20a174bf860a221c45f6b074e0705ee5f01499e87dcee",
+      "mime": "image/jpeg",
+      "bytes": 43427,
+      "storage": "49802d8996d3130efe671c7d154f8ab1628f8b0a56cb62dafb7c315fbaca0389",
+      "wp": [
+        "54738"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2022/06/Shopsign-Toko-Taurus-Braga-Bandung.jpeg",
+      "original_sha256": "e9a75b10159dd414eae20a174bf860a221c45f6b074e0705ee5f01499e87dcee",
+      "uses": [
+        "301"
+      ]
+    },
+    {
+      "path": "imported/b135a1a3-4794-58d8-8654-74dddb37a7af.jpg",
+      "sha256": "71b37411fab115ed9a5101fe63a6a1cb96e9e2e5c7a7eb39454035fabe5fbd21",
+      "mime": "image/jpeg",
+      "bytes": 93031,
+      "storage": "df21c68b66f5cb90f8536fc94ea4cd6f449d5f8f68f521fb2dcfd1ff21047c15",
+      "wp": [
+        "54924"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2022/06/LED-Rental-P3.9-event-dynamix-tasikmalaya.jpg",
+      "original_sha256": "71b37411fab115ed9a5101fe63a6a1cb96e9e2e5c7a7eb39454035fabe5fbd21",
+      "uses": [
+        "301"
+      ]
+    },
+    {
+      "path": "imported/46611fcd-a7d7-5281-87f1-b96f2c2c5fc6.jpg",
+      "sha256": "5b113ca319f48912d14bf1ff680e72deb35d940d25a3f6d3c6efebe698cf8cf9",
+      "mime": "image/jpeg",
+      "bytes": 67265,
+      "storage": "5ad6554bceaa9fb9fcd6039362a438fed9cfda9716bb91178774d2f255ea3293",
+      "wp": [
+        "54929"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2022/06/Bank-BPD-DIY-LED-Indoor-P2.5.jpg",
+      "original_sha256": "5b113ca319f48912d14bf1ff680e72deb35d940d25a3f6d3c6efebe698cf8cf9",
+      "uses": [
+        "301"
+      ]
+    },
+    {
+      "path": "imported/f80e0ae1-b352-536f-8975-9feb58f47f37.jpeg",
+      "sha256": "53ed7cec5ae1bd87734d66a2296d23e0d7190d89657e1946e9283d716b5f0ab0",
+      "mime": "image/jpeg",
+      "bytes": 170183,
+      "storage": "3bcec2030b684a9dd7dc15cef3182fbdbf198106189d1a01af5a46c59ddd0207",
+      "wp": [
+        "54934"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2022/06/Indoor-LED-P3.9-Bandara-soekarno-Hatta-T2.jpeg",
+      "original_sha256": "53ed7cec5ae1bd87734d66a2296d23e0d7190d89657e1946e9283d716b5f0ab0",
+      "uses": [
+        "301"
+      ]
+    },
+    {
+      "path": "imported/a1d3c556-1e65-5b31-84f4-7dc26d412606.jpeg",
+      "sha256": "632c883abe4993ba9a60bf77d966f7c4b780973f7ca54fe487d475962ed1520c",
+      "mime": "image/jpeg",
+      "bytes": 93044,
+      "storage": "c6fb0a63aa241d912c11ebda5d1b9089a9c53f808688a31464ff71fe586422de",
+      "wp": [
+        "54940"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2022/06/Gedung-DPR-MPR-LED-Indoor.jpeg",
+      "original_sha256": "632c883abe4993ba9a60bf77d966f7c4b780973f7ca54fe487d475962ed1520c",
+      "uses": [
+        "301"
+      ]
+    },
+    {
+      "path": "imported/3db3e3e3-9d36-5545-8b71-fb5263f6104c.jpeg",
+      "sha256": "276c983cd8965744d3e9b7a0a93ef22304b2d8016ded1f81adec5325ed4681e1",
+      "mime": "image/jpeg",
+      "bytes": 132509,
+      "storage": "9adb8a21a945a7fb1c496a8aa0406f61d45f84632d43ea1e4c6fc669954113cc",
+      "wp": [
+        "54945"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2022/06/Bank-BPD-DIY.jpeg",
+      "original_sha256": "276c983cd8965744d3e9b7a0a93ef22304b2d8016ded1f81adec5325ed4681e1",
+      "uses": [
+        "301"
+      ]
+    },
+    {
+      "path": "imported/a812e0f4-926b-5d7f-84f0-414a455bfaea.jpeg",
+      "sha256": "faaf6d3d15a23b981cd24a49c3b66f698d7a4129a08fa3ea1f96c069f1c5b256",
+      "mime": "image/jpeg",
+      "bytes": 134082,
+      "storage": "ebc9cc658817aa4cda7d243469da827fb0e9854f21d40a28a2cfab6dbe79b604",
+      "wp": [
+        "54950"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2022/06/Display-Booth.jpeg",
+      "original_sha256": "faaf6d3d15a23b981cd24a49c3b66f698d7a4129a08fa3ea1f96c069f1c5b256",
+      "uses": [
+        "301"
+      ]
+    },
+    {
+      "path": "imported/ec346437-ed39-5b1c-8e19-bcac66977284.jpeg",
+      "sha256": "477ada0aa26e354fe58c825217116566cc9be3db998ec65184e4e0ef3d34f731",
+      "mime": "image/jpeg",
+      "bytes": 33010,
+      "storage": "703a68819ec920e1a6991455bc634cf36cab66dc82bfe51ba35e0db464b6ebcb",
+      "wp": [
+        "54955"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2022/06/Lightbox-Outdoor.jpeg",
+      "original_sha256": "477ada0aa26e354fe58c825217116566cc9be3db998ec65184e4e0ef3d34f731",
+      "uses": [
+        "301"
+      ]
+    },
+    {
+      "path": "imported/5b2c0e2a-8044-5b80-8808-bb59b6e58d84.jpg",
+      "sha256": "4c792b29b50974d2d55fe22004b289541bdcb7d1db0d5ce705b7f3cec9007dfd",
+      "mime": "image/jpeg",
+      "bytes": 209105,
+      "storage": "83a491bec1564fb33df88bdb2d4271b6e242099dd27c9695a68a6dc2b4362499",
+      "wp": [
+        "55003",
+        "54961"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2022/06/Videotron-Signature-Park-Pierre-Tendean.jpg",
+      "original_sha256": "4c792b29b50974d2d55fe22004b289541bdcb7d1db0d5ce705b7f3cec9007dfd",
+      "uses": [
+        "News",
+        "301"
+      ]
+    },
+    {
+      "path": "imported/a1799307-cde4-5d7b-874a-e8c16989251a.jpeg",
+      "sha256": "a36abf6525ce0ae67e3d6cc8d8826436a156f45b64545f274cf8a2d10049c99a",
+      "mime": "image/jpeg",
+      "bytes": 233090,
+      "storage": "185de0fbe2518e3fe5acd63dfb0d40d52105cba51b6aa6a2076b467f4c4ad716",
+      "wp": [
+        "54967"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2022/06/Billboard-Paramount-Petals.jpeg",
+      "original_sha256": "a36abf6525ce0ae67e3d6cc8d8826436a156f45b64545f274cf8a2d10049c99a",
+      "uses": [
+        "301"
+      ]
+    },
+    {
+      "path": "imported/4a5ff917-6ea8-523a-8774-dfae836fe786.jpg",
+      "sha256": "29baf691bdad0b84b4eee3b1d081af1a9ce656b7bcd3f6334b7142792a593436",
+      "mime": "image/jpeg",
+      "bytes": 136691,
+      "storage": "af2a104e2ddf3ed14f1ed692470dddb090247b2ff86673704b687762145e8092",
+      "wp": [
+        "54973"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2022/08/LCD-IQOS-Plaza-Indonesia.jpg",
+      "original_sha256": "29baf691bdad0b84b4eee3b1d081af1a9ce656b7bcd3f6334b7142792a593436",
+      "uses": [
+        "301"
+      ]
+    },
+    {
+      "path": "imported/9a2c3c7b-6e3d-5cf3-8abe-ae8c466a87ee.jpeg",
+      "sha256": "0038b7602ccaf81d1e5f28a43114c8d971350cc963bdaec933b72f95a0f8926d",
+      "mime": "image/jpeg",
+      "bytes": 96697,
+      "storage": "b0bc02fadfcc5a3cd6ffa3317006743bef393978803bd22aacda1d49c9674b44",
+      "wp": [
+        "54976"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2022/08/10-JUNI-LED-BPD-DIY-SENOPATI-2.jpeg",
+      "original_sha256": "0038b7602ccaf81d1e5f28a43114c8d971350cc963bdaec933b72f95a0f8926d",
+      "uses": [
+        "301"
+      ]
+    },
+    {
+      "path": "imported/c5fb0201-4b9a-5fa2-849f-d747947ba0f0.jpg",
+      "sha256": "c6a89762b558a59b205ce435c371fe834b8ed036af22ea6c5f32386e6e2684ef",
+      "mime": "image/jpeg",
+      "bytes": 104975,
+      "storage": "6173407cbec92a2131a91af2dd50334ae80d3a1605bf7cb24879c561352e9a3b",
+      "wp": [
+        "54982"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2022/08/Simpang-Lima-Semarang.jpg",
+      "original_sha256": "c6a89762b558a59b205ce435c371fe834b8ed036af22ea6c5f32386e6e2684ef",
+      "uses": [
+        "301"
+      ]
+    },
+    {
+      "path": "imported/09f91a60-4b23-57f0-8a74-f538d5540827.jpg",
+      "sha256": "e7acd93552fd923e4e05d19e21470a6504f507dde6e8e062672bb1d71444017a",
+      "mime": "image/jpeg",
+      "bytes": 106066,
+      "storage": "1fa25960bfe0f031d5d8ab5c5c140726bfa71f5db5dcf0002aae81d99b752ab1",
+      "wp": [
+        "54990"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2022/08/RS-EMC-Pekayon.jpg",
+      "original_sha256": "e7acd93552fd923e4e05d19e21470a6504f507dde6e8e062672bb1d71444017a",
+      "uses": [
+        "301"
+      ]
+    },
+    {
+      "path": "imported/b956c461-0efa-5deb-8a08-1fb785e238e8.jpg",
+      "sha256": "cd42146eb290a063ec15c0618c71a478f30f66af9edb272a1136b7083a812d60",
+      "mime": "image/jpeg",
+      "bytes": 132921,
+      "storage": "beac91872adb6165418e71c2e92644fe9e271ae7fef26cc5cc04488ff382a6fb",
+      "wp": [
+        "54995"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2022/08/RS-EMC-Alam-Sutera.jpg",
+      "original_sha256": "cd42146eb290a063ec15c0618c71a478f30f66af9edb272a1136b7083a812d60",
+      "uses": [
+        "301"
+      ]
+    },
+    {
+      "path": "imported/da7b4c07-84ce-507d-8caa-ba222b1e2f90.jpg",
+      "sha256": "3279db7d4e4e20bc9b69e81d8c3f38f40eac3f73a999c12429d66dc759337df1",
+      "mime": "image/jpeg",
+      "bytes": 269314,
+      "storage": "7dae6b9aa1c8fb6e7e62e9c66ddeadf5c0c4d89821797660e8a434723025de41",
+      "wp": [
+        "55011"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2022/10/digital-signage-1.jpg",
+      "original_sha256": "3279db7d4e4e20bc9b69e81d8c3f38f40eac3f73a999c12429d66dc759337df1",
+      "uses": [
+        "News",
+        "301"
+      ]
+    },
+    {
+      "path": "imported/55ff10aa-4c4d-534f-8c7f-53ff6e27fd02.webp",
+      "sha256": "7167c6ecf03ca72519e7b195368dbb51ebce14f2451b9590472764ef6c73703d",
+      "mime": "image/webp",
+      "bytes": 178566,
+      "storage": "940271a7399017e1b2d7e6c5804d88a75f41f8d89d5993bbf9dc77427ca3f120",
+      "wp": [
+        "55018"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2022/10/workaholic.jpg",
+      "original_sha256": "334d3907d45e52ab449baeef4ebd0745dee96c83e66fda00bb6a448bad24651f",
+      "uses": [
+        "News"
+      ]
+    },
+    {
+      "path": "imported/90f4ce07-cb8f-5c19-89a5-0ecb80165487.jpg",
+      "sha256": "950c2eb10ac2273c65fe15378b52fc361dd1e2caa90544fa33af8c32bf5c75ab",
+      "mime": "image/jpeg",
+      "bytes": 576168,
+      "storage": "1b7a63f04194f4f020b08003db5dfd1a48103ab4bf7c051bd6267d98f2479644",
+      "wp": [
+        "55046"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2022/11/times-square-ga7ed8aab3_1280.jpg",
+      "original_sha256": "950c2eb10ac2273c65fe15378b52fc361dd1e2caa90544fa33af8c32bf5c75ab",
+      "uses": [
+        "News",
+        "301"
+      ]
+    },
+    {
+      "path": "imported/2da52193-20d1-56bf-8297-e3997abd7f98.jpg",
+      "sha256": "0626e1bb0d61850d7eacae65d0ba09e733ab38cceb61312dc28e429f820fcbfd",
+      "mime": "image/jpeg",
+      "bytes": 77379,
+      "storage": "df3dddb58bfa98c9b3a1bfa9f3a61e1c22716d0baa656192ec41d6202b5aff0f",
+      "wp": [
+        "55052"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2022/11/cover_image_1667311224.jpg.760x400_q85_crop_upscale.jpg",
+      "original_sha256": "0626e1bb0d61850d7eacae65d0ba09e733ab38cceb61312dc28e429f820fcbfd",
+      "uses": [
+        "News",
+        "301"
+      ]
+    },
+    {
+      "path": "imported/89c38d1c-32c1-552a-801f-34353ee26ebf.jpg",
+      "sha256": "a57fa876b90e629b97041480f4b208239cbcfb95d331fc6fbf0d6303a5eaf5a6",
+      "mime": "image/jpeg",
+      "bytes": 163838,
+      "storage": "02c70f358d42148c05fa68a2cb4a06605846ac5b9e64aec3d1777141637d8f75",
+      "wp": [
+        "55077"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2025/02/img-DNFj1dSGIdIghrLEQViU6.jpg",
+      "original_sha256": "a57fa876b90e629b97041480f4b208239cbcfb95d331fc6fbf0d6303a5eaf5a6",
+      "uses": [
+        "301"
+      ]
+    },
+    {
+      "path": "imported/f0ed56b0-a7b8-5064-8b59-0baecb3d6454.png",
+      "sha256": "028495c5b30752a733145287f16bcc2ba4bc2cdfe268afca7706eb9e9f308dc2",
+      "mime": "image/png",
+      "bytes": 837526,
+      "storage": "822e426c34e905cc396696733a3f42e99bc3c4bb3e69e52bf59b9f23a9d5f09f",
+      "wp": [
+        "55092"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2025/02/015e3431-1e40-47dd-ba47-86a0800e092d.png",
+      "original_sha256": "028495c5b30752a733145287f16bcc2ba4bc2cdfe268afca7706eb9e9f308dc2",
+      "uses": [
+        "News",
+        "301"
+      ]
+    },
+    {
+      "path": "imported/9d9c0ab7-6092-5ecc-8c79-214b59d01af6.jpg",
+      "sha256": "0c9caae5326f993ccca2979d7cabbaa05ea413766a6aa27126d28a4249a49b9f",
+      "mime": "image/jpeg",
+      "bytes": 209448,
+      "storage": "591bb67831d518e895e3aa57870646d0f60501f55aa6bc1dabd6f0ace3da57b8",
+      "wp": [
+        "55125"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2025/02/img-N3C9ao5ZNhzzW7YkMFALv.jpg",
+      "original_sha256": "0c9caae5326f993ccca2979d7cabbaa05ea413766a6aa27126d28a4249a49b9f",
+      "uses": [
+        "News",
+        "301"
+      ]
+    },
+    {
+      "path": "imported/43875731-ae94-50c4-8cf9-5f0b4e33ea75.png",
+      "sha256": "58cb351fe6c8bf095c749446622926297809c6028ed80929d3c4d725b50a1f70",
+      "mime": "image/png",
+      "bytes": 1299322,
+      "storage": "4ce70cc0d0880234bca0c7e355066368f2e75a9a9e5c13f05e6704ee54b5eb09",
+      "wp": [
+        "55138"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2025/02/image.png",
+      "original_sha256": "58cb351fe6c8bf095c749446622926297809c6028ed80929d3c4d725b50a1f70",
+      "uses": [
+        "News",
+        "301"
+      ]
+    },
+    {
+      "path": "imported/d286eda2-c3aa-5af9-8d02-f8f2328629d3.jpeg",
+      "sha256": "e6f8a2b0201e914fb673f9c0626d4f7487020b90c93240f256bef2094d690503",
+      "mime": "image/jpeg",
+      "bytes": 107861,
+      "storage": "444df09a67393c47f9cce6087f88ebf7d987c101cb96364cd60e029cba96dd14",
+      "wp": [
+        "55149"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2025/02/WhatsApp-Image-2025-02-21-at-15.38.59.jpeg",
+      "original_sha256": "e6f8a2b0201e914fb673f9c0626d4f7487020b90c93240f256bef2094d690503",
+      "uses": [
+        "301"
+      ]
+    },
+    {
+      "path": "imported/529682d3-1cb0-5d67-8164-52b60abd1c15.jpg",
+      "sha256": "4cb0460077967527ded65b5551ade593d0f6990501410cb90eb812d2fd5b60cb",
+      "mime": "image/jpeg",
+      "bytes": 326779,
+      "storage": "7196946bfaabfc485848bcbeed8c285f2b9c9f2286dfd0cfbf36b5873eebe015",
+      "wp": [
+        "55172"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2025/02/ooh-1.jpg",
+      "original_sha256": "4cb0460077967527ded65b5551ade593d0f6990501410cb90eb812d2fd5b60cb",
+      "uses": [
+        "News",
+        "301"
+      ]
+    },
+    {
+      "path": "imported/7244e625-6c1c-515e-821a-1b4ae6a0085f.png",
+      "sha256": "1cb7c0af4f43921380a88dc5c79725cffe04695220940c7cd354ce30f15de149",
+      "mime": "image/png",
+      "bytes": 1446735,
+      "storage": "5743e9224da17dd9825b59b8f02268efe7d4239990fa82489760c42635eb6dfb",
+      "wp": [
+        "55179"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2025/02/image-1.png",
+      "original_sha256": "1cb7c0af4f43921380a88dc5c79725cffe04695220940c7cd354ce30f15de149",
+      "uses": [
+        "News",
+        "301"
+      ]
+    },
+    {
+      "path": "imported/318e244d-5e1b-55ae-8fa2-afbae309703e.webp",
+      "sha256": "bb7ea7828bcf25c0ae0b7378fb71372da26dfa8b6672f292da2dc6c94128b9a6",
+      "mime": "image/webp",
+      "bytes": 114848,
+      "storage": "5e255a74bbc2eb0b8b8b0e35102189b5c3b888b2c4f9494b49d6d50d44bc3229",
+      "wp": [
+        "55192"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2025/02/Revisi-Logo-01.png",
+      "original_sha256": "d000779298fa4a466d0f27c20e89b33600de43a31ecf10b894468d2991c9093c",
+      "uses": [
+        "News"
+      ]
+    },
+    {
+      "path": "imported/fc30599d-f361-58b8-8677-7533cb467457.jpeg",
+      "sha256": "f2b24b0a9bbe5406130601569396d7c39a2781dadec6d6a114a9bb7c27c0631d",
+      "mime": "image/jpeg",
+      "bytes": 136746,
+      "storage": "f7b427b49a276e96dfd939c87a5db23ef5a78845b47f0918acf431a1c0a66d17",
+      "wp": [
+        "55192"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2025/02/WhatsApp-Image-2025-02-22-at-04.48.10.jpeg",
+      "original_sha256": "f2b24b0a9bbe5406130601569396d7c39a2781dadec6d6a114a9bb7c27c0631d",
+      "uses": [
+        "News",
+        "301"
+      ]
+    },
+    {
+      "path": "imported/5a61ae46-416c-57c4-8572-8dd11c59ee75.jpeg",
+      "sha256": "cb88112baf88b2a1523a168370ad86693b557e648e11d48b54bd9c81ab27a9aa",
+      "mime": "image/jpeg",
+      "bytes": 286614,
+      "storage": "8899704b1bfab576baf4759a37de8d73d031de471b385f4ffe572f78a3d3187a",
+      "wp": [
+        "55205"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2025/02/WhatsApp-Image-2025-02-22-at-04.48.09-2.jpeg",
+      "original_sha256": "cb88112baf88b2a1523a168370ad86693b557e648e11d48b54bd9c81ab27a9aa",
+      "uses": [
+        "News",
+        "301"
+      ]
+    },
+    {
+      "path": "imported/2293a7b7-4bb6-5eab-850f-4fd184218518.jpg",
+      "sha256": "0cf409e5492ef169ff54d0f5909063a0072ba3bc7f16cdd1cc26907de2090065",
+      "mime": "image/jpeg",
+      "bytes": 79714,
+      "storage": "0cf23461f46948754ce0bb05be8ce2a4f23377e564338da233da2d103979375b",
+      "wp": [
+        "55212"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2025/03/Gambar-WhatsApp-2025-02-12-pukul-11.44.40_7ff54917.jpg",
+      "original_sha256": "0cf409e5492ef169ff54d0f5909063a0072ba3bc7f16cdd1cc26907de2090065",
+      "uses": [
+        "News",
+        "301"
+      ]
+    },
+    {
+      "path": "imported/197092bd-9188-51df-8c32-950cc31b5811.jpeg",
+      "sha256": "6759f27720fe2409a030c2e00672708ce6d565bfd2eec2ec27dc8738537c1341",
+      "mime": "image/jpeg",
+      "bytes": 159500,
+      "storage": "4b1cb0436033a87120f42370291ed94f97c1789e4ccb10ce7dfb410dbd9ca566",
+      "wp": [
+        "55218"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2025/03/WhatsApp-Image-2025-02-22-at-04.48.09-1.jpeg",
+      "original_sha256": "6759f27720fe2409a030c2e00672708ce6d565bfd2eec2ec27dc8738537c1341",
+      "uses": [
+        "News",
+        "301"
+      ]
+    },
+    {
+      "path": "imported/a8fb5fce-dc75-537a-892c-8fa64c5bd518.png",
+      "sha256": "0234b92639aeb3ee15c629840ca079ef6bd336008f6e7a8c7ff012d797e89703",
+      "mime": "image/png",
+      "bytes": 171362,
+      "storage": "050f80f87ebbd093ef4b6a8ce6b7bad304bf981f125b752e72e09ff9656afe25",
+      "wp": [
+        "55225"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2025/03/Picture1.png",
+      "original_sha256": "0234b92639aeb3ee15c629840ca079ef6bd336008f6e7a8c7ff012d797e89703",
+      "uses": [
+        "News",
+        "301"
+      ]
+    },
+    {
+      "path": "imported/75db8023-6461-52d2-89b7-eaadfd27fb79.jpeg",
+      "sha256": "c91630667e25149067b20ab6e9e325dab7561653b77729eb577f65a8173d0e39",
+      "mime": "image/jpeg",
+      "bytes": 12845,
+      "storage": "61b5239eed53695d5d338d3ec469c45461d08f18d0d3739bbba7ef7ba559ad55",
+      "wp": [
+        "55249"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2025/03/image-1.jpeg",
+      "original_sha256": "c91630667e25149067b20ab6e9e325dab7561653b77729eb577f65a8173d0e39",
+      "uses": [
+        "News",
+        "301"
+      ]
+    },
+    {
+      "path": "imported/4fbf54eb-95eb-580e-8e57-dd36121729a7.webp",
+      "sha256": "796409aeceed28f8b4b7620dd0bb9a48c74872b9d29989456285d2e7bd4643af",
+      "mime": "image/webp",
+      "bytes": 113864,
+      "storage": "b9058477534c75317d75c87fd78debe798cfc89e501a8e150361f8487db30c00",
+      "wp": [
+        "55259"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2025/04/Banner-Article.jpg",
+      "original_sha256": "5276a28dec4022fd1dd4c5a316ca4ba7b44afb88451fc042ddde6aa9f6cfe28d",
+      "uses": [
+        "News"
+      ]
+    },
+    {
+      "path": "imported/43a7d26c-83c2-5dca-8c47-2ac4cc07a4c0.jpg",
+      "sha256": "31530ebcc8c9cb467811447b9d869dd251f4564755cb3ce30476a105518952dd",
+      "mime": "image/jpeg",
+      "bytes": 164623,
+      "storage": "3c4dcb5147e7f709255663b7e93641a9785f0da32863ee27e11f40f68819c19f",
+      "wp": [
+        "55267"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2025/04/IMG-20250425-WA0108-e1745892039904.jpg",
+      "original_sha256": "31530ebcc8c9cb467811447b9d869dd251f4564755cb3ce30476a105518952dd",
+      "uses": [
+        "301"
+      ]
+    },
+    {
+      "path": "imported/9869a5a4-f7e3-539c-8725-0e295cdb35c4.jpg",
+      "sha256": "8e2bb355e79a61546a100f94602d7dbaff4f416358b9b7b7382d09ce11ed2978",
+      "mime": "image/jpeg",
+      "bytes": 111656,
+      "storage": "e3a0b2c2a45b2fa31af48bb0886b161f63ce66744a7c55e8e545560b32201911",
+      "wp": [
+        "55272"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2025/04/Gambar-WhatsApp-2025-04-08-pukul-10.30.44_fca1b51d.jpg",
+      "original_sha256": "8e2bb355e79a61546a100f94602d7dbaff4f416358b9b7b7382d09ce11ed2978",
+      "uses": [
+        "301"
+      ]
+    },
+    {
+      "path": "imported/cce547d3-29ec-5550-8b7e-6bf48efae39d.jpg",
+      "sha256": "d5f3fa5b08584db3a5a5e9421b89e19b1b8707133745ef34054af4117a6a4717",
+      "mime": "image/jpeg",
+      "bytes": 368784,
+      "storage": "714a4ebe97aa42ed5afc7645fa9b63c420e1717d4535df886c124553d887ba81",
+      "wp": [
+        "55276"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2025/04/Panel-Listrik.jpg",
+      "original_sha256": "d5f3fa5b08584db3a5a5e9421b89e19b1b8707133745ef34054af4117a6a4717",
+      "uses": [
+        "News",
+        "301"
+      ]
+    },
+    {
+      "path": "imported/58c44f97-3e3f-5628-861f-e2735573c20c.png",
+      "sha256": "31c2a9d2a2822cdccbe1ba3ccfdfa86b4a849a7f1432ecdce04f4de44392b41f",
+      "mime": "image/png",
+      "bytes": 1535176,
+      "storage": "fd27943a71a24b98e057daec249360b16dab6ff3e1050ec462fbf538fb453754",
+      "wp": [
+        "55276"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2025/04/pANEL-2.png",
+      "original_sha256": "31c2a9d2a2822cdccbe1ba3ccfdfa86b4a849a7f1432ecdce04f4de44392b41f",
+      "uses": [
+        "News",
+        "301"
+      ]
+    },
+    {
+      "path": "imported/433881e5-7457-5be7-87dc-2cd3f84a4078.jpg",
+      "sha256": "93b479d0f2deee3b6355d3396b81d78f8d61b9effe120b133e571d74b43a0507",
+      "mime": "image/jpeg",
+      "bytes": 84865,
+      "storage": "3e0ab113ccb9dfa9eff6667eee593e56db9c4d75ac53c7da197884b664ca2f9c",
+      "wp": [
+        "55290"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2025/05/Power-Supply-V2.jpg",
+      "original_sha256": "93b479d0f2deee3b6355d3396b81d78f8d61b9effe120b133e571d74b43a0507",
+      "uses": [
+        "News",
+        "301"
+      ]
+    },
+    {
+      "path": "imported/89cb36e6-1e3d-55b0-835e-bf3597620d60.jpg",
+      "sha256": "ddeaab7e31e78c94ef125533c2b34c024d7e85761c85d00107643c094288483b",
+      "mime": "image/jpeg",
+      "bytes": 52921,
+      "storage": "00280d3ab97f30fc8e6fda8ebc92298914f1aa9a0abaec32a9d04e66ef17ec5d",
+      "wp": [
+        "55293"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2025/05/Panel-Listrik.jpg",
+      "original_sha256": "ddeaab7e31e78c94ef125533c2b34c024d7e85761c85d00107643c094288483b",
+      "uses": [
+        "News",
+        "301"
+      ]
+    },
+    {
+      "path": "imported/4658d454-b61c-5e4c-86bb-4860a483210f.webp",
+      "sha256": "332973bf0738d0e61bccbd17c2be6379f79670d7a6b7d2feab13981af781e930",
+      "mime": "image/webp",
+      "bytes": 274118,
+      "storage": "613d5ada3d44aa4c2b5f686bfe41b97e67bb45215c56feaf0af48beb2ee14c27",
+      "wp": [
+        "55304"
+      ],
+      "decision": "RESERVE",
+      "rights": "CONFIRMED",
+      "original": "2025/05/IMG_1303-1-scaled-e1747195358520.jpg",
+      "original_sha256": "887c2103ebc4f7924f5aec12c40a022dfe7c81c77fb54db2626bdb786f8a1407",
+      "uses": []
+    },
+    {
+      "path": "imported/36c657a4-ab2e-598c-824b-b4a87f36faa1.webp",
+      "sha256": "ba19445558110f457da305529f5198245ece448bce72b0ed01d3e44e168b18d0",
+      "mime": "image/webp",
+      "bytes": 282072,
+      "storage": "4383101bea7c2ed34d0ef3fc66b805133db8b53da913c82599d6a9db34ba94d1",
+      "wp": [
+        "55306"
+      ],
+      "decision": "RESERVE",
+      "rights": "CONFIRMED",
+      "original": "2025/05/IMG_20250511_164906_999.jpg",
+      "original_sha256": "7867c9e46c835e1b1822a2be6feff49cac4633e69795a7617a4e469fcf8846f6",
+      "uses": []
+    },
+    {
+      "path": "imported/5ede062d-1d8e-5dbd-8a84-f47f6ea8f6da.png",
+      "sha256": "0df3e5fa89a60052b7e5f27853a00b0f79760762f086577516cdca15a027467c",
+      "mime": "image/png",
+      "bytes": 177066,
+      "storage": "ec8fe7c6d915f1507be17f717c300e752d6e1f1a35c7202ed12ad7fcdf8eb536",
+      "wp": [
+        "55310"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2025/05/Konsumsi-Listrik.png",
+      "original_sha256": "0df3e5fa89a60052b7e5f27853a00b0f79760762f086577516cdca15a027467c",
+      "uses": [
+        "News",
+        "301"
+      ]
+    },
+    {
+      "path": "imported/0dce49ec-be70-54a8-85fd-2b9ee78a5944.webp",
+      "sha256": "c3049cf3f759b1013ab0b74d5ad28add131e78da77c148149368723bfa8e1f6b",
+      "mime": "image/webp",
+      "bytes": 228676,
+      "storage": "fb5be92b4ecc553f2d1f60a3d807bee2b4c8d5b7ea616343a102df495b31e0a0",
+      "wp": [
+        "55320"
+      ],
+      "decision": "RESERVE",
+      "rights": "CONFIRMED",
+      "original": "2025/05/Gambar-WhatsApp-2025-05-23-pukul-09.16.08_7f3b905d-scaled.jpg",
+      "original_sha256": "0bfa44ada8f5616e54a6bd832f3b3412a068504c49a7d6e41da3c6bedd98b6cc",
+      "uses": []
+    },
+    {
+      "path": "imported/45b4c3de-4328-561f-8d46-02d6e9a56007.png",
+      "sha256": "65739eff0b0d2ba5afc661c0cc2487550615e4d7058c24c0ddb012b95514af18",
+      "mime": "image/png",
+      "bytes": 212867,
+      "storage": "1653367b8c51984872179bcfc7028bb61091b9a3a7eca881e3d6a6846be1cbb3",
+      "wp": [
+        "55325"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2025/06/Panas-dan-air-Videotron.png",
+      "original_sha256": "65739eff0b0d2ba5afc661c0cc2487550615e4d7058c24c0ddb012b95514af18",
+      "uses": [
+        "News",
+        "301"
+      ]
+    },
+    {
+      "path": "imported/0dc16d10-4d3c-50a3-8524-8b6b2b8f4d54.jpg",
+      "sha256": "ddc1cab4df76b5298524d1bc7037c31ff9409ff4af1ecebe83218a6d726638fb",
+      "mime": "image/jpeg",
+      "bytes": 128681,
+      "storage": "439f87be52ef1aafc924074f82fd7d718afafbe22cb03033acf2e3b7b6c08412",
+      "wp": [
+        "55331"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2025/06/ac0271fe-ad4f-48b1-a58d-24a969e7b4b2.jpg",
+      "original_sha256": "ddc1cab4df76b5298524d1bc7037c31ff9409ff4af1ecebe83218a6d726638fb",
+      "uses": [
+        "301"
+      ]
+    },
+    {
+      "path": "imported/36d1d29d-1386-55ae-8dab-78e624631f46.webp",
+      "sha256": "f4814a5544e9d051542d6a8b8ce57a33e6c5bdc2d680c3bb6ffeaa060eaf6b44",
+      "mime": "image/webp",
+      "bytes": 218648,
+      "storage": "4594080410d90ec22544ba9c6895b79582f5e51c30022f0936698bb9b153840d",
+      "wp": [
+        "55334"
+      ],
+      "decision": "RESERVE",
+      "rights": "CONFIRMED",
+      "original": "2025/06/IMG_20250528_103156_803.jpg",
+      "original_sha256": "649272237df67f23634a6660f06b195b12a1428bf76eb31446857ccebde43c7b",
+      "uses": []
+    },
+    {
+      "path": "imported/6eb6b59c-0d69-5c96-828e-f532d6bf58c6.webp",
+      "sha256": "e7370155472eb2439a98d27c2e8ce284a5560922a712de43500519e4f5d76970",
+      "mime": "image/webp",
+      "bytes": 484894,
+      "storage": "92db59cdc1d0fd94a019c184ef85eb92e339d3246c56b2b35ebd316efd48832d",
+      "wp": [
+        "55338"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2025/06/bb602dd9-41cd-4244-840d-a7af38c163f3.jpg",
+      "original_sha256": "90232e19e0ddeb480440fe27cbaec8384e904009a5fcf13bc9404be2e04c4931",
+      "uses": [
+        "Portfolio"
+      ]
+    },
+    {
+      "path": "imported/b2a6cc80-b3e2-5f95-8f92-1c40586b2750.webp",
+      "sha256": "6477fa77c33013358e5883a45c169d0ca15305b6734a5db23ff68f415e74f745",
+      "mime": "image/webp",
+      "bytes": 64162,
+      "storage": "3e89dedb19815d28948a57fd879b590ddbeb4b2b1d016a71508237eebd024565",
+      "wp": [
+        "55343"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2025/06/Flickering.png",
+      "original_sha256": "076076d61912e71f499e59f120cbb015073dfba60ea50f9e7e8138b7afbef926",
+      "uses": [
+        "News"
+      ]
+    },
+    {
+      "path": "imported/ebd4d2be-7628-571d-890a-1cfb36e832af.png",
+      "sha256": "fcdbf8b696999e60b3fbd2dfbe3818c4236b67936e453f0fb05f9f930b2a8633",
+      "mime": "image/png",
+      "bytes": 2021282,
+      "storage": "aef42132b5d25f90bb65dc827154e76e2e4bb1092c92e5016c94b63be2e70de7",
+      "wp": [
+        "55347"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2025/07/Refresh-Rate.png",
+      "original_sha256": "fcdbf8b696999e60b3fbd2dfbe3818c4236b67936e453f0fb05f9f930b2a8633",
+      "uses": [
+        "News",
+        "301"
+      ]
+    },
+    {
+      "path": "imported/7dfd0076-2f8f-5a9c-8778-dbc036c94ac7.webp",
+      "sha256": "107231b3ddcc9a87e5ac2531f22c4e4fb27c9d99e0327415517a26a03619f9c2",
+      "mime": "image/webp",
+      "bytes": 52612,
+      "storage": "3ec5e6ae5a52d7f4e26439fa5bc9267b5df7732f7a9b3bc389f31071635dc391",
+      "wp": [
+        "55351"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2025/07/Artc-RataPermukaan.png",
+      "original_sha256": "d9b29225389b2cb597b03b0edae365e13302d57884760e85f6a337b68d354d53",
+      "uses": [
+        "News"
+      ]
+    },
+    {
+      "path": "imported/60249ed7-37b3-5d6a-870e-414546507b79.png",
+      "sha256": "4a295789854ad140bba6a88ebec20ec0008fc551eea31ed92a2b03a5f450eef4",
+      "mime": "image/png",
+      "bytes": 1230033,
+      "storage": "bdd703107e1d19d94a9ebf4e9fc242a2d50f26a8ab1afc967ed86a38a2c1749d",
+      "wp": [
+        "55358"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2025/07/Artc-Ghosting.png",
+      "original_sha256": "4a295789854ad140bba6a88ebec20ec0008fc551eea31ed92a2b03a5f450eef4",
+      "uses": [
+        "News",
+        "301"
+      ]
+    },
+    {
+      "path": "imported/7b5f206b-1a2b-5fc6-847f-9b06d307424f.png",
+      "sha256": "b5a26f3db2cc9c2b46b8540cd65876a70d755cdecc6e438352b734c665b0f249",
+      "mime": "image/png",
+      "bytes": 1529474,
+      "storage": "625467082a3b5d7d0fcd405a83bf9c4eef6db1bebadb88e34d14c2fbbbbe1d26",
+      "wp": [
+        "55362"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2025/07/Artc-Fan.png",
+      "original_sha256": "b5a26f3db2cc9c2b46b8540cd65876a70d755cdecc6e438352b734c665b0f249",
+      "uses": [
+        "News",
+        "301"
+      ]
+    },
+    {
+      "path": "imported/d14d614b-ea1e-5a72-8447-08ac3539af9c.jpg",
+      "sha256": "95ea570b4b08f248c0544c44d7075b11a144af1c88a3f947b094875eabd1fc7c",
+      "mime": "image/jpeg",
+      "bytes": 574547,
+      "storage": "336ca60b77f6a8cab8a13113544614f09d54d860c964e22cc5db96ac1e888d3d",
+      "wp": [
+        "55365"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2025/07/UAI.jpg",
+      "original_sha256": "95ea570b4b08f248c0544c44d7075b11a144af1c88a3f947b094875eabd1fc7c",
+      "uses": [
+        "301"
+      ]
+    },
+    {
+      "path": "imported/36616b20-987b-5214-815b-e22a046f7952.jpg",
+      "sha256": "f87001c0d984c6d01b379ea2d81f1736f4ceac67eb3e2cc23e14532725aab9c6",
+      "mime": "image/jpeg",
+      "bytes": 342409,
+      "storage": "cad5fdb698c0e539b1b601d41eb256df4f3cca051486ac6c477ab13f02d7fe4f",
+      "wp": [
+        "55369"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2025/08/simpang-5.jpg",
+      "original_sha256": "f87001c0d984c6d01b379ea2d81f1736f4ceac67eb3e2cc23e14532725aab9c6",
+      "uses": [
+        "301"
+      ]
+    },
+    {
+      "path": "imported/8c28c437-788e-56e5-8a3f-5bed73ee5852.png",
+      "sha256": "6f6e06838135acd4547443385c079844928e0aedd3bb6a893aa0a0c20f294b98",
+      "mime": "image/png",
+      "bytes": 1365604,
+      "storage": "6d800b0ddb9706fe0105a1540c6041cf681fe2fd74205de7bc1993f828d65068",
+      "wp": [
+        "55375"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2025/08/Artc-Konten-Tidak-Tampil.png",
+      "original_sha256": "6f6e06838135acd4547443385c079844928e0aedd3bb6a893aa0a0c20f294b98",
+      "uses": [
+        "News",
+        "301"
+      ]
+    },
+    {
+      "path": "imported/f42ee0dc-3ab7-5957-879b-9b4472281d49.png",
+      "sha256": "3fb328414d47a4e32bed509f4571766062d3854d55d9d217462fe7328451d799",
+      "mime": "image/png",
+      "bytes": 1464088,
+      "storage": "3a7a54b4c6833f15c8f0199cd21813df9a5246c14a5f1b21807ba03c440024ed",
+      "wp": [
+        "55379"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2025/08/Artc-Muted-LED.png",
+      "original_sha256": "3fb328414d47a4e32bed509f4571766062d3854d55d9d217462fe7328451d799",
+      "uses": [
+        "News",
+        "301"
+      ]
+    },
+    {
+      "path": "imported/336cd5d7-9122-5c54-81cd-864f70760a20.png",
+      "sha256": "55fed7896f5a60d6bd60b9ab5aabf2343ef3beb7f222861476960fd417e2fc5c",
+      "mime": "image/png",
+      "bytes": 1742976,
+      "storage": "b3278d5d94c99608b788675eda7beee595470d20dd30e7ec385149a2d39e178e",
+      "wp": [
+        "55383"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2025/08/Artc-Delay-Vdtrn.png",
+      "original_sha256": "55fed7896f5a60d6bd60b9ab5aabf2343ef3beb7f222861476960fd417e2fc5c",
+      "uses": [
+        "News",
+        "301"
+      ]
+    },
+    {
+      "path": "imported/0b678875-b074-563e-8840-bc20c737a7b4.png",
+      "sha256": "8a3144ead6fec358a1155d7fa422a3659c2a4178436746645a7c91747289b573",
+      "mime": "image/png",
+      "bytes": 1475388,
+      "storage": "b5acaf276668e15b68a6bad2286e1c5959edd74bb56c4f4794b48486f6b5efb1",
+      "wp": [
+        "55386"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2025/09/Artc-Redup-Vdtrn.png",
+      "original_sha256": "8a3144ead6fec358a1155d7fa422a3659c2a4178436746645a7c91747289b573",
+      "uses": [
+        "News",
+        "301"
+      ]
+    },
+    {
+      "path": "imported/10678878-a471-5451-8f43-cb0c0161c53e.webp",
+      "sha256": "7ebdb8709b59cb56a162d3f2dc80d8ea8c200e0bf860b4994c73b88e051bf06a",
+      "mime": "image/webp",
+      "bytes": 65236,
+      "storage": "ef192d1897b7c689129461ba6f557f4162f1299fb17249b756d30a7c618a6e04",
+      "wp": [
+        "55389"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2025/09/Artc-Blank.png",
+      "original_sha256": "762feb25887b0004a76494d08ce07c6b4826a8ac0b97986973cfe1626ddbc780",
+      "uses": [
+        "News"
+      ]
+    },
+    {
+      "path": "imported/feed5cd9-9777-5089-87e4-4fd011235192.jpg",
+      "sha256": "f2e33fc84a4f14d1cd62711689a183d154198c9ec86b8a4139429e6da4dc203a",
+      "mime": "image/jpeg",
+      "bytes": 144786,
+      "storage": "929c9427c3a198fc11c6e357fe8ba4e8452688b6366f238c6028e5dce0bb0ec3",
+      "wp": [
+        "55392"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2025/09/we-e1756873434878.jpg",
+      "original_sha256": "f2e33fc84a4f14d1cd62711689a183d154198c9ec86b8a4139429e6da4dc203a",
+      "uses": [
+        "301"
+      ]
+    },
+    {
+      "path": "imported/a63641ba-f14c-5f0a-8be5-838a108b023a.webp",
+      "sha256": "15efc48e1f3f069cb37c3fff4b16d71150056980bed611b33c3dee632f13dbaa",
+      "mime": "image/webp",
+      "bytes": 197234,
+      "storage": "ceee18b4d83dd473e3fbe4fc006bac497db1d43c9c122b6da1135a4c1b0a9abf",
+      "wp": [
+        "55405"
+      ],
+      "decision": "RESERVE",
+      "rights": "CONFIRMED",
+      "original": "2025/11/BANDO.jpg",
+      "original_sha256": "de6b689888d66fec93a6be7fe4556b09e0561c701514bfff6ccf914e1b9b65cf",
+      "uses": []
+    },
+    {
+      "path": "imported/ebe523d3-e5d8-5929-8cfa-3244ab873364.webp",
+      "sha256": "a13beeeb77fd7e3cde39c1aca8306c042d16945305cfa6d067ed7abd96d7bbf2",
+      "mime": "image/webp",
+      "bytes": 108174,
+      "storage": "86f67e78352203157c754d8bad74f7c3e19516dc982fbad59f16ea923181477f",
+      "wp": [
+        "55409"
+      ],
+      "decision": "RESERVE",
+      "rights": "CONFIRMED",
+      "original": "2025/11/BAZZAr.jpg",
+      "original_sha256": "34ef42f7f3541ad238e51f77c8e5c3a31230d2c065d0cd3f16fac97cc7b9d23a",
+      "uses": []
+    },
+    {
+      "path": "imported/cf19bf1c-36c4-5742-81d5-ddc18802e6c7.webp",
+      "sha256": "1ec3387440d17efd4621a27db2bf23173dc3ace590e37cfed79e4cbad919b9e6",
+      "mime": "image/webp",
+      "bytes": 135868,
+      "storage": "94767cd899efea76973dcf4288a0e286828f13bbcd770b04b48b0bed7e4f4136",
+      "wp": [
+        "55413"
+      ],
+      "decision": "RESERVE",
+      "rights": "CONFIRMED",
+      "original": "2025/11/PLAZA.jpg",
+      "original_sha256": "9b0a3a9bbf9dcbd7bd084d63636270f782d762014a276f488bb18d48d69a297d",
+      "uses": []
+    },
+    {
+      "path": "imported/ae8f58f0-4e50-539e-8835-9225cb95a862.webp",
+      "sha256": "91d27ae93850a68815cc64dc7063fa2456dbf372d1c0416ac9a144ab0a6e989c",
+      "mime": "image/webp",
+      "bytes": 124740,
+      "storage": "6b95ad7a34932f9bada2d29974fdf2e2638b39242e55ff989ce1b47c912c9f6e",
+      "wp": [
+        "55416"
+      ],
+      "decision": "RESERVE",
+      "rights": "CONFIRMED",
+      "original": "2025/11/IMG_20250912_233227_736-scaled.jpg",
+      "original_sha256": "8193df3da33c646a233473375ce00c53e4f302dca7324000e7705766ca63a936",
+      "uses": []
+    },
+    {
+      "path": "imported/13a98669-ffcf-577d-81b1-81250200dee0.jpg",
+      "sha256": "2ae8fd4fd7af8b0522c5f88178a68e8974d4e3259c88da8959c029c8a2f7e2df",
+      "mime": "image/jpeg",
+      "bytes": 138133,
+      "storage": "2b4785e2602de8920fccd6550cab7f1cb2e6c577ab5408aace738c0b2ac7399b",
+      "wp": [
+        "55419"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2025/11/frame-1-2.jpg",
+      "original_sha256": "2ae8fd4fd7af8b0522c5f88178a68e8974d4e3259c88da8959c029c8a2f7e2df",
+      "uses": [
+        "301"
+      ]
+    },
+    {
+      "path": "imported/de3160b4-e30d-5ce0-83c6-9cfdd0805af3.webp",
+      "sha256": "6aa92098f6b8b17fd25a8c9b43e9e4a99943462e0c51a91b608fa64ea5c42898",
+      "mime": "image/webp",
+      "bytes": 191380,
+      "storage": "d7f426609d986bf3c0344b501ca2e6819c36f467a981528876f2fdab16b595c2",
+      "wp": [
+        "55419"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2025/11/frame-1-3.jpg",
+      "original_sha256": "97d99a187fc3caf50e00982ecc2a11c9bfd6779d0ac6a18d141ba539db775051",
+      "uses": [
+        "Portfolio"
+      ]
+    },
+    {
+      "path": "imported/d127ba7c-85d8-5535-87d0-8e627c4f9ccd.webp",
+      "sha256": "f2650ba9f599f5b3790a9a8b0376b827eddb191a63b0e0d7a0f8386389026105",
+      "mime": "image/webp",
+      "bytes": 201588,
+      "storage": "96ea4b4cc2632f1cc6079829865386bf0a694c78a915db59afc096c9ca8b0c5f",
+      "wp": [
+        "55423"
+      ],
+      "decision": "RESERVE",
+      "rights": "CONFIRMED",
+      "original": "2025/11/LED-CURVE-SANNUR.jpg",
+      "original_sha256": "b262d926fccf05032fb09f893441ceb30437643fc7a314a768e0daea50c957c8",
+      "uses": []
+    },
+    {
+      "path": "imported/b48a0b15-6f70-5367-85a8-a2faf8e6ad7b.webp",
+      "sha256": "417be493a30b95fc76e1c7d51011362b612eec0f0856f47133d9ad4c5bd98176",
+      "mime": "image/webp",
+      "bytes": 200206,
+      "storage": "c4147749dbdc53c4c34624afb1ec4d12546d5de82ffde4796640a74280d957be",
+      "wp": [
+        "55426"
+      ],
+      "decision": "RESERVE",
+      "rights": "CONFIRMED",
+      "original": "2025/11/Padma-Hotel-JCI-.jpg",
+      "original_sha256": "6c45ef1bd1d23543a8486b35cc0d2f2a51eea18f9793f03d8a029ac45a50f0ab",
+      "uses": []
+    },
+    {
+      "path": "imported/21151cbb-0ebf-59ad-8b96-49b14686a811.webp",
+      "sha256": "81a8cf0ecddfcd3a3d20ef719e42a3fac5f3a9fc0a343b0f6da1198d236ecf17",
+      "mime": "image/webp",
+      "bytes": 227468,
+      "storage": "d4e7f8e21cef25e57dc416899c7d6ddc94c1494073b06966c414b5294a095001",
+      "wp": [
+        "55429"
+      ],
+      "decision": "RESERVE",
+      "rights": "CONFIRMED",
+      "original": "2025/11/PO-Hotel-Ultah-bung-budi.jpg",
+      "original_sha256": "d0a69c04fe678b3611340f76d7918e4cc60c5974f02fbeb3ac56e022a91fb558",
+      "uses": []
+    },
+    {
+      "path": "imported/31d3a830-88d9-5069-8415-a5b5e77a47ab.webp",
+      "sha256": "69452f6508dbbe68c725b37483dd65f11a5eff8722705eb5ae5a002630080a1f",
+      "mime": "image/webp",
+      "bytes": 234304,
+      "storage": "769d3cbeca1ed7724e19585ed98a4c2a7e97ac931e52d604edc5f418903e52b7",
+      "wp": [
+        "55432"
+      ],
+      "decision": "RESERVE",
+      "rights": "CONFIRMED",
+      "original": "2025/11/MAC-Ballroom-Wedding.jpg",
+      "original_sha256": "f108a83ffd3eecd2f636be6408ddf4528c4714e6afcca680a545b8ae7d77ec22",
+      "uses": []
+    },
+    {
+      "path": "imported/d0333c06-4f5a-59b9-83e5-efa733684287.png",
+      "sha256": "89502b2bb0a8c70583f3b7f539fb142efe9bf3b2d6669518ab3f56da520ec734",
+      "mime": "image/png",
+      "bytes": 1761165,
+      "storage": "e99635564636314f3a1e5b76b34746a846e300bae46fcb3c8afe1e1fcbc69094",
+      "wp": [
+        "55440"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2025/09/Artc-Posisi-Matahari.png",
+      "original_sha256": "89502b2bb0a8c70583f3b7f539fb142efe9bf3b2d6669518ab3f56da520ec734",
+      "uses": [
+        "News",
+        "301"
+      ]
+    },
+    {
+      "path": "imported/34b2b70f-1e64-584d-8bcf-91d92c505aeb.webp",
+      "sha256": "d08120fe697f4af67d8ac2d50f0abc888aafdc1d45a7314827eb786c71b1a7f0",
+      "mime": "image/webp",
+      "bytes": 320684,
+      "storage": "75dff303bb211d6a2419ae958476ff1f9e62d0cfeb7e8ba0669c07d681ab6bd0",
+      "wp": [
+        "55443"
+      ],
+      "decision": "RESERVE",
+      "rights": "CONFIRMED",
+      "original": "2026/02/IMG_0514-scaled.jpg",
+      "original_sha256": "2995d8784092c68827f875906adaa1519a317417afe5374fb16c8258dd4a3b86",
+      "uses": []
+    },
+    {
+      "path": "imported/13f96d70-01f2-55ff-8204-0cacfbde563e.webp",
+      "sha256": "4149dc368c887092c08e48a393a41863c038b8f7539641e7ddfc436f82dca651",
+      "mime": "image/webp",
+      "bytes": 225378,
+      "storage": "2b35152e703e8158ac133e6d0515b7f3954a084b4ad6aef3b7495bd896d7bd97",
+      "wp": [
+        "55443"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2026/02/IMG_0494-scaled.jpg",
+      "original_sha256": "b7d7ab168ea991a77fe599aed68df9cfb6025e9a07e67212c274c6581a86c155",
+      "uses": [
+        "Portfolio"
+      ]
+    },
+    {
+      "path": "imported/4ade2399-8fab-5720-8884-48ce38a64ae7.webp",
+      "sha256": "f9e5414d7f26d19e376d534c46bae62b2ffd1b69cea3072283166794b20d0cf6",
+      "mime": "image/webp",
+      "bytes": 254386,
+      "storage": "af0a8ee98992c0c48acdc899e2e981da57d7f01f2f9f5353d54b7162a431fff5",
+      "wp": [
+        "55443"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2026/02/IMG_0484-scaled.jpg",
+      "original_sha256": "9547fb28f134685c5f6a3097dcc185e678033d200e24c0f418ee06f77021e5a6",
+      "uses": [
+        "Portfolio"
+      ]
+    },
+    {
+      "path": "imported/6ce4b88a-8b83-5c9e-8132-ff976334799e.webp",
+      "sha256": "9d924650e632e4b0cf21f6a58d0adfed57f78c8f35de0f61b422128c5871edee",
+      "mime": "image/webp",
+      "bytes": 429874,
+      "storage": "353897caa79edb7dd6725675a245a6aaa0583702e7687e5db21e28a3972d264a",
+      "wp": [
+        "55450"
+      ],
+      "decision": "RESERVE",
+      "rights": "CONFIRMED",
+      "original": "2026/02/IMG_9584-scaled.jpg",
+      "original_sha256": "7dc484a6c77df94a28de7bbac16ed6ae73873dfbf4999f26eacdc41a76fe9383",
+      "uses": []
+    },
+    {
+      "path": "imported/369d4962-dea1-57f3-88ad-1286ed6239b4.webp",
+      "sha256": "7bea17cb6faba345afa95986c5e7b4e11b4b49376817995ca4731faf93eabd15",
+      "mime": "image/webp",
+      "bytes": 187798,
+      "storage": "a5a3e85fc85f162a6c0931ff92370b7517e071e942736fcbe22b7ab7faadb62e",
+      "wp": [
+        "55450"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2026/02/IMG_9553-scaled.jpg",
+      "original_sha256": "39bb00aeca676815a66ef531af87d3c919498806f544805c7d918c1e04f7cba9",
+      "uses": [
+        "Portfolio"
+      ]
+    },
+    {
+      "path": "imported/01c8abd4-0251-506f-8778-fb616b68c30c.webp",
+      "sha256": "af66aa69750dde8b2d6e55261f22a74b8ba61393dc0958c63d95c910bf929f44",
+      "mime": "image/webp",
+      "bytes": 398356,
+      "storage": "fbf454c6a117f6bccd22ec4e43832477016e1e18e645e468b2db4edf4e1ec121",
+      "wp": [
+        "55450"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2026/02/IMG_9958-scaled.jpg",
+      "original_sha256": "691291be74e41c7b85c89c853c439c36ac78f956724053d688991c45cd79d574",
+      "uses": [
+        "Portfolio"
+      ]
+    },
+    {
+      "path": "imported/25d569e6-2dc8-5f3a-80f8-f34008c2f9f9.webp",
+      "sha256": "8c58e840b2708aceb1107c1909d7963f8c4de87f33902787d87073230b1ffeb7",
+      "mime": "image/webp",
+      "bytes": 298272,
+      "storage": "a75ab146f31be3680aa362cb793c885f71eea06ba362a20936b06e039c4a7454",
+      "wp": [
+        "55450"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2026/02/IMG_9999-scaled.jpg",
+      "original_sha256": "88ea4538e0c825a7b73aa7f28021e94c9fe2b00e121ff4f53819d9f924ca8662",
+      "uses": [
+        "Portfolio"
+      ]
+    },
+    {
+      "path": "imported/e838ca5f-0b21-5cbf-80b5-27e5eacd5a82.webp",
+      "sha256": "0e568ad9cb6e04cc9b831f9171b6313001c15e7d5dd55cf9b6129cd95c6c97cd",
+      "mime": "image/webp",
+      "bytes": 125954,
+      "storage": "efc2519333da51b23ea4a0bd7b85dd5df0f795a98e0e12a98d010d9e16661051",
+      "wp": [
+        "55461"
+      ],
+      "decision": "RESERVE",
+      "rights": "CONFIRMED",
+      "original": "2026/02/WhatsApp-Image-2026-02-18-at-9.29.09-AM.jpg",
+      "original_sha256": "47585fb6a7a2b8daf39bcd8b3fc8e1a05dc0f30fe47073348e3c45e7932d7e9a",
+      "uses": []
+    },
+    {
+      "path": "imported/b22e736c-ac59-5204-869d-3fd5d6caf8d4.png",
+      "sha256": "23d0a5ca3c9f63d26fbd22da4f7f340f59808504ceb858e5b69cd9ee79197220",
+      "mime": "image/png",
+      "bytes": 867373,
+      "storage": "2fe2ed35322babab3cd475499e30613fa93438e801701447c59e7906c7058134",
+      "wp": [
+        "55471"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2026/02/ChatGPT-Image-Feb-18-2026-02_33_55-PM.png",
+      "original_sha256": "23d0a5ca3c9f63d26fbd22da4f7f340f59808504ceb858e5b69cd9ee79197220",
+      "uses": [
+        "News",
+        "301"
+      ]
+    },
+    {
+      "path": "imported/c6452902-8f6f-5a00-8a8f-8c02f5e79fb8.jpg",
+      "sha256": "e110c1a5d8d5738c597efebfa84bce32c72bfafe3663db9fa34136020d358da9",
+      "mime": "image/jpeg",
+      "bytes": 151421,
+      "storage": "07c750e77d28c0ddf79ff98fc8d50a9442c07c29936ae8713348c7c12f31efe4",
+      "wp": [
+        "55474"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2026/03/Untitled-1.jpg",
+      "original_sha256": "e110c1a5d8d5738c597efebfa84bce32c72bfafe3663db9fa34136020d358da9",
+      "uses": [
+        "News",
+        "301"
+      ]
+    },
+    {
+      "path": "imported/47765d80-5e20-553b-8bcb-e7dd82d503d6.webp",
+      "sha256": "d22c969043c8c658551f26a14e53a58b0f709461ffae2162f60dfb6a7165e154",
+      "mime": "image/webp",
+      "bytes": 486244,
+      "storage": "96a603c1f1cba205b326f4b5f422c09709a3f76e9fbe17d033ff297db3f6dd82",
+      "wp": [
+        "55478"
+      ],
+      "decision": "RESERVE",
+      "rights": "CONFIRMED",
+      "original": "2026/03/IMG_6406-scaled.jpg",
+      "original_sha256": "e58bc682d6e19566c3a3cba02719be4dd6bc278fc86eeec2c125e69df71b0ceb",
+      "uses": []
+    },
+    {
+      "path": "imported/e7539c25-0a44-55eb-8316-17f34ec1ef76.webp",
+      "sha256": "230eced7569a7877d808b4d692280350ca60b030feafefdbd5ab85b3396cdf7e",
+      "mime": "image/webp",
+      "bytes": 303298,
+      "storage": "b6a3c39b06564320c3844998df2db29b6457494045647ffd260854785bf52955",
+      "wp": [
+        "55489"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2026/04/crowded-city-square-night-with-illuminated-buildings-1-scaled.jpg",
+      "original_sha256": "c7ee35f1b87b162da27095c4796a42317e6b6bc3613fb35da684c63f8dccebe7",
+      "uses": [
+        "News"
+      ]
+    },
+    {
+      "path": "imported/539bd69b-9e24-50d8-83bb-88e1c901d7f2.jpeg",
+      "sha256": "4f4733eb850f087650a562315beea33555dc869449c773304327eb675cbe8dcd",
+      "mime": "image/jpeg",
+      "bytes": 10330,
+      "storage": "3df466af4ede048e0e96887888c7b103acacc40d2549fe3635152b1971d44e44",
+      "wp": [
+        "55505"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2026/05/Indoo-300x200.jpeg",
+      "original_sha256": "4f4733eb850f087650a562315beea33555dc869449c773304327eb675cbe8dcd",
+      "uses": [
+        "News"
+      ]
+    },
+    {
+      "path": "imported/110867a0-7383-57f2-8a9f-77f91103d4ce.jpeg",
+      "sha256": "f46eb0910a104fc6b6192365a2f38f6b852235baba8a09288eafc74bbdfd8a3f",
+      "mime": "image/jpeg",
+      "bytes": 16869,
+      "storage": "8f9ce80cd38b114c238f1f37e99d22deda66c3362d9ffd2f85a660300e1ecba7",
+      "wp": [
+        "55505"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2026/05/outdoo-300x200.jpeg",
+      "original_sha256": "f46eb0910a104fc6b6192365a2f38f6b852235baba8a09288eafc74bbdfd8a3f",
+      "uses": [
+        "News"
+      ]
+    },
+    {
+      "path": "imported/e5346276-5a36-5f7e-8535-ecc839bf43a6.webp",
+      "sha256": "f3456f96d3054ad72dd7f1f3011a3e2921365365d895d1ab187d1682ee2bc705",
+      "mime": "image/webp",
+      "bytes": 244520,
+      "storage": "e05e44f8df48c9d8536c3b9bdff69941ec665cd410eeed2edcbf31f08160bc92",
+      "wp": [
+        "55505"
+      ],
+      "decision": "RESERVE",
+      "rights": "CONFIRMED",
+      "original": "2026/05/cover-web-artikel-2-1.png",
+      "original_sha256": "16df00e2f85a7ced90fb2e6e5904e90663d8936bb794bb1302db2e21f9021ccb",
+      "uses": []
+    },
+    {
+      "path": "imported/200b3629-44b9-5b23-83ce-7a029cfaf186.webp",
+      "sha256": "2109f06b2e5beb80662fdf5fe811e2a583fa41bc3157af0833f6478a64efb557",
+      "mime": "image/webp",
+      "bytes": 301124,
+      "storage": "bdbf0c97967437472c416dfbec4317a4c200f9ede780b4474a5ef268d75581dc",
+      "wp": [
+        "55508"
+      ],
+      "decision": "RESERVE",
+      "rights": "CONFIRMED",
+      "original": "2026/05/IMG_2584-scaled.jpg",
+      "original_sha256": "36cfac31040573aad2a3fe657108dbd435e6f6dc621014c5f7085495e5235ea2",
+      "uses": []
+    },
+    {
+      "path": "imported/ff9e0f92-6d90-55de-8b48-accb8a4b00ae.webp",
+      "sha256": "7b97cdd3cee4e741f76fdcfa1516c167ff69b5ceaaa726131dd1fd0d78fbe472",
+      "mime": "image/webp",
+      "bytes": 1089866,
+      "storage": "d43eb63704a5a2496b53fa306a8aa3fb91bd62303b6f041ecbcd36762f475560",
+      "wp": [
+        "55527",
+        "55517"
+      ],
+      "decision": "INSERT",
+      "rights": "CONFIRMED",
+      "original": "2026/05/Enscape_2026-04-10-17-17-16.webp",
+      "original_sha256": "7b97cdd3cee4e741f76fdcfa1516c167ff69b5ceaaa726131dd1fd0d78fbe472",
+      "uses": [
+        "News",
+        "301"
+      ]
+    },
+    {
+      "path": "imported/cf734903-f628-5a26-86f0-c82f00b7d44a.webp",
+      "sha256": "8ef520225390983c0aabd857f64c8e8c0ada5c26cdce0e62721fa2d793340e6f",
+      "mime": "image/webp",
+      "bytes": 251462,
+      "storage": "f69bde9e4312583c542357548da597128a00c0166fc40bf1ff435f57194cae49",
+      "wp": [
+        "55529"
+      ],
+      "decision": "RESERVE",
+      "rights": "CONFIRMED",
+      "original": "2026/06/Artboard-1.png",
+      "original_sha256": "4313ae262dfb7481c332cb212cb93bc58dbe295d84cf8b20d3fc34b7676f31fd",
+      "uses": []
+    }
+  ],
+  "rights": "Pengguna mengonfirmasi 127 media WordPress serta izin dan validasi konten pada 18 Desember 2026. Empat hotlink eksternal tidak dipakai.",
+  "legacyVideo": "/wp-content/uploads/2021/09/Proses-kalibrasi-Videotron.mp4"
+}
