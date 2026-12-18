@@ -1,0 +1,85 @@
+{
+  "build": {
+    "site_url": "https://visitigamedia.com",
+    "backend": "mysql",
+    "staging": false,
+    "offline": false,
+    "dispatcher_php84": false,
+    "google_verification": "",
+    "built_at": "2026-12-18T15:40:09.072Z",
+    "static_routes": [
+      "/",
+      "/about",
+      "/services",
+      "/services/led-indoor",
+      "/services/videotron-outdoor",
+      "/services/rental-led",
+      "/services/media-konvensional",
+      "/services/digital-signage",
+      "/services/event-production",
+      "/product",
+      "/portfolio",
+      "/video",
+      "/contact",
+      "/news",
+      "/faq",
+      "/privacy",
+      "/careers"
+    ],
+    "legacy_apps": [
+      "smart-classroom",
+      "uai"
+    ]
+  },
+  "deployFiles": 561,
+  "deployDirectories": 83,
+  "deployInodes": 644,
+  "archiveFiles": 562,
+  "archiveUncompressedBytes": 107521803,
+  "zipBytes": 98586814,
+  "zipSha256": "ad389094480e6adfd047240a596dc47086bafd6788c20abe9a69873af0eb6e0e",
+  "additionalLocalSizeForOneEquivalentRollbackCopyBytes": 107521803,
+  "additionalLocalInodesForOneEquivalentRollbackCopy": 644,
+  "largestFiles": [
+    {
+      "path": "public_html/products/product-catalogue-2026.pdf",
+      "bytes": 4042773
+    },
+    {
+      "path": "public_html/videos/service-showreel.mp4",
+      "bytes": 3223775
+    },
+    {
+      "path": "public_html/wp-content/uploads/2021/09/Proses-kalibrasi-Videotron.mp4",
+      "bytes": 2402557
+    },
+    {
+      "path": "public_html/videos/service-showreel.webm",
+      "bytes": 2290510
+    },
+    {
+      "path": "public_html/wp-content/uploads/2026/02/IMG_0514.jpg",
+      "bytes": 2024236
+    },
+    {
+      "path": "public_html/wp-content/uploads/2026/05/outdoo.jpeg",
+      "bytes": 1943982
+    },
+    {
+      "path": "public_html/wp-content/uploads/2026/05/Indoo.jpeg",
+      "bytes": 1943669
+    },
+    {
+      "path": "public_html/wp-content/uploads/2025/02/high-angle-man-reading-digital-magazine.jpg",
+      "bytes": 1897645
+    },
+    {
+      "path": "public_html/wp-content/uploads/2026/02/IMG_0494.jpg",
+      "bytes": 1850419
+    },
+    {
+      "path": "public_html/products/indoor.png",
+      "bytes": 1755409
+    }
+  ]
+}

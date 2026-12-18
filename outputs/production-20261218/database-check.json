@@ -1,0 +1,50 @@
+{
+    "schema_ok": 1,
+    "fk_checks": 1,
+    "data_state": "APPLIED",
+    "final_ok": 1,
+    "links": 10,
+    "local": "10.11.19-MariaDB",
+    "counts": {
+        "news": 64,
+        "portfolios": 50,
+        "site_media": 115,
+        "news_slug_aliases": 6,
+        "portfolio_slug_aliases": 12,
+        "service_landing_portfolios": 10
+    },
+    "schema": [
+        {
+            "version": 1,
+            "applied_at": "2026-11-25 04:37:28"
+        },
+        {
+            "version": 2,
+            "applied_at": "2026-11-25 11:37:41"
+        },
+        {
+            "version": 3,
+            "applied_at": "2026-12-17 14:54:19"
+        }
+    ],
+    "fingerprint": "14214402db0e0eb2b08ab4a814aa24828e6e366f37faa0a573c5f7bbd486eadf",
+    "backup_sha256": "f8dbf064a9b01619b3cc935383dce0377662f19d57bde389428c6c5350731579",
+    "collections": {
+        "news": "fed27024eb89b4bb5256ae645b89f8c35722dc8771c50e64c7441aa0e1197d79",
+        "portfolios": "24bc9ab29c8d075e39e9c31966bb93dc391bd3c0554ebe01b71bc1be84069565",
+        "products": "eb60ec9c211fb2538fc6225418132ce32ab5c20d696b10daa5f82a66d9701c23",
+        "service_content": "bb67e232120ce6ecb033ed00f4e1799c26ed066a751560e38302b63c3e9e7b10",
+        "service_landings": "b68bcd35a1d8691873dace820822d32b2e1dbf49da772b52e0e267d008a266bd",
+        "product_catalogue": "057a7c8a80fc042cb68c73ef750afecef7a6e7ddbd354894d4f320400b357c44",
+        "homepage_content": "a7affec01119f4aa2716b23689f6a32da0e45f3418353291cef320d1ed969caa",
+        "about_content": "67dff07280a0a68fe362faa3dc8549180eb756e7b522f89f089b24b97143946b",
+        "contact_settings": "c7f99cb4a82b4c211acd210afb5388b6dd1f2497c89b171a86ecd0a972b2e94b",
+        "careers_jobs": "ba768b331fd86cec803be04e56ab2b3d4c0e98ef4ee4fcd4e72ad7cce61a1d1f",
+        "careers_page_content": "9aa47006c3d75f29eccd49f83c43a37dc9bccecdad284e12c6ab4cdb21e7c8d9",
+        "service_landing_portfolios": "d9a5b53d51ff24e23ec42c60e2bbc0599f013c009a772a7a51e59eaa3ce85423",
+        "site_media": "a9469451eef96355df443408660fbc073445b98458853111c1d4e07648b2f21c",
+        "portfolio_slug_aliases": "49721b87863aa66ba8dc19a720bb6d798454a3dab25fcae44401b9927fb7a03b",
+        "news_slug_aliases": "e5db3e6165ec294be378c32f6ee15478c1e98f4c4c206b050abf59965a1335c8",
+        "app_locks": "efe4cb2ab9e79d6d4703fbf1e36cbbbecab66c336e379b2fb5a5f3e6d2e8a780"
+    }
+}

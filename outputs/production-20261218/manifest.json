@@ -1,0 +1,2841 @@
+{
+  "build": {
+    "site_url": "https://visitigamedia.com",
+    "backend": "mysql",
+    "staging": false,
+    "offline": false,
+    "dispatcher_php84": false,
+    "google_verification": "",
+    "built_at": "2026-12-18T15:40:09.072Z",
+    "static_routes": [
+      "/",
+      "/about",
+      "/services",
+      "/services/led-indoor",
+      "/services/videotron-outdoor",
+      "/services/rental-led",
+      "/services/media-konvensional",
+      "/services/digital-signage",
+      "/services/event-production",
+      "/product",
+      "/portfolio",
+      "/video",
+      "/contact",
+      "/news",
+      "/faq",
+      "/privacy",
+      "/careers"
+    ],
+    "legacy_apps": [
+      "smart-classroom",
+      "uai"
+    ]
+  },
+  "files": [
+    {
+      "path": "public_html/.htaccess",
+      "bytes": 53789,
+      "sha256": "f91e3513d07845147675371b0a2b6783faecdd968b0bf5540bfa7b3254a4f387"
+    },
+    {
+      "path": "public_html/404.html",
+      "bytes": 13269,
+      "sha256": "02697f3e010a14804d158d27025fd69ba7f30bf77b025fbd9c9b74aa6cb19813"
+    },
+    {
+      "path": "public_html/_qwords.php",
+      "bytes": 654,
+      "sha256": "9c77be3bf1144c0673503897e9331fe0b6f69a2aaa69d7e3ace7b8c2b382e932"
+    },
+    {
+      "path": "public_html/admin/index.html",
+      "bytes": 2610,
+      "sha256": "bcc843f62bffe1a3b4795067fae876f6d54077ba4c5b45a82fc8772464d36c6a"
+    },
+    {
+      "path": "public_html/assets/AboutManagerPage-CsfDDcgT.js",
+      "bytes": 5673,
+      "sha256": "d0041c2c80ee91c265c637c49d7ccfb63b433b21a9717f5e2af102e1f6c6bedb"
+    },
+    {
+      "path": "public_html/assets/AboutPage-B3xtG6_b.js",
+      "bytes": 12983,
+      "sha256": "fe5fb346c19103d3a8dd292e82a88c3110680ca13533e5aa5ac3d16cf4fc6bad"
+    },
+    {
+      "path": "public_html/assets/AdminAuthBoundary-ByMUo-hq.js",
+      "bytes": 343,
+      "sha256": "0ef93a704e21019d149227c477cb4175c7c361be154799184803152bc8cfb981"
+    },
+    {
+      "path": "public_html/assets/AdminLayout-5f9mCD7U.js",
+      "bytes": 10323,
+      "sha256": "e3d82512e27f88183f38a24f47cb9952314290c6b8c27e0bb6688ef4159bdcb2"
+    },
+    {
+      "path": "public_html/assets/AdminUi-CZYLw0qD.js",
+      "bytes": 1760,
+      "sha256": "6858eff1e5b5bcc20db22987063ec641059e974b647b345f21410a47fb3197fd"
+    },
+    {
+      "path": "public_html/assets/AuthContext-DAVufqad.js",
+      "bytes": 1260,
+      "sha256": "df304068de511b93081648a363ceb9d74550a4d7a55bc7553236f87d0a50b5aa"
+    },
+    {
+      "path": "public_html/assets/CareersManagerPage-B3fy72fL.js",
+      "bytes": 16204,
+      "sha256": "47a1024ccb5695e80eeaf9f74d4f1aa650ba1b46e9536e0d6833a6bc7897f175"
+    },
+    {
+      "path": "public_html/assets/CareersPage-CCbpLgno.js",
+      "bytes": 8150,
+      "sha256": "9495a89755b4e2f5aa0a85e9cfa44abc815163ee7e2ec075a3d5d0bad8ccd7c1"
+    },
+    {
+      "path": "public_html/assets/ContactManagerPage-D29SsRLl.js",
+      "bytes": 3464,
+      "sha256": "59827ea5733596a3d6225bcfb354c23a485a55dd6075be7b97a169d34da13ed2"
+    },
+    {
+      "path": "public_html/assets/ContactPage-DYD_u_HF.js",
+      "bytes": 102,
+      "sha256": "b38b06f779d33e54f459d5e317cf950d672e4c45b880717e01a59ad53980e121"
+    },
+    {
+      "path": "public_html/assets/ContentModal-D-EcPulo.js",
+      "bytes": 3089,
+      "sha256": "95907cd94b5fcfc63c13dd36f2ece2cf885d1ae66cadea4031ce976c5b71ebea"
+    },
+    {
+      "path": "public_html/assets/DashboardPage-BkgIPb6F.js",
+      "bytes": 15698,
+      "sha256": "6b48fe0632814d21b1e3039cd326df411460b25589c718e9d091e89e302a3208"
+    },
+    {
+      "path": "public_html/assets/FAQPage-CGWW2i6Q.js",
+      "bytes": 2342,
+      "sha256": "1d125918a2ec6ab228b1b5f5086a12c98365fca01a7d85eb5c0b3bbda0c92700"
+    },
+    {
+      "path": "public_html/assets/HomepageManagerPage-DDXqhUw-.js",
+      "bytes": 19005,
+      "sha256": "db7049993fe52142227d6aefcecec4fbcaf7f2823539cd61117d368297390f33"
+    },
+    {
+      "path": "public_html/assets/ImageUploadField-zJ6b6zz3.js",
+      "bytes": 4239,
+      "sha256": "80a7f743a8074eb2c0be83f78bf65c7305d380ae6045fa7683687b6813245b49"
+    },
+    {
+      "path": "public_html/assets/LeadsPage-CCf0F3Nh.js",
+      "bytes": 12831,
+      "sha256": "4e79102e9f03c0bb4a2e2b269523e9fbd44a729f5c322f910eb9ad91ad2884a4"
+    },
+    {
+      "path": "public_html/assets/LightReveal-C7D7bbcu.js",
+      "bytes": 349,
+      "sha256": "db5b5e6116930ac5290a092c90b636fb348e2af7efe605f51a482bd002c65ae8"
+    },
+    {
+      "path": "public_html/assets/LocalizedEditor-Dt444K-s.js",
+      "bytes": 1073,
+      "sha256": "13384ed918e0677ab0aff09206299ff8b4ab801b390da5f945a0f1175cc84ffc"
+    },
+    {
+      "path": "public_html/assets/LoginPage-r4NQPL3F.js",
+      "bytes": 2977,
+      "sha256": "dbd85ca117c62c1301617a8a72f748fc8edb32a24e370eff092e3bde86370033"
+    },
+    {
+      "path": "public_html/assets/NewsComments-D-Khix8O.js",
+      "bytes": 6442,
+      "sha256": "cbf23b8d7ab9d053a1e8641fdd80a7fa628754cacf21cdb5bf4dfa1101efca2f"
+    },
+    {
+      "path": "public_html/assets/NewsDetailPage-JRmCl9xe.js",
+      "bytes": 12042,
+      "sha256": "906eff65948f65588a79d55e50ca2289742381a34d9628e5f6da7d6d575292d1"
+    },
+    {
+      "path": "public_html/assets/NewsManagerPage-B0hP38I6.js",
+      "bytes": 9151,
+      "sha256": "b4c53ccc4af9851bd4a374ddd3ccc6eb80a742bd661f574ecc46a93980441e05"
+    },
+    {
+      "path": "public_html/assets/NewsPage-BkdTpCEx.js",
+      "bytes": 12099,
+      "sha256": "b7dba9c94601f43d36d610117345f3394e1994b28917517c10eaff408f909398"
+    },
+    {
+      "path": "public_html/assets/NotFoundPage-fcZPgIRl.js",
+      "bytes": 1433,
+      "sha256": "0c69b4708c454c2ad72551dd75c69768ccd50e8f8f3fff38ec8444fb1060afd2"
+    },
+    {
+      "path": "public_html/assets/PortfolioDetailPage-B546K37G.js",
+      "bytes": 5455,
+      "sha256": "fa57c3762ee41bdb360b7e9848012587508635561034226b3e782e3f9a238fec"
+    },
+    {
+      "path": "public_html/assets/PortfolioPage-azwxG4uN.js",
+      "bytes": 3689,
+      "sha256": "e0db4f0c088e631590ec22e6614589874c867fde89c57e56f733284515ea1865"
+    },
+    {
+      "path": "public_html/assets/PortfoliosPage-5ovIsEnq.js",
+      "bytes": 6464,
+      "sha256": "454adb26f84aa39fe1bf6f10beb22673f3b555af3c3ff2a03b965f0bf5a70c02"
+    },
+    {
+      "path": "public_html/assets/PrivacyPage-DpYJ-uN2.js",
+      "bytes": 4378,
+      "sha256": "7de71cfa01fa0e47ecc196fa8d2535f44271e7cc0dcb25e1784a6817252c7d6f"
+    },
+    {
+      "path": "public_html/assets/ProductPage-B10sUQO3.js",
+      "bytes": 5214,
+      "sha256": "d8e3bc3bf9feadb5bb359d48550ab06241bdd0ca800c955656103cb5930dc8e4"
+    },
+    {
+      "path": "public_html/assets/ProductsManagerPage-VnqWDwpr.js",
+      "bytes": 9395,
+      "sha256": "1c85c222c7ff0ea1e2aa2cba07b470c41ccf51fae1faf0a6c90c018924b198c0"
+    },
+    {
+      "path": "public_html/assets/ProtectedRoute-D2i8rmJc.js",
+      "bytes": 451,
+      "sha256": "6ed43da57a3a68991b086474f8a7c875ae3ee38f87f3b3768734d01cd8af535e"
+    },
+    {
+      "path": "public_html/assets/RichTextEditor-BoT6n1HW.css",
+      "bytes": 30745,
+      "sha256": "729bde547d391a912b82d802117d58d9f77c4681a5f9b7fb8cebb4c66b3b8eba"
+    },
+    {
+      "path": "public_html/assets/RichTextEditor-CV9tNNrp.js",
+      "bytes": 7156,
+      "sha256": "eb1cd4af2185f4a16765af8f8ccb46d3eab3b6305047f948445da3e84785d77d"
+    },
+    {
+      "path": "public_html/assets/SeoPanel-BE5igb6E.js",
+      "bytes": 7648,
+      "sha256": "393d097fd79ea09ef05e32dad66b9dc54cb581b64499935cbc515ccd0df8d0dc"
+    },
+    {
+      "path": "public_html/assets/ServiceLandingPage-BSJ8SAHd.js",
+      "bytes": 6123,
+      "sha256": "eba259e42affdbf5dcb961c4207f39e5e322b7cfac5d3348e8c9aaac80f5c4d4"
+    },
+    {
+      "path": "public_html/assets/ServicesManagerPage-CPjgWMIY.js",
+      "bytes": 17840,
+      "sha256": "5a0d1783e7e0180affb1ae1183b0918a29bc82c1901e4d7a84d0a8788c16c82f"
+    },
+    {
+      "path": "public_html/assets/ServicesPage-BsIqThT2.js",
+      "bytes": 6773,
+      "sha256": "8318acafc63c6342077c80d6511dc1fc5abc4918bda380657b8f5dbb5b0aea73"
+    },
+    {
+      "path": "public_html/assets/VideoPage-ucPTQEwp.js",
+      "bytes": 3209,
+      "sha256": "ebf873b2cd3dc9a0050bc962da1af7aadcb25739516449d6d03fba148d8d16c6"
+    },
+    {
+      "path": "public_html/assets/adminApi-CfMmVOAN.js",
+      "bytes": 51917,
+      "sha256": "5126a553bb3dd6fee4ce317f6b5af25257f9e58dffda8af17a1d0b5248292780"
+    },
+    {
+      "path": "public_html/assets/analytics-CL79aoBF.js",
+      "bytes": 422,
+      "sha256": "85f8343a087caefa88ba1d75c6e2190f6f278ef2fc61459697c5ddd56be4d414"
+    },
+    {
+      "path": "public_html/assets/api-B8znj-XK.js",
+      "bytes": 3346,
+      "sha256": "31f3963fe02b022c361c3698932f26acd5d3e30084fd4a2854e852c1bec73ccb"
+    },
+    {
+      "path": "public_html/assets/arrow-left-BS3V5v_f.js",
+      "bytes": 161,
+      "sha256": "831d8aa2202a7631e1dbfb32d9bc4cbbb4196b74cdad72343fc45be8085475be"
+    },
+    {
+      "path": "public_html/assets/arrow-up-right-DWQ9Ny4f.js",
+      "bytes": 162,
+      "sha256": "dfca74b28bb237952b85187a8a152e00e993260d208c97500d9b86666981b056"
+    },
+    {
+      "path": "public_html/assets/briefcase-business-uue8oB3o.js",
+      "bytes": 321,
+      "sha256": "33ecce893b91ce109945455e6be4cca6ac230e2036b3127d8824fdf33312ea83"
+    },
+    {
+      "path": "public_html/assets/careersPageContent-BqHNUwX3.js",
+      "bytes": 3264,
+      "sha256": "fe6467c03abf19fd23cc39cbd16dc9e4e489ecc2deecda6e4bd3ad0b62a6cfdd"
+    },
+    {
+      "path": "public_html/assets/circle-check-OXTbR_mx.js",
+      "bytes": 169,
+      "sha256": "cca4a534913d01a72f403bffe6e5f1aad31edbbf83a1423065937226452aacaa"
+    },
+    {
+      "path": "public_html/assets/download-B4r9V0KK.js",
+      "bytes": 259,
+      "sha256": "5c63af20c5415c5c858e58652009b7a683a47f407f2c1189fb2436527074ef9c"
+    },
+    {
+      "path": "public_html/assets/external-link-LMBSpeV_.js",
+      "bytes": 247,
+      "sha256": "e0e45207956fe0b39c09406d604648cf2e45b10534bcf59c7f3b724501477c4a"
+    },
+    {
+      "path": "public_html/assets/house-BMKu5ntO.js",
+      "bytes": 286,
+      "sha256": "85222ea2074ae0c3c43a1aada38a0e6bb68bf6b57c9936e92ebf9d4c8746d1db"
+    },
+    {
+      "path": "public_html/assets/inbox-Cz05oPfa.js",
+      "bytes": 283,
+      "sha256": "e64df33376dd506794151ff886dff37ab265a26f9ac1aad811483617e92b3048"
+    },
+    {
+      "path": "public_html/assets/index-B0C5B1U9.js",
+      "bytes": 383371,
+      "sha256": "f397cde20c0cbe544420a7a408d6a1acdb294fa4b8f44f09576a5cf8ef1e214a"
+    },
+    {
+      "path": "public_html/assets/index-B53uPxrV.css",
+      "bytes": 108118,
+      "sha256": "939ba4040d5eb0de17b974ec4803fd4a3f4e0f54cc3eb4f8f80f6ae7f4a8b663"
+    },
+    {
+      "path": "public_html/assets/jquery-BIrz8gom.js",
+      "bytes": 88184,
+      "sha256": "53cd32a791a85a00d7660416c6594b58ed76304f8d1df0e81ed7a708793bf9ab"
+    },
+    {
+      "path": "public_html/assets/jquery-DpZsX7Eq.js",
+      "bytes": 465,
+      "sha256": "35f38e010a7b794f7ff5b045ba6c2d07da3dc87010f3d07842beceb0e1b471fa"
+    },
+    {
+      "path": "public_html/assets/loader-circle-Cz6gw75F.js",
+      "bytes": 140,
+      "sha256": "d2da232b9af9b134d3a7a6948070355c3932dfb8e2bf02746d223d2c42d7281f"
+    },
+    {
+      "path": "public_html/assets/logo-visitiga-horizontal-Cc55zX8D.webp",
+      "bytes": 30950,
+      "sha256": "1027954bf923e2c101750e20a671b8d43632d67c603a7b0c30d39071dd17eabd"
+    },
+    {
+      "path": "public_html/assets/message-circle-BhNEF_L9.js",
+      "bytes": 144,
+      "sha256": "b0261667565d93a60607fcebfa2193002aef582af9248fdffcc36585dc478dfd"
+    },
+    {
+      "path": "public_html/assets/observability-CwLjKaqd.js",
+      "bytes": 2423,
+      "sha256": "15d0c662dd97e3d35e5c527c23a799f944f19a40ef1cfa38f7086fbaa942038a"
+    },
+    {
+      "path": "public_html/assets/play-DkbLF6kA.js",
+      "bytes": 131,
+      "sha256": "3198d20a04b96386f0cb2acc18f58fa0181933ab4be1f44274fe4740b71b10bd"
+    },
+    {
+      "path": "public_html/assets/proxy-BgZuvDu-.js",
+      "bytes": 45807,
+      "sha256": "3ea7576efcee73d0ac94c89b168ebf1ca11a627881975c2cc1097c3563a51252"
+    },
+    {
+      "path": "public_html/assets/save-C1_ebbfb.js",
+      "bytes": 324,
+      "sha256": "73e11e52fd7b0c6fa83213992c0c4c4514db09d0dc6887e097e75729a7098b2a"
+    },
+    {
+      "path": "public_html/assets/shield-alert-Bf3mMcsw.js",
+      "bytes": 349,
+      "sha256": "5d2c15b8462d17ded87579d5fb22e41d6b3690450aa2005cb711db16a15e73fe"
+    },
+    {
+      "path": "public_html/assets/summernote-BDPkqvsB.ttf",
+      "bytes": 13892,
+      "sha256": "8c19737f49862a8e5a7f3e9b09b5e33a5a00d096466eb458176e98893e07e52b"
+    },
+    {
+      "path": "public_html/assets/summernote-MGhHcnpK.woff",
+      "bytes": 8328,
+      "sha256": "f9d40b380e26ea6c1f579dd47ec28da9c8eb414882651e0adba199bb31f8cc62"
+    },
+    {
+      "path": "public_html/assets/summernote-jt9apK1s.eot",
+      "bytes": 14068,
+      "sha256": "a7142d8f69aa5e027938fe74eb1e09adf4a8872e408e7ffa7624cf10c36c94cc"
+    },
+    {
+      "path": "public_html/assets/summernote-lite-BWFqxkeL.js",
+      "bytes": 188035,
+      "sha256": "f5f0c4ae1458b2e7f6d8de3e993f555454013d78d509129dd94be87b2e777feb"
+    },
+    {
+      "path": "public_html/assets/summernote-tk6LuLER.woff2",
+      "bytes": 6932,
+      "sha256": "9c7cb1a4e1341ce24398f7742ca9ea3014dac38829aaa0cc2d0c74a8195915de"
+    },
+    {
+      "path": "public_html/assets/trash-2-BeHnnLxi.js",
+      "bytes": 354,
+      "sha256": "6ad0211b7e120045032e4fe7c67a6ac2a71e30146d9fa21619c83ada0a26f767"
+    },
+    {
+      "path": "public_html/assets/upload-BWpeTSFx.js",
+      "bytes": 254,
+      "sha256": "fcbf44c1e45d8783a9fe65b38a0b24829abd1582288f59a7bce580b52ae4d3f2"
+    },
+    {
+      "path": "public_html/assets/users-BwyTRFKa.js",
+      "bytes": 301,
+      "sha256": "5823463dd03a1a990718558539213c7b265e8c750993926d5b3b386f6bb1597c"
+    },
+    {
+      "path": "public_html/assets/web-vitals-BCfelkM5.js",
+      "bytes": 8237,
+      "sha256": "c3a4d4791eac5358effc67c1d246ed8920a9a5bec863271ccf1871cfc1cb920a"
+    },
+    {
+      "path": "public_html/en/404.html",
+      "bytes": 13200,
+      "sha256": "31cced0b087a1b34a1c355099018f4e0453ee77d87ffee9caba3fa2f80fbe8b3"
+    },
+    {
+      "path": "public_html/en/about/index.html",
+      "bytes": 30995,
+      "sha256": "48c6f18f40fe9e43fad4d04b3d89706256e9a22badfdea57fd48ee2dd597cc32"
+    },
+    {
+      "path": "public_html/en/careers/index.html",
+      "bytes": 17938,
+      "sha256": "231cd696e04052dff6ad8bd45db5163233d5f21fce209cbeda6d81fe3aff0190"
+    },
+    {
+      "path": "public_html/en/contact/index.html",
+      "bytes": 20139,
+      "sha256": "36ec53e8c9cca28df1b05d0891e6985eb14cf16f1bf68ca28862645d1409324f"
+    },
+    {
+      "path": "public_html/en/faq/index.html",
+      "bytes": 23312,
+      "sha256": "0cbf43568f3d8db1a50ddf32ae4cad5b1c65cbfb1eae671687e8562d0a7a40b3"
+    },
+    {
+      "path": "public_html/en/index.html",
+      "bytes": 428004,
+      "sha256": "6d2a7a5adf49ce22bb7c4f6b6a06645d3cbecee52a2672b97d6f8b73b89f367c"
+    },
+    {
+      "path": "public_html/en/news/index.html",
+      "bytes": 487619,
+      "sha256": "47192be696ecc825f8bdbc5e168ea58d2f76e0181df70f0193c443c7582d0b9e"
+    },
+    {
+      "path": "public_html/en/portfolio/index.html",
+      "bytes": 121609,
+      "sha256": "b475001337c73a8d068ca9b5a07924e78229eda898fe144020c2f56a9c6a95e6"
+    },
+    {
+      "path": "public_html/en/privacy/index.html",
+      "bytes": 15133,
+      "sha256": "bddd43b957b2807b2c5a1d57ffe0916a766b027ce9e630d2e574a9aa68d57118"
+    },
+    {
+      "path": "public_html/en/product/index.html",
+      "bytes": 25144,
+      "sha256": "b1f34a6a0e0342f8c8314e54fe758eafd914fba2c3df7d87a876067ac4504d76"
+    },
+    {
+      "path": "public_html/en/services/digital-signage/index.html",
+      "bytes": 77558,
+      "sha256": "5424e784a8397809899382e691ab9aef315b03b4181ad015c98ec2d3d73857cf"
+    },
+    {
+      "path": "public_html/en/services/event-production/index.html",
+      "bytes": 75754,
+      "sha256": "21dcc96029fd7394cdaead6ff2bb5757a6b3359cb4c0cdc8e135f4da0cd92e0b"
+    },
+    {
+      "path": "public_html/en/services/index.html",
+      "bytes": 88476,
+      "sha256": "18d0262afde2a3d5d8e6296f7cf24e7aaff3007040c444917d35d89dd010a766"
+    },
+    {
+      "path": "public_html/en/services/led-indoor/index.html",
+      "bytes": 77452,
+      "sha256": "d7e2cd410168235796e1bf1d7c37bd45a5388bf6fe1737bce91a3fb768989a10"
+    },
+    {
+      "path": "public_html/en/services/media-konvensional/index.html",
+      "bytes": 78052,
+      "sha256": "6e0e9f8d6bf55b08aad2e6d29582af7c62c9799bcfa4fc493a6c2be10e3ff81e"
+    },
+    {
+      "path": "public_html/en/services/rental-led/index.html",
+      "bytes": 78061,
+      "sha256": "79cecfaf1a24cbb48626b232a94a535a69f1f02b7ee52f7fda5041b6e666bf5f"
+    },
+    {
+      "path": "public_html/en/services/videotron-outdoor/index.html",
+      "bytes": 77878,
+      "sha256": "1b740bbd16a432f0c224900b56d4839c5734e8160357d30a34d9cc02d88c1c6a"
+    },
+    {
+      "path": "public_html/en/video/index.html",
+      "bytes": 14878,
+      "sha256": "3912b6f95a092168c069a4d2fb2a9800a53f84dbea518b44d077c268001d018b"
+    },
+    {
+      "path": "public_html/hero-1600.webp",
+      "bytes": 198556,
+      "sha256": "b8e7e83e4646e34de4d3ee79221ea139d4d92ef39e54dec60bd1a935b986ed36"
+    },
+    {
+      "path": "public_html/hero-640.webp",
+      "bytes": 44478,
+      "sha256": "a0b4f520e24a40047f4647d67e7956081bfb709beb1231df5e103a48b1f02118"
+    },
+    {
+      "path": "public_html/hero-960.webp",
+      "bytes": 84144,
+      "sha256": "8dfb2b8858b6b7eae7d8eee0d6dd6ca98b050119a81c84313873e22bb3e7b5b1"
+    },
+    {
+      "path": "public_html/id/about/index.html",
+      "bytes": 31071,
+      "sha256": "784effe63c32559e26963f719537c9be70931c53fa50ffc494d64b5c658d0f9e"
+    },
+    {
+      "path": "public_html/id/careers/index.html",
+      "bytes": 17998,
+      "sha256": "40c1a0451a362199b305cdc82f4439a7c3dcccbcf26c799431444736ea8f2384"
+    },
+    {
+      "path": "public_html/id/contact/index.html",
+      "bytes": 20393,
+      "sha256": "af2449787f98dccb202c273712e7622520ca49074410499816caf9c4c2f3e99c"
+    },
+    {
+      "path": "public_html/id/faq/index.html",
+      "bytes": 23363,
+      "sha256": "6326c034af37b436e5ddbe1e6ea32a91096bbf86fee1bec96a9f29fe9f705df2"
+    },
+    {
+      "path": "public_html/id/index.html",
+      "bytes": 428099,
+      "sha256": "bf7b5aaeea5a39a0a6eba29c15ccbf96cbdd35f882152c733938b8f3b3913751"
+    },
+    {
+      "path": "public_html/id/news/index.html",
+      "bytes": 488188,
+      "sha256": "e6837881c9478ea8f55ebb3c49cfe2d4c4b77abdb98daa8f02c8e124328180ff"
+    },
+    {
+      "path": "public_html/id/portfolio/index.html",
+      "bytes": 121824,
+      "sha256": "ed5b471b32a42b431b14a927163a78325208274e8f530312f4d5b79132dc5924"
+    },
+    {
+      "path": "public_html/id/privacy/index.html",
+      "bytes": 15425,
+      "sha256": "6272e2f94286885fc31f407250e860ed4f124144fe00171c7efaa8ae639444a2"
+    },
+    {
+      "path": "public_html/id/product/index.html",
+      "bytes": 25229,
+      "sha256": "6188efa43d683dd4a9ed9493a56c788caf9714cf203bbcc2609b529928867283"
+    },
+    {
+      "path": "public_html/id/services/digital-signage/index.html",
+      "bytes": 77681,
+      "sha256": "c7ff65532526cb2d5935fe33325ddcad78b9ae772a6c3d3196956af158250a85"
+    },
+    {
+      "path": "public_html/id/services/event-production/index.html",
+      "bytes": 75778,
+      "sha256": "d839ab9fe8b99f6a1d12d7407c92b4ad705f3ee71693bb4865b141d639667c85"
+    },
+    {
+      "path": "public_html/id/services/index.html",
+      "bytes": 88659,
+      "sha256": "7ac1824c7c95ce6bd7e0019ac33bbae6023c7ad11d4f65e2390ad29b893dbfc7"
+    },
+    {
+      "path": "public_html/id/services/led-indoor/index.html",
+      "bytes": 77610,
+      "sha256": "79b99e995c9636604e052da2949396284f78295ad3895baacdf1b3a4b8717bf8"
+    },
+    {
+      "path": "public_html/id/services/media-konvensional/index.html",
+      "bytes": 78113,
+      "sha256": "968ddbe8c38431d29dd4e070f4db649a694d1b015011f9047bfdbd6fc8299856"
+    },
+    {
+      "path": "public_html/id/services/rental-led/index.html",
+      "bytes": 78084,
+      "sha256": "5928079d954302a591d25145e246dc267efa452966c86a36ae0f1d8feb26c528"
+    },
+    {
+      "path": "public_html/id/services/videotron-outdoor/index.html",
+      "bytes": 77891,
+      "sha256": "1f2a8cdb94d6d7bb0dddbf98576e30656904017c82335324993c0cc97b5e14d1"
+    },
+    {
+      "path": "public_html/id/video/index.html",
+      "bytes": 14928,
+      "sha256": "3a0b32cee861b441249a93cab510a3b0c657d38e316ee2826696319d73299f04"
+    },
+    {
+      "path": "public_html/index.html",
+      "bytes": 2623,
+      "sha256": "b8e4c2af46ec673ec47ba1bb15e4e0777e5631d139ec0de8594c585090b7f9f9"
+    },
+    {
+      "path": "public_html/installation-area-map.png",
+      "bytes": 288904,
+      "sha256": "4c72b70113d7b4420a050346ccde783b5da1af287721d65b27fc071979388037"
+    },
+    {
+      "path": "public_html/installation-icons/certification.webp",
+      "bytes": 13018,
+      "sha256": "048ee632a053535000c979f10b9e756fb34b9c88eeb1e12ff3950de7bbc1b1c8"
+    },
+    {
+      "path": "public_html/installation-icons/experience.webp",
+      "bytes": 14140,
+      "sha256": "bdf5cbbac5a57a6ae1354327a662252686bc6de5da549111ca75a5093efb2e80"
+    },
+    {
+      "path": "public_html/installation-icons/iso37001.webp",
+      "bytes": 60788,
+      "sha256": "0d18531f3ca8cf9d7d398a4b9067c4e7483cb8cb0c59019f5b487e35fa806f7c"
+    },
+    {
+      "path": "public_html/installation-icons/iso45001.webp",
+      "bytes": 60402,
+      "sha256": "553f5e95425f12428cd8bee0c6fde1bafbd21334d6c8902f16bb14da4c37b449"
+    },
+    {
+      "path": "public_html/installation-icons/iso9001.webp",
+      "bytes": 56500,
+      "sha256": "93581332a5c5d0dc26981b9b90b160926e9509bef4a2fc67b9b7eccf3cf53337"
+    },
+    {
+      "path": "public_html/news/digital-advertising.jpg",
+      "bytes": 208817,
+      "sha256": "04475df9dfabbcbbe619f5c722989871725c511be391b501fa8d16a1a4fb458f"
+    },
+    {
+      "path": "public_html/news/digital-advertising.webp",
+      "bytes": 138562,
+      "sha256": "5aa78365550750e6a235057c75d409702e96c0e1db553423b138a33d3a131625"
+    },
+    {
+      "path": "public_html/news/digital-signage.png",
+      "bytes": 544534,
+      "sha256": "429772fcdadc8d50ce81142a7149aeacf4a236b0b59154cf743c3a8ff9dfe81b"
+    },
+    {
+      "path": "public_html/news/digital-signage.webp",
+      "bytes": 111106,
+      "sha256": "0b3b91fcd5328481f4e8e9dff4d891c27f6e51a2762f40dc4d2c264e2d5d808c"
+    },
+    {
+      "path": "public_html/news/led-indoor-vs-outdoor.jpeg",
+      "bytes": 30031,
+      "sha256": "2e71c329c2d4a080ea80a61900533e45eb2e40f93857d97839e05991d485cb30"
+    },
+    {
+      "path": "public_html/news/led-indoor-vs-outdoor.webp",
+      "bytes": 16906,
+      "sha256": "ac86990326fea76d65305a4020178cd0e3c5810fab2356bcb2d03af4667a6a74"
+    },
+    {
+      "path": "public_html/news/mandalika.png",
+      "bytes": 768737,
+      "sha256": "c19bcd87796f58197eb334d0dc1ae087db7f3ed09491abc80826d4730dd76b5e"
+    },
+    {
+      "path": "public_html/news/mandalika.webp",
+      "bytes": 52868,
+      "sha256": "51da6f4eca186385cf1d1802ea803dcf9fd78bbea034efcd5947bc08fc013c30"
+    },
+    {
+      "path": "public_html/news/sidebar-digital-advertising.jpg",
+      "bytes": 82272,
+      "sha256": "1592599c956c6223a0b8da4e4b4ffe2b47cd1d29922cd53464048ea2b736a040"
+    },
+    {
+      "path": "public_html/news/sidebar-digital-advertising.webp",
+      "bytes": 39218,
+      "sha256": "c70f0ae7259c3e1a7256d0bc2f0da7c4527dec7790355bc8fb5baa94e038caf8"
+    },
+    {
+      "path": "public_html/news/sidebar-digital-signage.jpg",
+      "bytes": 453790,
+      "sha256": "6e80a04dfe5129fdb55edd3ae60904afe0997e35c5c53a713ff0266fb7715eb5"
+    },
+    {
+      "path": "public_html/news/sidebar-digital-signage.webp",
+      "bytes": 157692,
+      "sha256": "c169a8acba707bd4fe2418288258d167c0a1900230c2db2105fd39e91c595593"
+    },
+    {
+      "path": "public_html/news/sidebar-led-technology.jpg",
+      "bytes": 253552,
+      "sha256": "4d5b078c94971405e86003117dc01219d8f96102f365531fba0d206bd4bb7444"
+    },
+    {
+      "path": "public_html/news/sidebar-led-technology.webp",
+      "bytes": 165300,
+      "sha256": "a768f554ee6d3785257a40d385a4b65219427e4806693f405149a40ff3d3a7de"
+    },
+    {
+      "path": "public_html/news/technology-visual.jpg",
+      "bytes": 785433,
+      "sha256": "9b450d09e00ca6fa10eb2f37868891489a8574a8864b8976738c04f36dc5b7ad"
+    },
+    {
+      "path": "public_html/news/technology-visual.webp",
+      "bytes": 214532,
+      "sha256": "5d51c6d4a9924477b4bf924da070d4088a9b62b8b4f06d41a2756271e7c99289"
+    },
+    {
+      "path": "public_html/portfolio/audiovisual/IMG_6406-scaled-1400.webp",
+      "bytes": 203848,
+      "sha256": "aeb1c5ae75e6ea2019712558715dcb06138673b6e8629bf72444c4a95b9985bd"
+    },
+    {
+      "path": "public_html/portfolio/audiovisual/IMG_6406-scaled-320.webp",
+      "bytes": 7718,
+      "sha256": "2cba8195d1913bd02a7de1b6c286419508df4f2e226ec63a63a2a79b2f22abdb"
+    },
+    {
+      "path": "public_html/portfolio/audiovisual/IMG_6406-scaled-640.webp",
+      "bytes": 36912,
+      "sha256": "35aa24cd5b6a54738bfd2db6138711d32a782eef8509b1851111ea51fc7601d5"
+    },
+    {
+      "path": "public_html/portfolio/audiovisual/IMG_6406-scaled-960.webp",
+      "bytes": 99616,
+      "sha256": "b29f9720564d72e73c943bb5d6de53f5620cc9348a7474de64df25b57da7c018"
+    },
+    {
+      "path": "public_html/portfolio/audiovisual/IMG_6406-scaled.jpg",
+      "bytes": 453790,
+      "sha256": "6e80a04dfe5129fdb55edd3ae60904afe0997e35c5c53a713ff0266fb7715eb5"
+    },
+    {
+      "path": "public_html/portfolio/audiovisual/IMG_6406-scaled.webp",
+      "bytes": 206156,
+      "sha256": "d597e64e00025f4070e003cd80f100f1692e643fe453a222dad0803ba475a270"
+    },
+    {
+      "path": "public_html/portfolio/audiovisual/IMG_9584-scaled-1400.webp",
+      "bytes": 278170,
+      "sha256": "170c3a9d986b8542cd2e4524ccfef20594c88223d2d86596ff2fc5d0b4329159"
+    },
+    {
+      "path": "public_html/portfolio/audiovisual/IMG_9584-scaled-320.webp",
+      "bytes": 19254,
+      "sha256": "1dd945f39d953cce629a22721c2c9fe2701e15427c527dd082f0928206665f65"
+    },
+    {
+      "path": "public_html/portfolio/audiovisual/IMG_9584-scaled-640.webp",
+      "bytes": 60246,
+      "sha256": "f95eba8c2de878c996e4e02342579952c962346c43ed7b9d54b9e3d5e0c17076"
+    },
+    {
+      "path": "public_html/portfolio/audiovisual/IMG_9584-scaled-960.webp",
+      "bytes": 135296,
+      "sha256": "3950e58f6826e355512b588c1ea1c7b47923c46c858ce4939b090cc696800c02"
+    },
+    {
+      "path": "public_html/portfolio/audiovisual/IMG_9584-scaled.jpg",
+      "bytes": 785433,
+      "sha256": "9b450d09e00ca6fa10eb2f37868891489a8574a8864b8976738c04f36dc5b7ad"
+    },
+    {
+      "path": "public_html/portfolio/audiovisual/IMG_9584-scaled.webp",
+      "bytes": 281304,
+      "sha256": "c1b43681d67404e638da6bb7652b12c32f9e127c4cfa566447be5bb7bbeaa737"
+    },
+    {
+      "path": "public_html/portfolio/conventional/Billboard-Paramount-Petals-320.webp",
+      "bytes": 9648,
+      "sha256": "b2d921cb8b8c4b6305ecc2f5f33fc938f4684935fd98101160a41402e17d218d"
+    },
+    {
+      "path": "public_html/portfolio/conventional/Billboard-Paramount-Petals-640.webp",
+      "bytes": 27204,
+      "sha256": "0aff4469168ac2e27f18a0ec84c5d225344108ecaefb4dc7d59ed6101b5485f1"
+    },
+    {
+      "path": "public_html/portfolio/conventional/Billboard-Paramount-Petals-960.webp",
+      "bytes": 45810,
+      "sha256": "42f98544fc9c06ed814cd35cee74df426c5796afade9580d035f5bd0849e76e2"
+    },
+    {
+      "path": "public_html/portfolio/conventional/Billboard-Paramount-Petals.jpeg",
+      "bytes": 122659,
+      "sha256": "e07c947eb502bd3a900651d6f0d8f9c9d21e1ac7a93dd870049ab6dbbd7a36f7"
+    },
+    {
+      "path": "public_html/portfolio/conventional/Billboard-Paramount-Petals.webp",
+      "bytes": 64936,
+      "sha256": "d436aca5964f07a236fec21aafd189664847d097bef14384421298b5050ad524"
+    },
+    {
+      "path": "public_html/portfolio/conventional/Display-Booth-320.webp",
+      "bytes": 12120,
+      "sha256": "7ed42a9ae96518a4fcf27ab2ed30e6d198207510774bd7c6c79b3a53e157c409"
+    },
+    {
+      "path": "public_html/portfolio/conventional/Display-Booth-640.webp",
+      "bytes": 30100,
+      "sha256": "ba591add49760df2dc3f8867b8dc95363ac511988d7e484be94de3b827512505"
+    },
+    {
+      "path": "public_html/portfolio/conventional/Display-Booth-960.webp",
+      "bytes": 48078,
+      "sha256": "529631ffd1cd4fa95e10fc206f7db7f32147560d84d9dfe6b7a31ea0fbd20c1b"
+    },
+    {
+      "path": "public_html/portfolio/conventional/Display-Booth.jpeg",
+      "bytes": 133713,
+      "sha256": "0186badc43aef083397b9ce9133622ac28eb1c27168c6357e062a6d0c36fd0f1"
+    },
+    {
+      "path": "public_html/portfolio/conventional/Display-Booth.webp",
+      "bytes": 69174,
+      "sha256": "ba99ac89bbeb0396a89ab6555b2e19e5f08db2a05f0e4834265edc63c986bb61"
+    },
+    {
+      "path": "public_html/portfolio/conventional/Gambar-WhatsApp-2025-04-08-pukul-10.30.44_fca1b51d-320.webp",
+      "bytes": 7944,
+      "sha256": "85dee96489671c3f83ce52eaee34b5cb1558ab7f553f782131fc56adff85dadb"
+    },
+    {
+      "path": "public_html/portfolio/conventional/Gambar-WhatsApp-2025-04-08-pukul-10.30.44_fca1b51d-640.webp",
+      "bytes": 21768,
+      "sha256": "c09fd215f844c109047abf5752415270e8ff8581ff5ae43324d9c3c126ab812f"
+    },
+    {
+      "path": "public_html/portfolio/conventional/Gambar-WhatsApp-2025-04-08-pukul-10.30.44_fca1b51d-960.webp",
+      "bytes": 35640,
+      "sha256": "62a034b392a4a5508ce39b2993fc180c59ac2e8160b1a32c0288301b2a187d21"
+    },
+    {
+      "path": "public_html/portfolio/conventional/Gambar-WhatsApp-2025-04-08-pukul-10.30.44_fca1b51d.jpg",
+      "bytes": 109050,
+      "sha256": "d06cde2becafb901ad6bf3e518c8b65bbc6e5e5f9007f30d606d845c4be479e9"
+    },
+    {
+      "path": "public_html/portfolio/conventional/Gambar-WhatsApp-2025-04-08-pukul-10.30.44_fca1b51d.webp",
+      "bytes": 51862,
+      "sha256": "6096fcce24d662ec77fe222dfdb0220c05f2e5dcc5f1250c834602a8e682fc2a"
+    },
+    {
+      "path": "public_html/portfolio/conventional/Lightbox-Indoor-Railink-Sudirman-320.webp",
+      "bytes": 11220,
+      "sha256": "33ca860f553a776a6788908971072fde64202c318c5d4636279fe07e0cadc3d5"
+    },
+    {
+      "path": "public_html/portfolio/conventional/Lightbox-Indoor-Railink-Sudirman-640.webp",
+      "bytes": 37030,
+      "sha256": "275e89a5aec1b439317d31de509a5b7ec9c543faaa592682a5d4233a040384c0"
+    },
+    {
+      "path": "public_html/portfolio/conventional/Lightbox-Indoor-Railink-Sudirman-960.webp",
+      "bytes": 69316,
+      "sha256": "faabd10bfa47311353a69bc873d86f004231c5a9b59e3f66326aa039ffd61cad"
+    },
+    {
+      "path": "public_html/portfolio/conventional/Lightbox-Indoor-Railink-Sudirman.jpeg",
+      "bytes": 170399,
+      "sha256": "5e3ca2576bf35e3dd54d2ae315180909e6b6b10878a4701cc23bbfe1f6983d71"
+    },
+    {
+      "path": "public_html/portfolio/conventional/Lightbox-Indoor-Railink-Sudirman.webp",
+      "bytes": 103766,
+      "sha256": "bfe231660fa4b8a648ce04db045372a9fed020627322596770fc2ae0e987253c"
+    },
+    {
+      "path": "public_html/portfolio/conventional/Lightbox-Outdoor-320.webp",
+      "bytes": 6928,
+      "sha256": "cf6db33b8f241c76b301506cf747119a4e190c20e03002df6fdcf4117e47a71c"
+    },
+    {
+      "path": "public_html/portfolio/conventional/Lightbox-Outdoor-640.webp",
+      "bytes": 16792,
+      "sha256": "75ac8602bac0a610b6145ec93355387b613512f22c8b28dc3cc16f739fd90f6a"
+    },
+    {
+      "path": "public_html/portfolio/conventional/Lightbox-Outdoor-960.webp",
+      "bytes": 16792,
+      "sha256": "75ac8602bac0a610b6145ec93355387b613512f22c8b28dc3cc16f739fd90f6a"
+    },
+    {
+      "path": "public_html/portfolio/conventional/Lightbox-Outdoor.jpeg",
+      "bytes": 30031,
+      "sha256": "2e71c329c2d4a080ea80a61900533e45eb2e40f93857d97839e05991d485cb30"
+    },
+    {
+      "path": "public_html/portfolio/conventional/Lightbox-Outdoor.webp",
+      "bytes": 16906,
+      "sha256": "ac86990326fea76d65305a4020178cd0e3c5810fab2356bcb2d03af4667a6a74"
+    },
+    {
+      "path": "public_html/portfolio/conventional/Shopsign-Toko-Taurus-Braga-Bandung-320.webp",
+      "bytes": 4462,
+      "sha256": "be3e014b432032e0035d67676c52648f348eee0c28f36d8c3e4255a0c1b50d8b"
+    },
+    {
+      "path": "public_html/portfolio/conventional/Shopsign-Toko-Taurus-Braga-Bandung-640.webp",
+      "bytes": 11300,
+      "sha256": "d79aa973c3ed7d9577e99d3cab3e50399d263ed5ee4799aa494702343782cdd3"
+    },
+    {
+      "path": "public_html/portfolio/conventional/Shopsign-Toko-Taurus-Braga-Bandung-960.webp",
+      "bytes": 18464,
+      "sha256": "b016b1d94d3da7f0b48e4b897188dfd924bc335b51d6c3c63ffebd5e484dc64a"
+    },
+    {
+      "path": "public_html/portfolio/conventional/Shopsign-Toko-Taurus-Braga-Bandung.jpeg",
+      "bytes": 40796,
+      "sha256": "8f3a98993376da87c700431b76cd43e8f361704cda685cbddf972bd7c63e4778"
+    },
+    {
+      "path": "public_html/portfolio/conventional/Shopsign-Toko-Taurus-Braga-Bandung.webp",
+      "bytes": 20450,
+      "sha256": "204133abb75dc8fe8a789f1ebae340155e500df8b5b8ca51386841d8d3e67d71"
+    },
+    {
+      "path": "public_html/portfolio/indoor-1-320.webp",
+      "bytes": 8544,
+      "sha256": "3a4e8855bca081bcaaa55b8b0e8d0e4db2198bec0768d56aa4f769b18c5a22f3"
+    },
+    {
+      "path": "public_html/portfolio/indoor-1-640.webp",
+      "bytes": 25012,
+      "sha256": "363c2658d06240c08f96ef61db1e475f74161af2213b8fd87d684c913ddc832f"
+    },
+    {
+      "path": "public_html/portfolio/indoor-1-960.webp",
+      "bytes": 42962,
+      "sha256": "88107d926e6948768a3765fa4a2326c89d752c1b5132408d1da931691d153d20"
+    },
+    {
+      "path": "public_html/portfolio/indoor-1.jpg",
+      "bytes": 107239,
+      "sha256": "89a6c3734c974413f0ad0998d42994696991ad06b407be38b8be1f1fa68ff6c7"
+    },
+    {
+      "path": "public_html/portfolio/indoor-1.webp",
+      "bytes": 60660,
+      "sha256": "8b21ed804e89efe5ff79e4607f6389ba95d234966c235eec35b2bc9bdea80cd0"
+    },
+    {
+      "path": "public_html/portfolio/indoor-10-320.webp",
+      "bytes": 11424,
+      "sha256": "3aae79cc9d936f3c6cbc30288d517bd861145a82605b9e9e42dbfa3c54a2ad62"
+    },
+    {
+      "path": "public_html/portfolio/indoor-10-640.webp",
+      "bytes": 59450,
+      "sha256": "bb9fee02d6d9acfa271fe151d40a9fd75c010c1768c502d36d2a54e48074c045"
+    },
+    {
+      "path": "public_html/portfolio/indoor-10-960.webp",
+      "bytes": 135144,
+      "sha256": "20d5d648055fe2de1fa634df9248c7194414f99b2ea9219ea9f9ff042d03dcb3"
+    },
+    {
+      "path": "public_html/portfolio/indoor-10.jpg",
+      "bytes": 275171,
+      "sha256": "6de61ebcf1c9902e9e4bc5b5f5e558a22fc7ddc27eb64bc6a70d10246207799b"
+    },
+    {
+      "path": "public_html/portfolio/indoor-10.webp",
+      "bytes": 178646,
+      "sha256": "405c46277a5bed197cfd4f88c449eec22a8d26d20df52246955574afb5b950a7"
+    },
+    {
+      "path": "public_html/portfolio/indoor-11-1400.webp",
+      "bytes": 52388,
+      "sha256": "679d12a2aede6669f16f7e06489d1988d60622f64ccccbb7b8248ba665f6c9af"
+    },
+    {
+      "path": "public_html/portfolio/indoor-11-320.webp",
+      "bytes": 5802,
+      "sha256": "a5faf6a19332ff8dad0fa1c4ecce2cf393d6499118ddffb764bcb22672c3a174"
+    },
+    {
+      "path": "public_html/portfolio/indoor-11-640.webp",
+      "bytes": 16046,
+      "sha256": "150c3afa57d8d2b9d842f50df24802a8891f84416d3c3830f3ddb7c4cea88380"
+    },
+    {
+      "path": "public_html/portfolio/indoor-11-960.webp",
+      "bytes": 30722,
+      "sha256": "9dd6b201b38800f0c9186d44e969c7ac6b05fcb2b535f4c0059b73808cc00688"
+    },
+    {
+      "path": "public_html/portfolio/indoor-11.jpg",
+      "bytes": 163682,
+      "sha256": "f025d99b149c2077de232e1a8763c7bf9f6e3dcb1b5dcc85285e692cbd2765ac"
+    },
+    {
+      "path": "public_html/portfolio/indoor-11.webp",
+      "bytes": 52930,
+      "sha256": "0ffbecc85b35ec8c9a1a9e29a286f7f0ff9f2787ffa5aaddf6351d79d5ba7409"
+    },
+    {
+      "path": "public_html/portfolio/indoor-12-1400.webp",
+      "bytes": 140928,
+      "sha256": "bb6b83db3a2a2775c2d8a3521b6cab314610ff5b560736936cc342b58c1fa4eb"
+    },
+    {
+      "path": "public_html/portfolio/indoor-12-320.webp",
+      "bytes": 13468,
+      "sha256": "61ecd00e243c6896ea77164a35aa8c0b14a7a2805502fc05a1c3b8608e2074ba"
+    },
+    {
+      "path": "public_html/portfolio/indoor-12-640.webp",
+      "bytes": 41996,
+      "sha256": "55395c75d50b4877181e833b0938b7639124514c57c6a79fa48f65e1787d0816"
+    },
+    {
+      "path": "public_html/portfolio/indoor-12-960.webp",
+      "bytes": 82404,
+      "sha256": "aa9db6284d350f03bc1dcbc94b771a028b90b40b559fe870c3646973c7923bd3"
+    },
+    {
+      "path": "public_html/portfolio/indoor-12.jpg",
+      "bytes": 379293,
+      "sha256": "87e5d3145f97ea79e78e452f5ab91d53df2d5a7469198b7abb49817f15dcf757"
+    },
+    {
+      "path": "public_html/portfolio/indoor-12.webp",
+      "bytes": 142666,
+      "sha256": "3fc5123a2f2a101d21ca38dec6fd8d23d32f35798549be88602627228e95226c"
+    },
+    {
+      "path": "public_html/portfolio/indoor-2-320.webp",
+      "bytes": 8380,
+      "sha256": "6a29e1f4ecaf7a18e9c3f2b8dc1342dbc9dcdfecf3526298ba329ac8b155f1bb"
+    },
+    {
+      "path": "public_html/portfolio/indoor-2-640.webp",
+      "bytes": 22754,
+      "sha256": "e46d11a68e91a47551f16506725b58a1b84c9c46972f574110da145823db14c1"
+    },
+    {
+      "path": "public_html/portfolio/indoor-2-960.webp",
+      "bytes": 38588,
+      "sha256": "28da055ed6155c63303977b266c63804404d785294332c73da3ffbbad3c48d3f"
+    },
+    {
+      "path": "public_html/portfolio/indoor-2.jpg",
+      "bytes": 83885,
+      "sha256": "33a44f039731430a97522a7e47e5a2b1277840fcfe242e3a427cdb18390079a6"
+    },
+    {
+      "path": "public_html/portfolio/indoor-2.webp",
+      "bytes": 45342,
+      "sha256": "a0c1b9f471f8f37d4a6565eaa35d33ee6c8b4a6c6c5ae86d77352964d5a75e75"
+    },
+    {
+      "path": "public_html/portfolio/indoor-3-320.webp",
+      "bytes": 21144,
+      "sha256": "7b3f2fdd736dd8f7150b964c6dab821524845ab9ca35068d9740b025f8f2e923"
+    },
+    {
+      "path": "public_html/portfolio/indoor-3-640.webp",
+      "bytes": 66518,
+      "sha256": "6d0bc9bfa6205fc757844f2b06845d573add7481eda6142828255ceeeeb8540c"
+    },
+    {
+      "path": "public_html/portfolio/indoor-3-960.webp",
+      "bytes": 122494,
+      "sha256": "5d9b63d8de667b1c9e32fccd6d3ee1d6fc96d863ab8e316c61bbdfdc325610fc"
+    },
+    {
+      "path": "public_html/portfolio/indoor-3.jpg",
+      "bytes": 253552,
+      "sha256": "4d5b078c94971405e86003117dc01219d8f96102f365531fba0d206bd4bb7444"
+    },
+    {
+      "path": "public_html/portfolio/indoor-3.webp",
+      "bytes": 180620,
+      "sha256": "afa771a5c8b5d3ef72490c6e4027049e428c43e8c93fe8d2638abcb9d7537489"
+    },
+    {
+      "path": "public_html/portfolio/indoor-4-320.webp",
+      "bytes": 11260,
+      "sha256": "b5dbe285643b283fe8ee52fe51a4eda8ebde82e3efa635b7537228345513d225"
+    },
+    {
+      "path": "public_html/portfolio/indoor-4-640.webp",
+      "bytes": 32438,
+      "sha256": "21db3a19cafc31783491ef04e8f57464c351553ac015ab087d95da1faa98970b"
+    },
+    {
+      "path": "public_html/portfolio/indoor-4-960.webp",
+      "bytes": 56326,
+      "sha256": "ab8e8ad6ce04ea4db2063bcf9a65abd87795b84101a14524192c5736ad122b6e"
+    },
+    {
+      "path": "public_html/portfolio/indoor-4.jpg",
+      "bytes": 95520,
+      "sha256": "87b48eb6bca468215a98796b57cf7e6ea449e69bdc69b170cba34738ef323610"
+    },
+    {
+      "path": "public_html/portfolio/indoor-4.webp",
+      "bytes": 61316,
+      "sha256": "b20c9a32ee3948e886186e5f431d1e423ed73a3734ca53e1e2709aef97445c89"
+    },
+    {
+      "path": "public_html/portfolio/indoor-5-320.webp",
+      "bytes": 6550,
+      "sha256": "8b1066066135beefaa99059ad296e80b7e277293899289c368e93a09a0c6ff79"
+    },
+    {
+      "path": "public_html/portfolio/indoor-5-640.webp",
+      "bytes": 16840,
+      "sha256": "08fff44b1f9a917081f74da8bab4ff50ef641b03dffe140e3696e90d057c5a0f"
+    },
+    {
+      "path": "public_html/portfolio/indoor-5-960.webp",
+      "bytes": 28872,
+      "sha256": "86f4dbba492b37f8b4e3950b60ee1aad20f1e5880effcc36d0bdb6bc8f0c13c1"
+    },
+    {
+      "path": "public_html/portfolio/indoor-5.jpg",
+      "bytes": 68643,
+      "sha256": "ffaa82a6db100876a2f80f82f084add003eb542cf27af6dca49445541955498e"
+    },
+    {
+      "path": "public_html/portfolio/indoor-5.webp",
+      "bytes": 32992,
+      "sha256": "fc602555f5fb4a820811258c1878efabe41bb1c14b4f1b390ff45972160f75b9"
+    },
+    {
+      "path": "public_html/portfolio/indoor-6-320.webp",
+      "bytes": 11110,
+      "sha256": "d37d877fcd3c4c7f3f14ff0c4c1c96746265bd5cce24b4b7d682d706a0a5dd88"
+    },
+    {
+      "path": "public_html/portfolio/indoor-6-640.webp",
+      "bytes": 32638,
+      "sha256": "06274f5b8b219dbecd8ff9b089b94154cfc8448c1db11af85e13a2561d39c560"
+    },
+    {
+      "path": "public_html/portfolio/indoor-6-960.webp",
+      "bytes": 60724,
+      "sha256": "e6d349b498fc989139440c9d84b712d13c04485ec891199103851bee67f1101b"
+    },
+    {
+      "path": "public_html/portfolio/indoor-6.jpg",
+      "bytes": 169075,
+      "sha256": "0a4bbff00b7fe90243c2800dd966eec93eb9feab94f72e403bdf905f93255f18"
+    },
+    {
+      "path": "public_html/portfolio/indoor-6.webp",
+      "bytes": 96126,
+      "sha256": "e23785a3f2b3e9c6ec813f7389b034d92bb3422da19a22a21c3f4d9b5ffb991f"
+    },
+    {
+      "path": "public_html/portfolio/indoor-7-320.webp",
+      "bytes": 8168,
+      "sha256": "1f614230f95495fafe2def0d912e061637291058647ba9a775e3b1d85db38e4d"
+    },
+    {
+      "path": "public_html/portfolio/indoor-7-640.webp",
+      "bytes": 21288,
+      "sha256": "6b38cabc38bc5c1b0f125e3436ccee2764bec84480e8cba2fe3e6aa28d25fdcb"
+    },
+    {
+      "path": "public_html/portfolio/indoor-7-960.webp",
+      "bytes": 34348,
+      "sha256": "d12a2ef3602c9a8349597aa348644ff70bfd5ea5308284f7f4b33a68470e6757"
+    },
+    {
+      "path": "public_html/portfolio/indoor-7.jpg",
+      "bytes": 92384,
+      "sha256": "a201ed2b5fa897647d9ba8a36e9ec3e69b07b9ed274844d1a95be61f0c2ced06"
+    },
+    {
+      "path": "public_html/portfolio/indoor-7.webp",
+      "bytes": 47658,
+      "sha256": "0941f664b604ceb5599b8c6c00c2251e08432847098918336f468a8e6e6e3514"
+    },
+    {
+      "path": "public_html/portfolio/indoor-8-320.webp",
+      "bytes": 6192,
+      "sha256": "0fc91b9e0ee0af5ba982ea9a341d55f0757b12687343df605288394423f8b811"
+    },
+    {
+      "path": "public_html/portfolio/indoor-8-640.webp",
+      "bytes": 15504,
+      "sha256": "4119a5c2677ec7a057ca3902c8c84e9635606f4bc0b74e4fa963b17361c30f3a"
+    },
+    {
+      "path": "public_html/portfolio/indoor-8-960.webp",
+      "bytes": 24842,
+      "sha256": "d995804cd4e29ae21f6d13fc9b1e41df2e43d190538af451b89f26994479f6ae"
+    },
+    {
+      "path": "public_html/portfolio/indoor-8.jpg",
+      "bytes": 80518,
+      "sha256": "0c5967e9caa7fbc6eab64140d9c950e284b7f477cac5b8bd0c23b92c8e6f8d92"
+    },
+    {
+      "path": "public_html/portfolio/indoor-8.webp",
+      "bytes": 34496,
+      "sha256": "3bd4bfe39300825583894e1e7a217f8b3143fd2ad0cd1075ce58077c46dde508"
+    },
+    {
+      "path": "public_html/portfolio/indoor/indoor-9-320.webp",
+      "bytes": 5900,
+      "sha256": "f451aa3861b1b09323cd2ab3161ab7f0a02102596a70c19ab85f41016d239b35"
+    },
+    {
+      "path": "public_html/portfolio/indoor/indoor-9-640.webp",
+      "bytes": 15444,
+      "sha256": "e8bb2e01f66b1d27cbf6138bcb9f70db024fc3c1cb9724119f2fdce3147889ef"
+    },
+    {
+      "path": "public_html/portfolio/indoor/indoor-9-960.webp",
+      "bytes": 26716,
+      "sha256": "520dd7b6a618dc7a8bf26084aceb5eb075fce335f891e79385855d3c8a3cb477"
+    },
+    {
+      "path": "public_html/portfolio/indoor/indoor-9.jpg",
+      "bytes": 87400,
+      "sha256": "9a6bddee8f2a380ca4aacced5480e0f0d82631e930f635df232656d6b8df51e6"
+    },
+    {
+      "path": "public_html/portfolio/indoor/indoor-9.webp",
+      "bytes": 39894,
+      "sha256": "8e6292a9d082498aeefb3c30b2b5e0f79635f3afbd2c64e5c37abfabe233a311"
+    },
+    {
+      "path": "public_html/portfolio/outdoor/outdoor-1-1400.webp",
+      "bytes": 68416,
+      "sha256": "e95f589bc2714a483c243815a29357bb0624b063a5ccbca8d9b4ee77dd24f515"
+    },
+    {
+      "path": "public_html/portfolio/outdoor/outdoor-1-320.webp",
+      "bytes": 9598,
+      "sha256": "d08cf76c79e583697e6ba9a83ca22228e701db31c11371aef901f0fa0b951bfd"
+    },
+    {
+      "path": "public_html/portfolio/outdoor/outdoor-1-640.webp",
+      "bytes": 28446,
+      "sha256": "ac26da8b70b82116e24a959f4d976f90c553f1e9914e2ee6da766109e862a708"
+    },
+    {
+      "path": "public_html/portfolio/outdoor/outdoor-1-960.webp",
+      "bytes": 45400,
+      "sha256": "30727dc87715a5428c36c75695640ff7468df33d3e0ae24308ff081669212cc4"
+    },
+    {
+      "path": "public_html/portfolio/outdoor/outdoor-1.jpg",
+      "bytes": 140226,
+      "sha256": "49fa4d890d0d61bf938a364c9b107c4eac7fafa6fd578c21d7466b729227154f"
+    },
+    {
+      "path": "public_html/portfolio/outdoor/outdoor-1.webp",
+      "bytes": 68780,
+      "sha256": "56cd0f7da2d0b6212acf887ea63f67339ad9d5d1683240eabf5fba8e70cd23ae"
+    },
+    {
+      "path": "public_html/portfolio/outdoor/outdoor-10-320.webp",
+      "bytes": 9310,
+      "sha256": "4524c7abd5e97a70077b460641a8e1f80d731128c9fadb99e599ef26fdc19742"
+    },
+    {
+      "path": "public_html/portfolio/outdoor/outdoor-10-640.webp",
+      "bytes": 30844,
+      "sha256": "0b28d386527169c1bd9ebd36ca7008e777dc552e779ee1388a7335a3b78d99f9"
+    },
+    {
+      "path": "public_html/portfolio/outdoor/outdoor-10-960.webp",
+      "bytes": 53718,
+      "sha256": "436fe51cd22b50efecb41afe915725fd5fe799e21c59b2bd977100835e62740c"
+    },
+    {
+      "path": "public_html/portfolio/outdoor/outdoor-10.jpg",
+      "bytes": 123063,
+      "sha256": "a44da33a4ddf8c4ebc2c21c51686367ba08d5633186ca49167b2bfad66984ba8"
+    },
+    {
+      "path": "public_html/portfolio/outdoor/outdoor-10.webp",
+      "bytes": 74604,
+      "sha256": "4ddbc9d27b0898afba8d9793aea9958eaf4cc320f370e1c12aaec86eb581fc99"
+    },
+    {
+      "path": "public_html/portfolio/outdoor/outdoor-11-320.webp",
+      "bytes": 17034,
+      "sha256": "3aa7f7c3cfd0377101e62dff1ba54ead6d478c76e32cc0cc6248b2b6a8998b4d"
+    },
+    {
+      "path": "public_html/portfolio/outdoor/outdoor-11-640.webp",
+      "bytes": 62504,
+      "sha256": "496914cf24b33f068af8d82417e6f010bad588b9b1d56cc470da1b5b03f3f4dc"
+    },
+    {
+      "path": "public_html/portfolio/outdoor/outdoor-11-960.webp",
+      "bytes": 107872,
+      "sha256": "95edfaa1112f949648b19430fac274154b8ae9c3157f5da890f8870bd5ae6988"
+    },
+    {
+      "path": "public_html/portfolio/outdoor/outdoor-11.jpg",
+      "bytes": 147128,
+      "sha256": "0fbde7e74a0cc5b31637144999a1e62fdc51c83a4f0458162eb626a549e28752"
+    },
+    {
+      "path": "public_html/portfolio/outdoor/outdoor-11.webp",
+      "bytes": 109246,
+      "sha256": "66d6530becfd0c7631525183abb8f1d4c0caa7953bd3300097ccdd6e2cc338f9"
+    },
+    {
+      "path": "public_html/portfolio/outdoor/outdoor-12-320.webp",
+      "bytes": 29196,
+      "sha256": "b6e565918efb358ce60567fd6f5c681fde37210326393dae6f8430e6c513cb0c"
+    },
+    {
+      "path": "public_html/portfolio/outdoor/outdoor-12-640.webp",
+      "bytes": 89638,
+      "sha256": "77d352eb004532bda755c48b97e722bfcfa9dfcae74dae6239f3b0cc72e6225e"
+    },
+    {
+      "path": "public_html/portfolio/outdoor/outdoor-12-960.webp",
+      "bytes": 163424,
+      "sha256": "25514d505e11e751885d506e728d7605fec5af8b06bc3b31008d0748e4e91544"
+    },
+    {
+      "path": "public_html/portfolio/outdoor/outdoor-12.jpg",
+      "bytes": 341375,
+      "sha256": "06136193b6279432392a848e495fd62f9229068ff3276065c8c4f3d3f888e3ad"
+    },
+    {
+      "path": "public_html/portfolio/outdoor/outdoor-12.webp",
+      "bytes": 231426,
+      "sha256": "9e89c2289dfbaf9ed79699439ed833edecf2cda2b6003e5bfb76c0748e3d5c0c"
+    },
+    {
+      "path": "public_html/portfolio/outdoor/outdoor-13-320.webp",
+      "bytes": 30746,
+      "sha256": "f47091436a145245872de3ce1943831e1efab8c14b10f0836c4b19977ffca73e"
+    },
+    {
+      "path": "public_html/portfolio/outdoor/outdoor-13-640.webp",
+      "bytes": 94872,
+      "sha256": "6a9551df5bdb5d5c28a7dfe48178ebdf6cfedf9cc8e10fc3fe2b64d6522e077e"
+    },
+    {
+      "path": "public_html/portfolio/outdoor/outdoor-13-960.webp",
+      "bytes": 134578,
+      "sha256": "a6b18b5ab7f2acf8b2944a0fbfa2711fdd30a46317091f2c5ddf2cd01bad3faa"
+    },
+    {
+      "path": "public_html/portfolio/outdoor/outdoor-13.jpg",
+      "bytes": 213786,
+      "sha256": "c54ea498d21fe835602e1d3015b4a6fe01f2c9d7471ab2100a5ab68cab163e28"
+    },
+    {
+      "path": "public_html/portfolio/outdoor/outdoor-13.webp",
+      "bytes": 137188,
+      "sha256": "bafa0d47b8e3c984590d99207d7f69bdba313d2d4113f004aad26f17edc6fa26"
+    },
+    {
+      "path": "public_html/portfolio/outdoor/outdoor-14-320.webp",
+      "bytes": 15100,
+      "sha256": "437e71ee27bf7b53ef35f0e0460d3d929fb743c7a092b30a3c2b9c67fb7017b6"
+    },
+    {
+      "path": "public_html/portfolio/outdoor/outdoor-14-640.webp",
+      "bytes": 40036,
+      "sha256": "0317ea501c970a449470c07cd6a36835461189064efed77f48a689dc0d0d3a43"
+    },
+    {
+      "path": "public_html/portfolio/outdoor/outdoor-14-960.webp",
+      "bytes": 66142,
+      "sha256": "cbfad8a07d0075386e8c6d9e4d4c079259ed6d5030f8abc535b6f3b812a10f5b"
+    },
+    {
+      "path": "public_html/portfolio/outdoor/outdoor-14.jpg",
+      "bytes": 154853,
+      "sha256": "3c5fd35caf2430f0d9cbe9f74ea3e0a18370c1629641656cd1c4891ded6a2aee"
+    },
+    {
+      "path": "public_html/portfolio/outdoor/outdoor-14.webp",
+      "bytes": 76500,
+      "sha256": "fbf1264f6351ad14c5bb858391ff3732a49b7ca53d5de9a688774ab00b063fd0"
+    },
+    {
+      "path": "public_html/portfolio/outdoor/outdoor-15-320.webp",
+      "bytes": 15982,
+      "sha256": "61321d95f34a92d0efe93b8003da9a1f791dc46d707dbcaa6fe0c7a220fdb659"
+    },
+    {
+      "path": "public_html/portfolio/outdoor/outdoor-15-640.webp",
+      "bytes": 47144,
+      "sha256": "9989dcb681fcbdc400457b7c855edf6f8f878515ea66fe219d2d06b977183118"
+    },
+    {
+      "path": "public_html/portfolio/outdoor/outdoor-15-960.webp",
+      "bytes": 80806,
+      "sha256": "756fca6be80c91ed02b0642b5638cb576d004d10184910353d98306709b7bc4c"
+    },
+    {
+      "path": "public_html/portfolio/outdoor/outdoor-15.jpg",
+      "bytes": 180039,
+      "sha256": "1b60d5e36be2c9a7733eecf9d6ae49ed61e4bf48a455a9102102038bb9e2d27d"
+    },
+    {
+      "path": "public_html/portfolio/outdoor/outdoor-15.webp",
+      "bytes": 92968,
+      "sha256": "d01d1cad79c830fd346f9a65ce146f1e16e137c3f6764e2d66b32f0bedd805e9"
+    },
+    {
+      "path": "public_html/portfolio/outdoor/outdoor-16-1400.webp",
+      "bytes": 75964,
+      "sha256": "4515a557b9139261b57e3088d5800914cbb6bf13427d3843fac7728f948fe576"
+    },
+    {
+      "path": "public_html/portfolio/outdoor/outdoor-16-320.webp",
+      "bytes": 7992,
+      "sha256": "96fafc95e908b5231a02ca2de53571d596c0b360cca452789f27a13fb4bb35a7"
+    },
+    {
+      "path": "public_html/portfolio/outdoor/outdoor-16-640.webp",
+      "bytes": 23468,
+      "sha256": "168695c1f00b0c23b308b1bd73de8239160d5b065fc39a0b84f7a311e2e36509"
+    },
+    {
+      "path": "public_html/portfolio/outdoor/outdoor-16-960.webp",
+      "bytes": 42114,
+      "sha256": "c3d5a5b0a5bbb711feb853610a915b94edb67d9aa0b2a2eae9ce69e3393c1ba9"
+    },
+    {
+      "path": "public_html/portfolio/outdoor/outdoor-16.jpg",
+      "bytes": 354447,
+      "sha256": "004e913ba12f39f1e8dd4631a27da9f6446cd824d2f18a1a5b4dabbb4c502c2c"
+    },
+    {
+      "path": "public_html/portfolio/outdoor/outdoor-16.webp",
+      "bytes": 75330,
+      "sha256": "e21a5ef51240008c73f34c47c75dc82c493366b1ae3d152c81537bc5bef45ebf"
+    },
+    {
+      "path": "public_html/portfolio/outdoor/outdoor-17-320.webp",
+      "bytes": 34900,
+      "sha256": "05bcc10c348c868ebb78c45b784cd6c19335e3335fa293c091c29be156a58df8"
+    },
+    {
+      "path": "public_html/portfolio/outdoor/outdoor-17-640.webp",
+      "bytes": 100680,
+      "sha256": "9845ceb8f10dd8a71552933ac3af3519cf5280ecad4e3a6487dcccbeda5bb190"
+    },
+    {
+      "path": "public_html/portfolio/outdoor/outdoor-17-960.webp",
+      "bytes": 136610,
+      "sha256": "f254a433f2bcb777f1ab24f4770625424b4cbb529a9a74772ff1efedbf73fc6c"
+    },
+    {
+      "path": "public_html/portfolio/outdoor/outdoor-17.jpg",
+      "bytes": 208817,
+      "sha256": "04475df9dfabbcbbe619f5c722989871725c511be391b501fa8d16a1a4fb458f"
+    },
+    {
+      "path": "public_html/portfolio/outdoor/outdoor-17.webp",
+      "bytes": 138562,
+      "sha256": "5aa78365550750e6a235057c75d409702e96c0e1db553423b138a33d3a131625"
+    },
+    {
+      "path": "public_html/portfolio/outdoor/outdoor-2-320.webp",
+      "bytes": 9432,
+      "sha256": "935bb40fedee72670e149dcaeeafbadb69a26d84390029292fc195fc28b5b58e"
+    },
+    {
+      "path": "public_html/portfolio/outdoor/outdoor-2-640.webp",
+      "bytes": 29970,
+      "sha256": "791bdd29d8921d1a91f96bbc89d664be7aeb914de200b1d56c2be6847431753c"
+    },
+    {
+      "path": "public_html/portfolio/outdoor/outdoor-2-960.webp",
+      "bytes": 54840,
+      "sha256": "4004e091d35964af254852dcead3af24e9b03c6f2f403ef1e8166dc8af5b9293"
+    },
+    {
+      "path": "public_html/portfolio/outdoor/outdoor-2.jpg",
+      "bytes": 114243,
+      "sha256": "6ea04c74cfa3218d478d4e39454556d2363f6cba07c257319127bd401bd600f8"
+    },
+    {
+      "path": "public_html/portfolio/outdoor/outdoor-2.webp",
+      "bytes": 72422,
+      "sha256": "d1601b859aa0696265b4a50308f947104f5ff300172473f2793446fbb0705b4c"
+    },
+    {
+      "path": "public_html/portfolio/outdoor/outdoor-3-320.webp",
+      "bytes": 12944,
+      "sha256": "b32273b558c5bd9b98d7fe88d9de785d5ba08e7505ca80cc9ddc4dcb4ab2e425"
+    },
+    {
+      "path": "public_html/portfolio/outdoor/outdoor-3-640.webp",
+      "bytes": 33686,
+      "sha256": "25467e6f7e0693ed5dfb39869a12904548d6737175e9be85f8cea8d33bfe5159"
+    },
+    {
+      "path": "public_html/portfolio/outdoor/outdoor-3-960.webp",
+      "bytes": 44242,
+      "sha256": "a48950bdcc6e7d1163c264078ac441d60808448a0fc059faf8208a7f6c5cef1e"
+    },
+    {
+      "path": "public_html/portfolio/outdoor/outdoor-3.jpg",
+      "bytes": 83378,
+      "sha256": "fa4c322423449be0a434b08e84865940856c750cb53859b28826245300d7f7d9"
+    },
+    {
+      "path": "public_html/portfolio/outdoor/outdoor-3.webp",
+      "bytes": 43910,
+      "sha256": "f37991d0f49935bbba64063e07234fa782b4d7a78e79fa5b54131b3c5bfa36b2"
+    },
+    {
+      "path": "public_html/portfolio/outdoor/outdoor-4-320.webp",
+      "bytes": 7554,
+      "sha256": "e022cf8c5f6759da27ae976492e5910a851dac3f9a8e77c9a5a237fc9a32547e"
+    },
+    {
+      "path": "public_html/portfolio/outdoor/outdoor-4-640.webp",
+      "bytes": 21390,
+      "sha256": "afedf8638a515c0eb5511b7765cf3a8ea9307c71c09bbf168d5474f078746963"
+    },
+    {
+      "path": "public_html/portfolio/outdoor/outdoor-4-960.webp",
+      "bytes": 36948,
+      "sha256": "4a7a58c550e0f526f49894d68d45852b182f28b340e36227390094a3e4bae090"
+    },
+    {
+      "path": "public_html/portfolio/outdoor/outdoor-4.jpg",
+      "bytes": 96874,
+      "sha256": "d78c97c02c8732da3ef9d42f846034e4521456e62747d8807c9d243742f4fbc1"
+    },
+    {
+      "path": "public_html/portfolio/outdoor/outdoor-4.webp",
+      "bytes": 53536,
+      "sha256": "1f5e01351427c5489ae8124d049b8006f73c4b3ba7e571cd48a410b3153f06b9"
+    },
+    {
+      "path": "public_html/portfolio/outdoor/outdoor-5-320.webp",
+      "bytes": 14458,
+      "sha256": "b4224e3f760786862add331d21d810fcd6264337d731599d81be26bcdcecb83a"
+    },
+    {
+      "path": "public_html/portfolio/outdoor/outdoor-5-640.webp",
+      "bytes": 40882,
+      "sha256": "9c74331644a008cbe9003bd02619d52d81e7ef0918766e7567b65109dad131da"
+    },
+    {
+      "path": "public_html/portfolio/outdoor/outdoor-5-960.webp",
+      "bytes": 55018,
+      "sha256": "ebcb5fb20585f5e4e50ca70fe6a249b32eea2bd71a02e1ba305765e386d02da6"
+    },
+    {
+      "path": "public_html/portfolio/outdoor/outdoor-5.jpg",
+      "bytes": 98608,
+      "sha256": "d30a86139a2c514a0ebfbc0af27c144925c262257c7462281374da10a2d50464"
+    },
+    {
+      "path": "public_html/portfolio/outdoor/outdoor-5.webp",
+      "bytes": 56122,
+      "sha256": "4efaf5f7f445da14da982531284f30833803ab1e64ed345c7e9fd39a7746ba0c"
+    },
+    {
+      "path": "public_html/portfolio/outdoor/outdoor-6-320.webp",
+      "bytes": 10940,
+      "sha256": "d30119718c8c1d1a4a99c3f3c46a478ad00fde72772c79eecc09c27e409d28b8"
+    },
+    {
+      "path": "public_html/portfolio/outdoor/outdoor-6-640.webp",
+      "bytes": 34122,
+      "sha256": "65a60115cb850f84ca0f20f11b989ff1c15bf53adad9c7caf8b9c48a7ef88e4e"
+    },
+    {
+      "path": "public_html/portfolio/outdoor/outdoor-6-960.webp",
+      "bytes": 64566,
+      "sha256": "c498e798caf45773ad7b52bb69c2d1cb67a77d20b7b637f49739633a33aca3ff"
+    },
+    {
+      "path": "public_html/portfolio/outdoor/outdoor-6.jpg",
+      "bytes": 154221,
+      "sha256": "08c01d484205c5a597369fa049445b911e5fb671af9f30cf88d840788ca0b515"
+    },
+    {
+      "path": "public_html/portfolio/outdoor/outdoor-6.webp",
+      "bytes": 101406,
+      "sha256": "4075eff0352e9db26d63f7d010f9fa0463229163fe4ffcdf5edbc8b1782b458d"
+    },
+    {
+      "path": "public_html/portfolio/outdoor/outdoor-7-320.webp",
+      "bytes": 9120,
+      "sha256": "d71d479ba976d1ba43dffdef0e3e396977848344cb56d5639de2f1ff580ef0ee"
+    },
+    {
+      "path": "public_html/portfolio/outdoor/outdoor-7-640.webp",
+      "bytes": 27480,
+      "sha256": "90c463f70f34e377019be6ab65b6e422ac229c13417a5451a1076d4781a6955b"
+    },
+    {
+      "path": "public_html/portfolio/outdoor/outdoor-7-960.webp",
+      "bytes": 49010,
+      "sha256": "b8f1042ae69d85831f521b743336fdda9c21040ddef157bde99337c6cfaa3f29"
+    },
+    {
+      "path": "public_html/portfolio/outdoor/outdoor-7.jpg",
+      "bytes": 95746,
+      "sha256": "bdadbc22609e03d0dcc6749544bc47e87f6a14eca8d591575851a6219d2cae2f"
+    },
+    {
+      "path": "public_html/portfolio/outdoor/outdoor-7.webp",
+      "bytes": 56362,
+      "sha256": "16f7b9423061d24b503b1c8a64d6692237119bfd2831b2e714e886fa2b863fa7"
+    },
+    {
+      "path": "public_html/portfolio/outdoor/outdoor-8-320.webp",
+      "bytes": 8400,
+      "sha256": "1b6c2ca02a077b2c8654d89345b003679ae89fb63c5901afc6389ee12745d4b7"
+    },
+    {
+      "path": "public_html/portfolio/outdoor/outdoor-8-640.webp",
+      "bytes": 20238,
+      "sha256": "887e5dbbd873aea2792c322ac9dc73e9f029fd6343c0fa61633f14f252b61b3a"
+    },
+    {
+      "path": "public_html/portfolio/outdoor/outdoor-8-960.webp",
+      "bytes": 30806,
+      "sha256": "47b9755d2046417eb8e754e7dd7d2cf0da917cf78b74e76d789a75ebddb857f6"
+    },
+    {
+      "path": "public_html/portfolio/outdoor/outdoor-8.jpg",
+      "bytes": 83273,
+      "sha256": "36b218041872f14aaa912b505337d843d8a5c63c5cbec78a42501818afa33bd0"
+    },
+    {
+      "path": "public_html/portfolio/outdoor/outdoor-8.webp",
+      "bytes": 41958,
+      "sha256": "0062b76268e5f8ccea81ac0728eab656e06b90eca917ca679a024c7247dad055"
+    },
+    {
+      "path": "public_html/portfolio/outdoor/outdoor-9-320.webp",
+      "bytes": 4882,
+      "sha256": "82fbd8d0b7ae6cf3e9cbc2ce7d7065e7c8407a5c6f1812ee72650cb7424d922a"
+    },
+    {
+      "path": "public_html/portfolio/outdoor/outdoor-9-640.webp",
+      "bytes": 16580,
+      "sha256": "d59b9c25e46efcc60259cd2da15cae2d6ae0f9897a5e44ea43bda0c730e11dcb"
+    },
+    {
+      "path": "public_html/portfolio/outdoor/outdoor-9-960.webp",
+      "bytes": 29412,
+      "sha256": "3c54e71eb029098f5e917c091f46eb7b2c81fec425739b8659ce458915909b55"
+    },
+    {
+      "path": "public_html/portfolio/outdoor/outdoor-9.jpg",
+      "bytes": 82272,
+      "sha256": "1592599c956c6223a0b8da4e4b4ffe2b47cd1d29922cd53464048ea2b736a040"
+    },
+    {
+      "path": "public_html/portfolio/outdoor/outdoor-9.webp",
+      "bytes": 43226,
+      "sha256": "f79c4c739434c2cc2a715fde6066c691eebdf76b3b6790a39484674523553fcd"
+    },
+    {
+      "path": "public_html/portfolio/rental/rental-1-320.webp",
+      "bytes": 15410,
+      "sha256": "cd8d6eaa75973b6a634851b437156c6cfe580c0619976413cfc38cc059c1072b"
+    },
+    {
+      "path": "public_html/portfolio/rental/rental-1-640.webp",
+      "bytes": 47852,
+      "sha256": "4f128d40fa819e4e2625584fac0f4dc17e5fe586281925bae2b20942bde62551"
+    },
+    {
+      "path": "public_html/portfolio/rental/rental-1-960.webp",
+      "bytes": 92190,
+      "sha256": "9d98608a7bcf0f22d32d4c1961e41921fa6c0256c8f9eede920494d72c6aa239"
+    },
+    {
+      "path": "public_html/portfolio/rental/rental-1.png",
+      "bytes": 958073,
+      "sha256": "1f5196e30498d18f21312fa356259c2284b6a65783e71823eac04041368ceb15"
+    },
+    {
+      "path": "public_html/portfolio/rental/rental-1.webp",
+      "bytes": 114348,
+      "sha256": "460603a63ceb9d070665b7a2499a54d246e7219be8a04f1adcc34b69ed4d40cc"
+    },
+    {
+      "path": "public_html/portfolio/rental/rental-10-320.webp",
+      "bytes": 31830,
+      "sha256": "ec59f3d28ab68f294efed1313f66dc6cc24f29f64213f60b2dea94006af4b8a7"
+    },
+    {
+      "path": "public_html/portfolio/rental/rental-10-640.webp",
+      "bytes": 86378,
+      "sha256": "7e27c202bd047cce3805bec813abf142d33a4e1d0f901887560e84972e86bffb"
+    },
+    {
+      "path": "public_html/portfolio/rental/rental-10-960.webp",
+      "bytes": 138754,
+      "sha256": "64927706e1b4bbcf8f66d70b28004f8ed13bcb912e8781fe3ed79f7770fcc2d4"
+    },
+    {
+      "path": "public_html/portfolio/rental/rental-10.jpg",
+      "bytes": 264499,
+      "sha256": "3f2b7b0f73e3f75e6bc9fd6bf573bc98c5da465c961ef2ecb6f96e18486b9ea5"
+    },
+    {
+      "path": "public_html/portfolio/rental/rental-10.webp",
+      "bytes": 151534,
+      "sha256": "3aab26ca69644a1960a247fa68c5c7b304a7533ce635eb88425c122788e3538f"
+    },
+    {
+      "path": "public_html/portfolio/rental/rental-11-320.webp",
+      "bytes": 30084,
+      "sha256": "c761e1a564dd2ca38fb3ac7868d1db96f3005986b300151de82be9d1c8cc7954"
+    },
+    {
+      "path": "public_html/portfolio/rental/rental-11-640.webp",
+      "bytes": 83078,
+      "sha256": "753a0030766d0f9009e62e10b49712a28523de1b3a36958e8ccef827499bc5f7"
+    },
+    {
+      "path": "public_html/portfolio/rental/rental-11-960.webp",
+      "bytes": 134892,
+      "sha256": "2c5c43aadd244a3422980678de08decbd387df4f350a71d3e78fdf277ab50356"
+    },
+    {
+      "path": "public_html/portfolio/rental/rental-11.jpg",
+      "bytes": 292944,
+      "sha256": "c6650bca8799a9103a4a047fcd2e54e9472b1abf24b6f89a2531c6c41b391528"
+    },
+    {
+      "path": "public_html/portfolio/rental/rental-11.webp",
+      "bytes": 160438,
+      "sha256": "2d6711ff887aa79b8a70b2b73ed0235cb8882496e3a1139ede124f58d93a4fba"
+    },
+    {
+      "path": "public_html/portfolio/rental/rental-12-1400.webp",
+      "bytes": 221932,
+      "sha256": "d132c8e7c713ec42e32a8d1f9c37872c822b365655ff9e2675fefde3a1921119"
+    },
+    {
+      "path": "public_html/portfolio/rental/rental-12-320.webp",
+      "bytes": 20222,
+      "sha256": "6e05f866151dbe8f7d17064b033fdbf743163b8377335a2e1fa1f11820339599"
+    },
+    {
+      "path": "public_html/portfolio/rental/rental-12-640.webp",
+      "bytes": 63676,
+      "sha256": "75da7225ef59506d8404607f8743d6f82bd7207120d99a280648f03c3d1b1f1f"
+    },
+    {
+      "path": "public_html/portfolio/rental/rental-12-960.webp",
+      "bytes": 125102,
+      "sha256": "0f4ca1cb8400230de15b7902cbf93e3584c1ab40309dae52da3f527cabd8ba28"
+    },
+    {
+      "path": "public_html/portfolio/rental/rental-12.jpg",
+      "bytes": 643141,
+      "sha256": "e7bb9d2e506b108aca42943effc6878ea749a4360c2f530bfb0c609759ca64fe"
+    },
+    {
+      "path": "public_html/portfolio/rental/rental-12.webp",
+      "bytes": 223698,
+      "sha256": "1c0dbf65af6d89a3df485f75aaed5050986a3f983775236afefa78b5d2701715"
+    },
+    {
+      "path": "public_html/portfolio/rental/rental-2-1400.webp",
+      "bytes": 181294,
+      "sha256": "10078b863880438e056fb7508148e0b66f22fccbb55897222a916e51ee8877ea"
+    },
+    {
+      "path": "public_html/portfolio/rental/rental-2-320.webp",
+      "bytes": 19744,
+      "sha256": "ea8be5fe79782337f9671dfd36cab2427f7517ce8108244b8d2cd82710b7fe08"
+    },
+    {
+      "path": "public_html/portfolio/rental/rental-2-640.webp",
+      "bytes": 58172,
+      "sha256": "4c4446148e8c34e010e8975ea30d2a3c1f481bdd3d43a91499dbc8312300bc6e"
+    },
+    {
+      "path": "public_html/portfolio/rental/rental-2-960.webp",
+      "bytes": 106536,
+      "sha256": "de0aa7ab28c845c3ca93cb965c9ddd7ad03476976e4ba75c994dbbb6c6df3d7d"
+    },
+    {
+      "path": "public_html/portfolio/rental/rental-2.jpg",
+      "bytes": 557060,
+      "sha256": "b7dd988f79bb73f17192c03ce4e0246bbf6fc3c0d11e5cff1ba1ed78e60259e1"
+    },
+    {
+      "path": "public_html/portfolio/rental/rental-2.webp",
+      "bytes": 181998,
+      "sha256": "37948f5e020aa66cf9511fcfdffff938f246e345ab34732a657bdd05d97277bb"
+    },
+    {
+      "path": "public_html/portfolio/rental/rental-3-1400.webp",
+      "bytes": 211306,
+      "sha256": "34c03b3cf287e45f7aa354d132ffcd4e917004eaad23f8d2932def8c6b24e054"
+    },
+    {
+      "path": "public_html/portfolio/rental/rental-3-320.webp",
+      "bytes": 32936,
+      "sha256": "a362484c1ee3f1408307c083890549eb4b602b1f88f23229e0470a55cb660d39"
+    },
+    {
+      "path": "public_html/portfolio/rental/rental-3-640.webp",
+      "bytes": 87936,
+      "sha256": "322f9aa3f84a8cf2766488405bd2b8b920edb169049656c6e472b415d45b0d1f"
+    },
+    {
+      "path": "public_html/portfolio/rental/rental-3-960.webp",
+      "bytes": 138052,
+      "sha256": "990cad561484541149cbaa8976cec269479b0b8f300406be2193ee5dfc0741fc"
+    },
+    {
+      "path": "public_html/portfolio/rental/rental-3.jpg",
+      "bytes": 430407,
+      "sha256": "63b4d93e2e94b919ceda2e8489dfc11f001f294d7941626a5881039703b032c7"
+    },
+    {
+      "path": "public_html/portfolio/rental/rental-3.webp",
+      "bytes": 213196,
+      "sha256": "d07fe2e1568756b6e8bed941a8f8f52207195873cbbe210539022288019622b1"
+    },
+    {
+      "path": "public_html/portfolio/rental/rental-4-1400.webp",
+      "bytes": 85218,
+      "sha256": "f24522f2548c057654e5ae5f356241daa26c93d95ba6c2cd814f6684c0c77c52"
+    },
+    {
+      "path": "public_html/portfolio/rental/rental-4-320.webp",
+      "bytes": 8620,
+      "sha256": "b8a1eb68f8803538959ddbb50ad24734f64b8160c5d5c20148f90b68d22832a3"
+    },
+    {
+      "path": "public_html/portfolio/rental/rental-4-640.webp",
+      "bytes": 26676,
+      "sha256": "65751d2e17156f3049c53ec5f851174e5353f6d2420d724f385d9cfa4bad220f"
+    },
+    {
+      "path": "public_html/portfolio/rental/rental-4-960.webp",
+      "bytes": 50144,
+      "sha256": "20b4613ea9bc5a72b7e9db4e24b5a9789c2cbabe76066f66afc779fc5c0dce51"
+    },
+    {
+      "path": "public_html/portfolio/rental/rental-4.jpg",
+      "bytes": 279657,
+      "sha256": "2a440c0cf5c8655050aab10ec1c1e1add0c1022c2cbb6eb1750580a6dbeb16da"
+    },
+    {
+      "path": "public_html/portfolio/rental/rental-4.webp",
+      "bytes": 84604,
+      "sha256": "7aa04fe4568e788c94b01e5fd6e50e1948c0f89ce67353f3473f6535b7afcb7e"
+    },
+    {
+      "path": "public_html/portfolio/rental/rental-5-320.webp",
+      "bytes": 11600,
+      "sha256": "a34138a54a52020a52520560e10ff0b0d5ae23fa98a368fa6979f046ef0766eb"
+    },
+    {
+      "path": "public_html/portfolio/rental/rental-5-640.webp",
+      "bytes": 33172,
+      "sha256": "c63dbc3e6448db4874f4431ece54cb5e3b71c668439a82291da21a96263f53fe"
+    },
+    {
+      "path": "public_html/portfolio/rental/rental-5-960.webp",
+      "bytes": 46776,
+      "sha256": "894caec21b009be3bf2450c2d36ce12d544e0b0dc29ba2e9281c3252f015ea6d"
+    },
+    {
+      "path": "public_html/portfolio/rental/rental-5.jpg",
+      "bytes": 71829,
+      "sha256": "e4daefbca1003e285b7b5bc6fc5392a0bfafb4c2a22d0a7206ae7128a6fdd422"
+    },
+    {
+      "path": "public_html/portfolio/rental/rental-5.webp",
+      "bytes": 47924,
+      "sha256": "1eacdf2ad27cca265b703d1606717b39b2b3a4dd1c92eb30509e9ddae26ffd30"
+    },
+    {
+      "path": "public_html/portfolio/rental/rental-6-1400.webp",
+      "bytes": 160740,
+      "sha256": "49b13de9d20b900d5f06094c528bbd9327fa3ef8560c323ffddb2c47409f9135"
+    },
+    {
+      "path": "public_html/portfolio/rental/rental-6-320.webp",
+      "bytes": 17952,
+      "sha256": "e776800a81da5ab25a9eb9bd8aac59eb7c0fa9b9b26f6e46159383d6e010e601"
+    },
+    {
+      "path": "public_html/portfolio/rental/rental-6-640.webp",
+      "bytes": 53272,
+      "sha256": "3e3f4dc66434075176f30d669b67701e622cb0c55921201a36528988c85b36a8"
+    },
+    {
+      "path": "public_html/portfolio/rental/rental-6-960.webp",
+      "bytes": 97268,
+      "sha256": "afcb538fa58325a71329b67705ebadda3c6519b331b695ee65d02a4eb20a6e16"
+    },
+    {
+      "path": "public_html/portfolio/rental/rental-6.jpg",
+      "bytes": 351123,
+      "sha256": "5a57eff3078a01280916883e94187a302c8b8c1388d5d265062b74860908a915"
+    },
+    {
+      "path": "public_html/portfolio/rental/rental-6.webp",
+      "bytes": 161156,
+      "sha256": "375dfa5bcd761e6a654b692a8fccdf425fdbcd5bcbbbf137aad2177ad5c57158"
+    },
+    {
+      "path": "public_html/portfolio/rental/rental-7-320.webp",
+      "bytes": 11752,
+      "sha256": "57821011ce9b066c0bb24143adef519dc30576dbf8d21562005ee63fef737dce"
+    },
+    {
+      "path": "public_html/portfolio/rental/rental-7-640.webp",
+      "bytes": 36190,
+      "sha256": "97da311d598af1e305f24b0982b91ee75a1fb4a01ded0dfaec574301f1e6423c"
+    },
+    {
+      "path": "public_html/portfolio/rental/rental-7-960.webp",
+      "bytes": 66384,
+      "sha256": "8afc38df0374432d462a5fe383ec8dd32c270fe5e7367d1064152999ec80e39d"
+    },
+    {
+      "path": "public_html/portfolio/rental/rental-7.jpg",
+      "bytes": 122531,
+      "sha256": "8d686a89f24c93a898729ddd0b5bb1b0486375eea7420bd207bae3e3158ac21a"
+    },
+    {
+      "path": "public_html/portfolio/rental/rental-7.webp",
+      "bytes": 68378,
+      "sha256": "3d7c5767bed3778c06928dfe661e65b8a07a63363eeec4428b3a1ed31c18423e"
+    },
+    {
+      "path": "public_html/portfolio/rental/rental-8-320.webp",
+      "bytes": 27196,
+      "sha256": "2e686ff690aa9bd270d06dec89bfa8a4448f8e38bbd216ef56e7fe8bedb4a3ad"
+    },
+    {
+      "path": "public_html/portfolio/rental/rental-8-640.webp",
+      "bytes": 53854,
+      "sha256": "eadb40f8c757fcbb27e743a599588c22bae8574a11779f530786b816808b5bb8"
+    },
+    {
+      "path": "public_html/portfolio/rental/rental-8-960.webp",
+      "bytes": 53854,
+      "sha256": "eadb40f8c757fcbb27e743a599588c22bae8574a11779f530786b816808b5bb8"
+    },
+    {
+      "path": "public_html/portfolio/rental/rental-8.jpg",
+      "bytes": 84644,
+      "sha256": "11dedd769a8e20cfe989c7ae01317858c750d4a66bb2e2ab44e5fc7272eb6779"
+    },
+    {
+      "path": "public_html/portfolio/rental/rental-8.webp",
+      "bytes": 54398,
+      "sha256": "9980a09d97c408da28e5c522e8a84e0f6ed979cc8bd41a24e0dc6c287fadaaea"
+    },
+    {
+      "path": "public_html/portfolio/rental/rental-9-320.webp",
+      "bytes": 28998,
+      "sha256": "475a77bfbe055839416f05d3eb489d9eeea916d050cc4c54c333d39646ee9d3a"
+    },
+    {
+      "path": "public_html/portfolio/rental/rental-9-640.webp",
+      "bytes": 75130,
+      "sha256": "fbf2c982ef8854f3d20926900f48987b4df4140992c632b9d0ee1bc2ac5df062"
+    },
+    {
+      "path": "public_html/portfolio/rental/rental-9-960.webp",
+      "bytes": 119716,
+      "sha256": "da9f07a14e2dae2beb86131e0df9ab9aeeb0dab91be3bf65fa2f2ef6177d5561"
+    },
+    {
+      "path": "public_html/portfolio/rental/rental-9.jpg",
+      "bytes": 255070,
+      "sha256": "36c8f3aafdeeaf4ff55dd5cb454d42a46bf918dc8e1862059bb026fcb64f3d72"
+    },
+    {
+      "path": "public_html/portfolio/rental/rental-9.webp",
+      "bytes": 138456,
+      "sha256": "7b3c67bfd73b29f48a107d66b1d4ae591f7ed25aaa142416bd313ef8c3e02b7a"
+    },
+    {
+      "path": "public_html/products/all in one-320.webp",
+      "bytes": 17342,
+      "sha256": "807dfb0c55406244e5c11cf5301a96b2e52af3d91a49cc9b03553520d88458a3"
+    },
+    {
+      "path": "public_html/products/all in one-640.webp",
+      "bytes": 44770,
+      "sha256": "b4a034cc51dd057dd1959dd54790f9111cfd750b06cdb69f55f4a056300904b7"
+    },
+    {
+      "path": "public_html/products/all in one-960.webp",
+      "bytes": 80080,
+      "sha256": "cf91b7b245341c937f2c5523b6728974be00c26a9ed666653f295407a4d57427"
+    },
+    {
+      "path": "public_html/products/all in one.png",
+      "bytes": 1574979,
+      "sha256": "3ff09ab20310eb15cd622dbf09c3b1b53cea42d8f9c8420d03dd21e01af6a01b"
+    },
+    {
+      "path": "public_html/products/all in one.webp",
+      "bytes": 92656,
+      "sha256": "6b8ac507e8eee328d4eea7dea1244098b55a1dfc1f2bbf8065a6e162b31b327c"
+    },
+    {
+      "path": "public_html/products/creative-1400.webp",
+      "bytes": 175266,
+      "sha256": "c038eaa784a6db1d199a1542a46d1e343975616b229bf456b11d3d0b8eece983"
+    },
+    {
+      "path": "public_html/products/creative-320.webp",
+      "bytes": 17484,
+      "sha256": "f37fd9dfb63106da04e7f86b906b22d6f0259405dd0be13cd2c9038ab328258d"
+    },
+    {
+      "path": "public_html/products/creative-640.webp",
+      "bytes": 53500,
+      "sha256": "bf7a42ea2424f4376f613056f42d0c1d7256c5463b0327ad0129874574e11a29"
+    },
+    {
+      "path": "public_html/products/creative-960.webp",
+      "bytes": 103094,
+      "sha256": "42941fb014f09936e37b75ebf2d1d7f3877a734a5e1e570f4a135c1294c79185"
+    },
+    {
+      "path": "public_html/products/creative.png",
+      "bytes": 1665598,
+      "sha256": "db30bbeb93277954eb63150649944e4116422966941a702d8799a72519e3f118"
+    },
+    {
+      "path": "public_html/products/creative.webp",
+      "bytes": 119260,
+      "sha256": "20b84f5c074de360ba20a63c029c01fd9c06e5c2292bd567bec0dde95baf9fec"
+    },
+    {
+      "path": "public_html/products/indoor-1400.webp",
+      "bytes": 132834,
+      "sha256": "71cccbe23648d45bc0b8a9bfc4d0b2bfbd094b691f10c850c2c909bcff590ad8"
+    },
+    {
+      "path": "public_html/products/indoor-320.webp",
+      "bytes": 14934,
+      "sha256": "656876dfc9ea773c7f351bc177b644a1cfaa2dd31b9f151239a0dd394a0004d6"
+    },
+    {
+      "path": "public_html/products/indoor-640.webp",
+      "bytes": 42126,
+      "sha256": "8c24ff929e7442e13ee1599e720ddc91c155941df34ea539dcf7035db45842a0"
+    },
+    {
+      "path": "public_html/products/indoor-960.webp",
+      "bytes": 78958,
+      "sha256": "ac7680e1bdbbd5740c18d4fbb27bb0f360fce41f3e137b5de487bed0e3b28bc0"
+    },
+    {
+      "path": "public_html/products/indoor.png",
+      "bytes": 1755409,
+      "sha256": "e4ecb10d0fe7f7db812af98bb140ff6f5d271619cab667ff2fd9fc84f890f7da"
+    },
+    {
+      "path": "public_html/products/indoor.webp",
+      "bytes": 91810,
+      "sha256": "1d21288a42a3135b55baa9621a1d6f4408b7594c7660b033d732367e710c3737"
+    },
+    {
+      "path": "public_html/products/outdoor-1400.webp",
+      "bytes": 85930,
+      "sha256": "4ffc98246f07e9920ef8a643f92ddedef84f553aa965cb01966e6d4ad693c3df"
+    },
+    {
+      "path": "public_html/products/outdoor-320.webp",
+      "bytes": 13332,
+      "sha256": "3cb91072fd36ddffa299ae5c6b51fe893753ca8a3cbc719f589294e5a99eae72"
+    },
+    {
+      "path": "public_html/products/outdoor-640.webp",
+      "bytes": 32734,
+      "sha256": "a083112ab90f54d30d15e7226f09b6d940fb4af0b49a6e200f0d15750551a5c0"
+    },
+    {
+      "path": "public_html/products/outdoor-960.webp",
+      "bytes": 54244,
+      "sha256": "8e22995eb4a1d13f456aeaa7cf5c415f76919685f749b2191fc33f639ee0ca74"
+    },
+    {
+      "path": "public_html/products/outdoor.png",
+      "bytes": 1343944,
+      "sha256": "fe2b0d939040b0431a3a4fbf0b1e574cb06b7fe611df03ec08446ced1b3bad4d"
+    },
+    {
+      "path": "public_html/products/outdoor.webp",
+      "bytes": 61380,
+      "sha256": "4db57304215c66736cdeeee8e7442300adf725665793dc756954d9d84ee48453"
+    },
+    {
+      "path": "public_html/products/product-catalogue-2026.pdf",
+      "bytes": 4042773,
+      "sha256": "31e21b750e4556d271383a7aa05e300b61081db8030b04720ed9903663d84d34"
+    },
+    {
+      "path": "public_html/products/rental-320.webp",
+      "bytes": 14226,
+      "sha256": "6e628d7a498c7956d65d4a6fef91c86df22c967f3e8d018b159e9b4aaadd1966"
+    },
+    {
+      "path": "public_html/products/rental-640.webp",
+      "bytes": 39300,
+      "sha256": "d64f25d13e8698f4bffa1e3bdcaadcac27e88efc5aa9937a45cb54b8b61c39ea"
+    },
+    {
+      "path": "public_html/products/rental-960.webp",
+      "bytes": 72228,
+      "sha256": "802b240c624fefc655791847edf7fd9cc2ad45b1350975c652be79aededd0c71"
+    },
+    {
+      "path": "public_html/products/rental.png",
+      "bytes": 1515922,
+      "sha256": "03acd164b1a761c3725c9a714dd10548dd2f6d471e89d5a247e83f632796f7bc"
+    },
+    {
+      "path": "public_html/products/rental.webp",
+      "bytes": 82344,
+      "sha256": "289935745a3f310965442f4f51a3cbc9e1e111f8f6efa3bc18f15248e62797cc"
+    },
+    {
+      "path": "public_html/products/transparent-320.webp",
+      "bytes": 15926,
+      "sha256": "3f2a432b11ff2e976b44cf652b569db36097984d18c785d887c230c581952c09"
+    },
+    {
+      "path": "public_html/products/transparent-640.webp",
+      "bytes": 45196,
+      "sha256": "e1720c973282218ca3070780829fc83bc48fcd78a5d3efa86aed30860b87085e"
+    },
+    {
+      "path": "public_html/products/transparent-960.webp",
+      "bytes": 83980,
+      "sha256": "8bcddec2f83d9f6b2aadd32ca4f5334c79ef770c9d9d31ac65f8d407777fe897"
+    },
+    {
+      "path": "public_html/products/transparent.png",
+      "bytes": 1674212,
+      "sha256": "94ca4fc6dc1c853a72297e52d7ce51d28d75bc670d5fb40d4615373d2535c1c3"
+    },
+    {
+      "path": "public_html/products/transparent.webp",
+      "bytes": 98050,
+      "sha256": "6c0c3a6d48b794ea77d47eaf5500304c31b6cfee10da0770010eeefd2f3f0434"
+    },
+    {
+      "path": "public_html/social-preview.png",
+      "bytes": 91248,
+      "sha256": "b3199b2fb737b033b7b768bda4d08e5701af02feff68c14b80f299a9c52b2d48"
+    },
+    {
+      "path": "public_html/video-cover.webp",
+      "bytes": 88300,
+      "sha256": "0e798ba2d1c60a35b850b5d8e8dd485d3cf197cdc62c2109cd073e63a7df858a"
+    },
+    {
+      "path": "public_html/videos/service-showreel-poster.jpg",
+      "bytes": 27865,
+      "sha256": "a5a212fb9228a134f0057f5b278601718542234f7df6effd5977530d590e386f"
+    },
+    {
+      "path": "public_html/videos/service-showreel-poster.webp",
+      "bytes": 12280,
+      "sha256": "fb4a9e4ba13fcc27117919a9535eb2402dae441e1807b9c18a9c87808f205373"
+    },
+    {
+      "path": "public_html/videos/service-showreel.mp4",
+      "bytes": 3223775,
+      "sha256": "8699c4acd8df3e5df5bff0e671b11a121df93e7d4f795ed581896f39ef5ba835"
+    },
+    {
+      "path": "public_html/videos/service-showreel.webm",
+      "bytes": 2290510,
+      "sha256": "a3530f898c6b0a9b66d7b2447d32b7a8e3cd42adb5644c2bbbafe00e6eb1c580"
+    },
+    {
+      "path": "public_html/visitiga-media-logo.png",
+      "bytes": 713960,
+      "sha256": "5c2185ea8e66b9f4acf48ca66b1b03fefe69088341a911b057948c8ed7d5dcbc"
+    },
+    {
+      "path": "public_html/wp-content/uploads/.htaccess",
+      "bytes": 518,
+      "sha256": "bed059fe02f49dc656ac9f4f68613f5cf6aecf1bda3328668072655adb57a15f"
+    },
+    {
+      "path": "public_html/wp-content/uploads/2016/01/4-logo-20.png",
+      "bytes": 9032,
+      "sha256": "34aff92ee116d1a88a7de80563408e1cd9a12368f5f2ad183bec44771a55afef"
+    },
+    {
+      "path": "public_html/wp-content/uploads/2016/01/4-logo-22.png",
+      "bytes": 6694,
+      "sha256": "13fbb4ed5bf35507fc6dc5efa6ab650d5821d34fa69fae8ef18936d99097f84d"
+    },
+    {
+      "path": "public_html/wp-content/uploads/2016/01/4-logo-23-2.png",
+      "bytes": 10574,
+      "sha256": "02b660a078d5cfe62ad0e47efa1003c935a0cecd4d9f812fdc25551b78565990"
+    },
+    {
+      "path": "public_html/wp-content/uploads/2016/01/map-ind.png",
+      "bytes": 1770,
+      "sha256": "46416ab51e0178208919c9f50474f4bd870ebd2467ed004296b0baba62173c74"
+    },
+    {
+      "path": "public_html/wp-content/uploads/2017/03/4-logo-14.png",
+      "bytes": 12429,
+      "sha256": "100bcaec843b93a48839ad37f757bf7b02610ce6f8be69115818fe458f0c4ae0"
+    },
+    {
+      "path": "public_html/wp-content/uploads/2017/03/4-logo-15.png",
+      "bytes": 10165,
+      "sha256": "185ed9322e1135913e50b93c84e1343337b2be516070ba405d604e83427e79f4"
+    },
+    {
+      "path": "public_html/wp-content/uploads/2017/03/4-logo-18.png",
+      "bytes": 7676,
+      "sha256": "142310e0c3d20e2ef95530815b9e881a60e149192ab5215f3942881ec3a5ecd2"
+    },
+    {
+      "path": "public_html/wp-content/uploads/2017/03/4-logo-19.png",
+      "bytes": 8510,
+      "sha256": "824227ea4ccb3db5e5512693b12dd8e2d6dab662b71ca9f5f11e6ee6eb38c50d"
+    },
+    {
+      "path": "public_html/wp-content/uploads/2018/07/art001.jpg",
+      "bytes": 101595,
+      "sha256": "c13500265e6b66fd589a0e6c31d375961d372f8906e5435f63a3506a746f7009"
+    },
+    {
+      "path": "public_html/wp-content/uploads/2018/07/p020.jpg",
+      "bytes": 98385,
+      "sha256": "3c8f49d10c2921aa2a8d147c9ef5784da20e5642b85ae9109a2beed1a1d791e7"
+    },
+    {
+      "path": "public_html/wp-content/uploads/2018/07/p04.jpg",
+      "bytes": 61332,
+      "sha256": "fc314a62925017462baa9889a87e49e2bfaffd86a9c67d642d54707d18b38f1d"
+    },
+    {
+      "path": "public_html/wp-content/uploads/2018/07/p06.jpg",
+      "bytes": 178570,
+      "sha256": "084159773f265cfba7281579038827152974f13b1ed494135daf0c4f42a73d98"
+    },
+    {
+      "path": "public_html/wp-content/uploads/2018/07/p11.jpg",
+      "bytes": 87195,
+      "sha256": "11354297465d8c5a1f34f323134f46f16ccae75ad29c1247c3b07b5710908209"
+    },
+    {
+      "path": "public_html/wp-content/uploads/2018/07/p12.jpg",
+      "bytes": 120689,
+      "sha256": "11117e02ad156b06cecafcf6cc15510b62197e1fc39bb856a459ab86c9fd49cd"
+    },
+    {
+      "path": "public_html/wp-content/uploads/2018/07/p14.jpg",
+      "bytes": 102238,
+      "sha256": "04c3e0bb4fa2798dfbefb41cad01678ca58687e6b850b1068f70f7888492c12f"
+    },
+    {
+      "path": "public_html/wp-content/uploads/2018/07/p16.jpg",
+      "bytes": 91595,
+      "sha256": "4d5ffdefffe25e7765c24ef9ce28abaeeeb512d623ac4624ec5ee56af42a9df7"
+    },
+    {
+      "path": "public_html/wp-content/uploads/2018/07/s000.jpg",
+      "bytes": 99871,
+      "sha256": "25cdd153bfd7bb1f9f90150420e8f5c63bccebdbe3b9393dd41413b6164604f3"
+    },
+    {
+      "path": "public_html/wp-content/uploads/2020/10/Bank-BPD-DIY-LED-Indoor-P2.5-1.jpg",
+      "bytes": 17662,
+      "sha256": "117251b1759a12af82c63a6274657ec4b88bad8864752314c84f0d8af742d532"
+    },
+    {
+      "path": "public_html/wp-content/uploads/2020/10/Billboard-Paramount-Petals.jpg",
+      "bytes": 80596,
+      "sha256": "b2a168e19cbb2511c721aa609aa02aa6f9ee0deac3668cad0584c7d1a1c97db2"
+    },
+    {
+      "path": "public_html/wp-content/uploads/2020/10/Gedung-DPR-MPR-LED-Indoor.jpg",
+      "bytes": 22808,
+      "sha256": "6c3fee391a55316f75e21c346ab592178e71853ea6c4fe65a484238998657b1b"
+    },
+    {
+      "path": "public_html/wp-content/uploads/2020/10/Indoor-LED-P3.9-Bandara-soekarno-Hatta-T2.jpg",
+      "bytes": 21847,
+      "sha256": "26f5d11e8ec2299e9d19b81a08cf861c309e153479e2fcd8c3b154b054d06bb7"
+    },
+    {
+      "path": "public_html/wp-content/uploads/2020/10/LCD-Shelter-Wallmount-Malang-55inch.jpg",
+      "bytes": 22186,
+      "sha256": "8e30e526279cc1c52f14e1231de95d75cdb35d1fdc9d0310a3d2447fa3b6b200"
+    },
+    {
+      "path": "public_html/wp-content/uploads/2020/10/LED-Indoor-P3.9-mall-pesona-depok-jawa-barat-1.jpg",
+      "bytes": 38173,
+      "sha256": "4d74e28a939486fd88dd9712df8938bc0625ac68bcf37784f8d315da73dc9b26"
+    },
+    {
+      "path": "public_html/wp-content/uploads/2020/10/LED-P8-Totem-Sampoerna-Malang.jpg",
+      "bytes": 43233,
+      "sha256": "646d667f3de615c138a03ac4f867a4b2097322c53dc8e458ea51ef3d28a321c6"
+    },
+    {
+      "path": "public_html/wp-content/uploads/2020/10/LED-Rental-P3.9-event-dynamix-tasikmalaya-1.jpg",
+      "bytes": 23359,
+      "sha256": "9774e2a1a09e65138030a4cf2eea824cf153cefe53de005b6a515134221ebd41"
+    },
+    {
+      "path": "public_html/wp-content/uploads/2020/10/LED-Rental-P3.9-paskal-23-bandung-1.jpg",
+      "bytes": 30934,
+      "sha256": "36a90a344e650014454bbe7d857bd44f76d5b76821a38da2b620be4a6a04dbe2"
+    },
+    {
+      "path": "public_html/wp-content/uploads/2020/10/LED-screen-indoor-P3.9-matahari-mall-jakarta.jpg",
+      "bytes": 35619,
+      "sha256": "ef25b538796e630837bb1055b83e1da0b706561d2539a5e5f16dab6b303b949f"
+    },
+    {
+      "path": "public_html/wp-content/uploads/2020/10/LED-videotron-P10-bandara-halim-perdana-kusuma.jpg",
+      "bytes": 20577,
+      "sha256": "cc77cd6021793cb38fc43ac590f75650b81e0ed13a9e429e31b2c93683f9134e"
+    },
+    {
+      "path": "public_html/wp-content/uploads/2020/10/LED-videotron-P10-metro-tanah-abang-jakarta-selatan.jpg",
+      "bytes": 35314,
+      "sha256": "256d73781ef48773c5b9a5283c463948ff0c4b8a74a987f3ba2a40c629fb7947"
+    },
+    {
+      "path": "public_html/wp-content/uploads/2020/10/LED-videotron-outdoor-P10-bojonegoro.jpg",
+      "bytes": 18058,
+      "sha256": "3c1f28b02c4de7aca8931ab1f12cfdb9a5ddf54809c4d7831a924e394e668b0a"
+    },
+    {
+      "path": "public_html/wp-content/uploads/2020/10/LED-videotron-outdoor-P10-t-tower-jakarta.jpg",
+      "bytes": 15462,
+      "sha256": "20971221452087e4673745bff6a02484afa76b7b3f1c45907ae1e930321ea507"
+    },
+    {
+      "path": "public_html/wp-content/uploads/2020/10/Lightbox-0.7m-x-2m-stasiun-railink-sudirman-jakarta.jpg",
+      "bytes": 13883,
+      "sha256": "12bac9e4f7bd2bb08c2d390ffbba30eb8d6ba3c0b4d007a6d147c29c147b3c2c"
+    },
+    {
+      "path": "public_html/wp-content/uploads/2020/10/Lightbox-1.2m-x-2m-stasiun-railink-sudirman-jakarta.jpg",
+      "bytes": 19783,
+      "sha256": "d899db677909410a81235fe81b253a27f2460b75cec30f2441c70e1de629d687"
+    },
+    {
+      "path": "public_html/wp-content/uploads/2020/10/Lightbox-Sampoerna-Surabaya.jpg",
+      "bytes": 25321,
+      "sha256": "1e239d1a5f48b9c8f622b07326d82c7058ddef749d930e54e7a56a4b2e373bbc"
+    },
+    {
+      "path": "public_html/wp-content/uploads/2020/10/Pierre-Tendean-Semarang.jpg",
+      "bytes": 147841,
+      "sha256": "deda11d6d83051ab688d7a76cc0596a904b86edff8128654ac94308e9300bfc1"
+    },
+    {
+      "path": "public_html/wp-content/uploads/2020/10/bg-ss-001.jpg",
+      "bytes": 204977,
+      "sha256": "cf2c16153744df9276a160d0271673ffddea3aaa9c68c5ebbf19c43a94550015"
+    },
+    {
+      "path": "public_html/wp-content/uploads/2020/10/display-booth-esse-bekasi.jpg",
+      "bytes": 21105,
+      "sha256": "19caed3196c755d501d7fa4ac056c22a7063e6ad96cf14ea1f3bdf9e61b078fa"
+    },
+    {
+      "path": "public_html/wp-content/uploads/2020/10/dooh-about-us-visi-tiga-media.jpg",
+      "bytes": 61971,
+      "sha256": "4809d7a4d8a91b1c8ac9886239342c103de5f14291ddb86eb890cdada2eeeb3a"
+    },
+    {
+      "path": "public_html/wp-content/uploads/2020/10/shopsign-esse-backlight-bekasi.jpg",
+      "bytes": 11826,
+      "sha256": "640c0a63f6692322421fc2a65fc1c57767c0679a1d74c9c29168fb343486e3ec"
+    },
+    {
+      "path": "public_html/wp-content/uploads/2021/01/Direktur-Visi-Tiga-Media.jpg",
+      "bytes": 91915,
+      "sha256": "126611ebf5cd6ecfc3d8e87d989e1ee1f0e664ebc41a22277219a6c37a9fe7eb"
+    },
+    {
+      "path": "public_html/wp-content/uploads/2021/02/Deloitte-JCD-1024x682-1.jpg",
+      "bytes": 150043,
+      "sha256": "af8eb502d071de94e0f6334a6cca62cb4c67fa9a94767b9f42e81aae72f3d1fc"
+    },
+    {
+      "path": "public_html/wp-content/uploads/2021/02/bfD3UP6BQpwCH9FNS4uHoB-650-80.png",
+      "bytes": 380962,
+      "sha256": "291a6dd9e9538e98e696617216a583d7807711802fbfe4d980c86f57d74e82da"
+    },
+    {
+      "path": "public_html/wp-content/uploads/2021/04/Direktur-Visi-Tiga-Media.jpg",
+      "bytes": 88567,
+      "sha256": "6dec9cdf40e7490a1e9cf7ae748b449990d751eea0d066ed44808f69a4ac8591"
+    },
+    {
+      "path": "public_html/wp-content/uploads/2021/04/Screen-Shot-2021-04-14-at-15.29.56-e1618389412347.png",
+      "bytes": 1651983,
+      "sha256": "be1eb6d1dd53d0b1bedb8b5858a3b2ec28d8b7663199fa55a97e20dddb5614d7"
+    },
+    {
+      "path": "public_html/wp-content/uploads/2021/09/Monitoring-2.jpg",
+      "bytes": 121926,
+      "sha256": "48ba5f242bb139f07d613a2df2bd4fa0d9cd3e0d33da75417b9411812b284f79"
+    },
+    {
+      "path": "public_html/wp-content/uploads/2021/09/Proses-kalibrasi-Videotron.mp4",
+      "bytes": 2402557,
+      "sha256": "5384a417d8baf1b738f14d7884fca16160d09d4f300d049acff9a8aee0432b15"
+    },
+    {
+      "path": "public_html/wp-content/uploads/2022/08/4.jpg",
+      "bytes": 171615,
+      "sha256": "4098a7e87dd853f0395104eb6dd55c086ea6157de38c911247d47a9e7e42c3fc"
+    },
+    {
+      "path": "public_html/wp-content/uploads/2022/10/skuter-v1.jpg",
+      "bytes": 192679,
+      "sha256": "75ad0fc3870d1d9b571af102db20fb176c8c52e0039ec21819c1d550169a8c5e"
+    },
+    {
+      "path": "public_html/wp-content/uploads/2022/10/workaholic.jpg",
+      "bytes": 329302,
+      "sha256": "334d3907d45e52ab449baeef4ebd0745dee96c83e66fda00bb6a448bad24651f"
+    },
+    {
+      "path": "public_html/wp-content/uploads/2025/02/1.jpg",
+      "bytes": 209333,
+      "sha256": "37dcd6fb2aa4f7b2c5436ac211d01497b0a88468d5dfbe8cb770d9d1cc841407"
+    },
+    {
+      "path": "public_html/wp-content/uploads/2025/02/Revisi-Logo-01.png",
+      "bytes": 177870,
+      "sha256": "d000779298fa4a466d0f27c20e89b33600de43a31ecf10b894468d2991c9093c"
+    },
+    {
+      "path": "public_html/wp-content/uploads/2025/02/high-angle-man-reading-digital-magazine-scaled.jpg",
+      "bytes": 435292,
+      "sha256": "64e962b55b3c1955a9ca0bf52f98b7b3e390b286e0e595ef501159eab3cd45dd"
+    },
+    {
+      "path": "public_html/wp-content/uploads/2025/02/high-angle-man-reading-digital-magazine.jpg",
+      "bytes": 1897645,
+      "sha256": "9032157eab28c5207e288f2fd6fcf68a588ccb0d0db808b3e751cd834bae092c"
+    },
+    {
+      "path": "public_html/wp-content/uploads/2025/02/konten-1.jpg",
+      "bytes": 11315,
+      "sha256": "ef86fd28045ab5bec94592b8863a0e5685d54c6a824d5315004e5150a897c7a5"
+    },
+    {
+      "path": "public_html/wp-content/uploads/2025/04/Banner-Article.jpg",
+      "bytes": 413491,
+      "sha256": "5276a28dec4022fd1dd4c5a316ca4ba7b44afb88451fc042ddde6aa9f6cfe28d"
+    },
+    {
+      "path": "public_html/wp-content/uploads/2025/04/Gambar-WhatsApp-2025-04-08-pukul-20.40.25_37048729.jpg",
+      "bytes": 165749,
+      "sha256": "d6f9605989b674818ea0d477ab651483394c2cefdf820636a0f958e0cec7673f"
+    },
+    {
+      "path": "public_html/wp-content/uploads/2025/04/IMG-20250425-WA0108.jpg",
+      "bytes": 231257,
+      "sha256": "12954b593d0813e44b321fa5e52b0a023918f537aeae9846dce0b3d03d5be6a1"
+    },
+    {
+      "path": "public_html/wp-content/uploads/2025/05/Gambar-WhatsApp-2025-05-23-pukul-09.16.08_7f3b905d-scaled.jpg",
+      "bytes": 612875,
+      "sha256": "0bfa44ada8f5616e54a6bd832f3b3412a068504c49a7d6e41da3c6bedd98b6cc"
+    },
+    {
+      "path": "public_html/wp-content/uploads/2025/05/Gambar-WhatsApp-2025-05-23-pukul-09.16.08_7f3b905d.jpg",
+      "bytes": 1250556,
+      "sha256": "3007024cdf239109c372030522b84e03c90664e8e9529f660a7495433e28f811"
+    },
+    {
+      "path": "public_html/wp-content/uploads/2025/05/IMG_1303-1-scaled-e1747195358520.jpg",
+      "bytes": 645658,
+      "sha256": "887c2103ebc4f7924f5aec12c40a022dfe7c81c77fb54db2626bdb786f8a1407"
+    },
+    {
+      "path": "public_html/wp-content/uploads/2025/05/IMG_20250511_164906_999.jpg",
+      "bytes": 498272,
+      "sha256": "7867c9e46c835e1b1822a2be6feff49cac4633e69795a7617a4e469fcf8846f6"
+    },
+    {
+      "path": "public_html/wp-content/uploads/2025/06/Flickering.png",
+      "bytes": 546678,
+      "sha256": "076076d61912e71f499e59f120cbb015073dfba60ea50f9e7e8138b7afbef926"
+    },
+    {
+      "path": "public_html/wp-content/uploads/2025/06/IMG_20250528_103156_803.jpg",
+      "bytes": 394185,
+      "sha256": "649272237df67f23634a6660f06b195b12a1428bf76eb31446857ccebde43c7b"
+    },
+    {
+      "path": "public_html/wp-content/uploads/2025/06/bb602dd9-41cd-4244-840d-a7af38c163f3.jpg",
+      "bytes": 597228,
+      "sha256": "90232e19e0ddeb480440fe27cbaec8384e904009a5fcf13bc9404be2e04c4931"
+    },
+    {
+      "path": "public_html/wp-content/uploads/2025/07/Artc-RataPermukaan.png",
+      "bytes": 732358,
+      "sha256": "d9b29225389b2cb597b03b0edae365e13302d57884760e85f6a337b68d354d53"
+    },
+    {
+      "path": "public_html/wp-content/uploads/2025/09/Artc-Blank.png",
+      "bytes": 849931,
+      "sha256": "762feb25887b0004a76494d08ce07c6b4826a8ac0b97986973cfe1626ddbc780"
+    },
+    {
+      "path": "public_html/wp-content/uploads/2025/09/we.jpg",
+      "bytes": 773318,
+      "sha256": "4aefd6421b3c8996f5526435236024a87f7a020299f9b51d709631526648de7d"
+    },
+    {
+      "path": "public_html/wp-content/uploads/2025/11/BANDO.jpg",
+      "bytes": 257582,
+      "sha256": "de6b689888d66fec93a6be7fe4556b09e0561c701514bfff6ccf914e1b9b65cf"
+    },
+    {
+      "path": "public_html/wp-content/uploads/2025/11/BAZZAr.jpg",
+      "bytes": 192945,
+      "sha256": "34ef42f7f3541ad238e51f77c8e5c3a31230d2c065d0cd3f16fac97cc7b9d23a"
+    },
+    {
+      "path": "public_html/wp-content/uploads/2025/11/IMG_20250912_233227_736-scaled.jpg",
+      "bytes": 553333,
+      "sha256": "8193df3da33c646a233473375ce00c53e4f302dca7324000e7705766ca63a936"
+    },
+    {
+      "path": "public_html/wp-content/uploads/2025/11/IMG_20250912_233227_736.jpg",
+      "bytes": 441649,
+      "sha256": "abf56d83f16bbf30611962c52bea5cf21579a049b3920ccded7ad484c56a577e"
+    },
+    {
+      "path": "public_html/wp-content/uploads/2025/11/LED-CURVE-SANNUR.jpg",
+      "bytes": 267253,
+      "sha256": "b262d926fccf05032fb09f893441ceb30437643fc7a314a768e0daea50c957c8"
+    },
+    {
+      "path": "public_html/wp-content/uploads/2025/11/MAC-Ballroom-Wedding.jpg",
+      "bytes": 362547,
+      "sha256": "f108a83ffd3eecd2f636be6408ddf4528c4714e6afcca680a545b8ae7d77ec22"
+    },
+    {
+      "path": "public_html/wp-content/uploads/2025/11/PLAZA.jpg",
+      "bytes": 223297,
+      "sha256": "9b0a3a9bbf9dcbd7bd084d63636270f782d762014a276f488bb18d48d69a297d"
+    },
+    {
+      "path": "public_html/wp-content/uploads/2025/11/PO-Hotel-Ultah-bung-budi.jpg",
+      "bytes": 335701,
+      "sha256": "d0a69c04fe678b3611340f76d7918e4cc60c5974f02fbeb3ac56e022a91fb558"
+    },
+    {
+      "path": "public_html/wp-content/uploads/2025/11/Padma-Hotel-JCI-.jpg",
+      "bytes": 303622,
+      "sha256": "6c45ef1bd1d23543a8486b35cc0d2f2a51eea18f9793f03d8a029ac45a50f0ab"
+    },
+    {
+      "path": "public_html/wp-content/uploads/2025/11/frame-1-3.jpg",
+      "bytes": 294335,
+      "sha256": "97d99a187fc3caf50e00982ecc2a11c9bfd6779d0ac6a18d141ba539db775051"
+    },
+    {
+      "path": "public_html/wp-content/uploads/2026/02/IMG_0484-scaled.jpg",
+      "bytes": 741077,
+      "sha256": "9547fb28f134685c5f6a3097dcc185e678033d200e24c0f418ee06f77021e5a6"
+    },
+    {
+      "path": "public_html/wp-content/uploads/2026/02/IMG_0484.jpg",
+      "bytes": 1699825,
+      "sha256": "85118251e7aeae7e7ec73b45aef0b1baf38c9d2f1d784d0f2ac5344b760a4242"
+    },
+    {
+      "path": "public_html/wp-content/uploads/2026/02/IMG_0494-scaled.jpg",
+      "bytes": 747526,
+      "sha256": "b7d7ab168ea991a77fe599aed68df9cfb6025e9a07e67212c274c6581a86c155"
+    },
+    {
+      "path": "public_html/wp-content/uploads/2026/02/IMG_0494.jpg",
+      "bytes": 1850419,
+      "sha256": "e074f4344f2d150fd16393041fbf5ebdc07ef96b818e58ea97b73534576ad31b"
+    },
+    {
+      "path": "public_html/wp-content/uploads/2026/02/IMG_0514-scaled.jpg",
+      "bytes": 846285,
+      "sha256": "2995d8784092c68827f875906adaa1519a317417afe5374fb16c8258dd4a3b86"
+    },
+    {
+      "path": "public_html/wp-content/uploads/2026/02/IMG_0514.jpg",
+      "bytes": 2024236,
+      "sha256": "e396f6a72012548df88cb161aa0882d781a73ea631dcba0cc596a890bbac5456"
+    },
+    {
+      "path": "public_html/wp-content/uploads/2026/02/IMG_9543-scaled.jpg",
+      "bytes": 586715,
+      "sha256": "c352a20352bcf57d7f8acf927509e41121b7fa695789c8d3a8c275a95e2b6a75"
+    },
+    {
+      "path": "public_html/wp-content/uploads/2026/02/IMG_9543.jpg",
+      "bytes": 1071622,
+      "sha256": "7013f761ff8c84cda53cbf3155ff1d78ae61a5f266784e0eddf1af4454fa40c3"
+    },
+    {
+      "path": "public_html/wp-content/uploads/2026/02/IMG_9553-scaled.jpg",
+      "bytes": 643264,
+      "sha256": "39bb00aeca676815a66ef531af87d3c919498806f544805c7d918c1e04f7cba9"
+    },
+    {
+      "path": "public_html/wp-content/uploads/2026/02/IMG_9553.jpg",
+      "bytes": 886117,
+      "sha256": "a8a0f7b3441fb3e81b3284655e8fedff160d353ff387647cc7079f1b1d86efb8"
+    },
+    {
+      "path": "public_html/wp-content/uploads/2026/02/IMG_9584-scaled.jpg",
+      "bytes": 1039906,
+      "sha256": "7dc484a6c77df94a28de7bbac16ed6ae73873dfbf4999f26eacdc41a76fe9383"
+    },
+    {
+      "path": "public_html/wp-content/uploads/2026/02/IMG_9584.jpg",
+      "bytes": 1563535,
+      "sha256": "67fcddd220d8d23545a98c33060c071967c016dbe210d915a067c107f4bb4491"
+    },
+    {
+      "path": "public_html/wp-content/uploads/2026/02/IMG_9958-scaled.jpg",
+      "bytes": 957367,
+      "sha256": "691291be74e41c7b85c89c853c439c36ac78f956724053d688991c45cd79d574"
+    },
+    {
+      "path": "public_html/wp-content/uploads/2026/02/IMG_9958.jpg",
+      "bytes": 1402031,
+      "sha256": "ae8801d18f9b11a8c02667ccc8f90820992b82e4bee9b9d1ed246e121198cde5"
+    },
+    {
+      "path": "public_html/wp-content/uploads/2026/02/IMG_9999-scaled.jpg",
+      "bytes": 832623,
+      "sha256": "88ea4538e0c825a7b73aa7f28021e94c9fe2b00e121ff4f53819d9f924ca8662"
+    },
+    {
+      "path": "public_html/wp-content/uploads/2026/02/IMG_9999.jpg",
+      "bytes": 1168977,
+      "sha256": "073acf5c548195d9191bbeabbc53098e0c0e9e140ef7adf7e0c7c75caf71189a"
+    },
+    {
+      "path": "public_html/wp-content/uploads/2026/02/WhatsApp-Image-2026-02-18-at-9.29.09-AM.jpg",
+      "bytes": 283925,
+      "sha256": "47585fb6a7a2b8daf39bcd8b3fc8e1a05dc0f30fe47073348e3c45e7932d7e9a"
+    },
+    {
+      "path": "public_html/wp-content/uploads/2026/03/IMG_6406-scaled.jpg",
+      "bytes": 1087146,
+      "sha256": "e58bc682d6e19566c3a3cba02719be4dd6bc278fc86eeec2c125e69df71b0ceb"
+    },
+    {
+      "path": "public_html/wp-content/uploads/2026/03/IMG_6406.jpg",
+      "bytes": 1561921,
+      "sha256": "a93e6d0b5708d7b94e7c45c699722f44fcd4ce039b7fe9d5dd169ada26763c89"
+    },
+    {
+      "path": "public_html/wp-content/uploads/2026/04/crowded-city-square-night-with-illuminated-buildings-1-scaled.jpg",
+      "bytes": 610721,
+      "sha256": "c7ee35f1b87b162da27095c4796a42317e6b6bc3613fb35da684c63f8dccebe7"
+    },
+    {
+      "path": "public_html/wp-content/uploads/2026/04/crowded-city-square-night-with-illuminated-buildings-1.jpg",
+      "bytes": 1215933,
+      "sha256": "f253fdfde5bf9c287981350a34d2ff00a31a64d77a833e2b638a4c0ae59a853b"
+    },
+    {
+      "path": "public_html/wp-content/uploads/2026/05/IMG_2584-scaled.jpg",
+      "bytes": 753505,
+      "sha256": "36cfac31040573aad2a3fe657108dbd435e6f6dc621014c5f7085495e5235ea2"
+    },
+    {
+      "path": "public_html/wp-content/uploads/2026/05/IMG_2584.jpg",
+      "bytes": 948136,
+      "sha256": "96712a3cb7e088a7d7d55cb9e4243193d86b95fb9033fc1ee6b23e1e77f40593"
+    },
+    {
+      "path": "public_html/wp-content/uploads/2026/05/Indoo.jpeg",
+      "bytes": 1943669,
+      "sha256": "312b804b52b95eaa2636a9a707f0c3e0bda6d09c8587fc5140f81d6925ddf96d"
+    },
+    {
+      "path": "public_html/wp-content/uploads/2026/05/cover-web-artikel-2-1.png",
+      "bytes": 1641976,
+      "sha256": "16df00e2f85a7ced90fb2e6e5904e90663d8936bb794bb1302db2e21f9021ccb"
+    },
+    {
+      "path": "public_html/wp-content/uploads/2026/05/outdoo.jpeg",
+      "bytes": 1943982,
+      "sha256": "4af91ca660376058c6ecce8af9fd811353fb40093efa57f1c70fc0ff6a7722f8"
+    },
+    {
+      "path": "public_html/wp-content/uploads/2026/06/Artboard-1.png",
+      "bytes": 934049,
+      "sha256": "4313ae262dfb7481c332cb212cb93bc58dbe295d84cf8b20d3fc34b7676f31fd"
+    },
+    {
+      "path": "qwords-private/app/api.php",
+      "bytes": 4989,
+      "sha256": "3e4f63008149311a7a047f4894a2018c7f6c4d96a9e0c303549dd21cb3d634c9"
+    },
+    {
+      "path": "qwords-private/app/content.php",
+      "bytes": 14867,
+      "sha256": "dadf898cad8f91b5843e921efc2abc31c5221ec435083db89f0184a539e15e7d"
+    },
+    {
+      "path": "qwords-private/app/database.php",
+      "bytes": 13176,
+      "sha256": "b0047fd70a9d2bf77a63d8c8345e6b047afd20821d05079371b2c4aac5d22480"
+    },
+    {
+      "path": "qwords-private/app/forms.php",
+      "bytes": 8578,
+      "sha256": "48a0b8c39c3dfddebc8ed852301d17c057592ecd820d37c10ecc1fd97e18e33f"
+    },
+    {
+      "path": "qwords-private/app/media.php",
+      "bytes": 11756,
+      "sha256": "b1fec9a00fce1886b9c57d1aaf5487c9afdf43ed784a474d389e8de4d531fdee"
+    },
+    {
+      "path": "qwords-private/app/schema.json",
+      "bytes": 4940,
+      "sha256": "c9231050993dbb08d13cba2da1bfeb540ea23883b60b4872c71a8b198a7906d1"
+    },
+    {
+      "path": "qwords-private/app/schema.php",
+      "bytes": 230,
+      "sha256": "91a0564f524f5b8481a6141c7e21e1ac7f0bf0a971983987701fbb852cd7d34b"
+    },
+    {
+      "path": "qwords-private/app/security.php",
+      "bytes": 7299,
+      "sha256": "1a4144e5d0876669793d03e846fb9314cdb22ae33e04f5033f11ae2f605abd7a"
+    },
+    {
+      "path": "qwords-private/build.json",
+      "bytes": 644,
+      "sha256": "ab69cbfc543efb6e2ba0db00a213b088873f2b20c9818cc77231bc01eb8ae6fc"
+    },
+    {
+      "path": "qwords-private/config.example.php",
+      "bytes": 1173,
+      "sha256": "8f87af4d4eb119f6037a6d8f727f4341bef3d93f936030fab39596a9519169f4"
+    },
+    {
+      "path": "qwords-private/config.production.example.php",
+      "bytes": 1223,
+      "sha256": "b86562253156e88b93322dedb5404f8e876b38a9302b43227051c36a80f445ae"
+    },
+    {
+      "path": "qwords-private/database/001_initial.sql",
+      "bytes": 12452,
+      "sha256": "f6e5da40772d7ff84b4b6b2cb0a120efa6bca318396263c8e55d5b099459e676"
+    },
+    {
+      "path": "qwords-private/database/002_report_index.sql",
+      "bytes": 270,
+      "sha256": "0a383e3bdecee71867f3c64aa7ece9cf02c48e0cb431fcbe334d26577de12b29"
+    },
+    {
+      "path": "qwords-private/database/003_news_slug_aliases.sql",
+      "bytes": 2907,
+      "sha256": "46223e38ce9b426555a7bf546e6d6cc1930df92cc5bea3b75a45406536f2e93e"
+    },
+    {
+      "path": "qwords-private/runtime.php",
+      "bytes": 40127,
+      "sha256": "85b5bacc9f0e148df9065a94953044a252ad151c32465b75ff6f82815ac4bbb2"
+    },
+    {
+      "path": "qwords-private/shell.html",
+      "bytes": 2623,
+      "sha256": "b8e4c2af46ec673ec47ba1bb15e4e0777e5631d139ec0de8594c585090b7f9f9"
+    },
+    {
+      "path": "qwords-private/tools/admin-sql.php",
+      "bytes": 904,
+      "sha256": "51087238e6d856cd6d3a0a8117a972340bff74a79df892bc3e56f1c2ceff4b72"
+    },
+    {
+      "path": "qwords-private/tools/content-export.php",
+      "bytes": 414,
+      "sha256": "65850cd88996ccf706ca5b26c5e56943c075db314a2e0b77d57ae1a30f27e7ec"
+    },
+    {
+      "path": "qwords-private/tools/import.php",
+      "bytes": 7978,
+      "sha256": "e5bc274dbbccbbda7ca1fb8b7874f32166fdbfd39ec7948c0b73a57f511be49b"
+    },
+    {
+      "path": "qwords-private/tools/maintenance.php",
+      "bytes": 487,
+      "sha256": "bdcfda105f38c55a0fda471bc2059f6531a754610475b38f4387b0a2d7d5e8de"
+    },
+    {
+      "path": "qwords-private/tools/private-cli.php",
+      "bytes": 460,
+      "sha256": "5503646ba76dc7b5edbd1bdb8b1b5c02d1ddf6c76b2822371c1d2a3f41f2b171"
+    },
+    {
+      "path": "qwords-private/tools/seo-migration.php",
+      "bytes": 2191,
+      "sha256": "155b3e5ce53f4125385f875bf18f465c5def7961ac9debc6c5327230fed19010"
+    },
+    {
+      "path": "qwords-private/wordpress-redirects.json",
+      "bytes": 160614,
+      "sha256": "ee542f16a87e5abd98536c2fde9ab198c3492fc360a2b82980963d409f87d4f2"
+    }
+  ]
+}

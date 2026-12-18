@@ -1,0 +1,221 @@
+{
+  "date": "2026-12-18",
+  "git": "7c6780dfa509d56a65bbf4ee6f044d591537a337",
+  "package": "GO_LOCAL",
+  "deployment": "NO_GO_PENDING_HOSTING_CHECKS_AND_APPROVAL",
+  "productionAccess": false,
+  "backupSha256": "f8dbf064a9b01619b3cc935383dce0377662f19d57bde389428c6c5350731579",
+  "appliedFingerprint": "14214402db0e0eb2b08ab4a814aa24828e6e366f37faa0a573c5f7bbd486eadf",
+  "snapshotSha256": "1ddb41069444d54050aa251acea37710a0105381556d7a4b984c7fa34eae55fc",
+  "zipSha256": "ad389094480e6adfd047240a596dc47086bafd6788c20abe9a69873af0eb6e0e",
+  "manifestSha256": "ca08563b90ee1def1046f84c7b1c4ebbcc4bf77b53d2d820cf4b1de9b0485488",
+  "approvedInputSha256": {
+    "redirect-approved.json": "ee542f16a87e5abd98536c2fde9ab198c3492fc360a2b82980963d409f87d4f2",
+    "legacy/root-rules.conf": "53cc8e1ac0b2a176ec2e79f795de3b5b8c145be3c81e6aa30ac5d05453c30731",
+    "legacy/uploads-htaccess.txt": "bed059fe02f49dc656ac9f4f68613f5cf6aecf1bda3328668072655adb57a15f",
+    "legacy/manifest.json": "53d2ca6a9e63506438e0f3a4e203cab90017999a40cfb095b9615ca9d8d6f10e",
+    "media/manifest.json": "4ac72b5cc68d2ba754735e6d7314eb63b93199262dccc44148536f2677da2f39",
+    "03-verify.sql": "1511d966e9f8203d6c4f933d08d2d752b294279ba441b503cbc1df5b1a1b7e66"
+  },
+  "runtime": {
+    "database": "10.11.19-MariaDB",
+    "php": "8.4.28 FastCGI",
+    "http": "Apache 2.4 loopback",
+    "browser": "Chromium via Playwright, GET via loopback only"
+  },
+  "counts": {
+    "news": 64,
+    "portfolios": 50,
+    "site_media": 115,
+    "news_slug_aliases": 6,
+    "portfolio_slug_aliases": 12,
+    "service_landing_portfolios": 10
+  },
+  "checks": {
+    "build:qwords": {
+      "pass": 1,
+      "fail": 0,
+      "skip": 0
+    },
+    "package:qwords": {
+      "pass": 1,
+      "fail": 0,
+      "skip": 0
+    },
+    "verify:qwords (final)": {
+      "pass": 1,
+      "fail": 0,
+      "skip": 0
+    },
+    "validate:qwords-redirects (rows)": {
+      "pass": 424,
+      "fail": 0,
+      "skip": 0
+    },
+    "lint": {
+      "pass": 1,
+      "fail": 0,
+      "skip": 0
+    },
+    "typecheck": {
+      "pass": 1,
+      "fail": 0,
+      "skip": 0
+    },
+    "vitest": {
+      "pass": 91,
+      "fail": 0,
+      "skip": 0
+    },
+    "test:qwords": {
+      "pass": 69,
+      "fail": 0,
+      "skip": 1
+    },
+    "budget": {
+      "pass": 4,
+      "fail": 0,
+      "skip": 0
+    },
+    "prerender": {
+      "pass": 34,
+      "fail": 0,
+      "skip": 0
+    },
+    "cmsFingerprints": {
+      "pass": 16,
+      "fail": 0,
+      "skip": 0
+    },
+    "zipFileHashes": {
+      "pass": 561,
+      "fail": 0,
+      "skip": 0
+    },
+    "primaryMappings": {
+      "pass": 426,
+      "fail": 0,
+      "skip": 0
+    },
+    "additionalMappings": {
+      "pass": 202,
+      "fail": 0,
+      "skip": 0
+    },
+    "mediaUrls": {
+      "pass": 266,
+      "fail": 0,
+      "skip": 0
+    },
+    "legacyProtection": {
+      "pass": 43,
+      "fail": 0,
+      "skip": 0
+    },
+    "API collections vs public export": {
+      "pass": 11,
+      "fail": 0,
+      "skip": 0
+    },
+    "empty comments endpoint": {
+      "pass": 1,
+      "fail": 0,
+      "skip": 0
+    },
+    "robots": {
+      "pass": 1,
+      "fail": 0,
+      "skip": 0
+    },
+    "sitemap": {
+      "pass": 154,
+      "fail": 0,
+      "skip": 0
+    },
+    "private routes GET and HEAD": {
+      "pass": 44,
+      "fail": 0,
+      "skip": 0
+    },
+    "security header assertions": {
+      "pass": 48,
+      "fail": 0,
+      "skip": 0
+    },
+    "canonical and hreflang": {
+      "pass": 262,
+      "fail": 0,
+      "skip": 0
+    },
+    "fallback noindex": {
+      "pass": 108,
+      "fail": 0,
+      "skip": 0
+    },
+    "slug aliases in both languages": {
+      "pass": 36,
+      "fail": 0,
+      "skip": 0
+    },
+    "Chromium 1440": {
+      "pass": 182,
+      "fail": 0,
+      "skip": 0
+    },
+    "Chromium 390": {
+      "pass": 182,
+      "fail": 0,
+      "skip": 0
+    }
+  },
+  "skip": "real MariaDB/MySQL HTTP integration (isolated migration fixture disabled). No migration or delta replay.",
+  "redirects": {
+    "primary": {
+      "200": 2,
+      "301": 424
+    },
+    "additional": {
+      "200": 74,
+      "301": 122,
+      "404": 6
+    },
+    "methods": [
+      "GET",
+      "HEAD"
+    ],
+    "intentional404": [
+      "/tag/c/",
+      "/?p=184",
+      "/?page_id=54920",
+      "/author/administrator/",
+      "/dt_gallery/our-gallery/",
+      "/test/"
+    ]
+  },
+  "media": {
+    "cmsRecordsMatched": 115,
+    "cmsPhysicalTestedLocally": 108,
+    "existingPhysicalConfirmedByOperatorOnly": 7,
+    "legacyPackaged": 104,
+    "staticRetainedTested": 54,
+    "duplicateCmsFilesInZip": 0
+  },
+  "budgetKiB": {
+    "jsGzip": [
+      123.2,
+      125
+    ],
+    "cssGzip": [
+      19.8,
+      22
+    ],
+    "hero": [
+      43.4,
+      60
+    ],
+    "initial": [
+      216.6,
+      220
+    ]
+  }
+}
